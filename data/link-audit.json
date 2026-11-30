@@ -36534,7 +36534,17 @@
           "kind": "author GLB"
         }
       ],
-      "scope": "November 29–30 incremental creator, result image, interaction and playback checks"
+      "scope": "November 29–30 incremental creator, result image, interaction and playback checks",
+      "timestampedSources": [
+        {
+          "caseId": "lena-chongqing-astra",
+          "canonicalSource": "https://www.bilibili.com/video/BV11211zqEuV/",
+          "url": "https://www.bilibili.com/video/BV11211zqEuV/?t=285",
+          "browserStartedAtSeconds": 285,
+          "browserWidth": 640,
+          "checkedAt": "2026-11-30"
+        }
+      ]
     }
   ]
 }

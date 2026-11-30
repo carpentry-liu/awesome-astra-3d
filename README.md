@@ -130,7 +130,7 @@ GIF 分类预览与详情自动播放，支持停止与播放。系统开启减�
 | [大唐上元夜的灯楼与暗渠水车](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-changan-lantern/) | Fini.Yang / @FiniYang | [演示](https://lab.finiyang.com/play/changan-lantern-astra/) · [源码](https://lab.finiyang.com/play/changan-lantern-astra/source.zip) · [原始来源](https://lab.finiyang.com/#changan-lantern) |
 | [午夜钟声后，灰姑娘的马车变回南瓜](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-cinderella-carriage/) | Tony / @EnvolDev | [原始来源](https://x.com/EnvolDev/status/2126775134241354094) |
 | [用代码造一辆车，开进赛博朋克港区](https://carpentry-liu.github.io/awesome-astra-3d/cases/meng-procedural-cyberpunk/) | Meng To / @MengTo | [原始来源](https://x.com/MengTo/status/2126904192682033293) |
-| [重庆山城夜游与《山城飞线》公路原型](https://carpentry-liu.github.io/awesome-astra-3d/cases/lena-chongqing-astra/) | AI设计师Lena | [原始来源](https://www.bilibili.com/video/BV11211zqEuV/) |
+| [重庆山城夜游与《山城飞线》公路原型](https://carpentry-liu.github.io/awesome-astra-3d/cases/lena-chongqing-astra/) | AI设计师Lena | [原始来源](https://www.bilibili.com/video/BV11211zqEuV/?t=285) |
 <!-- atlas:latest:end -->
 
 [完整更新目录 →](UPDATES.md) · [维护与核查说明](docs/maintenance.md)

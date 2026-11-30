@@ -404,12 +404,13 @@
     "promptSummary": null,
     "outcome": "showcase",
     "evidenceUrls": [
+      "https://www.bilibili.com/video/BV11211zqEuV/",
       "https://api.bilibili.com/x/web-interface/view?bvid=BV11211zqEuV"
     ],
     "author": "AI设计师Lena",
     "platform": "Bilibili",
-    "sourceUrl": "https://www.bilibili.com/video/BV11211zqEuV/",
-    "sourceAccess": "平台提供的 569.93 秒完整录像已全长解码，Chrome 可在作者原帖启动播放。",
+    "sourceUrl": "https://www.bilibili.com/video/BV11211zqEuV/?t=285",
+    "sourceAccess": "平台提供的 569.93 秒完整录像已全长解码，Chrome 可在作者原帖启动播放。作品页的原始来源入口从 4 分 45 秒的重庆实验开始播放。",
     "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/lena-chongqing-astra-preview.jpg",
     "imageKind": "source-video-still",
     "imageCaption": "本库截取作者完整录像第 289 秒。原片与出处见档案。",

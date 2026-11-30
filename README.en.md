@@ -130,7 +130,7 @@ The November 29–30 round adds **15 Astra cases, 3 Claude Fable 5.2 cases and 1
 | [A Tang Lantern Tower Above an Underground Waterwheel](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-changan-lantern/) | Fini.Yang / @FiniYang | [Demo](https://lab.finiyang.com/play/changan-lantern-astra/) · [Source](https://lab.finiyang.com/play/changan-lantern-astra/source.zip) · [Original](https://lab.finiyang.com/#changan-lantern) |
 | [Cinderella’s Carriage Turns Back into a Pumpkin at Midnight](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/envol-cinderella-carriage/) | Tony / @EnvolDev | [Original](https://x.com/EnvolDev/status/2126775134241354094) |
 | [A Procedural Car Drives Through a Cyberpunk Port](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/meng-procedural-cyberpunk/) | Meng To / @MengTo | [Original](https://x.com/MengTo/status/2126904192682033293) |
-| [Chongqing at Night and the Mountain-City Road Prototype](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/lena-chongqing-astra/) | AI设计师Lena | [Original](https://www.bilibili.com/video/BV11211zqEuV/) |
+| [Chongqing at Night and the Mountain-City Road Prototype](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/lena-chongqing-astra/) | AI设计师Lena | [Original](https://www.bilibili.com/video/BV11211zqEuV/?t=285) |
 <!-- atlas:latest:end -->
 
 [Full update history →](UPDATES.md) · [Maintenance and verification](docs/maintenance.md)
