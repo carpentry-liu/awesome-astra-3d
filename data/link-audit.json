@@ -35808,6 +35808,733 @@
         }
       ],
       "scope": "November 28 incremental author, result image and playback checks"
+    },
+    {
+      "checkedAt": "2026-11-30",
+      "round": "daily",
+      "addedCaseIds": [
+        "fini-planetary-engine",
+        "pancake-holy-city",
+        "evanz-floating-new-york",
+        "jimosax-cpu-motion-design",
+        "fini-changan-lantern",
+        "envol-cinderella-carriage",
+        "meng-procedural-cyberpunk",
+        "lena-chongqing-astra",
+        "envol-iron-viaduct",
+        "diego-chocolate-strawberries",
+        "envol-mirrorhorn",
+        "moyuan-laputa",
+        "moyuan-granzort",
+        "burak-threejs-mmorpg",
+        "reddit-astra-triceratops",
+        "apek-spinner-liftoff",
+        "chetan-midnight-underpass-fable",
+        "shadewick-fable",
+        "gifbunny-mechanical-lotus"
+      ],
+      "previewChecks": [
+        {
+          "url": "https://lab.finiyang.com/play/wandering-earth-astra/cover.jpg",
+          "bytes": 150144,
+          "sha256": "ab7e4fa7c30f620b20c336fda2e47234bfb1a2e073e2d0c19107a56052672955",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "decoded": true,
+          "caseId": "fini-planetary-engine",
+          "visuallyReviewed": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "pancake-holy-city",
+          "filename": "pancake-holy-city-preview.jpg",
+          "bytes": 208558,
+          "sha256": "a5fa2fc8be209b9c0f4298bfdd0281d1718794995296092a29d7a3e014134654",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Ls13zREJQ/",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 16.59,
+          "assetId": 810575505,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/pancake-holy-city-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "evanz-floating-new-york",
+          "filename": "evanz-floating-new-york-preview.jpg",
+          "bytes": 140774,
+          "sha256": "0110cdd0ec138fb1d338f380873b350b60333cf27021e922bb948d0c16861fdd",
+          "dimensions": [
+            1200,
+            1200
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Go12zSEAm/",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 6.0,
+          "assetId": 810575558,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/evanz-floating-new-york-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "jimosax-cpu-motion-design",
+          "filename": "jimosax-cpu-motion-design-preview.jpg",
+          "bytes": 76972,
+          "sha256": "fecd63d4a12ecb8ef86d8b96f209ef6c9378eb3be2225e9a9d65e3e6b17718ad",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://x.com/chetaslua/status/2126972154621440211",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 16.64,
+          "assetId": 810575667,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/jimosax-cpu-motion-design-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "url": "https://lab.finiyang.com/play/changan-lantern-astra/cover.jpg",
+          "bytes": 146011,
+          "sha256": "218834bab612373d7eb45662b4a792515509095a9885e76f416065da23cbb7d0",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "decoded": true,
+          "caseId": "fini-changan-lantern",
+          "visuallyReviewed": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "envol-cinderella-carriage",
+          "filename": "envol-cinderella-carriage-preview.jpg",
+          "bytes": 286320,
+          "sha256": "b579252efe51b5c77c8e55f6e43761226f3f6d6cd22d474ce3d44559aadbbfec",
+          "dimensions": [
+            1200,
+            1200
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://x.com/EnvolDev/status/2126775134241354094",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 5.75,
+          "assetId": 810575439,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/envol-cinderella-carriage-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "meng-procedural-cyberpunk",
+          "filename": "meng-procedural-cyberpunk-preview.jpg",
+          "bytes": 95953,
+          "sha256": "6779e1723f06a3e0b27f14af1468c8f232191212330974bc12e37ba93b05092c",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://x.com/MengTo/status/2126904192682033293",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 29.18,
+          "assetId": 810575633,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/meng-procedural-cyberpunk-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "lena-chongqing-astra",
+          "filename": "lena-chongqing-astra-preview.jpg",
+          "bytes": 174435,
+          "sha256": "009882b4f4a39814ccb740c9a0bb4f578671216314dc3881ca7b5cf69f1d2e77",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://www.bilibili.com/video/BV11211zqEuV/",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 289,
+          "assetId": 810575532,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/lena-chongqing-astra-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "envol-iron-viaduct",
+          "filename": "envol-iron-viaduct-preview.jpg",
+          "bytes": 382177,
+          "sha256": "5b0e8ed2197647e4b7f5049ebe408ea5d09f9965a53f47f3af92308c9f514f76",
+          "dimensions": [
+            1200,
+            2134
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://x.com/EnvolDev/status/2126714736288927991",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 5.75,
+          "assetId": 810575338,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/envol-iron-viaduct-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "diego-chocolate-strawberries",
+          "filename": "diego-chocolate-strawberries-preview.jpg",
+          "bytes": 65733,
+          "sha256": "317a2e89ea890df24313cba5377cb421270fefbd5a55df068a4955e3b7339d08",
+          "dimensions": [
+            1200,
+            658
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://x.com/diegocabezas01/status/2126749113895064011",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 11.12,
+          "assetId": 810575714,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/diego-chocolate-strawberries-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "envol-mirrorhorn",
+          "filename": "envol-mirrorhorn-preview.jpg",
+          "bytes": 279091,
+          "sha256": "2d169224862f5cf08f258435679f1ab21b3a66fff283842307c8b8e5c036cc40",
+          "dimensions": [
+            1200,
+            1066
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://x.com/EnvolDev/status/2127077124385185984",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 13.25,
+          "assetId": 810575451,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/envol-mirrorhorn-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "moyuan-laputa",
+          "filename": "moyuan-laputa-preview.jpg",
+          "bytes": 103156,
+          "sha256": "c685ef3d0fb5f19f7fa5d2644f00bec14f53150b12629d90b751a07eded49b84",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1hK1MzgEDD/",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 11.4,
+          "assetId": 810575596,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/moyuan-laputa-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "moyuan-granzort",
+          "filename": "moyuan-granzort-preview.jpg",
+          "bytes": 100751,
+          "sha256": "9326e39004a2eb4a4f5acdcb7a63df605571b90cd7f3c68af16bc1e4df7890ad",
+          "dimensions": [
+            1200,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1iM15zAEiz/",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 51.64,
+          "assetId": 810575618,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/moyuan-granzort-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "burak-threejs-mmorpg",
+          "filename": "burak-threejs-mmorpg-preview.jpg",
+          "bytes": 236494,
+          "sha256": "f7f7c9fb1846ffd4e57b12db3a3b58420c467b7c3d85056db9e4f3e3a7c22198",
+          "dimensions": [
+            1200,
+            596
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://x.com/mbkcry_burak/status/2127033628215390447",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 37.56,
+          "assetId": 810575455,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/burak-threejs-mmorpg-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "url": "https://i.redd.it/h9i5f2x3xe4i1.jpeg",
+          "httpStatus": 200,
+          "dimensions": [
+            1280,
+            966
+          ],
+          "bytes": 51534,
+          "sha256": "291a9f5bc1417c55907b89fa65166b31d3efd4e15f7a5ace723bbefbfcce5e73",
+          "contentType": "image/jpeg",
+          "decoded": true,
+          "caseId": "reddit-astra-triceratops",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/apekshik/blade-runner-2099-spinner/main/docs/liftoff.jpg",
+          "bytes": 154128,
+          "sha256": "7d7030b5a2ef9dfb13edeff2c39537faff2dd9428b3a017fedac7b612f680fd5",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "decoded": true,
+          "caseId": "apek-spinner-liftoff",
+          "visuallyReviewed": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "chetan-midnight-underpass-fable",
+          "filename": "chetan-midnight-underpass-fable-preview.jpg",
+          "bytes": 82343,
+          "sha256": "99bd328939f3753341a31580600897fb5bcadb66865cc91936c3d123aa6798d4",
+          "dimensions": [
+            1200,
+            684
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://x.com/chetanankola/status/2127198269755568551",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 17.58,
+          "assetId": 810575676,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/chetan-midnight-underpass-fable-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "shadewick-fable",
+          "filename": "shadewick-fable-preview.jpg",
+          "bytes": 355602,
+          "sha256": "fca7de53198230c12ce955c38a63e6e93a52f194c5e3753be039d7d8a24445e1",
+          "dimensions": [
+            1440,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://play.shadewick.com/",
+          "mediaKind": "demo-screenshot",
+          "timestampSeconds": null,
+          "assetId": 810575354,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/shadewick-fable-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "gifbunny-mechanical-lotus",
+          "filename": "gifbunny-mechanical-lotus-preview.jpg",
+          "bytes": 70789,
+          "sha256": "537155ea25c19edd71e98fd4dd700c657d24abdcf4ced65fc1e19d6937bccc2a",
+          "dimensions": [
+            512,
+            512
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://cdn.gifbunny.com/blog/how-to-make-gifs-with-chatgpt-images-2-6/lotus-f8.gif",
+          "mediaKind": "gif-first-frame",
+          "timestampSeconds": 0,
+          "assetId": 810575678,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/gifbunny-mechanical-lotus-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        }
+      ],
+      "sourceChecks": [
+        {
+          "caseId": "fini-planetary-engine",
+          "sourceUrl": "https://x.com/FiniYang/status/2126899882183291193",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-29T12:43:42+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2126898851944779776",
+          "modelEvidenceUrl": "https://x.com/FiniYang/status/2126899882183291193",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "jimosax-cpu-motion-design",
+          "sourceUrl": "https://x.com/chetaslua/status/2126972154621440211",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-29T17:30:53+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2126971569847308288",
+          "modelEvidenceUrl": "https://x.com/chetaslua/status/2126972154621440211",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "jimosax-cpu-motion-design",
+          "sourceUrl": "https://x.com/chetaslua/status/2127054490423767175",
+          "archiveOrdinal": 2,
+          "createdAtShanghai": "2026-11-29T22:58:03+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 2,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127053602384715776",
+          "modelEvidenceUrl": "https://x.com/chetaslua/status/2127054490423767175",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "jimosax-cpu-motion-design",
+          "sourceUrl": "https://x.com/chetaslua/status/2127054490423767175",
+          "archiveOrdinal": 3,
+          "createdAtShanghai": "2026-11-29T22:58:03+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 2,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127053602309251073",
+          "modelEvidenceUrl": "https://x.com/chetaslua/status/2127054490423767175",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "envol-cinderella-carriage",
+          "sourceUrl": "https://x.com/EnvolDev/status/2126775134241354094",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-29T04:28:00+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2126719941760135168",
+          "modelEvidenceUrl": "https://x.com/EnvolDev/status/2126775134241354094",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "meng-procedural-cyberpunk",
+          "sourceUrl": "https://x.com/MengTo/status/2126904192682033293",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-29T13:00:50+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2126904041049571328",
+          "modelEvidenceUrl": "https://x.com/MengTo/status/2126904192682033293",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "envol-iron-viaduct",
+          "sourceUrl": "https://x.com/EnvolDev/status/2126714736288927991",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-29T00:28:00+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2126706887970463744",
+          "modelEvidenceUrl": "https://x.com/EnvolDev/status/2126714736288927991",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "diego-chocolate-strawberries",
+          "sourceUrl": "https://x.com/diegocabezas01/status/2126749113895064011",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-29T02:44:36+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2126748251911004160",
+          "modelEvidenceUrl": "https://x.com/diegocabezas01/status/2126749113895064011",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "envol-mirrorhorn",
+          "sourceUrl": "https://x.com/EnvolDev/status/2127077124385185984",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-30T00:28:00+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127067114741841920",
+          "modelEvidenceUrl": "https://x.com/EnvolDev/status/2127077124385185984",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "burak-threejs-mmorpg",
+          "sourceUrl": "https://x.com/mbkcry_burak/status/2127033628215390447",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-29T21:35:09+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127031989718900736",
+          "modelEvidenceUrl": "https://x.com/mbkcry_burak/status/2127033628215390447",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "apek-spinner-liftoff",
+          "sourceUrl": "https://x.com/apekshik/status/2126816239079366739",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-29T07:11:20+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2126810664996122624",
+          "modelEvidenceUrl": "https://x.com/apekshik/status/2126816239079366739",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "apek-spinner-liftoff",
+          "sourceUrl": "https://x.com/apekshik/status/2126822608821977472",
+          "archiveOrdinal": 2,
+          "createdAtShanghai": "2026-11-29T07:36:39+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2126820962540920833",
+          "modelEvidenceUrl": "https://x.com/apekshik/status/2126816239079366739",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "chetan-midnight-underpass-fable",
+          "sourceUrl": "https://x.com/chetanankola/status/2127198269755568551",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-30T08:29:23+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127193726208589824",
+          "modelEvidenceUrl": "https://x.com/chetanankola/status/2127198269755568551",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "lena-chongqing-astra",
+          "sourceUrl": "https://www.bilibili.com/video/BV11211zqEuV/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11211zqEuV",
+          "author": "AI设计师Lena",
+          "sourceDate": "2026-11-30",
+          "publishedAtShanghai": "2026-11-30T07:40:00+08:00",
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "mediaId": 44033179874,
+          "durationSeconds": 569.93,
+          "expectedDurationSeconds": 569.934,
+          "bytes": 22622896,
+          "sha256": "11a2b937fbd3dd679b82466aca300c332e899b8b41b7a7ec89dd3bcdbaafa412",
+          "decodeChecked": true,
+          "complete": true,
+          "browserPlaybackStarted": true
+        },
+        {
+          "caseId": "evanz-floating-new-york",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Go12zSEAm/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Go12zSEAm",
+          "author": "EvanZ86",
+          "sourceDate": "2026-11-30",
+          "publishedAtShanghai": "2026-11-30T00:24:03+08:00",
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "mediaId": 44031348140,
+          "durationSeconds": 12.0,
+          "expectedDurationSeconds": 12.0,
+          "bytes": 1091006,
+          "sha256": "3e4fdb31d0a946377ae72f42030f5e7c02da19e4c76a197341f66d76214c6175",
+          "decodeChecked": true,
+          "complete": true,
+          "browserPlaybackStarted": true
+        },
+        {
+          "caseId": "pancake-holy-city",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Ls13zREJQ/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ls13zREJQ",
+          "author": "Pancake_Reserve",
+          "sourceDate": "2026-11-29",
+          "publishedAtShanghai": "2026-11-29T09:00:00+08:00",
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "mediaId": 44004540815,
+          "durationSeconds": 33.17,
+          "expectedDurationSeconds": 33.167,
+          "bytes": 5912660,
+          "sha256": "24087cb775de7357b37a2894bc146a63400db736d16124fdc28ab80a5d1d0766",
+          "decodeChecked": true,
+          "complete": true,
+          "browserPlaybackStarted": true
+        },
+        {
+          "caseId": "moyuan-granzort",
+          "sourceUrl": "https://www.bilibili.com/video/BV1iM15zAEiz/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iM15zAEiz",
+          "author": "魔猿少主",
+          "sourceDate": "2026-11-29",
+          "publishedAtShanghai": "2026-11-29T12:22:23+08:00",
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "mediaId": 44014766639,
+          "durationSeconds": 103.28,
+          "expectedDurationSeconds": 103.282,
+          "bytes": 8812066,
+          "sha256": "4a05ef9a44a695b3b64544d17eb0f34d5d8a381154c25d4538c67524141c03ed",
+          "decodeChecked": true,
+          "complete": true,
+          "browserPlaybackStarted": true
+        },
+        {
+          "caseId": "moyuan-laputa",
+          "sourceUrl": "https://www.bilibili.com/video/BV1hK1MzgEDD/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hK1MzgEDD",
+          "author": "魔猿少主",
+          "sourceDate": "2026-11-28",
+          "publishedAtShanghai": "2026-11-28T15:37:59+08:00",
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "mediaId": 43994124013,
+          "durationSeconds": 60.0,
+          "expectedDurationSeconds": 60.0,
+          "bytes": 6732005,
+          "sha256": "cb4603854cc40f27ee3378018e63501af445160a08298b54abeba5da33896b30",
+          "decodeChecked": true,
+          "complete": true,
+          "browserPlaybackStarted": true
+        },
+        {
+          "url": "https://lab.finiyang.com/play/wandering-earth-astra/showcase.mp4",
+          "bytes": 3925599,
+          "sha256": "71c334746312e4448d0773044e92cfacd9597f7cc42e027200367fa20e4c51b5",
+          "httpStatus": 200,
+          "contentType": "video/mp4",
+          "complete": true,
+          "decodeChecked": true,
+          "caseId": "fini-planetary-engine",
+          "sourceUrl": "https://lab.finiyang.com/play/wandering-earth-astra/"
+        },
+        {
+          "url": "https://lab.finiyang.com/play/changan-lantern-astra/showcase.mp4",
+          "bytes": 4579427,
+          "sha256": "b314572eb370c7555503d4a9b89531bdd1a537e2f7b5cb4094581708c3e1a531",
+          "httpStatus": 200,
+          "contentType": "video/mp4",
+          "complete": true,
+          "decodeChecked": true,
+          "caseId": "fini-changan-lantern",
+          "sourceUrl": "https://lab.finiyang.com/play/changan-lantern-astra/"
+        }
+      ],
+      "authorDemos": [
+        {
+          "caseId": "fini-planetary-engine",
+          "url": "https://lab.finiyang.com/play/wandering-earth-astra/",
+          "checkedAt": "2026-11-30",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "Digit4",
+          "result": "Three visible layers in the exploded view",
+          "sourceArchiveCrcChecked": true
+        },
+        {
+          "caseId": "fini-changan-lantern",
+          "url": "https://lab.finiyang.com/play/changan-lantern-astra/",
+          "checkedAt": "2026-11-30",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "Digit4",
+          "result": "Three visible layers in the exploded view",
+          "sourceArchiveCrcChecked": true
+        },
+        {
+          "caseId": "shadewick-fable",
+          "url": "https://play.shadewick.com/",
+          "checkedAt": "2026-11-30",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "Enter game, then move using W",
+          "result": "Entered actual WebGL forest from character selector and moved with W"
+        }
+      ],
+      "sourceDownloads": [
+        {
+          "url": "https://lab.finiyang.com/play/wandering-earth-astra/source.zip",
+          "bytes": 60496,
+          "sha256": "f20f6e1215415e3ebcb58624485d23e52c5a03225a6db37a375d9657de6352f1",
+          "httpStatus": 200,
+          "entries": 16,
+          "zipCrcChecked": true,
+          "caseId": "fini-planetary-engine",
+          "kind": "source ZIP"
+        },
+        {
+          "url": "https://lab.finiyang.com/play/changan-lantern-astra/source.zip",
+          "bytes": 55821,
+          "sha256": "d1086847429b6c0efe1c19d7c848ba9de2fa0edd25c93b1b2d053e6d88e8022c",
+          "httpStatus": 200,
+          "entries": 16,
+          "zipCrcChecked": true,
+          "caseId": "fini-changan-lantern",
+          "kind": "source ZIP"
+        },
+        {
+          "bytes": 43420728,
+          "sha256": "693a923c526d39e3f49f3e3e9915cb1de8487de60750f3ea40f4f26b54a53696",
+          "version": 2,
+          "meshes": 20,
+          "url": "https://raw.githubusercontent.com/apekshik/blade-runner-2099-spinner/main/spinner/export/spinner_web.glb",
+          "caseId": "apek-spinner-liftoff",
+          "kind": "author GLB"
+        }
+      ],
+      "scope": "November 29–30 incremental creator, result image, interaction and playback checks"
     }
   ]
 }

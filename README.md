@@ -15,7 +15,7 @@
 </div>
 
 <!-- atlas:summary:start -->
-更新于 **2026-11-28（Asia/Shanghai）** · **603** 条 Astra 案例（131 条源码 / 工程、149 个演示入口、376 个完整视频） · **42** 条 Fable 5.2 案例 · **24** 件 GIF 动图 · **12** 条方法参考。
+更新于 **2026-11-30（Asia/Shanghai）** · **618** 条 Astra 案例（133 条源码 / 工程、151 个演示入口、386 个完整视频） · **45** 条 Fable 5.2 案例 · **25** 件 GIF 动图 · **12** 条方法参考。
 <!-- atlas:summary:end -->
 
 源码 / 工程数表示作者公开材料的入口，演示数表示作者运行入口；不代表所有工程均已独立复现。完整录像保留原帖片段的全部时长。每条案例注明来源与模型证据。
@@ -38,15 +38,15 @@
 
 [GIF 动图分类](https://carpentry-liu.github.io/awesome-astra-3d/?group=gif&order=newest#collection) · [官方生成说明](https://developers.openai.com/api/docs/guides/image-generation#generate-animated-gif-output)
 
-现有 24 件原生 GIF。本轮补录 Oraclip 的九帧机器人动图，首发于 11 月 6 日。
+现有 25 件原生 GIF。本轮补录 GifBunny 的八帧机械莲花，首发于 11 月 15 日。
 
 | 纸狐狸 Sunburst：九帧剪纸循环 | 复古熔岩灯：气泡升降的 16 帧循环 | 磨砂香氛瓶 Flare：九帧商品动效 | 轻晃水壶 · Kingy AI |
 | --- | --- | --- | --- |
 | [<img src="https://omniakey.com/blog/gpt-image-2-6-review/paper-fox.gif" height="186" alt="纸狐狸 Sunburst：九帧剪纸循环">](https://carpentry-liu.github.io/awesome-astra-3d/cases/omniakey-paper-fox-gif/) | [<img src="https://storage.ghost.io/c/bc/24/bc2443b9-eb39-4b32-b473-8eb4576181dd/content/images/2026/11/20261109-012500_a-retro-1970s-lava-lamp-on-a-woo.gif" height="186" alt="复古熔岩灯：气泡升降的 16 帧循环">](https://carpentry-liu.github.io/awesome-astra-3d/cases/oxen-retro-lava-lamp-gif/) | [<img src="https://cdn.veevid.ai/gpt-image-2-6-samples/blog/gif-perfume-loop.gif" height="186" alt="磨砂香氛瓶 Flare：九帧商品动效">](https://carpentry-liu.github.io/awesome-astra-3d/cases/veevid-frosted-perfume-gif/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-27/kingy-rocking-bottle-original.gif" height="186" alt="轻晃水壶 · Kingy AI">](https://carpentry-liu.github.io/awesome-astra-3d/cases/kingy-rocking-bottle-gif/) |
 
-| 复古眼镜舞步：12 帧 Sunburst 循环 | 提灯橘猫 · Lightlyn | 像素爆炸原始素材 · Kasper Zack Games | 挥手机器人 · Oraclip |
+| 复古眼镜舞步：12 帧 Sunburst 循环 | 提灯橘猫 · Lightlyn | 像素爆炸原始素材 · Kasper Zack Games | 机械莲花 · GifBunny |
 | --- | --- | --- | --- |
-| [<img src="https://media.useapi.net/pixverse/2026-11-23-gpt-image-2-6-gif-article/gpt-image-2-6-sunburst-gif-christmas-disco-576x1024.gif" height="200" alt="复古眼镜舞步：12 帧 Sunburst 循环">](https://carpentry-liu.github.io/awesome-astra-3d/cases/useapi-retro-disco-gif/) | [<img src="https://image.lightlyn.com/examples/gpt-image-2-6/gif-mascot.gif" height="200" alt="提灯橘猫 · Lightlyn">](https://carpentry-liu.github.io/awesome-astra-3d/cases/lightlyn-lantern-cat-gif/) | [<img src="https://raw.githubusercontent.com/kasperzackgames/chatgpt-pixel-effects/d25ce128ac5f2487e8187d0f1c6f4ac27dced599/example/explosion.gif" height="200" alt="像素爆炸原始素材 · Kasper Zack Games">](https://carpentry-liu.github.io/awesome-astra-3d/cases/kasper-pixel-explosion-gif/) | [<img src="https://oraclip.com/trends/gpt26-tools/violet-robot.gif" height="200" alt="挥手机器人 · Oraclip">](https://carpentry-liu.github.io/awesome-astra-3d/cases/oraclip-violet-robot-gif/) |
+| [<img src="https://media.useapi.net/pixverse/2026-11-23-gpt-image-2-6-gif-article/gpt-image-2-6-sunburst-gif-christmas-disco-576x1024.gif" height="200" alt="复古眼镜舞步：12 帧 Sunburst 循环">](https://carpentry-liu.github.io/awesome-astra-3d/cases/useapi-retro-disco-gif/) | [<img src="https://image.lightlyn.com/examples/gpt-image-2-6/gif-mascot.gif" height="200" alt="提灯橘猫 · Lightlyn">](https://carpentry-liu.github.io/awesome-astra-3d/cases/lightlyn-lantern-cat-gif/) | [<img src="https://raw.githubusercontent.com/kasperzackgames/chatgpt-pixel-effects/d25ce128ac5f2487e8187d0f1c6f4ac27dced599/example/explosion.gif" height="200" alt="像素爆炸原始素材 · Kasper Zack Games">](https://carpentry-liu.github.io/awesome-astra-3d/cases/kasper-pixel-explosion-gif/) | [<img src="https://cdn.gifbunny.com/blog/how-to-make-gifs-with-chatgpt-images-2-6/lotus-f8.gif" height="200" alt="机械莲花 · GifBunny">](https://carpentry-liu.github.io/awesome-astra-3d/cases/gifbunny-mechanical-lotus/) |
 
 GIF 分类预览与详情自动播放，支持停止与播放。系统开启减少动态效果时默认显示首帧。作品权利归原作者。
 
@@ -76,18 +76,18 @@ GIF 分类预览与详情自动播放，支持停止与播放。系统开启减�
 
 ## 网站实拍
 
-[![Astra 3D Atlas 首页：六件精选与材料入口](docs/media/homepage-2026-11-28.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
+[![Astra 3D Atlas 首页：六件精选与材料入口](docs/media/homepage-2026-11-30.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
 
-网站实拍更新于 **2026-11-28**，取自当前版本的本地生产构建；新增内容见下方成果预览与目录。中文 / 英文浏览、任务专题和作品详情页提供可分享的真实地址；首页首批展示 36 条，继续加载后可浏览其余匹配作品。
+网站实拍更新于 **2026-11-30**，取自当前版本的本地生产构建；新增内容见下方成果预览与目录。中文 / 英文浏览、任务专题和作品详情页提供可分享的真实地址；首页首批展示 36 条，继续加载后可浏览其余匹配作品。
 
 <details>
-<summary>查看案例区、手机与作品详情实拍 · 2026-11-28</summary>
+<summary>查看案例区、手机与作品详情实拍 · 2026-11-30</summary>
 
-[![Astra 最新作品](docs/media/collection-2026-11-28.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection)
+[![Astra 最新作品](docs/media/collection-2026-11-30.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection)
 
-![手机端 Fable 5.2 最新案例](docs/media/mobile-2026-11-28.jpg)
+![手机端 Fable 5.2 最新案例](docs/media/mobile-2026-11-30.jpg)
 
-[![Exponential 飞船作品页](docs/media/case-2026-11-28.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/scott-exponential/)
+[![银翼杀手飞车作品页](docs/media/case-2026-11-30.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/apek-spinner-liftoff/)
 
 </details>
 
@@ -95,42 +95,42 @@ GIF 分类预览与详情自动播放，支持停止与播放。系统开启减�
 
 这里按本库收录日期排列；作品首次发布、模型配置与核查日期在各档案中分别记录。稳定精选不随日更替换。
 
-11 月 28 日新增 **14 件 Astra、3 件 Claude Fable 5.2 作品和 1 件原生 GIF**，归档 **12 段完整 X 录像**。按上海时间，7 件首发于 11 月 28 日，9 件首发于 11 月 27 日。另补录 1 件旧 GIF，1 件作品的首次发布日期待确认。
+11 月 29–30 日更新新增 **15 件 Astra、3 件 Claude Fable 5.2 作品和 1 件原生 GIF**，含前几日补录。**13 段 X 完整录像**可在作品页播放，也可下载原版。
 
 <!-- atlas:update-previews:start -->
 **Astra 新收录**
 
-| 《魔鱼之旅》：骑扫帚飞过海边小镇 | 凌晨 1:17 的末班车：23 轮 Three.js 视觉迭代 | 故宫角楼：把榫卯和斗拱逐层拆开 |
+| 《流浪地球》行星发动机的三层剖面 | 写实圣城从渡槽白模生长到 Cycles 成片 | 浮空纽约在夜色里缓缓转动 |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-28/big-fish-witch-journey-1-frame.jpg" height="154" alt="《魔鱼之旅》：骑扫帚飞过海边小镇">](https://carpentry-liu.github.io/awesome-astra-3d/cases/big-fish-witch-journey/) | [<img src="https://pbs.twimg.com/amplify_video_thumb/2126179747235524608/img/VnBHx2T2sfwed7QE.jpg" height="154" alt="凌晨 1:17 的末班车：23 轮 Three.js 视觉迭代">](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-last-train/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-28/fini-forbidden-city-corner-tower-1-frame.jpg" height="154" alt="故宫角楼：把榫卯和斗拱逐层拆开">](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-forbidden-city-corner-tower/) |
-| [在 B 站播放](https://www.bilibili.com/video/BV1Gr1KzBEL1/) | [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-last-train/#videos) | [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-forbidden-city-corner-tower/#videos) · [在线拆解](https://lab.finiyang.com/play/forbidden-tower-astra/) · [源码 ZIP](https://lab.finiyang.com/play/forbidden-tower-astra/source.zip) |
+| [<img src="https://lab.finiyang.com/play/wandering-earth-astra/cover.jpg" height="154" alt="《流浪地球》行星发动机的三层剖面">](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-planetary-engine/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/pancake-holy-city-preview.jpg" height="154" alt="写实圣城从渡槽白模生长到 Cycles 成片">](https://carpentry-liu.github.io/awesome-astra-3d/cases/pancake-holy-city/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/evanz-floating-new-york-preview.jpg" height="154" alt="浮空纽约在夜色里缓缓转动">](https://carpentry-liu.github.io/awesome-astra-3d/cases/evanz-floating-new-york/) |
+| [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-planetary-engine/#videos) · [在线体验](https://lab.finiyang.com/play/wandering-earth-astra/) · [源码与工程](https://lab.finiyang.com/play/wandering-earth-astra/source.zip) | [在 B 站播放](https://www.bilibili.com/video/BV1Ls13zREJQ/) | [在 B 站播放](https://www.bilibili.com/video/BV1Go12zSEAm/) |
 
-| 《白龙骑行》：从龙背俯瞰屋顶和塔楼 | 一殿藏千里：从祈年殿飞进《千里江山图》 | 66 号公路餐馆：用 Three.js 拍一段第一视角悬疑 |
+| 码头吊车长出翅膀的程序动画 | 大唐上元夜的灯楼与暗渠水车 | 午夜钟声后，灰姑娘的马车变回南瓜 |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-28/ordinary-stranger-character-1-frame.jpg" height="154" alt="《白龙骑行》：从龙背俯瞰屋顶和塔楼">](https://carpentry-liu.github.io/awesome-astra-3d/cases/ordinary-stranger-character/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-28/fini-qinian-endless-loop-1-frame.jpg" height="154" alt="一殿藏千里：从祈年殿飞进《千里江山图》">](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-qinian-endless-loop/) | [<img src="https://pbs.twimg.com/amplify_video_thumb/2126357830475354113/img/E8Y8tNTdJClEKEpw.jpg" height="154" alt="66 号公路餐馆：用 Three.js 拍一段第一视角悬疑">](https://carpentry-liu.github.io/awesome-astra-3d/cases/kloss-route-66-diner/) |
-| [在 B 站播放](https://www.bilibili.com/video/BV15q1Kz3EMM/) | [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-qinian-endless-loop/#videos) | [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/kloss-route-66-diner/#videos) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/jimosax-cpu-motion-design-preview.jpg" height="154" alt="码头吊车长出翅膀的程序动画">](https://carpentry-liu.github.io/awesome-astra-3d/cases/jimosax-cpu-motion-design/) | [<img src="https://lab.finiyang.com/play/changan-lantern-astra/cover.jpg" height="154" alt="大唐上元夜的灯楼与暗渠水车">](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-changan-lantern/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/envol-cinderella-carriage-preview.jpg" height="154" alt="午夜钟声后，灰姑娘的马车变回南瓜">](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-cinderella-carriage/) |
+| [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/jimosax-cpu-motion-design/#videos) | [在线体验](https://lab.finiyang.com/play/changan-lantern-astra/) · [源码与工程](https://lab.finiyang.com/play/changan-lantern-astra/source.zip) | [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-cinderella-carriage/#videos) |
 
 **Fable 5.2 新收录**
 
-| Exponential：第一人称走进暖光飞船 | 重庆 8D 山城：切开三层雨夜沙盘 | The Broken Sky：一个 Unreal 世界的三个 Windows 版本 |
+| 银翼杀手飞车从雨巷起飞的成片与幕后 | 热带高架下的昼夜驾驶对照 | Shadewick 用手电探索程序生成的夜林 |
 | --- | --- | --- |
-| [<img src="https://pbs.twimg.com/amplify_video_thumb/2126409841828646912/img/Bie9jrRaSVRvyf3A.jpg" height="154" alt="Exponential：第一人称走进暖光飞船">](https://carpentry-liu.github.io/awesome-astra-3d/cases/scott-exponential/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-28/zhiwei-chongqing-webgl-1-frame.jpg" height="154" alt="重庆 8D 山城：切开三层雨夜沙盘">](https://carpentry-liu.github.io/awesome-astra-3d/cases/zhiwei-chongqing-webgl/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-28/stefan-broken-sky-1-frame.jpg" height="154" alt="The Broken Sky：一个 Unreal 世界的三个 Windows 版本">](https://carpentry-liu.github.io/awesome-astra-3d/cases/stefan-broken-sky/) |
-| [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/scott-exponential/#videos) | [在 B 站播放](https://www.bilibili.com/video/BV1tp1WzyE1M/) | [作者短片](https://v.redd.it/fqzkdihwc64i1/CMAF_480.mp4?source=fallback) · [完整制作长片](https://www.bilibili.com/video/BV1cC1tz2EXF/) |
+| [<img src="https://raw.githubusercontent.com/apekshik/blade-runner-2099-spinner/main/docs/liftoff.jpg" height="154" alt="银翼杀手飞车从雨巷起飞的成片与幕后">](https://carpentry-liu.github.io/awesome-astra-3d/cases/apek-spinner-liftoff/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/chetan-midnight-underpass-fable-preview.jpg" height="154" alt="热带高架下的昼夜驾驶对照">](https://carpentry-liu.github.io/awesome-astra-3d/cases/chetan-midnight-underpass-fable/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-30/shadewick-fable-preview.jpg" height="154" alt="Shadewick 用手电探索程序生成的夜林">](https://carpentry-liu.github.io/awesome-astra-3d/cases/shadewick-fable/) |
+| [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/apek-spinner-liftoff/#videos) · [源码与工程](https://github.com/apekshik/blade-runner-2099-spinner) · [下载 GLB](https://raw.githubusercontent.com/apekshik/blade-runner-2099-spinner/main/spinner/export/spinner_web.glb) | [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/chetan-midnight-underpass-fable/#videos) | [在线体验](https://play.shadewick.com/) |
 
-[查看本轮全部 18 个案例](UPDATES.md#2026-11-28--18-个案例) · [Astra 最新](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection) · [Fable 5.2 最新](https://carpentry-liu.github.io/awesome-astra-3d/?group=fable&order=newest#collection) · [下载完整原版](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-11-28)
+[查看本轮全部 19 个案例](UPDATES.md#2026-11-30--19-个案例) · [Astra 最新](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection) · [Fable 5.2 最新](https://carpentry-liu.github.io/awesome-astra-3d/?group=fable&order=newest#collection) · [下载完整原版](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-11-30)
 <!-- atlas:update-previews:end -->
 
 <!-- atlas:latest:start -->
 | 作品 | 原作者 | 直接入口 |
 | --- | --- | --- |
-| [《魔鱼之旅》：骑扫帚飞过海边小镇](https://carpentry-liu.github.io/awesome-astra-3d/cases/big-fish-witch-journey/) | DeepSeek大肥鱼摸鱼中 | [原始来源](https://www.bilibili.com/video/BV1Gr1KzBEL1/) |
-| [凌晨 1:17 的末班车：23 轮 Three.js 视觉迭代](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-last-train/) | Teddy / @teddyaisi | [原始来源](https://x.com/teddyaisi/status/2126184852148138338) |
-| [故宫角楼：把榫卯和斗拱逐层拆开](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-forbidden-city-corner-tower/) | Fini.Yang / @FiniYang | [演示](https://lab.finiyang.com/play/forbidden-tower-astra/) · [源码](https://lab.finiyang.com/play/forbidden-tower-astra/source.zip) · [原始来源](https://x.com/FiniYang/status/2126224946619888016) |
-| [《白龙骑行》：从龙背俯瞰屋顶和塔楼](https://carpentry-liu.github.io/awesome-astra-3d/cases/ordinary-stranger-character/) | 普普通通的异邦人 | [原始来源](https://www.bilibili.com/video/BV15q1Kz3EMM/) |
-| [一殿藏千里：从祈年殿飞进《千里江山图》](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-qinian-endless-loop/) | Fini.Yang / @FiniYang | [原始来源](https://x.com/FiniYang/status/2126146043687686175) |
-| [66 号公路餐馆：用 Three.js 拍一段第一视角悬疑](https://carpentry-liu.github.io/awesome-astra-3d/cases/kloss-route-66-diner/) | klöss / @kloss_xyz | [原始来源](https://x.com/kloss_xyz/status/2126358067759698115) |
-| [Gate Air Race：两架小飞机贴湖穿门](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-gate-air-race/) | Tony / @EnvolDev | [原始来源](https://x.com/EnvolDev/status/2126412746493227032) |
-| [自由女神像：同一视角下的两代 Astra](https://carpentry-liu.github.io/awesome-astra-3d/cases/ninja-statue-of-liberty/) | NinjaCodex / @N1njaCodex | [原始来源](https://x.com/N1njaCodex/status/2126395225430216902) |
+| [《流浪地球》行星发动机的三层剖面](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-planetary-engine/) | Fini.Yang / @FiniYang | [演示](https://lab.finiyang.com/play/wandering-earth-astra/) · [源码](https://lab.finiyang.com/play/wandering-earth-astra/source.zip) · [原始来源](https://x.com/FiniYang/status/2126899882183291193) |
+| [写实圣城从渡槽白模生长到 Cycles 成片](https://carpentry-liu.github.io/awesome-astra-3d/cases/pancake-holy-city/) | Pancake_Reserve | [原始来源](https://www.bilibili.com/video/BV1Ls13zREJQ/) |
+| [浮空纽约在夜色里缓缓转动](https://carpentry-liu.github.io/awesome-astra-3d/cases/evanz-floating-new-york/) | EvanZ86 | [原始来源](https://www.bilibili.com/video/BV1Go12zSEAm/) |
+| [码头吊车长出翅膀的程序动画](https://carpentry-liu.github.io/awesome-astra-3d/cases/jimosax-cpu-motion-design/) | Chetaslua / @chetaslua | [原始来源](https://x.com/chetaslua/status/2126972154621440211) |
+| [大唐上元夜的灯楼与暗渠水车](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-changan-lantern/) | Fini.Yang / @FiniYang | [演示](https://lab.finiyang.com/play/changan-lantern-astra/) · [源码](https://lab.finiyang.com/play/changan-lantern-astra/source.zip) · [原始来源](https://lab.finiyang.com/#changan-lantern) |
+| [午夜钟声后，灰姑娘的马车变回南瓜](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-cinderella-carriage/) | Tony / @EnvolDev | [原始来源](https://x.com/EnvolDev/status/2126775134241354094) |
+| [用代码造一辆车，开进赛博朋克港区](https://carpentry-liu.github.io/awesome-astra-3d/cases/meng-procedural-cyberpunk/) | Meng To / @MengTo | [原始来源](https://x.com/MengTo/status/2126904192682033293) |
+| [重庆山城夜游与《山城飞线》公路原型](https://carpentry-liu.github.io/awesome-astra-3d/cases/lena-chongqing-astra/) | AI设计师Lena | [原始来源](https://www.bilibili.com/video/BV11211zqEuV/) |
 <!-- atlas:latest:end -->
 
 [完整更新目录 →](UPDATES.md) · [维护与核查说明](docs/maintenance.md)

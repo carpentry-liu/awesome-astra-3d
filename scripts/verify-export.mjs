@@ -70,15 +70,13 @@ const unescape = (value) =>
 const site = new URL(SITE_URL);
 // CI fetches the large playback files after build. Only known, deployment-safe
 // media paths may be missing here; an arbitrary /videos typo is still rejected.
-const deferredMedia = new Set(
-  records
-    .flatMap((record) =>
-      (record.archivedVideos || []).map((video) => {
-        const { web } = resolveArchivedVideo(record.id, video, media);
-        return `videos/${web.filename}`;
-      }),
-    ),
-);
+const deferredMedia = new Set();
+for (const record of records) {
+  for (const video of record.archivedVideos || []) {
+    const { web } = resolveArchivedVideo(record.id, video, media);
+    if (web.delivery !== 'release') deferredMedia.add(`videos/${web.filename}`);
+  }
+}
 
 function metadata(pageHtml, attribute, key) {
   const expression = new RegExp(

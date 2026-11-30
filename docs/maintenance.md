@@ -36,7 +36,7 @@ ffmpeg -v error -xerror -err_detect explode -i FILE -f null -
 
 检查失败须定位原因后再发布。名义帧率时间基导致的 null 输出 DTS 警告可用 `-fps_mode passthrough -enc_time_base demux` 保留输入精度复核；这不是修改原 MP4 或绕过损坏。记录实际命令、结果及来源时长误差，不只写“可播放”。
 
-媒体发布到 GitHub Release，核对服务器附件尺寸与 digest，再关联 `data/videos.json` 和案例的 `archivedVideos`。播放文件由 Pages 工作流获取到构建输出；不要将 MP4、调研下载或本地交接资料提交到仓库。保留原作者权利与移除入口，MIT 不包含第三方媒体。
+媒体发布到 GitHub Release，核对服务器附件尺寸与 digest，再关联 `data/videos.json` 和案例的 `archivedVideos`。清单中的播放版可使用 `delivery: "release"` 直接为案例页提供完整录像。旧的站内 `/videos/` 地址使用 Pages 工作流从 Release 获取的文件。MP4、调研下载与本地交接资料留在 Git 之外；第三方媒体的权利与移除入口照常保留。
 
 ## 生成、验证与发布
 
@@ -55,13 +55,28 @@ npm start
 
 `npm run dev` 启动前自动准备轻量索引与单条 JSON，因此刚克隆也能打开首页弹窗。专题的作品与顺序改 `data/topics.json`，页面样式改 `public/static-pages.css`，模板与文案在 `scripts/static-pages/`。
 
-本地独立详情页的录像需要在构建后执行 `node scripts/fetch-videos.mjs`。下载流先写入临时文件，长度和 SHA-256 均与清单匹配才替换 `dist/client/videos/` 中的播放文件。下载文件不提交 Git；Pages 发布自动执行这一步。普通预览直接服务静态 HTML。
+构建后运行 `node scripts/fetch-videos.mjs` 可在本地预览使用 `/videos/` 地址的录像。下载流先写入临时文件，长度和 SHA-256 均与清单匹配才替换 `dist/client/videos/` 中的播放文件。Pages 发布自动执行这一步。标记为 Release 分发的录像直接从 GitHub 加载，验证时同时检查播放器能否播完及原版下载是否可达。
 
 发布前同时检查普通构建与 Pages 子路径构建：在命令环境设置 `GITHUB_PAGES=true`，再运行 `npm run build`。本地浏览器需实际检查中文 / 英文、筛选与清除、复制或新标签链接、静态详情、旧 `#case=`、视频与失败回退。桌面、手机和窄屏应无页面横向溢出；检查控制台，并保存真实截图。
 
 当前只保留 README 使用的四张网站实拍与 `public/share.jpg`。截图更新时同步中英文引用和 [媒体说明](media/README.md)，确认分享封面一致，删除被替换且无当前消费者的旧图。素材不能用生成图替代真实页面；不提交本地迁移 README、缓存或构建产物。
 
 面向 `main` 的 PR 运行检查、lint 和 Pages 构建，并用 `git diff --exit-code --stat` 确认受控的派生文件已随源数据提交。PR 不下载视频、不部署，也没有 Pages 写权限。[Pages 工作流](../.github/workflows/pages.yml) 在推送 `main` 或手动发布时才获取并校验完整播放文件，再部署。部署后核对公开 JSON、双语详情、metadata、截图和媒体地址；必要时全量 GET 新视频并比对 hash。
+
+## 内容验证（2026-11-30）
+
+新增 15 件 Astra、3 件 Claude Fable 5.2 和 1 件原生 GIF，目录共 700 条。已确认日期的作品中，4 件为 11 月 30 日、9 件为 11 月 29 日、1 件为 11 月 28 日。Fini 的两个实验按作者目录记作 11 月 27 日，GifBunny 动图原文日期为 11 月 15 日。Shadewick 和 Blender 小三角龙的首次公开日期待确认。
+
+| 范围 | 实际检查 |
+| --- | --- |
+| X 完整录像 | `py -3.13 work/2026-11-30/prepare-selected-media.py` 核对原帖、作者与全部附件。13 段录像各保留最高码率原版和原平台播放版，共 678,198,742 字节，26 个 MP4 通过全长解码。41 个 Release 附件尺寸与服务端 SHA-256 一致。 [媒体 Release](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-11-30) |
+| 作者媒体与演示 | 5 段 B 站录像全长解码，`external-playback.mjs` 检查原帖可启动播放。Fini 两个演示按 4 实际展开三层，两个源码 ZIP 各 16 项通过 CRC，作者自托管 MP4 全长解码。Shadewick 实测进入森林并移动。飞车 GLB 头部与文件全长匹配，包含 20 个网格。 |
+| 原生 GIF | GifBunny 的 512 × 512 GIF 含 8 个不同帧，循环 800 毫秒。Chrome 验证分类、详情自动播放、暂停恢复及减少动态效果。 |
+| 构建 | `npm.cmd run catalog`、`npm.cmd run check` 和 `npm.cmd run lint` 通过，共 35 项测试。普通与 Pages 子路径各核对 1,448 个静态页、31,316 条本地引用、700 份详情 JSON 与 1,449 个 sitemap URL。 |
+| 浏览器 | `node work/2026-11-30/browser-qa.mjs` 在本地 Pages 子路径通过 22 项场景，13 段新增 Release 录像、两段早期 Pages 录像与弹窗录像均播到结尾。桌面、手机、双语和旧分享地址通过，1440、390 与 320 像素宽度无横向溢出，受测页面无控制台错误和警告。 |
+| 发布体积 | 构建内容预计 989,639,448 字节，405 段较早的播放文件随 Pages 发布。新增 13 段播放文件由本仓库 Release 提供字节流。 [发布方案](refactoring/REF-0002-catalog-build/01-动机与方案.md) |
+
+中英文 README 刷新作品直达预览与分享封面。 [四张页面实拍](media/README.md)
 
 ## 内容验证（2026-11-28）
 

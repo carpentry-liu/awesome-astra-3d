@@ -31,7 +31,7 @@ Astra 3D Atlas 连接 GPT-6 Astra、GPT-6.2 Astra、Claude Fable 5.2 的三维�
 | `scripts/catalog-index.mjs` · `scripts/generate-catalog.mjs` | 开发和构建共用的 JSON 生成，以及发布用的双语统计、目录与 sitemap |
 | `scripts/static-pages/` · `scripts/generate-case-pages.mjs` | 路由、双语文案和 HTML 模板；由独立入口写入导出目录 |
 | `scripts/verify-export.mjs` | metadata、语言、资源、子路径、目录覆盖及事实一致性 |
-| `scripts/fetch-videos.mjs` | 从 Release 获取完整播放文件并核对 SHA-256 |
+| `scripts/fetch-videos.mjs` | 从 Release 获取随 Pages 发布的完整播放文件并核对 SHA-256 |
 
 构建顺序为目录同步 → Vinext 静态首页 → 独立静态页 → 导出校验。所有案例均有中英 `/cases/<id>/` 页面、真实标题、canonical、分享封面、来源与权利说明。专题和每批最多 36 条的目录提供可抓取链接，首页不承担唯一的发现入口。
 
@@ -40,6 +40,8 @@ Astra 3D Atlas 连接 GPT-6 Astra、GPT-6.2 Astra、Claude Fable 5.2 的三维�
 ## 媒体、运行与回滚
 
 第三方图片外链原作者媒体，作品和媒体不纳入本库 MIT。既有 X 视频保留原平台最高码率原版与完整播放版，附件存于 GitHub Releases；完整表示原帖片段全部时长，不能剪辑或转码。来源、媒体 ID、时长、字节、SHA-256 与解码检查随清单保存。
+
+录像清单的播放文件默认由 Pages 提供。标为 `delivery: "release"` 的播放版从本仓库对应的 Release 载入，播放器仍位于案例页。校验器核对播放版与原版的媒体 ID、来源和案例归属，且要求使用本仓库的完整 Release 地址。Pages 工作流只打包使用站内地址的播放文件。
 
 原帖封面为黑屏或初始空场景时，预览可采用同一完整录像的实际成果截帧，存入同批 Release；图注必须说明由本库截取、时间点与原始出处，研究资料记录字节、SHA-256 和完整解码。该例外仅改善可看性，不改变原版和播放版视频，也不把第三方媒体提交到代码目录。
 

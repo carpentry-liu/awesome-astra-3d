@@ -1,8 +1,7 @@
 import assert from 'node:assert/strict';
-import { SITE_URL } from '../src/site.mjs';
+import { REPOSITORY_URL, SITE_URL } from '../src/site.mjs';
 
-// Builds download playback files into videos/, so matching a filename suffix
-// alone must not authorize a different directory, origin or source recording.
+// Match the exact playback address to the audited recording and its delivery.
 export function resolveArchivedVideo(caseId, video, manifest) {
   const original = manifest.videos.find(
     (item) => item.kind === 'original' && item.releaseUrl === video.downloadUrl,
@@ -39,11 +38,25 @@ export function resolveArchivedVideo(caseId, video, manifest) {
     original.mediaId,
     `${caseId}: playback is a different recording`,
   );
-  assert.equal(
-    video.playbackUrl,
-    new URL(`videos/${web.filename}`, SITE_URL).href,
-    `${caseId}: playback URL must match the exported video path`,
-  );
+  if (web.delivery === 'release') {
+    const prefix = `${REPOSITORY_URL}/releases/download/`;
+    const tag = web.releaseUrl.slice(prefix.length).split('/')[0];
+    assert(
+      /^[\w.-]+$/.test(tag) && web.releaseUrl === `${prefix}${tag}/${web.filename}`,
+      `${caseId}: playback asset must belong to this repository's release`,
+    );
+    assert.equal(
+      video.playbackUrl,
+      web.releaseUrl,
+      `${caseId}: playback URL must match the verified release asset`,
+    );
+  } else {
+    assert.equal(
+      video.playbackUrl,
+      new URL(`videos/${web.filename}`, SITE_URL).href,
+      `${caseId}: playback URL must match the exported video path`,
+    );
+  }
   assert.equal(
     original.sourceUrl,
     video.sourceUrl,
