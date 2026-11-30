@@ -55,7 +55,10 @@ if (
   );
   const destination = new URL('../dist/client/videos/', import.meta.url);
   await fs.mkdir(destination, { recursive: true });
-  for (const video of manifest.videos.filter((item) => item.kind === 'web')) {
+  const localVideos = manifest.videos.filter(
+    (item) => item.kind === 'web' && item.delivery !== 'release',
+  );
+  for (const video of localVideos) {
     await downloadPlayback(video, destination);
     console.log(
       `Verified complete video: ${video.filename} (${video.bytes} bytes)`,

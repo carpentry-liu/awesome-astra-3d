@@ -97,6 +97,11 @@ const media = JSON.parse(
 );
 for (const video of media.videos) {
   assert(ids.has(video.caseId));
+  assert(
+    video.delivery === undefined ||
+      (video.kind === 'web' && video.delivery === 'release'),
+    `${video.filename}: invalid playback delivery`,
+  );
   validUrl(video.downloadUrl);
   validUrl(video.releaseUrl);
   validUrl(video.metadataSource);

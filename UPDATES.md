@@ -2,6 +2,30 @@
 
 按本库收录日期排列，不等同于作品首次发布日期。更新由事实源生成。[浏览网站](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection) · [收录规则](CONTRIBUTING.md)
 
+## 2026-11-30 · 19 个案例
+
+| 作品 / Example | 作者 | 可用材料 |
+| --- | --- | --- |
+| [《流浪地球》行星发动机的三层剖面 / The Wandering Earth: A Three-Level Planetary Engine Cutaway](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-planetary-engine/) | Fini.Yang / @FiniYang | 源码 / 工程 · 演示入口 · 完整视频 · 提示词 / 过程 |
+| [写实圣城从渡槽白模生长到 Cycles 成片 / Building a Photoreal Holy City from Aqueduct Blockout to Cycles Render](https://carpentry-liu.github.io/awesome-astra-3d/cases/pancake-holy-city/) | Pancake_Reserve | 作者展示 |
+| [浮空纽约在夜色里缓缓转动 / Floating New York Rotates in the Night Sky](https://carpentry-liu.github.io/awesome-astra-3d/cases/evanz-floating-new-york/) | EvanZ86 | 作者展示 |
+| [码头吊车长出翅膀的程序动画 / A Harbor Crane Grows Wings in a Procedural Animation Study](https://carpentry-liu.github.io/awesome-astra-3d/cases/jimosax-cpu-motion-design/) | Chetaslua / @chetaslua | 完整视频 · 提示词 / 过程 |
+| [大唐上元夜的灯楼与暗渠水车 / A Tang Lantern Tower Above an Underground Waterwheel](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-changan-lantern/) | Fini.Yang / @FiniYang | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [午夜钟声后，灰姑娘的马车变回南瓜 / Cinderella’s Carriage Turns Back into a Pumpkin at Midnight](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-cinderella-carriage/) | Tony / @EnvolDev | 完整视频 |
+| [用代码造一辆车，开进赛博朋克港区 / A Procedural Car Drives Through a Cyberpunk Port](https://carpentry-liu.github.io/awesome-astra-3d/cases/meng-procedural-cyberpunk/) | Meng To / @MengTo | 完整视频 · 提示词 / 过程 |
+| [重庆山城夜游与《山城飞线》公路原型 / Chongqing at Night and the Mountain-City Road Prototype](https://carpentry-liu.github.io/awesome-astra-3d/cases/lena-chongqing-astra/) | AI设计师Lena | 作者展示 |
+| [蒸汽机车穿过雾中的高架桥 / A Steam Locomotive Crosses a Misty Viaduct](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-iron-viaduct/) | Tony / @EnvolDev | 完整视频 |
+| [给草莓浇巧克力的代码微距镜头 / A Code-Rendered Macro Shot of Chocolate Pouring over Strawberries](https://carpentry-liu.github.io/awesome-astra-3d/cases/diego-chocolate-strawberries/) | Diego \| AI 🚀 - e/acc / @diegocabezas01 | 完整视频 · 提示词 / 过程 |
+| [红色水上飞机从高山湖泊起飞 / A Red Floatplane Lifts Off from an Alpine Lake](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-mirrorhorn/) | Tony / @EnvolDev | 完整视频 |
+| [从云端绕入天空之城拉普达 / A Laputa Fan Render Circling from the Clouds into the City](https://carpentry-liu.github.io/awesome-astra-3d/cases/moyuan-laputa/) | 魔猿少主 | 作者展示 |
+| [《魔动王》召唤阵与机体变形短片 / A Granzort Summoning and Transformation Fan Short](https://carpentry-liu.github.io/awesome-astra-3d/cases/moyuan-granzort/) | 魔猿少主 | 作者展示 |
+| [从城镇大厅走到野外的 Three.js MMORPG 原型 / From Town to Open Fields in a Three.js MMORPG Prototype](https://carpentry-liu.github.io/awesome-astra-3d/cases/burak-threejs-mmorpg/) | restoremysoulll / @mbkcry_burak | 完整视频 |
+| [一只带沙地底座的 Blender 小三角龙 / A Small Blender Triceratops on a Sandy Display Base](https://carpentry-liu.github.io/awesome-astra-3d/cases/reddit-astra-triceratops/) | u/Maleficent_Mood_6071 | 作者展示 |
+| [银翼杀手飞车从雨巷起飞的成片与幕后 / Blade Runner Spinner Lift-Off: The Film and Its Making-Of](https://carpentry-liu.github.io/awesome-astra-3d/cases/apek-spinner-liftoff/) | apek / @apekshik | 源码 / 工程 · 完整视频 · Fable 5.2 · 提示词 / 过程 |
+| [热带高架下的昼夜驾驶对照 / Day and Night Drives Under a Tropical Overpass](https://carpentry-liu.github.io/awesome-astra-3d/cases/chetan-midnight-underpass-fable/) | Chetan Ankola / @chetanankola | 完整视频 · Fable 5.2 |
+| [Shadewick 用手电探索程序生成的夜林 / Exploring Shadewick’s Procedural Forest with a Flashlight](https://carpentry-liu.github.io/awesome-astra-3d/cases/shadewick-fable/) | Shadewick / u/Reasonable_Use_8915 | 演示入口 · Fable 5.2 · 提示词 / 过程 |
+| [机械莲花的八帧开合循环 / A Mechanical Lotus Opens and Closes in Eight Frames](https://carpentry-liu.github.io/awesome-astra-3d/cases/gifbunny-mechanical-lotus/) | GifBunny | GIF 动图（独立分组） · 提示词 / 过程 |
+
 ## 2026-11-28 · 18 个案例
 
 | 作品 / Example | 作者 | 可用材料 |

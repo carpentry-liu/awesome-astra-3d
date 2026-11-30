@@ -10,23 +10,62 @@ const cases = JSON.parse(
 const manifest = JSON.parse(
   fs.readFileSync(new URL('../data/videos.json', import.meta.url), 'utf8'),
 );
-const example = cases.find((record) => record.archivedVideos?.length);
-const video = example.archivedVideos[0];
+const example = cases.find((record) =>
+  record.archivedVideos?.some((clip) => clip.playbackUrl.startsWith(SITE_URL)),
+);
+const video = example.archivedVideos.find((clip) =>
+  clip.playbackUrl.startsWith(SITE_URL),
+);
 
-test('every archived case resolves to its actual exported playback and original source', () => {
+test('every archived case resolves to its playback asset and original source', () => {
   let count = 0;
   for (const record of cases) {
     for (const clip of record.archivedVideos || []) {
       const { original, web } = resolveArchivedVideo(record.id, clip, manifest);
       assert.equal(clip.downloadUrl, original.releaseUrl);
-      assert.equal(
-        clip.playbackUrl,
-        new URL(`videos/${web.filename}`, SITE_URL).href,
-      );
+      const expected =
+        web.delivery === 'release'
+          ? web.releaseUrl
+          : new URL(`videos/${web.filename}`, SITE_URL).href;
+      assert.equal(clip.playbackUrl, expected);
       count++;
     }
   }
   assert(count > 0);
+});
+
+test('release playback is restricted to the verified asset in this repository', () => {
+  const { web } = resolveArchivedVideo(example.id, video, manifest);
+  const withRelease = (releaseUrl) => ({
+    ...manifest,
+    videos: manifest.videos.map((item) =>
+      item === web ? { ...web, releaseUrl, delivery: 'release' } : item,
+    ),
+  });
+  resolveArchivedVideo(
+    example.id,
+    { ...video, playbackUrl: web.releaseUrl },
+    withRelease(web.releaseUrl),
+  );
+  assert.throws(
+    () => resolveArchivedVideo(example.id, video, withRelease(web.releaseUrl)),
+    /playback URL must match the verified release asset/u,
+  );
+  for (const releaseUrl of [
+    web.releaseUrl.replace('github.com/', 'github.com/another/'),
+    web.releaseUrl.replace('github.com/', 'example.org/'),
+    `${web.releaseUrl}?stale=1`,
+  ]) {
+    assert.throws(
+      () =>
+        resolveArchivedVideo(
+          example.id,
+          { ...video, playbackUrl: releaseUrl },
+          withRelease(releaseUrl),
+        ),
+      /playback asset must belong to this repository's release/u,
+    );
+  }
 });
 
 test('a valid filename cannot authorize the wrong directory, host or URL query', () => {
