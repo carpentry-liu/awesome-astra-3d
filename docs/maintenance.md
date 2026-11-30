@@ -70,7 +70,7 @@ npm start
 | 范围 | 实际检查 |
 | --- | --- |
 | X 完整录像 | `py -3.13 work/2026-11-30/prepare-selected-media.py` 核对原帖、作者与全部附件。13 段录像各保留最高码率原版和原平台播放版，共 678,198,742 字节，26 个 MP4 通过全长解码。41 个 Release 附件尺寸与服务端 SHA-256 一致。 [媒体 Release](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-11-30) |
-| 作者媒体与演示 | 5 段 B 站录像全长解码，`external-playback.mjs` 检查原帖可启动播放。Fini 两个演示按 4 实际展开三层，两个源码 ZIP 各 16 项通过 CRC，作者自托管 MP4 全长解码。Shadewick 实测进入森林并移动。飞车 GLB 头部与文件全长匹配，包含 20 个网格。 |
+| 作者媒体与演示 | 5 段 B 站录像全长解码，`external-playback.mjs` 检查原帖可启动播放。《山城飞线》的作品页实测从 4 分 45 秒开始。Fini 两个演示按 4 实际展开三层，两个源码 ZIP 各 16 项通过 CRC，作者自托管 MP4 全长解码。Shadewick 实测进入森林并移动。飞车 GLB 头部与文件全长匹配，包含 20 个网格。 |
 | 原生 GIF | GifBunny 的 512 × 512 GIF 含 8 个不同帧，循环 800 毫秒。Chrome 验证分类、详情自动播放、暂停恢复及减少动态效果。 |
 | 构建 | `npm.cmd run catalog`、`npm.cmd run check` 和 `npm.cmd run lint` 通过，共 35 项测试。普通与 Pages 子路径各核对 1,448 个静态页、31,316 条本地引用、700 份详情 JSON 与 1,449 个 sitemap URL。 |
 | 浏览器 | `node work/2026-11-30/browser-qa.mjs` 在本地 Pages 子路径通过 22 项场景，13 段新增 Release 录像、两段早期 Pages 录像与弹窗录像均播到结尾。桌面、手机、双语和旧分享地址通过，1440、390 与 320 像素宽度无横向溢出，受测页面无控制台错误和警告。 |
