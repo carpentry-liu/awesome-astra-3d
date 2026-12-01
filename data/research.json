@@ -1,5 +1,5 @@
 {
-  "observedAt": "2026-11-30",
+  "observedAt": "2026-12-01",
   "officialSources": [
     "https://developers.openai.com/showcase/all",
     "https://developers.openai.com/api/docs/models/gpt-6-astra"
@@ -21030,6 +21030,618 @@
       "newMediaFiles": 26,
       "newMediaBytes": 678198742,
       "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-11-30"
+    },
+    {
+      "observedAt": "2026-12-01",
+      "timezone": "Asia/Shanghai",
+      "round": "daily",
+      "baselineCommit": "8a5484c77f04a6871687550d80beb2041ce71d52",
+      "baselineCount": 700,
+      "resultingCount": 716,
+      "addedCaseIds": [
+        "fini-jiangnan-railway",
+        "teddy-alpine-observatory",
+        "happycapy-holographic-swallow",
+        "hordak-dragon-pop-up-book",
+        "yangzi-toycraft-bear",
+        "envol-times-square-walkers",
+        "fini-jiaoge-tower-defense",
+        "vib3-vintage-diving-suit",
+        "vib3-jelly-crab",
+        "sree-forest-fox-rider",
+        "sree-steampunk-aquarium",
+        "aimind-blender-steam-engine",
+        "fresh-air-heat-exchanger",
+        "perplexity-everest-8848",
+        "neviann-spaceship-cabin",
+        "predis-mug-steam-sunburst"
+      ],
+      "updatedCaseIds": [
+        "fini-changan-lantern"
+      ],
+      "removedCaseIds": [],
+      "observations": [
+        {
+          "id": "fini-jiangnan-railway",
+          "sourceUrl": "https://x.com/FiniYang/status/2126571658836381899",
+          "sourceDate": "2026-11-28",
+          "modelLabel": "GPT-6.2 Astra (xhigh) · Gemini 4 Neon (XHigh) · MAGI2",
+          "group": "astra"
+        },
+        {
+          "id": "teddy-alpine-observatory",
+          "sourceUrl": "https://x.com/teddyaisi/status/2127278953970712981",
+          "sourceDate": "2026-11-30",
+          "modelLabel": "GPT-6.2 Astra · Gemini 4 Neon · Claude Opus 5.5 · ElevenLabs",
+          "group": "astra"
+        },
+        {
+          "id": "happycapy-holographic-swallow",
+          "sourceUrl": "https://x.com/happycapyai/status/2127364244580835743",
+          "sourceDate": "2026-11-30",
+          "modelLabel": "GPT-6.2 Astra · Holocloth",
+          "group": "astra"
+        },
+        {
+          "id": "hordak-dragon-pop-up-book",
+          "sourceUrl": "https://x.com/Hordak0x/status/2127009279479574719",
+          "sourceDate": "2026-11-29",
+          "modelLabel": "GPT-6.2 Astra · Claude Opus 5.5",
+          "group": "astra"
+        },
+        {
+          "id": "yangzi-toycraft-bear",
+          "sourceUrl": "https://www.bilibili.com/video/BV1LA1dzmEEu/",
+          "sourceDate": "2026-11-30",
+          "modelLabel": "GPT-6.2 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "envol-times-square-walkers",
+          "sourceUrl": "https://x.com/EnvolDev/status/2127499910039601195",
+          "sourceDate": "2026-12-01",
+          "modelLabel": "GPT-6.2 Astra · Claude Fable 5.2 · Claude Opus 5.5",
+          "group": "astra"
+        },
+        {
+          "id": "fini-jiaoge-tower-defense",
+          "sourceUrl": "https://x.com/FiniYang/status/2127241970233831857",
+          "sourceDate": "2026-11-30",
+          "modelLabel": "GPT-6 Astra (版本未注明) · Gemini 4 Neon",
+          "group": "astra"
+        },
+        {
+          "id": "vib3-vintage-diving-suit",
+          "sourceUrl": "https://x.com/vib3coded/status/2127516873264873570",
+          "sourceDate": "2026-12-01",
+          "modelLabel": "GPT-6.2 Astra · Claude Opus 5.6（作者标注）",
+          "group": "astra"
+        },
+        {
+          "id": "vib3-jelly-crab",
+          "sourceUrl": "https://x.com/vib3coded/status/2127345206743732571",
+          "sourceDate": "2026-11-30",
+          "modelLabel": "GPT-6.2 Astra · Claude Opus 5.5",
+          "group": "astra"
+        },
+        {
+          "id": "sree-forest-fox-rider",
+          "sourceUrl": "https://x.com/srikanthvaluri/status/2127258575152251352",
+          "sourceDate": "2026-11-30",
+          "modelLabel": "GPT-6.2 Astra · Claude Fable 5.2 · Gemini 4 Carbon · Gemini 4 Helium",
+          "group": "astra"
+        },
+        {
+          "id": "sree-steampunk-aquarium",
+          "sourceUrl": "https://x.com/srikanthvaluri/status/2127080914727665821",
+          "sourceDate": "2026-11-30",
+          "modelLabel": "GPT-6 Astra · Claude Opus 5.5 · Qwen4-Max",
+          "group": "astra"
+        },
+        {
+          "id": "aimind-blender-steam-engine",
+          "sourceUrl": "https://x.com/AIMind_Ai/status/2127013324264968204",
+          "sourceDate": "2026-11-29",
+          "modelLabel": "GPT-6.2 Astra · Claude Fable 5.2",
+          "group": "astra"
+        },
+        {
+          "id": "fresh-air-heat-exchanger",
+          "sourceUrl": "https://www.bilibili.com/video/BV1t71yzBEQw/",
+          "sourceDate": "2026-11-29",
+          "modelLabel": "GPT-6.2 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "perplexity-everest-8848",
+          "sourceUrl": "https://x.com/AravSrinivas/status/2126731322123227495",
+          "sourceDate": "2026-11-29",
+          "modelLabel": "Claude Fable 5.2 · Gemini 4 Neon",
+          "group": "fable"
+        },
+        {
+          "id": "neviann-spaceship-cabin",
+          "sourceUrl": "https://x.com/neviannn/status/2127132272767697238",
+          "sourceDate": "2026-11-30",
+          "modelLabel": "Claude Fable 5.2 · Gemini 4 Neon",
+          "group": "fable"
+        },
+        {
+          "id": "predis-mug-steam-sunburst",
+          "sourceUrl": "https://predis.ai/ai-models/gpt-image-2-6/",
+          "sourceDate": null,
+          "modelLabel": "GPT-Image-2.6 Sunburst",
+          "group": "gif"
+        }
+      ],
+      "queries": [
+        "Creator contributions from November 30 to December 1 Shanghai time with late examples from November 28–29",
+        "X creator posts and public timelines, Bilibili search and creator uploads, GitHub, Reddit, Xiaohongshu, Douyin and GIF publishers"
+      ],
+      "discoverySources": [
+        "https://raw.githubusercontent.com/sandbase-lab/awesome-gpt-6-2-astra/main/README.md",
+        "https://raw.githubusercontent.com/sandbase-lab/awesome-gpt-6-2-astra/main/docs/prompts.md",
+        "https://cheerselfai.com/en/usecase/gpt-6-2-astra",
+        "https://raw.githubusercontent.com/cheercheung/awesome-gpt-6-2-astra-guide-and-use-cases/main/README.md",
+        "https://raw.githubusercontent.com/AI-Terrarium/awesome-gpt-6.2/main/README.md",
+        "https://maomaoailab.com/zh/news/",
+        "https://lgtm.news/daily",
+        "https://raw.githubusercontent.com/VibeClip/awesome-fable-5-2-videos/main/README.md",
+        "https://raw.githubusercontent.com/mofa-si/awesome-fable-5-2-videos/main/README.md",
+        "https://raw.githubusercontent.com/hideewsj-maker/awesome-fable-5-2-videos/main/README.md",
+        "https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/main/README.md",
+        "https://raw.githubusercontent.com/ygx2378/awesome-fable-5-2-games/master/README.md",
+        "https://fablelist.000ooo.ooo/video-demos/",
+        "https://fablelist.000ooo.ooo/",
+        "https://madewiththreejs.com/",
+        "https://threejs.cc/en/topic/gpt-6-2-astra/",
+        "https://threejs.cc/en/topic/fable-5-2/",
+        "https://claude-motion.com/gpt-6-2-videos",
+        "https://claude-motion.com/fable-5-2-videos",
+        "https://claude-motion.com/zh/gpt-6-2-videos",
+        "https://www.blume.cafe/api/blooms",
+        "https://agihunt.info/en/daily/2026-12-01",
+        "https://agihunt.info/en/daily/2026-11-30",
+        "https://dropday.ai/editions/daily-2026-12-01",
+        "https://dropday.ai/editions/daily-2026-11-30",
+        "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra",
+        "https://www.teapawt.net/search?q=%22GPT-6.2+Astra%22+%28%223D%22+OR+Three.js+OR+Blender+OR+WebGPU%29+since%3A2026-11-29&f=tweets",
+        "https://www.teapawt.net/search?q=%22Fable+5.2%22+%28Three.js+OR+Blender%29+since%3A2026-11-29&f=tweets",
+        "https://aivs.tv/",
+        "https://lab.finiyang.com/demos.json",
+        "https://aivs.tv/category/3d-shaders/",
+        "https://raw.githubusercontent.com/jiachengliu12345/awesome-code-native-3d/main/README.md",
+        "https://dropday.ai/model-drops/drop-openai-gpt62astra",
+        "https://dropday.ai/model-drops/drop-anthropic-fable-52",
+        "https://note.com/search?context=note&q=GPT-6.2+Astra+Blender",
+        "https://www.xiaohongshu.com/search_result?keyword=GPT-6.2%20Astra%20Blender",
+        "https://www.douyin.com/search/Astra%20Blender",
+        "https://search.bilibili.com/all?keyword=GPT-6.2%20Astra&order=pubdate",
+        "https://note.com/npaka/n/n7e86091b23c3?hl=en",
+        "https://raw.githubusercontent.com/Evolink-AI/awesome-gpt-image-2-6-prompts-and-api/main/README.md",
+        "https://oraclip.com/blog/how-to-make-gpt-image-2-6-gifs",
+        "https://sparkpix.ai/gpt-image-2-6",
+        "https://useapi.net/docs/articles/gpt-image-2-6-gif-api",
+        "https://apiko.app/gpt-image-2-6-prompts",
+        "https://gptimagegif.com/gpt-image-2-6-gif",
+        "https://www.reddit.com/r/TopologyAI/new/",
+        "https://www.reddit.com/r/OpenAIAstra/new/",
+        "https://www.reddit.com/r/vibecoding/new/",
+        "https://www.reddit.com/r/codex/new/",
+        "https://www.reddit.com/r/ClaudeGameDev/new/",
+        "https://www.reddit.com/r/aigamedev/new/",
+        "https://www.reddit.com/r/ClaudeAI/new/",
+        "https://www.reddit.com/r/claude/new/",
+        "https://www.reddit.com/r/threejs/new/",
+        "https://www.reddit.com/r/blender/new/",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.2+Astra&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT+6.2+Astra+Three.js&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT+6.2+Astra&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Fable+5.2+Blender&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.2+Astra+%E5%BB%BA%E6%A8%A1&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT+6.2+3D&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.2+Astra+Blender&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Claude+Fable+5.2+%E4%B8%89%E7%BB%B4&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Fable+5.2&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT+Image+2.6+%E5%8A%A8%E5%9B%BE&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra%E4%B8%89%E7%BB%B4&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.2+Astra+%E7%9F%AD%E7%89%87&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.2+%E4%B8%89%E7%BB%B4&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Codex+%E4%B8%89%E7%BB%B4&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Claude+Fable+%E5%8A%A8%E7%94%BB&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-Image-2.6+GIF&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+%E9%AB%98%E6%A8%A1&order=pubdate&page=1",
+        "https://aivs.tv/p/2127009279479574719/",
+        "https://aivs.tv/p/2127085179596665268/",
+        "https://aivs.tv/p/2127032777296040337/",
+        "https://aivs.tv/p/2127013324264968204/",
+        "https://aivs.tv/explore/",
+        "https://skillbay.dev/skills/typhoon-container-terminal",
+        "https://blog.sogni.ai/blogs/gpt-image-2-6/",
+        "https://predis.ai/ai-models/gpt-image-2-6/",
+        "https://kinevello.com/blog/gpt-image-2-6-gif/",
+        "https://xinyuai.app/en/news/gpt-image-2-6-gif-launch",
+        "https://tryaigame.com/made-with/claude/",
+        "https://skills.tenten.co/en/docs/skills-atlas-fable-animation-eighteen-tools",
+        "https://www.nitter.cf/FiniYang/media",
+        "https://www.nitter.cf/EnvolDev/media",
+        "https://www.nitter.cf/Teddyaisi/media",
+        "https://www.nitter.cf/vib3coded/media",
+        "https://www.nitter.cf/srikanthvaluri/media",
+        "https://www.nitter.cf/neviannn/media",
+        "https://www.nitter.cf/happycapyai/media",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E5%A5%B6%E8%9B%99+Virtual+Reality&order=pubdate&page=1",
+        "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A5%B6%E8%9B%99+Virtual+Reality&order=pubdate",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.2-Astra&order=pubdate&page=1",
+        "https://search.bilibili.com/zh-Hans/all?keyword=GPT-6.2-Astra&order=pubdate",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.2Astra&order=pubdate&page=1",
+        "https://search.bilibili.com/zh-Hans/all?keyword=GPT6.2Astra&order=pubdate",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+3D+%E5%BB%BA%E6%A8%A1&order=pubdate&page=1",
+        "https://search.bilibili.com/zh-Hans/all?keyword=Astra+3D+%E5%BB%BA%E6%A8%A1&order=pubdate",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT+Astra+6.2&order=pubdate&page=1",
+        "https://search.bilibili.com/zh-Hans/all?keyword=GPT+Astra+6.2&order=pubdate",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+Blender+MCP&order=pubdate&page=1",
+        "https://search.bilibili.com/zh-Hans/all?keyword=Astra+Blender+MCP&order=pubdate",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Fable5.2+Blender&order=pubdate&page=1",
+        "https://search.bilibili.com/zh-Hans/all?keyword=Fable5.2+Blender&order=pubdate",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Three.js+Astra&order=pubdate&page=1",
+        "https://search.bilibili.com/zh-Hans/all?keyword=Three.js+Astra&order=pubdate",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.2+Astra+3D&order=pubdate&page=1",
+        "https://search.bilibili.com/zh-Hans/all?keyword=GPT-6.2+Astra+3D&order=pubdate",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Codex+%E5%86%99%E5%AE%9E%E5%BB%BA%E6%A8%A1&order=pubdate&page=1",
+        "https://search.bilibili.com/zh-Hans/all?keyword=Codex+%E5%86%99%E5%AE%9E%E5%BB%BA%E6%A8%A1&order=pubdate",
+        "https://api.bilibili.com/x/web-interface/view?bvid=BV1LA1dzmEEu",
+        "https://api.bilibili.com/x/web-interface/view?bvid=BV1t71yzBEQw"
+      ],
+      "discoveryProbeSummary": {
+        "requestCount": 252,
+        "httpStatuses": {
+          "200": 201,
+          "403": 12,
+          "404": 9,
+          "000": 11,
+          "412": 19
+        },
+        "timelinesWithPosts": 18
+      },
+      "sourceChecks": [
+        {
+          "caseId": "fini-jiangnan-railway",
+          "sourceUrl": "https://x.com/FiniYang/status/2126571658836381899",
+          "archiveOrdinal": 2,
+          "createdAtShanghai": "2026-11-28T14:59:27+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2126569262894755840",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "fini-jiangnan-railway",
+          "sourceUrl": "https://x.com/FiniYang/status/2127398316841247063",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-30T21:44:18+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127394438733279232",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "teddy-alpine-observatory",
+          "sourceUrl": "https://x.com/teddyaisi/status/2127278953970712981",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-30T13:50:00+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127103894568460288",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "happycapy-holographic-swallow",
+          "sourceUrl": "https://x.com/happycapyai/status/2127364244580835743",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-30T19:28:55+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127363667092193280",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "hordak-dragon-pop-up-book",
+          "sourceUrl": "https://x.com/Hordak0x/status/2127009279479574719",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-29T19:58:24+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127009199867457536",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "envol-times-square-walkers",
+          "sourceUrl": "https://x.com/EnvolDev/status/2127499910039601195",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-01T04:28:00+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127456394559557632",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "fini-jiaoge-tower-defense",
+          "sourceUrl": "https://x.com/FiniYang/status/2127241970233831857",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-30T11:23:02+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127239472098029568",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "vib3-vintage-diving-suit",
+          "sourceUrl": "https://x.com/vib3coded/status/2127516873264873570",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-01T05:35:24+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127516807732883456",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "vib3-jelly-crab",
+          "sourceUrl": "https://x.com/vib3coded/status/2127345206743732571",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-30T18:13:16+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127345049507639297",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "sree-forest-fox-rider",
+          "sourceUrl": "https://x.com/srikanthvaluri/status/2127258575152251352",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-30T12:29:01+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127257700958699520",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "sree-steampunk-aquarium",
+          "sourceUrl": "https://x.com/srikanthvaluri/status/2127080914727665821",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-30T00:43:03+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127080544022544384",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "aimind-blender-steam-engine",
+          "sourceUrl": "https://x.com/AIMind_Ai/status/2127013324264968204",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-29T20:14:29+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127013127883513856",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "perplexity-everest-8848",
+          "sourceUrl": "https://x.com/AravSrinivas/status/2126731322123227495",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-29T01:33:54+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2126731211011989505",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "neviann-spaceship-cabin",
+          "sourceUrl": "https://x.com/neviannn/status/2127132272767697238",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-30T04:07:08+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127131287567671296",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "fini-changan-lantern",
+          "sourceUrl": "https://x.com/FiniYang/status/2127324564686332278",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-30T16:51:14+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127323871111983104",
+          "originalHtmlMediaMatched": true
+        }
+      ],
+      "perCaseExternalChecks": [
+        {
+          "caseId": "yangzi-toycraft-bear",
+          "sourceUrl": "https://www.bilibili.com/video/BV1LA1dzmEEu/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LA1dzmEEu",
+          "author": "Yangziriver",
+          "sourceDate": "2026-11-30",
+          "publishedAtShanghai": "2026-11-30T22:05:13+08:00",
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "mediaId": 44054610527,
+          "durationSeconds": 180.01,
+          "expectedDurationSeconds": 180.01,
+          "bytes": 11491595,
+          "sha256": "66d4a8dbc959d7d930c72b267df4fc6115504cb2a1f7611b99651c621c01eaba",
+          "decodeChecked": true,
+          "complete": true,
+          "browserPlaybackStarted": true
+        },
+        {
+          "caseId": "fresh-air-heat-exchanger",
+          "sourceUrl": "https://www.bilibili.com/video/BV1t71yzBEQw/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t71yzBEQw",
+          "author": "今天晓得做点啥",
+          "sourceDate": "2026-11-29",
+          "publishedAtShanghai": "2026-11-29T21:22:23+08:00",
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "mediaId": 44027479465,
+          "durationSeconds": 46.87,
+          "expectedDurationSeconds": 46.866,
+          "bytes": 3434799,
+          "sha256": "57b55cb2064002f1e66d09fa3af448470dec4e2b0bf7837bdeb005ff86d7efce",
+          "decodeChecked": true,
+          "complete": true,
+          "browserPlaybackStarted": true
+        }
+      ],
+      "authorDemos": [
+        {
+          "caseId": "fini-jiangnan-railway",
+          "url": "https://lab.finiyang.com/play/jiangnan-fuxing-astra/",
+          "checkedAt": "2026-12-01",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "Digit4",
+          "result": "Three distinct levels visible after triggering exploded view",
+          "sourceArchiveCrcChecked": true
+        },
+        {
+          "caseId": "perplexity-everest-8848",
+          "url": "https://everest.pplx.app/",
+          "checkedAt": "2026-12-01",
+          "httpStatus": 200,
+          "result": "Initial loading screen reached. Interactive scene not confirmed in either browser attempt."
+        }
+      ],
+      "sourceDownloads": [
+        {
+          "key": "fini-jiangnan-zip",
+          "url": "https://lab.finiyang.com/play/jiangnan-fuxing-astra/source.zip",
+          "ok": true,
+          "bytes": 56489,
+          "sha256": "0ba1d88620eb330007c5f4c2dcee98c1db647bc9005488ecb355c2094a5d8ac9",
+          "entries": 17,
+          "crcChecked": true,
+          "caseId": "fini-jiangnan-railway",
+          "kind": "source ZIP"
+        }
+      ],
+      "animatedGifs": [
+        {
+          "caseId": "predis-mug-steam-sunburst",
+          "sourceUrl": "https://predis.ai/ai-models/gpt-image-2-6/",
+          "model": "GPT-Image-2.6 Sunburst",
+          "distinctFrames": 8,
+          "allFramesDecoded": true,
+          "frameDurations": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200,
+            200
+          ],
+          "animatedGif": {
+            "url": "https://predis.ai/assets/img/ai-models/gpt-image-2-6/mug-sunburst.gif",
+            "frames": 8,
+            "durationMs": 1600,
+            "width": 960,
+            "height": 960,
+            "bytes": 1858589,
+            "sha256": "cdb36496ea8e64ed6bbc6b8c7fadecfa842eb9d34a94faa73616196d1b8d5046",
+            "checkedAt": "2026-12-01"
+          },
+          "contentType": "image/gif",
+          "httpStatus": 200
+        }
+      ],
+      "excludedOrDeferred": [
+        {
+          "url": "https://www.bilibili.com/video/BV1T51Qz9E84/",
+          "reason": "Reviewed shots show side-on physics tests. The 3D geometry was unverified."
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1vJ1XzuEA5/",
+          "reason": "Seven-second character clip. Original mesh provenance and the production pipeline were unclear."
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1RK1dz1EDw/",
+          "reason": "The author documents an image and video generation comparison. A 3D scene was unverified."
+        },
+        {
+          "url": "https://x.com/niorasa47/status/2127240247763439792",
+          "reason": "Promising in-browser port scene; exact model attribution was unverified."
+        },
+        {
+          "url": "https://x.com/alperortac/status/2127136362386088276",
+          "reason": "Author shows Three.js footage. The model attribution still needs a primary source."
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1bE12z1ES8/",
+          "reason": "A later Chinese retelling of the earlier Ramayana X prototype. The first publication predates this round."
+        },
+        {
+          "url": "https://xinyuai.app/en/news/gpt-image-2-6-gif-launch",
+          "reason": "The article GIF is an editorial composite of three squares. The underlying native files were unverified."
+        }
+      ],
+      "platformLimits": [
+        "No further verified creator work came from the public Xiaohongshu and Douyin results.",
+        "The coffee animation was generated on November 8, per its publisher. First public publication date was unconfirmed.",
+        "The Fini rail model was publicly demonstrated November 28 and the MAGI2 follow-up November 30. Both belong to one case."
+      ],
+      "completeSourceClips": 15,
+      "newGifWorks": 1,
+      "newMediaFiles": 30,
+      "newMediaBytes": 473149959,
+      "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-01"
     }
   ]
 }

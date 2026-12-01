@@ -2,6 +2,27 @@
 
 按本库收录日期排列，不等同于作品首次发布日期。更新由事实源生成。[浏览网站](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection) · [收录规则](CONTRIBUTING.md)
 
+## 2026-12-01 · 16 个案例
+
+| 作品 / Example | 作者 | 可用材料 |
+| --- | --- | --- |
+| [复兴号穿江南，三层沙盘飞进雨巷 / Fuxing Through Jiangnan: A Three-Layer Diorama Becomes a Rainy Film](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-jiangnan-railway/) | Fini.Yang / @FiniYang | 源码 / 工程 · 演示入口 · 完整视频 · 提示词 / 过程 |
+| [1928 年天文台醒来，彗星掠过马特洪峰 / A 1928 Alpine Observatory Wakes as a Comet Passes the Matterhorn](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-alpine-observatory/) | Teddy / @teddyaisi | 完整视频 |
+| [拖动燕子海报，让全息箔在褶皱上变色 / Dragging a Swallow Poster Sends Color Across Holographic Foil](https://carpentry-liu.github.io/awesome-astra-3d/cases/happycapy-holographic-swallow/) | Happycapy / @happycapyai | 完整视频 |
+| [同一个龙故事，两种 Blender 立体书 / One Dragon Story, Two Blender Pop-Up Books](https://carpentry-liu.github.io/awesome-astra-3d/cases/hordak-dragon-pop-up-book/) | Hordak / @Hordak0x | 完整视频 |
+| [Godot 玩具兵 RTS 的抱抱熊与纽扣盾 / Toycraft’s Teddy Bear and Button Shield in a Godot RTS](https://carpentry-liu.github.io/awesome-astra-3d/cases/yangzi-toycraft-bear/) | Yangziriver | 作者展示 |
+| [在时代广场让三组程序人群走起来 / Three Sets of Procedural Pedestrians Walk Through Times Square](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-times-square-walkers/) | Tony / @EnvolDev | 完整视频 |
+| [三国塔防把剑阁关城放进纯代码山谷 / A Three.js Tower Defense Builds Jiange Pass into a Mountain Valley](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-jiaoge-tower-defense/) | Fini.Yang / @FiniYang | 完整视频 |
+| [复古潜水服从圆柱拼装到上色 / A Vintage Diving Suit Goes from Cylinders to a Colored Model](https://carpentry-liu.github.io/awesome-astra-3d/cases/vib3-vintage-diving-suit/) | Vib3Coded / @vib3coded | 完整视频 |
+| [果冻螃蟹的高光、半透明和换色 / Highlights, Translucency, and Color Changes on a Jelly Crab](https://carpentry-liu.github.io/awesome-astra-3d/cases/vib3-jelly-crab/) | Vib3Coded / @vib3coded | 完整视频 |
+| [骑狐人穿过森林的四种版本 / A Fox Rider Runs Through Four Versions of the Same Forest](https://carpentry-liu.github.io/awesome-astra-3d/cases/sree-forest-fox-rider/) | Sree / @srikanthvaluri | 完整视频 |
+| [把蒸汽朋克潜艇变成透明水族箱 / A Steampunk Submarine Becomes a Glass Aquarium](https://carpentry-liu.github.io/awesome-astra-3d/cases/sree-steampunk-aquarium/) | Sree / @srikanthvaluri | 完整视频 |
+| [Blender 蒸汽机车从灰模到轮组转动 / A Blender Steam Locomotive Progresses from Blockout to Turning Wheels](https://carpentry-liu.github.io/awesome-astra-3d/cases/aimind-blender-steam-engine/) | AiMind / @AIMind_Ai | 完整视频 |
+| [从 CAD 风道到实际打印的双流向新风机 / A Dual-Flow Heat Exchanger from CAD Ducts to a Printed Housing](https://carpentry-liu.github.io/awesome-astra-3d/cases/fresh-air-heat-exchanger/) | 今天晓得做点啥 | 作者展示 |
+| [《8848》从珠峰暴风雪中滑翔下山 / 8848: From an Everest Whiteout to a Paraglider Descent](https://carpentry-liu.github.io/awesome-astra-3d/cases/perplexity-everest-8848/) | Aravind Srinivas / @AravSrinivas | 完整视频 · Fable 5.2 |
+| [从狭长走廊走进单盏暖灯的飞船舱 / From a Tight Corridor to a Single Warm Lamp in a Ship Cabin](https://carpentry-liu.github.io/awesome-astra-3d/cases/neviann-spaceship-cabin/) | nevian / @neviannn | 完整视频 · Fable 5.2 |
+| [晨光里咖啡杯的八帧蒸汽 / Eight Frames of Coffee Steam in Morning Light](https://carpentry-liu.github.io/awesome-astra-3d/cases/predis-mug-steam-sunburst/) | Predis.ai | GIF 动图（独立分组） · 提示词 / 过程 |
+
 ## 2026-11-30 · 19 个案例
 
 | 作品 / Example | 作者 | 可用材料 |
@@ -10,7 +31,7 @@
 | [写实圣城从渡槽白模生长到 Cycles 成片 / Building a Photoreal Holy City from Aqueduct Blockout to Cycles Render](https://carpentry-liu.github.io/awesome-astra-3d/cases/pancake-holy-city/) | Pancake_Reserve | 作者展示 |
 | [浮空纽约在夜色里缓缓转动 / Floating New York Rotates in the Night Sky](https://carpentry-liu.github.io/awesome-astra-3d/cases/evanz-floating-new-york/) | EvanZ86 | 作者展示 |
 | [码头吊车长出翅膀的程序动画 / A Harbor Crane Grows Wings in a Procedural Animation Study](https://carpentry-liu.github.io/awesome-astra-3d/cases/jimosax-cpu-motion-design/) | Chetaslua / @chetaslua | 完整视频 · 提示词 / 过程 |
-| [大唐上元夜的灯楼与暗渠水车 / A Tang Lantern Tower Above an Underground Waterwheel](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-changan-lantern/) | Fini.Yang / @FiniYang | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [大唐上元夜的灯楼与暗渠水车 / A Tang Lantern Tower Above an Underground Waterwheel](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-changan-lantern/) | Fini.Yang / @FiniYang | 源码 / 工程 · 演示入口 · 完整视频 · 提示词 / 过程 |
 | [午夜钟声后，灰姑娘的马车变回南瓜 / Cinderella’s Carriage Turns Back into a Pumpkin at Midnight](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-cinderella-carriage/) | Tony / @EnvolDev | 完整视频 |
 | [用代码造一辆车，开进赛博朋克港区 / A Procedural Car Drives Through a Cyberpunk Port](https://carpentry-liu.github.io/awesome-astra-3d/cases/meng-procedural-cyberpunk/) | Meng To / @MengTo | 完整视频 · 提示词 / 过程 |
 | [重庆山城夜游与《山城飞线》公路原型 / Chongqing at Night and the Mountain-City Road Prototype](https://carpentry-liu.github.io/awesome-astra-3d/cases/lena-chongqing-astra/) | AI设计师Lena | 作者展示 |
