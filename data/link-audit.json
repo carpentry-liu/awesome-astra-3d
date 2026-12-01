@@ -36545,6 +36545,599 @@
           "checkedAt": "2026-11-30"
         }
       ]
+    },
+    {
+      "checkedAt": "2026-12-01",
+      "round": "daily",
+      "addedCaseIds": [
+        "fini-jiangnan-railway",
+        "teddy-alpine-observatory",
+        "happycapy-holographic-swallow",
+        "hordak-dragon-pop-up-book",
+        "yangzi-toycraft-bear",
+        "envol-times-square-walkers",
+        "fini-jiaoge-tower-defense",
+        "vib3-vintage-diving-suit",
+        "vib3-jelly-crab",
+        "sree-forest-fox-rider",
+        "sree-steampunk-aquarium",
+        "aimind-blender-steam-engine",
+        "fresh-air-heat-exchanger",
+        "perplexity-everest-8848",
+        "neviann-spaceship-cabin",
+        "predis-mug-steam-sunburst"
+      ],
+      "updatedCaseIds": [
+        "fini-changan-lantern"
+      ],
+      "previewChecks": [
+        {
+          "key": "fini-jiangnan-cover",
+          "url": "https://lab.finiyang.com/play/jiangnan-fuxing-astra/cover.jpg",
+          "ok": true,
+          "bytes": 141882,
+          "sha256": "e066ea2e897db88e03bb6a1c12128852971e9fdc551bd05009b43467a57cbec0",
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "decoded": true,
+          "caseId": "fini-jiangnan-railway",
+          "visuallyReviewed": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "teddy-alpine-observatory",
+          "filename": "teddy-alpine-observatory-preview.jpg",
+          "bytes": 106831,
+          "sha256": "54ab0b407a97539627bf95ef713e6f72b7fd8a26d8099f90105aa1aa058ce1bf",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://x.com/teddyaisi/status/2127278953970712981",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 29.7,
+          "assetId": 815182023,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-01/teddy-alpine-observatory-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "happycapy-holographic-swallow",
+          "filename": "happycapy-holographic-swallow-preview.jpg",
+          "bytes": 80770,
+          "sha256": "d740ce9d34cf4e03f6c9b516c4328a6544d501f9db30bd272a70003bcde04197",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://x.com/happycapyai/status/2127364244580835743",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 8.18,
+          "assetId": 815182053,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-01/happycapy-holographic-swallow-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "hordak-dragon-pop-up-book",
+          "filename": "hordak-dragon-pop-up-book-preview.jpg",
+          "bytes": 177252,
+          "sha256": "bc93a6aebe0474de4965f67bedff084edc97fafc52ecf29ffaa7696fad5d9789",
+          "dimensions": [
+            1200,
+            1436
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://x.com/Hordak0x/status/2127009279479574719",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 12.68,
+          "assetId": 815181874,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-01/hordak-dragon-pop-up-book-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "yangzi-toycraft-bear",
+          "filename": "yangzi-toycraft-bear-preview.jpg",
+          "bytes": 73636,
+          "sha256": "ccc09c4512f2d7a6ebe284157fc7fe31bdaaeb0a358ffe5b17e6a2cd3d9bfaf2",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1LA1dzmEEu/",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 90.0,
+          "assetId": 815182071,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-01/yangzi-toycraft-bear-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "envol-times-square-walkers",
+          "filename": "envol-times-square-walkers-preview.jpg",
+          "bytes": 436920,
+          "sha256": "2e07fec286dcc7aada72f40589158d9d3b38a181ebb87595c203380c72e87dc0",
+          "dimensions": [
+            1200,
+            2134
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://x.com/EnvolDev/status/2127499910039601195",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 13.25,
+          "assetId": 815181773,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-01/envol-times-square-walkers-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "fini-jiaoge-tower-defense",
+          "filename": "fini-jiaoge-tower-defense-preview.jpg",
+          "bytes": 175903,
+          "sha256": "32ffe9cbdd68e385cdf804e011ecf464d3df28536365cc0a1c8f27ce361e675e",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://x.com/FiniYang/status/2127241970233831857",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 14.08,
+          "assetId": 815181889,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-01/fini-jiaoge-tower-defense-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "vib3-vintage-diving-suit",
+          "filename": "vib3-vintage-diving-suit-preview.jpg",
+          "bytes": 102230,
+          "sha256": "e5aa48662b582be246aec911a20196f936e7834e05d1bbd2fd4bc7b98cfaa936",
+          "dimensions": [
+            1200,
+            1352
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://x.com/vib3coded/status/2127516873264873570",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 10.61,
+          "assetId": 815182058,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-01/vib3-vintage-diving-suit-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "vib3-jelly-crab",
+          "filename": "vib3-jelly-crab-preview.jpg",
+          "bytes": 108132,
+          "sha256": "e677a968207df60d6c6391356b866bddcd5e09722f9a8600f2e553076bf755ee",
+          "dimensions": [
+            1200,
+            1538
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://x.com/vib3coded/status/2127345206743732571",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 4.15,
+          "assetId": 815181975,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-01/vib3-jelly-crab-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "sree-forest-fox-rider",
+          "filename": "sree-forest-fox-rider-preview.jpg",
+          "bytes": 185766,
+          "sha256": "9525b68b92d5cb1283f2e5903ed960bed7ea52c34599b999ce59ea537017c6c1",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://x.com/srikanthvaluri/status/2127258575152251352",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 8.15,
+          "assetId": 815181844,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-01/sree-forest-fox-rider-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "sree-steampunk-aquarium",
+          "filename": "sree-steampunk-aquarium-preview.jpg",
+          "bytes": 258199,
+          "sha256": "899e024f25ef45041e35c6358c33807389166ece06c5373b7d9310d5796367fc",
+          "dimensions": [
+            1200,
+            2134
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://x.com/srikanthvaluri/status/2127080914727665821",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 12.67,
+          "assetId": 815181770,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-01/sree-steampunk-aquarium-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "aimind-blender-steam-engine",
+          "filename": "aimind-blender-steam-engine-preview.jpg",
+          "bytes": 171119,
+          "sha256": "dba45899abc932e84a9e9ce6e83fe38a1c3a21cc7ae61130c9087f4a52d11333",
+          "dimensions": [
+            1200,
+            1500
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://x.com/AIMind_Ai/status/2127013324264968204",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 26.62,
+          "assetId": 815181900,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-01/aimind-blender-steam-engine-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "fresh-air-heat-exchanger",
+          "filename": "fresh-air-heat-exchanger-preview.jpg",
+          "bytes": 151312,
+          "sha256": "4fdc0df2d7ee51fb804f32dbb5249c31d2dc667a6c4e21751a82ccf7a495b37d",
+          "dimensions": [
+            1200,
+            1600
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1t71yzBEQw/",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 23.43,
+          "assetId": 815181937,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-01/fresh-air-heat-exchanger-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "perplexity-everest-8848",
+          "filename": "perplexity-everest-8848-preview.jpg",
+          "bytes": 136238,
+          "sha256": "cf8277869fe94c85250cf66984047af3cfbd84463df775a19d8ec53169896215",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://x.com/AravSrinivas/status/2126731322123227495",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 28.89,
+          "assetId": 815181968,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-01/perplexity-everest-8848-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "neviann-spaceship-cabin",
+          "filename": "neviann-spaceship-cabin-preview.jpg",
+          "bytes": 112467,
+          "sha256": "14995e171b7a2eec5e3b1f09d2c0a5329b4df156d85e6c42165a57771c134d2f",
+          "dimensions": [
+            1200,
+            754
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://x.com/neviannn/status/2127132272767697238",
+          "mediaKind": "source-video-still",
+          "timestampSeconds": 124.38,
+          "assetId": 815181967,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-01/neviann-spaceship-cabin-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        },
+        {
+          "kind": "frame",
+          "caseId": "predis-mug-steam-sunburst",
+          "filename": "predis-mug-steam-sunburst-preview.jpg",
+          "bytes": 204291,
+          "sha256": "6377edd020135815e97d59ac7d4cbca4ddf8ca23e2e829a954ca9e454a6daefc",
+          "dimensions": [
+            960,
+            960
+          ],
+          "contentType": "image/jpeg",
+          "sourceUrl": "https://predis.ai/assets/img/ai-models/gpt-image-2-6/mug-sunburst.gif",
+          "mediaKind": "gif-first-frame",
+          "timestampSeconds": 0,
+          "assetId": 815181796,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-01/predis-mug-steam-sunburst-preview.jpg",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true
+        }
+      ],
+      "sourceChecks": [
+        {
+          "caseId": "fini-jiangnan-railway",
+          "sourceUrl": "https://x.com/FiniYang/status/2126571658836381899",
+          "archiveOrdinal": 2,
+          "createdAtShanghai": "2026-11-28T14:59:27+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2126569262894755840",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "fini-jiangnan-railway",
+          "sourceUrl": "https://x.com/FiniYang/status/2127398316841247063",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-30T21:44:18+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127394438733279232",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "teddy-alpine-observatory",
+          "sourceUrl": "https://x.com/teddyaisi/status/2127278953970712981",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-30T13:50:00+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127103894568460288",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "happycapy-holographic-swallow",
+          "sourceUrl": "https://x.com/happycapyai/status/2127364244580835743",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-30T19:28:55+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127363667092193280",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "hordak-dragon-pop-up-book",
+          "sourceUrl": "https://x.com/Hordak0x/status/2127009279479574719",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-29T19:58:24+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127009199867457536",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "envol-times-square-walkers",
+          "sourceUrl": "https://x.com/EnvolDev/status/2127499910039601195",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-01T04:28:00+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127456394559557632",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "fini-jiaoge-tower-defense",
+          "sourceUrl": "https://x.com/FiniYang/status/2127241970233831857",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-30T11:23:02+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127239472098029568",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "vib3-vintage-diving-suit",
+          "sourceUrl": "https://x.com/vib3coded/status/2127516873264873570",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-01T05:35:24+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127516807732883456",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "vib3-jelly-crab",
+          "sourceUrl": "https://x.com/vib3coded/status/2127345206743732571",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-30T18:13:16+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127345049507639297",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "sree-forest-fox-rider",
+          "sourceUrl": "https://x.com/srikanthvaluri/status/2127258575152251352",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-30T12:29:01+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127257700958699520",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "sree-steampunk-aquarium",
+          "sourceUrl": "https://x.com/srikanthvaluri/status/2127080914727665821",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-30T00:43:03+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127080544022544384",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "aimind-blender-steam-engine",
+          "sourceUrl": "https://x.com/AIMind_Ai/status/2127013324264968204",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-29T20:14:29+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127013127883513856",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "perplexity-everest-8848",
+          "sourceUrl": "https://x.com/AravSrinivas/status/2126731322123227495",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-29T01:33:54+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2126731211011989505",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "neviann-spaceship-cabin",
+          "sourceUrl": "https://x.com/neviannn/status/2127132272767697238",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-30T04:07:08+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127131287567671296",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "fini-changan-lantern",
+          "sourceUrl": "https://x.com/FiniYang/status/2127324564686332278",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-11-30T16:51:14+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127323871111983104",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "yangzi-toycraft-bear",
+          "sourceUrl": "https://www.bilibili.com/video/BV1LA1dzmEEu/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LA1dzmEEu",
+          "author": "Yangziriver",
+          "sourceDate": "2026-11-30",
+          "publishedAtShanghai": "2026-11-30T22:05:13+08:00",
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "mediaId": 44054610527,
+          "durationSeconds": 180.01,
+          "expectedDurationSeconds": 180.01,
+          "bytes": 11491595,
+          "sha256": "66d4a8dbc959d7d930c72b267df4fc6115504cb2a1f7611b99651c621c01eaba",
+          "decodeChecked": true,
+          "complete": true,
+          "browserPlaybackStarted": true
+        },
+        {
+          "caseId": "fresh-air-heat-exchanger",
+          "sourceUrl": "https://www.bilibili.com/video/BV1t71yzBEQw/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t71yzBEQw",
+          "author": "今天晓得做点啥",
+          "sourceDate": "2026-11-29",
+          "publishedAtShanghai": "2026-11-29T21:22:23+08:00",
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "mediaId": 44027479465,
+          "durationSeconds": 46.87,
+          "expectedDurationSeconds": 46.866,
+          "bytes": 3434799,
+          "sha256": "57b55cb2064002f1e66d09fa3af448470dec4e2b0bf7837bdeb005ff86d7efce",
+          "decodeChecked": true,
+          "complete": true,
+          "browserPlaybackStarted": true
+        }
+      ],
+      "authorDemos": [
+        {
+          "caseId": "fini-jiangnan-railway",
+          "url": "https://lab.finiyang.com/play/jiangnan-fuxing-astra/",
+          "checkedAt": "2026-12-01",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "Digit4",
+          "result": "Three distinct levels visible after triggering exploded view",
+          "sourceArchiveCrcChecked": true
+        },
+        {
+          "caseId": "perplexity-everest-8848",
+          "url": "https://everest.pplx.app/",
+          "checkedAt": "2026-12-01",
+          "httpStatus": 200,
+          "result": "Initial loading screen reached. Interactive scene not confirmed in either browser attempt."
+        }
+      ],
+      "sourceDownloads": [
+        {
+          "key": "fini-jiangnan-zip",
+          "url": "https://lab.finiyang.com/play/jiangnan-fuxing-astra/source.zip",
+          "ok": true,
+          "bytes": 56489,
+          "sha256": "0ba1d88620eb330007c5f4c2dcee98c1db647bc9005488ecb355c2094a5d8ac9",
+          "entries": 17,
+          "crcChecked": true,
+          "caseId": "fini-jiangnan-railway",
+          "kind": "source ZIP"
+        }
+      ],
+      "scope": "December 1 creator, image, original attachment, interaction and source checks"
     }
   ]
 }
