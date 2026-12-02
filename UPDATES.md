@@ -2,6 +2,29 @@
 
 按本库收录日期排列，不等同于作品首次发布日期。更新由事实源生成。[浏览网站](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection) · [收录规则](CONTRIBUTING.md)
 
+## 2026-12-02 · 18 个案例
+
+| 作品 / Example | 作者 | 可用材料 |
+| --- | --- | --- |
+| [蛾子和萤火虫的森林短片 / A Moth and a Firefly Meet in a Blender Short](https://carpentry-liu.github.io/awesome-astra-3d/cases/vraser-blender-film/) | VraserX e/acc / @VraserX | 完整视频 |
+| [同一台四足机甲，用两套工具走雪地 / One Snowfield Walker in Three.js and Blender](https://carpentry-liu.github.io/awesome-astra-3d/cases/vib3-blender-three-walk/) | Vib3Coded / @vib3coded | 完整视频 |
+| [水晶矿车过桥，三模型同题 / Crystal Line: Three Takes on the Same Mining Train](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-crystal-line/) | Tony / @EnvolDev | 完整视频 |
+| [拆开敦煌九层楼，看见崖窟大佛 / Open the Nine-Story Tower at Dunhuang’s Mogao Caves](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-dunhuang-mogao/) | Fini.Yang / @FiniYang | 源码 / 工程 · 演示入口 · 完整视频 · 提示词 / 过程 |
+| [分开看三星堆神树的枝干与榫接 / Explode the Joints of Sanxingdui’s Bronze Sacred Tree](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-sanxingdui-tree/) | Fini.Yang / @FiniYang | 源码 / 工程 · 演示入口 · 完整视频 · 提示词 / 过程 |
+| [《夜纺》把歌词织进三维线框 / Night Loom: A Music Visual Woven from 3D Lines](https://carpentry-liu.github.io/awesome-astra-3d/cases/bowu-yorutsumugi-3d-pv/) | 拨无因果_ | 作者展示 |
+| [同一片浪，Astra 四档推理怎么拍 / Emerald Wave at Four Astra Reasoning Levels](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-emerald-wave-effort/) | Tony / @EnvolDev | 完整视频 |
+| [一辆雪橇飞过两种雪夜 / Two Santa Sleighs Over a Snowy Village](https://carpentry-liu.github.io/awesome-astra-3d/cases/spinzu-three-santa/) | Spinzu / @Spinzu | 完整视频 |
+| [龙卷风掠过堪萨斯，两版纯代码风暴 / Two Code-Rendered Tornadoes Over Kansas](https://carpentry-liu.github.io/awesome-astra-3d/cases/diego-kansas-tornado/) | Diego \| AI 🚀 - e/acc / @diegocabezas01 | 完整视频 · 提示词 / 过程 |
+| [从河边木屋盖到城堡的村庄游戏 / A Cozy Village Builder That Grows from Cabins to a Castle](https://carpentry-liu.github.io/awesome-astra-3d/cases/meng-cozy-village-builder/) | Meng To / @MengTo | 完整视频 · 提示词 / 过程 |
+| [同题漫游阿尔罕布拉宫桃金娘庭院 / Two Three.js Walkthroughs of the Court of the Myrtles](https://carpentry-liu.github.io/awesome-astra-3d/cases/happycapy-alhambra-courtyard/) | Happycapy / @happycapyai | 完整视频 |
+| [锦鲤、荷叶和青蛙一起晃成果冻 / A Koi Pond That Wobbles Like Jelly](https://carpentry-liu.github.io/awesome-astra-3d/cases/vib3-jelly-koi-pond/) | Vib3Coded / @vib3coded | 完整视频 |
+| [双足机甲在货运列车车顶竞速 / Bipedal Mechs Race on Freight-Train Roofs](https://carpentry-liu.github.io/awesome-astra-3d/cases/vib3-mech-freight-race/) | Vib3Coded / @vib3coded | 完整视频 |
+| [伏见稻荷的千本鸟居，三种 Blender 布景 / Fushimi Inari’s Torii Gates in Three Blender Takes](https://carpentry-liu.github.io/awesome-astra-3d/cases/mizugame-fushimi-torii/) | MizuGame｜無駄にガチなAI使い / @mizugame_22 | 完整视频 · 提示词 / 过程 |
+| [九套三维海上木屋，从日落切到夜晚 / Nine Three.js Versions of an Offshore House at Night](https://carpentry-liu.github.io/awesome-astra-3d/cases/bird-sea-party-house/) | 鸟叔AIGC导演 | 作者展示 |
+| [在奥尼尔圆筒内穿过草地、雪地与沙漠 / Surfing and Flying Inside an O’Neill Cylinder](https://carpentry-liu.github.io/awesome-astra-3d/cases/kaladin-oneill-cylinder/) | ball-zee / @KaladinOG | 完整视频 · Fable 5.2 |
+| [同题做四个 Three.js 页面，逐段实测 / Four Three.js Briefs Built by Fable and Gemini](https://carpentry-liu.github.io/awesome-astra-3d/cases/hu-four-3d-worlds/) | 胡说AI_AI_Hu_Knows | Fable 5.2 |
+| [木雕龙在转台上转一圈 / A Carved Wooden Dragon Turns on a Display Stand](https://carpentry-liu.github.io/awesome-astra-3d/cases/segmind-carved-dragon-sunburst/) | Shrey Rajvanshi / @shrey | GIF 动图（独立分组） · 提示词 / 过程 |
+
 ## 2026-12-01 · 16 个案例
 
 | 作品 / Example | 作者 | 可用材料 |
