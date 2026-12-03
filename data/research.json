@@ -1,5 +1,5 @@
 {
-  "observedAt": "2026-12-02",
+  "observedAt": "2026-12-03",
   "officialSources": [
     "https://developers.openai.com/showcase/all",
     "https://developers.openai.com/api/docs/models/gpt-6-astra"
@@ -22323,6 +22323,549 @@
       "newMediaFiles": 32,
       "newMediaBytes": 550317700,
       "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-02"
+    },
+    {
+      "observedAt": "2026-12-03",
+      "timezone": "Asia/Shanghai",
+      "round": "daily",
+      "baselineCommit": "f649d35f51dc8a4614b4f1727b578f8c40b32211",
+      "baselineCount": 734,
+      "resultingCount": 747,
+      "addedCaseIds": [
+        "hajime-codex-aquarium",
+        "envol-rotary-snowplow",
+        "kenny-komodo-palace",
+        "fini-redcoast-three-body",
+        "happycapy-sagrada-nave",
+        "envol-rio-clouds",
+        "kaji-red-car-ferry",
+        "fini-colosseum-moonlight",
+        "teddy-arctic-airship",
+        "marlen-helmet-blender",
+        "kenny-arctic-blender",
+        "izkimar-serpents-sun",
+        "runway-sunflower-cycle"
+      ],
+      "updatedCaseIds": [
+        "spinzu-three-santa",
+        "scott-exponential"
+      ],
+      "removedCaseIds": [],
+      "observations": [
+        {
+          "id": "hajime-codex-aquarium",
+          "sourceUrl": "https://x.com/hajimetwi3/status/2128175815607394556",
+          "sourceDate": "2026-12-03",
+          "modelLabel": "GPT-6.2 Astra Max",
+          "group": "astra"
+        },
+        {
+          "id": "envol-rotary-snowplow",
+          "sourceUrl": "https://x.com/EnvolDev/status/2128225947094806840",
+          "sourceDate": "2026-12-03",
+          "modelLabel": "GPT-6.2 Astra · Claude Fable 5.2 · Claude Opus 5.5",
+          "group": "astra"
+        },
+        {
+          "id": "kenny-komodo-palace",
+          "sourceUrl": "https://x.com/0xKenny1st/status/2128243202062770182",
+          "sourceDate": "2026-12-03",
+          "modelLabel": "GPT-6.2 Astra · Claude Fable 5.2",
+          "group": "astra"
+        },
+        {
+          "id": "fini-redcoast-three-body",
+          "sourceUrl": "https://x.com/FiniYang/status/2128032410897936473",
+          "sourceDate": "2026-12-02",
+          "modelLabel": "GPT-6.2 Astra xhigh · Gemini 4 Neon",
+          "group": "astra"
+        },
+        {
+          "id": "happycapy-sagrada-nave",
+          "sourceUrl": "https://x.com/HappycapyAI/status/2128092619805012285",
+          "sourceDate": "2026-12-02",
+          "modelLabel": "GPT-6.2 Astra · Claude Fable 5.2",
+          "group": "astra"
+        },
+        {
+          "id": "envol-rio-clouds",
+          "sourceUrl": "https://x.com/EnvolDev/status/2128164287726469589",
+          "sourceDate": "2026-12-03",
+          "modelLabel": "GPT-6.2 Astra · GPT-6.2 Sol · Claude Fable 5.2 · Claude Opus 5.5",
+          "group": "astra"
+        },
+        {
+          "id": "kaji-red-car-ferry",
+          "sourceUrl": "https://x.com/kaji0x/status/2128163524979405177",
+          "sourceDate": "2026-12-03",
+          "modelLabel": "GPT-6.2 Astra · Gemini 4 Carbon · Claude Opus 5.5",
+          "group": "astra"
+        },
+        {
+          "id": "fini-colosseum-moonlight",
+          "sourceUrl": "https://x.com/FiniYang/status/2128131096177004668",
+          "sourceDate": "2026-12-02",
+          "modelLabel": "GPT-6.2 Astra xhigh · Gemini 4 Neon",
+          "group": "astra"
+        },
+        {
+          "id": "teddy-arctic-airship",
+          "sourceUrl": "https://x.com/teddyaisi/status/2128067494682468459",
+          "sourceDate": "2026-12-02",
+          "modelLabel": "GPT-6.2 Astra · Claude Opus 5.5",
+          "group": "astra"
+        },
+        {
+          "id": "marlen-helmet-blender",
+          "sourceUrl": "https://x.com/Marlenuii/status/2128081477879369993",
+          "sourceDate": "2026-12-02",
+          "modelLabel": "GPT-6.2 Astra · Claude Opus 5.6",
+          "group": "astra"
+        },
+        {
+          "id": "kenny-arctic-blender",
+          "sourceUrl": "https://x.com/0xKenny1st/status/2127885806542925932",
+          "sourceDate": "2026-12-02",
+          "modelLabel": "Claude Fable 5.2",
+          "group": "fable"
+        },
+        {
+          "id": "izkimar-serpents-sun",
+          "sourceUrl": "https://x.com/Izkimar/status/2127835103841681724",
+          "sourceDate": "2026-12-01",
+          "modelLabel": "Claude Fable 5.2 · Spawn 7",
+          "group": "fable"
+        },
+        {
+          "id": "runway-sunflower-cycle",
+          "sourceUrl": "https://dev.runwayml.com/learn/gpt-image-2-6-api",
+          "sourceDate": "2026-11-09",
+          "modelLabel": "GPT-Image-2.6 Sunburst",
+          "group": "gif"
+        }
+      ],
+      "queries": [
+        "December 3 Asia/Shanghai creator posts and additional work published after the previous refresh",
+        "X creator timelines, Bilibili search, GitHub, Japanese sources, Reddit, Spawn, author demo sites and native GIF publishers"
+      ],
+      "discoverySources": [
+        "https://raw.githubusercontent.com/sandbase-lab/awesome-gpt-6-2-astra/main/README.md",
+        "https://raw.githubusercontent.com/sandbase-lab/awesome-gpt-6-2-astra/main/docs/prompts.md",
+        "https://cheerselfai.com/en/usecase/gpt-6-2-astra",
+        "https://raw.githubusercontent.com/cheercheung/awesome-gpt-6-2-astra-guide-and-use-cases/main/README.md",
+        "https://raw.githubusercontent.com/AI-Terrarium/awesome-gpt-6.2/main/README.md",
+        "https://maomaoailab.com/zh/news/",
+        "https://lgtm.news/daily",
+        "https://raw.githubusercontent.com/VibeClip/awesome-fable-5-2-videos/main/README.md",
+        "https://raw.githubusercontent.com/mofa-si/awesome-fable-5-2-videos/main/README.md",
+        "https://raw.githubusercontent.com/hideewsj-maker/awesome-fable-5-2-videos/main/README.md",
+        "https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/main/README.md",
+        "https://raw.githubusercontent.com/ygx2378/awesome-fable-5-2-games/master/README.md",
+        "https://fablelist.000ooo.ooo/video-demos/",
+        "https://fablelist.000ooo.ooo/",
+        "https://madewiththreejs.com/",
+        "https://threejs.cc/en/topic/gpt-6-2-astra/",
+        "https://threejs.cc/en/topic/fable-5-2/",
+        "https://claude-motion.com/gpt-6-2-videos",
+        "https://claude-motion.com/fable-5-2-videos",
+        "https://claude-motion.com/zh/gpt-6-2-videos",
+        "https://www.blume.cafe/api/blooms",
+        "https://agihunt.info/en/daily/2026-12-03",
+        "https://agihunt.info/en/daily/2026-12-02",
+        "https://dropday.ai/editions/daily-2026-12-03",
+        "https://dropday.ai/editions/daily-2026-11-30",
+        "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra",
+        "https://www.teapawt.net/search?q=%22GPT-6.2+Astra%22+%28%223D%22+OR+Three.js+OR+Blender+OR+WebGPU%29+since%3A2026-12-02&f=tweets",
+        "https://www.teapawt.net/search?q=%22Fable+5.2%22+%28Three.js+OR+Blender%29+since%3A2026-12-02&f=tweets",
+        "https://aivs.tv/",
+        "https://lab.finiyang.com/demos.json",
+        "https://aivs.tv/category/3d-shaders/",
+        "https://raw.githubusercontent.com/jiachengliu12345/awesome-code-native-3d/main/README.md",
+        "https://dropday.ai/model-drops/drop-openai-gpt62astra",
+        "https://dropday.ai/model-drops/drop-anthropic-fable-52",
+        "https://note.com/search?context=note&q=GPT-6.2+Astra+Blender",
+        "https://www.douyin.com/search/Astra%20Blender",
+        "https://search.bilibili.com/all?keyword=GPT-6.2%20Astra&order=pubdate",
+        "https://note.com/npaka/n/n7e86091b23c3?hl=en",
+        "https://raw.githubusercontent.com/Evolink-AI/awesome-gpt-image-2-6-prompts-and-api/main/README.md",
+        "https://oraclip.com/blog/how-to-make-gpt-image-2-6-gifs",
+        "https://sparkpix.ai/gpt-image-2-6",
+        "https://useapi.net/docs/articles/gpt-image-2-6-gif-api",
+        "https://apiko.app/gpt-image-2-6-prompts",
+        "https://gptimagegif.com/gpt-image-2-6-gif",
+        "https://www.reddit.com/r/TopologyAI/new/",
+        "https://www.reddit.com/r/OpenAIAstra/new/",
+        "https://www.reddit.com/r/vibecoding/new/",
+        "https://www.reddit.com/r/codex/new/",
+        "https://www.reddit.com/r/ClaudeGameDev/new/",
+        "https://www.reddit.com/r/aigamedev/new/",
+        "https://www.reddit.com/r/ClaudeAI/new/",
+        "https://www.reddit.com/r/claude/new/",
+        "https://www.reddit.com/r/threejs/new/",
+        "https://www.reddit.com/r/blender/new/",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.2+Astra&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT+6.2+Astra+Three.js&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT+6.2+Astra&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Fable+5.2+Blender&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.2+Astra+%E5%BB%BA%E6%A8%A1&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT+6.2+3D&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.2+Astra+Blender&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Claude+Fable+5.2+%E4%B8%89%E7%BB%B4&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Fable+5.2&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT+Image+2.6+%E5%8A%A8%E5%9B%BE&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra%E4%B8%89%E7%BB%B4&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.2+Astra+%E7%9F%AD%E7%89%87&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.2+%E4%B8%89%E7%BB%B4&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Codex+%E4%B8%89%E7%BB%B4&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Claude+Fable+%E5%8A%A8%E7%94%BB&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-Image-2.6+GIF&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+%E9%AB%98%E6%A8%A1&order=pubdate&page=1",
+        "https://raw.githubusercontent.com/sandbase-lab/awesome-fable-5-2/main/README.md",
+        "https://sandbase.ai/lab/ai-videos/gpt-6-2-astra",
+        "https://sandbase.ai/lab/ai-videos/claude-fable-5-2",
+        "https://api.github.com/repos/realcodebear/saltline-fable-5.2",
+        "https://www.reddit.com/r/TopologyAI/comments/1ya6og1/no_gpu_old_2core_intel_mac_fable_52_sculpted_this.json?raw_json=1",
+        "https://www.reddit.com/r/threejs/comments/1ya2ohw/just_pushed_the_limits_with_threejs_r187.json?raw_json=1",
+        "https://www.reddit.com/r/aigamedev/comments/1y7fzyl/i_used_fable_52_to_make_this_wizard_sandbox_game.json?raw_json=1",
+        "https://www.reddit.com/r/TopologyAI/comments/1y7tewl/photorealistic_lamb_made_with_fable_52_i_never.json?raw_json=1",
+        "https://www.reddit.com/r/aifilmmaking/comments/1y8xj6o/why_do_some_aimade_videos_look_like_a_film_and.json?raw_json=1",
+        "https://arxiv.org/html/2611.36353v1",
+        "https://arxiv.org/html/2611.36327v1",
+        "https://image-2.net/zh-cn/blog/gpt-image-2-6-gif-animation-tutorial/",
+        "https://www.segmind.com/%40shrey/gpt-image-2-6",
+        "https://aimlapi.com/blog/gpt-image-2-6-review",
+        "https://dev.runwayml.com/learn/gpt-image-2-6-api",
+        "https://blog.sogni.ai/blogs/gpt-image-2-6/",
+        "https://raw.githubusercontent.com/xianyu110/awesome-gpt-images-2.6/main/README.md",
+        "https://aivs.tv/explore/",
+        "https://aivs.tv/category/blender/",
+        "https://aivs.tv/category/claude-fable-5-2/",
+        "https://aivs.tv/category/gpt-6-2-astra/",
+        "https://note.com/search?context=note&q=Astra%20Codex%203D",
+        "https://lab.finiyang.com/",
+        "https://www.douyin.com/search/ChatGPT%20GIF",
+        "https://nitter.tiekoetter.com/search?q=%22GPT-6.2+Astra%22+%28Three.js+OR+Blender+OR+3D%29+since%3A2026-12-02&f=tweets",
+        "https://nitter.tiekoetter.com/search?q=%22Fable+5.2%22+%283D+OR+Blender+OR+Three.js%29+since%3A2026-12-02&f=tweets",
+        "https://www.nitter.cf/search?q=%28Astra+OR+Fable%29+%28Blender+OR+Three.js+OR+WebGPU%29+since%3A2026-12-02&f=tweets",
+        "https://www.teapawt.net/search?q=%28Astra+OR+Fable%29+%28Blender+OR+Three.js+OR+cinematic%29+since%3A2026-12-02&f=tweets",
+        "https://www.nitter.cf/search?q=%22GPT-Image-2.6%22+GIF+since%3A2026-11-28&f=tweets",
+        "https://www.nitter.cf/search?q=%22GPT-6.2+Astra%22+%283D+OR+Blender+OR+%E4%B8%89%E7%BB%B4+OR+%E5%BB%BA%E6%A8%A1%29+since%3A2026-12-02&f=tweets",
+        "https://chatcut.io/blog/gpt-image-2-6",
+        "https://cvy.ai/blog/gpt-image-2-6-gif",
+        "https://sceneform.ai/changelog/gpt-image-2-6",
+        "https://codexradar.com/en/",
+        "https://www.whatpeoplemade.com/made-with/blender.html",
+        "https://compo.tv/works",
+        "https://news.ycombinator.com/shownew",
+        "https://www.spawn.co/@izkimar/serpent-s-sun"
+      ],
+      "discoveryProbeSummary": {
+        "requestCount": 312,
+        "httpStatuses": {
+          "200": 257,
+          "404": 19,
+          "403": 22,
+          "412": 14
+        },
+        "timelinesWithPosts": 42
+      },
+      "sourceChecks": [
+        {
+          "caseId": "hajime-codex-aquarium",
+          "sourceUrl": "https://x.com/hajimetwi3/status/2128175815607394556",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T01:13:48+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128174001164099585",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "envol-rotary-snowplow",
+          "sourceUrl": "https://x.com/EnvolDev/status/2128225947094806840",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T04:33:00+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128225899745251328",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "kenny-komodo-palace",
+          "sourceUrl": "https://x.com/0xKenny1st/status/2128243202062770182",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T05:41:34+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128243152788094976",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "fini-redcoast-three-body",
+          "sourceUrl": "https://x.com/FiniYang/status/2128032410897936473",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-02T15:43:58+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128030488551944192",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "happycapy-sagrada-nave",
+          "sourceUrl": "https://x.com/HappycapyAI/status/2128092619805012285",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-02T19:43:13+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128091124602638336",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "envol-rio-clouds",
+          "sourceUrl": "https://x.com/EnvolDev/status/2128164287726469589",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T00:28:00+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128162251303792640",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "kaji-red-car-ferry",
+          "sourceUrl": "https://x.com/kaji0x/status/2128163524979405177",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T00:24:58+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128163160435601408",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "fini-colosseum-moonlight",
+          "sourceUrl": "https://x.com/FiniYang/status/2128131096177004668",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-02T22:16:06+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128130456298135552",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "teddy-arctic-airship",
+          "sourceUrl": "https://x.com/teddyaisi/status/2128067494682468459",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-02T18:03:22+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128067175512739840",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "marlen-helmet-blender",
+          "sourceUrl": "https://x.com/Marlenuii/status/2128081477879369993",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-02T18:58:56+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128081436372508672",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "kenny-arctic-blender",
+          "sourceUrl": "https://x.com/0xKenny1st/status/2127885806542925932",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-02T06:01:25+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127885756794318848",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "izkimar-serpents-sun",
+          "sourceUrl": "https://x.com/Izkimar/status/2127835103841681724",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-02T02:39:56+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127828919042572288",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "spinzu-three-santa",
+          "sourceUrl": "https://x.com/Spinzu/status/2128177364446122248",
+          "archiveOrdinal": 2,
+          "createdAtShanghai": "2026-12-03T01:19:57+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128177320728965120",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "scott-exponential",
+          "sourceUrl": "https://x.com/scottstts/status/2128161099014922483",
+          "archiveOrdinal": 2,
+          "createdAtShanghai": "2026-12-03T00:15:19+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128159449340620800",
+          "originalHtmlMediaMatched": true
+        }
+      ],
+      "perCaseExternalChecks": [],
+      "authorDemos": [
+        {
+          "caseId": "fini-redcoast-three-body",
+          "url": "https://lab.finiyang.com/play/three-body-redcoast-astra/",
+          "checkedAt": "2026-12-03",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "Digit4",
+          "result": "Exploded view with antenna, terrain and underground control room",
+          "sourceArchiveCrcChecked": true
+        },
+        {
+          "caseId": "izkimar-serpents-sun",
+          "url": "https://www.spawn.co/@izkimar/serpent-s-sun",
+          "checkedAt": "2026-12-03",
+          "httpStatus": 200,
+          "result": "Creator page reached. Spawn restricted automated guest playback."
+        },
+        {
+          "caseId": "scott-exponential",
+          "url": "https://exponential.scottsun.io/",
+          "checkedAt": "2026-12-03",
+          "httpStatus": 200,
+          "result": "Existing launcher reached. The short browser probe was still loading surfaces."
+        }
+      ],
+      "sourceDownloads": [
+        {
+          "key": "three-body-redcoast-source",
+          "url": "https://lab.finiyang.com/play/three-body-redcoast-astra/source.zip",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "346a138391377b50902f0dcd86b06e3cf8ed24d111ede509b8c1606b474f551f",
+          "bytes": 53449,
+          "entries": 14,
+          "crcChecked": true,
+          "caseId": "fini-redcoast-three-body"
+        },
+        {
+          "key": "three-body-redcoast-showcase",
+          "url": "https://lab.finiyang.com/play/three-body-redcoast-astra/showcase.mp4",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "bd23d0ef0ba149520bae72b16109dac29c5d1b6060c23d0b9a9661b5c0d8b684",
+          "bytes": 5467741,
+          "durationSeconds": 24.07,
+          "decoded": true,
+          "contentType": "video/mp4",
+          "caseId": "fini-redcoast-three-body"
+        }
+      ],
+      "animatedGifs": [
+        {
+          "caseId": "runway-sunflower-cycle",
+          "sourceUrl": "https://dev.runwayml.com/learn/gpt-image-2-6-api",
+          "sourceDate": "2026-11-09",
+          "author": "Runway",
+          "model": "GPT-Image-2.6 Sunburst",
+          "distinctFrames": 12,
+          "allFramesDecoded": true,
+          "frameDurations": [
+            150,
+            150,
+            150,
+            150,
+            150,
+            150,
+            150,
+            150,
+            150,
+            150,
+            150,
+            150
+          ],
+          "animatedGif": {
+            "url": "https://d3phaj0sisr2ct.cloudfront.net/devportal/learn/images/gpt-image-2-6-api/gif-sunflower-7961c31f.gif",
+            "frames": 12,
+            "durationMs": 1800,
+            "width": 512,
+            "height": 512,
+            "bytes": 441557,
+            "sha256": "7961c31fd89bae3090bce7fae5745d247b2b31349e6b5ab899992a54ef2bbbb2",
+            "checkedAt": "2026-12-03"
+          },
+          "contentType": "image/gif",
+          "httpStatus": 200
+        }
+      ],
+      "excludedOrDeferred": [
+        {
+          "url": "https://x.com/RealFedeURU/status/2128073609801543873",
+          "reason": "Duplicate of the earlier Vib3Coded snowfield walker comparison."
+        },
+        {
+          "url": "https://x.com/0xmurasame/status/2128274565734236586",
+          "reason": "Kraken comparison reuses earlier footage and was not verified as a new creator build."
+        },
+        {
+          "url": "https://x.com/neviannn/status/2128178936559321265",
+          "reason": "Rainy city shader pipeline was visible, with insufficient attribution to a catalog model."
+        }
+      ],
+      "platformLimits": [
+        "Bilibili search endpoints were partly rate-limited. No new original was confirmed there in this round.",
+        "Runway published the sunflower file on November 9 with its native generation settings.",
+        "Spawn shows December 1 for the game release. The creator’s X post dates to December 2 in Shanghai time."
+      ],
+      "completeSourceClips": 14,
+      "newGifWorks": 1,
+      "newMediaFiles": 28,
+      "newMediaBytes": 803819598,
+      "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-03"
     }
   ]
 }

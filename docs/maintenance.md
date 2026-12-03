@@ -63,6 +63,21 @@ npm start
 
 面向 `main` 的 PR 运行检查、lint 和 Pages 构建，并用 `git diff --exit-code --stat` 确认受控的派生文件已随源数据提交。PR 不下载视频、不部署，也没有 Pages 写权限。[Pages 工作流](../.github/workflows/pages.yml) 在推送 `main` 或手动发布时才获取并校验完整播放文件，再部署。部署后核对公开 JSON、双语详情、metadata、截图和媒体地址；必要时全量 GET 新视频并比对 hash。
 
+## 内容验证（2026-12-03）
+
+新增 10 件 Astra、2 件 Claude Fable 5.2 和 1 件原生 GIF，补充雪橇对照和《Exponential》飞船完工版，目录共 747 条。新收录的三维作品中，12 月 3 日原帖 5 件、12 月 2 日 6 件、12 月 1 日 1 件。向日葵 GIF 补录自 11 月 9 日 Runway 原文。
+
+| 范围 | 实际检查 |
+| --- | --- |
+| X 完整录像 | 14 段各保留最高码率原版和原平台播放版，共 803,819,598 字节，28 个 MP4 通过 FFmpeg 全长解码。42 个 Release 附件的尺寸和 SHA-256 均核对通过。 [媒体 Release](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-03) |
+| 作者演示与工程 | 红岸基地实测按 4 展开天线、地面和地下机房，显示八组标注。源码 ZIP 共 14 项通过 CRC，24.07 秒作者自托管录像全长解码。《Serpent’s Sun》在本次 Chrome 检查限制自动化访客试玩，案例页有完整录像。 |
+| 原生 GIF | Runway 的 512 × 512 向日葵动图包含 12 个不同帧，循环 1.8 秒。Chrome 验证分类与详情自动播放、暂停、恢复和减少动态效果设置。 |
+| 构建 | `npm.cmd run catalog`、`npm.cmd run check` 和 `npm.cmd run lint` 通过，共 35 项测试。普通和 Pages 子路径构建各核对 1,544 个静态页、33,412 条本地引用、747 份详情 JSON 与 1,545 个 sitemap URL。 |
+| 浏览器 | `node work/2026-12-03/browser-qa.mjs` 本地通过 24 项场景。14 段新增录像、三段历史录像和一个详情弹窗逐一播到结尾。桌面、手机和窄屏无横向溢出，控制台错误与警告均为零。 |
+| 发布体积 | 估算 Pages 发布内容为 990,917,705 字节，包含 405 段历史播放文件。新增 14 段由本仓库 Release 提供在线播放。 |
+
+中英文 README 刷新作品预览与直达链接。 [四张页面实拍](media/README.md)
+
 ## 内容验证（2026-12-02）
 
 新增 15 件 Astra、2 件 Claude Fable 5.2 和 1 件原生 GIF，补充《三国塔防》的街亭关卡，目录共 734 条。新收录原帖中，12 月 2 日 6 件、12 月 1 日 11 件。堪萨斯风暴的 Neon 版于 12 月 2 日补发。木雕龙转台为 11 月 6 日公开的补录案例。
