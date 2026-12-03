@@ -2,6 +2,24 @@
 
 按本库收录日期排列，不等同于作品首次发布日期。更新由事实源生成。[浏览网站](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection) · [收录规则](CONTRIBUTING.md)
 
+## 2026-12-03 · 13 个案例
+
+| 作品 / Example | 作者 | 可用材料 |
+| --- | --- | --- |
+| [在浏览器里俯瞰三维水族馆 / A Browser Aquarium Built with Codex Cloud](https://carpentry-liu.github.io/awesome-astra-3d/cases/hajime-codex-aquarium/) | ついはじめ \| Hajime Tsui / @hajimetwi3 | 完整视频 |
+| [旋转除雪车沿雪山铁路清出通道 / Red Wheel: A Rotary Snowplow Clears a Mountain Railway](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-rotary-snowplow/) | Tony / @EnvolDev | 完整视频 |
+| [红斗篷科莫多巨蜥走过宫殿 / Two Takes on a Red-Cloaked Komodo Dragon](https://carpentry-liu.github.io/awesome-astra-3d/cases/kenny-komodo-palace/) | Kenny1st / @0xKenny1st | 完整视频 |
+| [拆开《三体》红岸基地的三层沙盘 / The Three-Body Problem: A Three-Level Red Coast Diorama](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-redcoast-three-body/) | Fini.Yang / @FiniYang | 源码 / 工程 · 演示入口 · 完整视频 · 提示词 / 过程 |
+| [午后走进圣家堂中殿 / Two Walkable Versions of the Sagrada Família Nave](https://carpentry-liu.github.io/awesome-astra-3d/cases/happycapy-sagrada-nave/) | Happycapy / @HappycapyAI | 完整视频 |
+| [从里约云海上空看四种布景 / Rio Above the Clouds in Four Model Takes](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-rio-clouds/) | Tony / @EnvolDev | 完整视频 |
+| [红车登上渡轮，三模型做水面 / A Red Car Boards a Ferry in Three Water Simulations](https://carpentry-liu.github.io/awesome-astra-3d/cases/kaji-red-car-ferry/) | Kaji / @kaji0x | 完整视频 |
+| [月光下的罗马斗兽场微缩模型 / A Miniature Colosseum Lit by Moonlight and Braziers](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-colosseum-moonlight/) | Fini.Yang / @FiniYang | 完整视频 |
+| [极光下飞艇穿过冰封玄武岩 / An Airship Crosses an Arctic Basalt Arch Under Auroras](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-arctic-airship/) | Teddy / @teddyaisi | 完整视频 |
+| [同一顶古代头盔的 Blender 建模对照 / Two Blender Models of the Same Ancient Helmet](https://carpentry-liu.github.io/awesome-astra-3d/cases/marlen-helmet-blender/) | Marlen / @Marlenuii | 完整视频 |
+| [暴雪里的北极工业站 / A Blender Outpost in an Arctic Snowstorm](https://carpentry-liu.github.io/awesome-astra-3d/cases/kenny-arctic-blender/) | Kenny1st / @0xKenny1st | 完整视频 · Fable 5.2 |
+| [《Serpent’s Sun》的青铜时代开放世界 / Serpent’s Sun: A Bronze Age Browser World](https://carpentry-liu.github.io/awesome-astra-3d/cases/izkimar-serpents-sun/) | Izkimar / @Izkimar | 完整视频 · Fable 5.2 |
+| [向日葵从发芽到落籽的 12 帧循环 / A Sunflower’s Seed-to-Seed Loop in 12 Frames](https://carpentry-liu.github.io/awesome-astra-3d/cases/runway-sunflower-cycle/) | Runway | GIF 动图（独立分组） · 提示词 / 过程 |
+
 ## 2026-12-02 · 18 个案例
 
 | 作品 / Example | 作者 | 可用材料 |

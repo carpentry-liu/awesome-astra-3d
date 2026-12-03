@@ -37876,6 +37876,563 @@
         }
       ],
       "scope": "December 2 original posts, previews, author ZIPs and in-browser demo checks"
+    },
+    {
+      "checkedAt": "2026-12-03",
+      "round": "daily",
+      "addedCaseIds": [
+        "hajime-codex-aquarium",
+        "envol-rotary-snowplow",
+        "kenny-komodo-palace",
+        "fini-redcoast-three-body",
+        "happycapy-sagrada-nave",
+        "envol-rio-clouds",
+        "kaji-red-car-ferry",
+        "fini-colosseum-moonlight",
+        "teddy-arctic-airship",
+        "marlen-helmet-blender",
+        "kenny-arctic-blender",
+        "izkimar-serpents-sun",
+        "runway-sunflower-cycle"
+      ],
+      "updatedCaseIds": [
+        "spinzu-three-santa",
+        "scott-exponential"
+      ],
+      "previewChecks": [
+        {
+          "caseId": "hajime-codex-aquarium",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "hajime-codex-aquarium-preview.jpg",
+          "sourceUrl": "https://x.com/hajimetwi3/status/2128175815607394556",
+          "timestampSeconds": 18.859,
+          "archiveOrdinal": 1,
+          "bytes": 81285,
+          "sha256": "68a7647270e86349f11a3f1f85fb868b5bed811ec3bee7db7e681c143e4cda20",
+          "dimensions": [
+            1200,
+            608
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 825117168,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/hajime-codex-aquarium-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "envol-rotary-snowplow",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "envol-rotary-snowplow-preview.jpg",
+          "sourceUrl": "https://x.com/EnvolDev/status/2128225947094806840",
+          "timestampSeconds": 14.0,
+          "archiveOrdinal": 1,
+          "bytes": 230051,
+          "sha256": "ca4ee66dbc4e14b28534c200aaf189e573cd7d1a18a5ca8b513f8b3d67d4e3d5",
+          "dimensions": [
+            1200,
+            2130
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 825116778,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/envol-rotary-snowplow-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "kenny-komodo-palace",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "kenny-komodo-palace-preview.jpg",
+          "sourceUrl": "https://x.com/0xKenny1st/status/2128243202062770182",
+          "timestampSeconds": 12.326,
+          "archiveOrdinal": 1,
+          "bytes": 73468,
+          "sha256": "2dc123a76687cb2cf1fe708dfe31f1c90acb28731001039e8c88e6be21f9e2eb",
+          "dimensions": [
+            1200,
+            1600
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 825117147,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/kenny-komodo-palace-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "key": "three-body-redcoast-cover",
+          "url": "https://lab.finiyang.com/play/three-body-redcoast-astra/cover.jpg",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "e24284e6eb7115449597dceeda4a9a64126bce36577558a1adccd242b354f2fd",
+          "bytes": 145228,
+          "dimensions": [
+            1280,
+            720
+          ],
+          "contentType": "image/jpeg",
+          "decoded": true,
+          "caseId": "fini-redcoast-three-body",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "happycapy-sagrada-nave",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "happycapy-sagrada-nave-preview.jpg",
+          "sourceUrl": "https://x.com/HappycapyAI/status/2128092619805012285",
+          "timestampSeconds": 34.776,
+          "archiveOrdinal": 1,
+          "bytes": 157721,
+          "sha256": "4cb21ac3216cbbf07f0c3a8eff4a24c6dbe40cb6419c9216170e988b1db59376",
+          "dimensions": [
+            1200,
+            1400
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 825116906,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/happycapy-sagrada-nave-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "envol-rio-clouds",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "envol-rio-clouds-preview.jpg",
+          "sourceUrl": "https://x.com/EnvolDev/status/2128164287726469589",
+          "timestampSeconds": 7.25,
+          "archiveOrdinal": 1,
+          "bytes": 110876,
+          "sha256": "eff5099476d1663e2ea547893d8f053090321ad4a3a3105941a9279de056645a",
+          "dimensions": [
+            1200,
+            1070
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 825117078,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/envol-rio-clouds-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "kaji-red-car-ferry",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "kaji-red-car-ferry-preview.jpg",
+          "sourceUrl": "https://x.com/kaji0x/status/2128163524979405177",
+          "timestampSeconds": 4.48,
+          "archiveOrdinal": 1,
+          "bytes": 111145,
+          "sha256": "282c5bb721e3bf7a0befae0e479e80d160587825a4e9ad6ec30025bf6b93fd0d",
+          "dimensions": [
+            1200,
+            1866
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 825117038,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/kaji-red-car-ferry-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "fini-colosseum-moonlight",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "fini-colosseum-moonlight-preview.jpg",
+          "sourceUrl": "https://x.com/FiniYang/status/2128131096177004668",
+          "timestampSeconds": 13.462,
+          "archiveOrdinal": 1,
+          "bytes": 153841,
+          "sha256": "f0537d88d8eedb9c74e0d50f534daf7a0f42e6c89b2c0de382090ab599a352a6",
+          "dimensions": [
+            1200,
+            1470
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 825116959,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/fini-colosseum-moonlight-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "teddy-arctic-airship",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "teddy-arctic-airship-preview.jpg",
+          "sourceUrl": "https://x.com/teddyaisi/status/2128067494682468459",
+          "timestampSeconds": 14.0,
+          "archiveOrdinal": 1,
+          "bytes": 194338,
+          "sha256": "cbfd79de74f76cda68725582dc9ac7fdfc3056b6f26d23076358795e4cb803dc",
+          "dimensions": [
+            1200,
+            1350
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 825116900,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/teddy-arctic-airship-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "marlen-helmet-blender",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "marlen-helmet-blender-preview.jpg",
+          "sourceUrl": "https://x.com/Marlenuii/status/2128081477879369993",
+          "timestampSeconds": 16.088,
+          "archiveOrdinal": 1,
+          "bytes": 90924,
+          "sha256": "557e16ed47a194bbd67270586b55d33c247aef33eab93a1d52b5d4a830f042f4",
+          "dimensions": [
+            1200,
+            1400
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 825117082,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/marlen-helmet-blender-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "kenny-arctic-blender",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "kenny-arctic-blender-preview.jpg",
+          "sourceUrl": "https://x.com/0xKenny1st/status/2127885806542925932",
+          "timestampSeconds": 3.561,
+          "archiveOrdinal": 1,
+          "bytes": 133224,
+          "sha256": "57aa7e12ac4d68e5b3376d9bbeef50be47b93d2f710872cc5a3144650c8d97eb",
+          "dimensions": [
+            1200,
+            1600
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 825116988,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/kenny-arctic-blender-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "izkimar-serpents-sun",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "izkimar-serpents-sun-preview.jpg",
+          "sourceUrl": "https://x.com/Izkimar/status/2127835103841681724",
+          "timestampSeconds": 65.72,
+          "archiveOrdinal": 1,
+          "bytes": 74826,
+          "sha256": "46a1caeca8522ceb0686b3ba67f1a293d9be47a9e641b5e7208299309ef0917b",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 825117151,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/izkimar-serpents-sun-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "runway-sunflower-cycle",
+          "kind": "frame",
+          "mediaKind": "gif-first-frame",
+          "filename": "runway-sunflower-cycle-preview.jpg",
+          "sourceUrl": "https://d3phaj0sisr2ct.cloudfront.net/devportal/learn/images/gpt-image-2-6-api/gif-sunflower-7961c31f.gif",
+          "timestampSeconds": 0,
+          "archiveOrdinal": 1,
+          "bytes": 22826,
+          "sha256": "6d05426d50238e2f6bcfbe83a34775bb5f2ed341bdbee3b872854ca545d1f966",
+          "dimensions": [
+            512,
+            512
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 825117206,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/runway-sunflower-cycle-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "spinzu-three-santa",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "spinzu-three-santa-2-preview.jpg",
+          "sourceUrl": "https://x.com/Spinzu/status/2128177364446122248",
+          "timestampSeconds": 3.204,
+          "archiveOrdinal": 2,
+          "bytes": 196846,
+          "sha256": "87dc070aa39fc582477deaff7247bbec3ccd00d07ba5c9c1278e42ae7e2c47f2",
+          "dimensions": [
+            1200,
+            1500
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 825116844,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/spinzu-three-santa-2-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "scott-exponential",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "scott-exponential-2-preview.jpg",
+          "sourceUrl": "https://x.com/scottstts/status/2128161099014922483",
+          "timestampSeconds": 67.222,
+          "archiveOrdinal": 2,
+          "bytes": 64413,
+          "sha256": "7b9d38f9912c860643616615ba25660db3caa0b92f8b48c3626fde4d1af67b8e",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 825117203,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/scott-exponential-2-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        }
+      ],
+      "sourceChecks": [
+        {
+          "caseId": "hajime-codex-aquarium",
+          "sourceUrl": "https://x.com/hajimetwi3/status/2128175815607394556",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T01:13:48+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128174001164099585",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "envol-rotary-snowplow",
+          "sourceUrl": "https://x.com/EnvolDev/status/2128225947094806840",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T04:33:00+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128225899745251328",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "kenny-komodo-palace",
+          "sourceUrl": "https://x.com/0xKenny1st/status/2128243202062770182",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T05:41:34+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128243152788094976",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "fini-redcoast-three-body",
+          "sourceUrl": "https://x.com/FiniYang/status/2128032410897936473",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-02T15:43:58+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128030488551944192",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "happycapy-sagrada-nave",
+          "sourceUrl": "https://x.com/HappycapyAI/status/2128092619805012285",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-02T19:43:13+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128091124602638336",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "envol-rio-clouds",
+          "sourceUrl": "https://x.com/EnvolDev/status/2128164287726469589",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T00:28:00+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128162251303792640",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "kaji-red-car-ferry",
+          "sourceUrl": "https://x.com/kaji0x/status/2128163524979405177",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T00:24:58+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128163160435601408",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "fini-colosseum-moonlight",
+          "sourceUrl": "https://x.com/FiniYang/status/2128131096177004668",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-02T22:16:06+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128130456298135552",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "teddy-arctic-airship",
+          "sourceUrl": "https://x.com/teddyaisi/status/2128067494682468459",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-02T18:03:22+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128067175512739840",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "marlen-helmet-blender",
+          "sourceUrl": "https://x.com/Marlenuii/status/2128081477879369993",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-02T18:58:56+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128081436372508672",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "kenny-arctic-blender",
+          "sourceUrl": "https://x.com/0xKenny1st/status/2127885806542925932",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-02T06:01:25+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127885756794318848",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "izkimar-serpents-sun",
+          "sourceUrl": "https://x.com/Izkimar/status/2127835103841681724",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-02T02:39:56+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127828919042572288",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "spinzu-three-santa",
+          "sourceUrl": "https://x.com/Spinzu/status/2128177364446122248",
+          "archiveOrdinal": 2,
+          "createdAtShanghai": "2026-12-03T01:19:57+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128177320728965120",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "scott-exponential",
+          "sourceUrl": "https://x.com/scottstts/status/2128161099014922483",
+          "archiveOrdinal": 2,
+          "createdAtShanghai": "2026-12-03T00:15:19+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128159449340620800",
+          "originalHtmlMediaMatched": true
+        }
+      ],
+      "authorDemos": [
+        {
+          "caseId": "fini-redcoast-three-body",
+          "url": "https://lab.finiyang.com/play/three-body-redcoast-astra/",
+          "checkedAt": "2026-12-03",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "Digit4",
+          "result": "Exploded view with antenna, terrain and underground control room",
+          "sourceArchiveCrcChecked": true
+        },
+        {
+          "caseId": "izkimar-serpents-sun",
+          "url": "https://www.spawn.co/@izkimar/serpent-s-sun",
+          "checkedAt": "2026-12-03",
+          "httpStatus": 200,
+          "result": "Creator page reached. Spawn restricted automated guest playback."
+        },
+        {
+          "caseId": "scott-exponential",
+          "url": "https://exponential.scottsun.io/",
+          "checkedAt": "2026-12-03",
+          "httpStatus": 200,
+          "result": "Existing launcher reached. The short browser probe was still loading surfaces."
+        }
+      ],
+      "sourceDownloads": [
+        {
+          "key": "three-body-redcoast-source",
+          "url": "https://lab.finiyang.com/play/three-body-redcoast-astra/source.zip",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "346a138391377b50902f0dcd86b06e3cf8ed24d111ede509b8c1606b474f551f",
+          "bytes": 53449,
+          "entries": 14,
+          "crcChecked": true,
+          "caseId": "fini-redcoast-three-body"
+        },
+        {
+          "key": "three-body-redcoast-showcase",
+          "url": "https://lab.finiyang.com/play/three-body-redcoast-astra/showcase.mp4",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "bd23d0ef0ba149520bae72b16109dac29c5d1b6060c23d0b9a9661b5c0d8b684",
+          "bytes": 5467741,
+          "durationSeconds": 24.07,
+          "decoded": true,
+          "contentType": "video/mp4",
+          "caseId": "fini-redcoast-three-body"
+        }
+      ],
+      "scope": "December 3 original posts, preview, author ZIP and interactive checks"
     }
   ]
 }
