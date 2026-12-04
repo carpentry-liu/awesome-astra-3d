@@ -38433,6 +38433,611 @@
         }
       ],
       "scope": "December 3 original posts, preview, author ZIP and interactive checks"
+    },
+    {
+      "checkedAt": "2026-12-04",
+      "round": "daily",
+      "addedCaseIds": [
+        "alesha-kerr-black-hole",
+        "fini-xuankong-temple",
+        "mizugame-dotonbori",
+        "bili-organic-astra-modeling",
+        "alesha-hokusai-great-wave",
+        "diego-cappadocia-balloons",
+        "vib3-jelly-whale",
+        "teddy-b4-passage",
+        "kaji-lighthouse-tow",
+        "hajime-vtuber-design",
+        "happycapy-kite-bell-chase",
+        "scott-imperial-riviera",
+        "kenny-colonial-block",
+        "chatcut-flare-on-air"
+      ],
+      "updatedCaseIds": [
+        "izkimar-serpents-sun"
+      ],
+      "previewChecks": [
+        {
+          "caseId": "alesha-kerr-black-hole",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "alesha-kerr-black-hole-preview.jpg",
+          "sourceUrl": "https://x.com/superalesha/status/2128658764018421946",
+          "timestampSeconds": 8.7,
+          "archiveOrdinal": 1,
+          "bytes": 78048,
+          "sha256": "df3cfbfd0a843318febf23763f3e4725bfdf9b8bc793702236778a04af73321b",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 830031073,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/alesha-kerr-black-hole-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "key": "xuankong-temple-cover",
+          "url": "https://lab.finiyang.com/play/xuankong-temple-astra/cover.jpg",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "990e51f25bd8af00703863f0d5985058c65a5b4f1d9bee09112c27cdecfdfa2a",
+          "bytes": 206006,
+          "dimensions": [
+            1280,
+            720
+          ],
+          "contentType": "image/jpeg",
+          "decoded": true,
+          "caseId": "fini-xuankong-temple",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "mizugame-dotonbori",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "mizugame-dotonbori-preview.jpg",
+          "sourceUrl": "https://x.com/mizugame_22/status/2128466784365735960",
+          "timestampSeconds": 5.65,
+          "archiveOrdinal": 1,
+          "bytes": 291947,
+          "sha256": "f70479c50b972e2f07d318f60164c5675375fec4c1641aac8c5edb29eabd50d6",
+          "dimensions": [
+            1200,
+            2130
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 830030710,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/mizugame-dotonbori-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bili-organic-astra-modeling",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bili-organic-astra-modeling-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1WnkHz4Ehb/",
+          "timestampSeconds": 31.31,
+          "archiveOrdinal": 1,
+          "bytes": 135409,
+          "sha256": "4abc7bad9dac7260e655ff62aee74ad1108d7e1bcf8b4fa36c8046aff635a0b0",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 830030859,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/bili-organic-astra-modeling-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "alesha-hokusai-great-wave",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "alesha-hokusai-great-wave-preview.jpg",
+          "sourceUrl": "https://x.com/superalesha/status/2128290690601775274",
+          "timestampSeconds": 8.7,
+          "archiveOrdinal": 1,
+          "bytes": 112777,
+          "sha256": "73206a04e1cb58046b883a7815f36ff449e2549865625c4fdd7c9e93fd6a2cc2",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 830030882,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/alesha-hokusai-great-wave-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "diego-cappadocia-balloons",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "diego-cappadocia-balloons-preview.jpg",
+          "sourceUrl": "https://x.com/diegocabezas01/status/2128473827659448439",
+          "timestampSeconds": 40.856,
+          "archiveOrdinal": 1,
+          "bytes": 85384,
+          "sha256": "93346546dc19fb9df48af43c96f79d9fe3bcf221553c4c0d975fa7c5969021ba",
+          "dimensions": [
+            1200,
+            658
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 830031056,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/diego-cappadocia-balloons-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "diego-cappadocia-balloons",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "diego-cappadocia-balloons-2-preview.jpg",
+          "sourceUrl": "https://x.com/diegocabezas01/status/2128531960389603526",
+          "timestampSeconds": 25.698,
+          "archiveOrdinal": 2,
+          "bytes": 40673,
+          "sha256": "1e5802038f6f68b1ab5c764ea1b0241d0d8d1ea86cc8f223c112cfffc9af9870",
+          "dimensions": [
+            1200,
+            658
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 830031224,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/diego-cappadocia-balloons-2-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "vib3-jelly-whale",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "vib3-jelly-whale-preview.jpg",
+          "sourceUrl": "https://x.com/vib3coded/status/2128629865507082687",
+          "timestampSeconds": 10.668,
+          "archiveOrdinal": 1,
+          "bytes": 68264,
+          "sha256": "f57b337fbf375ef7badc98d0dd95a5103950fbfec55abe6af988a43d89c901c0",
+          "dimensions": [
+            1200,
+            1500
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 830031131,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/vib3-jelly-whale-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "teddy-b4-passage",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "teddy-b4-passage-preview.jpg",
+          "sourceUrl": "https://x.com/teddyaisi/status/2128496526779728055",
+          "timestampSeconds": 25.2,
+          "archiveOrdinal": 1,
+          "bytes": 60468,
+          "sha256": "11664306fc06dfd0adf55fa36addff4263bcec9e8bed6ec367ffd056c4e83f5d",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 830031169,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/teddy-b4-passage-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "kaji-lighthouse-tow",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "kaji-lighthouse-tow-preview.jpg",
+          "sourceUrl": "https://x.com/kaji0x/status/2128291240563089759",
+          "timestampSeconds": 7.984,
+          "archiveOrdinal": 1,
+          "bytes": 91104,
+          "sha256": "cf95e1dc1609fc1876e6048f46c593b116edbc84349842dfd242711ddc92bd3c",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 830030981,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/kaji-lighthouse-tow-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "hajime-vtuber-design",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "hajime-vtuber-design-preview.jpg",
+          "sourceUrl": "https://x.com/hajimetwi3/status/2128342229815292409",
+          "timestampSeconds": 23.968,
+          "archiveOrdinal": 1,
+          "bytes": 84167,
+          "sha256": "c964b123006ff8e4a3b2a243e8f3a22f9c8311eb025bc66774a205d55af1d466",
+          "dimensions": [
+            1200,
+            1142
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 830031064,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/hajime-vtuber-design-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "hajime-vtuber-design",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "hajime-vtuber-design-2-preview.jpg",
+          "sourceUrl": "https://x.com/hajimetwi3/status/2128429529807098015",
+          "timestampSeconds": 29.148,
+          "archiveOrdinal": 2,
+          "bytes": 65624,
+          "sha256": "cfe06c4dd1e9b36e4e74ded5048f00d09f83eead0e4f2ad752d1eaf8c110bd5b",
+          "dimensions": [
+            1200,
+            1058
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 830031142,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/hajime-vtuber-design-2-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "happycapy-kite-bell-chase",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "happycapy-kite-bell-chase-preview.jpg",
+          "sourceUrl": "https://x.com/happycapyai/status/2128439718513914203",
+          "timestampSeconds": 21.258,
+          "archiveOrdinal": 1,
+          "bytes": 172510,
+          "sha256": "004def3d046579fd13a70b30a2d521e759d7702516a59a4f564b380117d04ea6",
+          "dimensions": [
+            1200,
+            1400
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 830030794,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/happycapy-kite-bell-chase-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "scott-imperial-riviera",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "scott-imperial-riviera-preview.jpg",
+          "sourceUrl": "https://x.com/scottstts/status/2128550217502900642",
+          "timestampSeconds": 34.812,
+          "archiveOrdinal": 1,
+          "bytes": 121779,
+          "sha256": "43161f292ffccea2a88fc68575a26a1c8041e2f7b8b66a39be6759cbccfee1ee",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 830030867,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/scott-imperial-riviera-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "kenny-colonial-block",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "kenny-colonial-block-preview.jpg",
+          "sourceUrl": "https://x.com/0xKenny1st/status/2128603976295940287",
+          "timestampSeconds": 11.25,
+          "archiveOrdinal": 1,
+          "bytes": 105523,
+          "sha256": "2277b519f0a49c8119f1ba4859ff920f231ac8bfc6819275e72ed50073b1e0b2",
+          "dimensions": [
+            1200,
+            1600
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 830030968,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/kenny-colonial-block-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "chatcut-flare-on-air",
+          "kind": "frame",
+          "mediaKind": "gif-first-frame",
+          "filename": "chatcut-flare-on-air-preview.jpg",
+          "sourceUrl": "https://chatcut.io/blog/images/gpt-image-2-6/t03-neon-on-air.gif",
+          "timestampSeconds": 0,
+          "archiveOrdinal": 1,
+          "bytes": 155466,
+          "sha256": "20a9a007e95be2be46be2e83648130f7d2841a43ec7be7aeaf945c3c0a05332b",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 830030814,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/chatcut-flare-on-air-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "izkimar-serpents-sun",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "izkimar-serpents-sun-2-preview.jpg",
+          "sourceUrl": "https://x.com/Izkimar/status/2128555326815273055",
+          "timestampSeconds": 13.789,
+          "archiveOrdinal": 2,
+          "bytes": 100591,
+          "sha256": "f5fb613407cf4e385411c80eedd5db3dc35734693104809796f1613fb43cbb61",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 830030985,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/izkimar-serpents-sun-2-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        }
+      ],
+      "sourceChecks": [
+        {
+          "caseId": "alesha-kerr-black-hole",
+          "sourceUrl": "https://x.com/superalesha/status/2128658764018421946",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-04T09:12:52+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128658575983554560",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "fini-xuankong-temple",
+          "sourceUrl": "https://x.com/FiniYang/status/2128430165277511744",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T18:04:30+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128429669921718272",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "mizugame-dotonbori",
+          "sourceUrl": "https://x.com/mizugame_22/status/2128466784365735960",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T20:30:01+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2126981189277990912",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "alesha-hokusai-great-wave",
+          "sourceUrl": "https://x.com/superalesha/status/2128290690601775274",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T08:50:17+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128290459776663552",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "diego-cappadocia-balloons",
+          "sourceUrl": "https://x.com/diegocabezas01/status/2128473827659448439",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T20:58:00+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128312324645597184",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "diego-cappadocia-balloons",
+          "sourceUrl": "https://x.com/diegocabezas01/status/2128531960389603526",
+          "archiveOrdinal": 2,
+          "createdAtShanghai": "2026-12-04T00:49:00+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128486880119324672",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "vib3-jelly-whale",
+          "sourceUrl": "https://x.com/vib3coded/status/2128629865507082687",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-04T07:18:02+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128629810733715456",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "teddy-b4-passage",
+          "sourceUrl": "https://x.com/teddyaisi/status/2128496526779728055",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T22:28:12+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128492553754558465",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "kaji-lighthouse-tow",
+          "sourceUrl": "https://x.com/kaji0x/status/2128291240563089759",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T08:52:28+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128290489875001344",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "hajime-vtuber-design",
+          "sourceUrl": "https://x.com/hajimetwi3/status/2128342229815292409",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T12:15:04+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128340752648622080",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "hajime-vtuber-design",
+          "sourceUrl": "https://x.com/hajimetwi3/status/2128429529807098015",
+          "archiveOrdinal": 2,
+          "createdAtShanghai": "2026-12-03T18:01:58+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128428362968535040",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "happycapy-kite-bell-chase",
+          "sourceUrl": "https://x.com/happycapyai/status/2128439718513914203",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T18:42:28+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128437886773329920",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "scott-imperial-riviera",
+          "sourceUrl": "https://x.com/scottstts/status/2128550217502900642",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-04T02:01:33+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128548777090846720",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "kenny-colonial-block",
+          "sourceUrl": "https://x.com/0xKenny1st/status/2128603976295940287",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-04T05:35:10+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128603932813295616",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "izkimar-serpents-sun",
+          "sourceUrl": "https://x.com/Izkimar/status/2128555326815273055",
+          "archiveOrdinal": 2,
+          "createdAtShanghai": "2026-12-04T02:21:51+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128553414955048960",
+          "originalHtmlMediaMatched": true
+        }
+      ],
+      "authorDemos": [
+        {
+          "caseId": "alesha-kerr-black-hole",
+          "url": "https://bench-portal.pages.dev/games/kerr-black-hole-astra/",
+          "checkedAt": "2026-12-04",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "Pole-on preset, then photon ring switch",
+          "result": "The camera preset and overlay changed state and the WebGL view changed."
+        },
+        {
+          "caseId": "fini-xuankong-temple",
+          "url": "https://lab.finiyang.com/play/xuankong-temple-astra/",
+          "checkedAt": "2026-12-04",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "Digit4",
+          "result": "Eight labeled structural groups including timber cantilevers, rock sockets and Sanjiao Hall frame",
+          "sourceArchiveCrcChecked": true
+        }
+      ],
+      "sourceDownloads": [
+        {
+          "key": "xuankong-temple-source",
+          "url": "https://lab.finiyang.com/play/xuankong-temple-astra/source.zip",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "83bf10f85b07f9d5b3d256167af76eb2e7abcf5f6bddd1cc29c375634a8bdda5",
+          "bytes": 39161,
+          "entries": 12,
+          "crcChecked": true,
+          "caseId": "fini-xuankong-temple"
+        },
+        {
+          "key": "xuankong-temple-showcase",
+          "url": "https://lab.finiyang.com/play/xuankong-temple-astra/showcase.mp4",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "88b3abbd3587657ba4e35fbad1f2ffd45bf3d60d54e84c93b18425b92e7e3ede",
+          "bytes": 5377613,
+          "durationSeconds": 24.07,
+          "decoded": true,
+          "contentType": "video/mp4",
+          "caseId": "fini-xuankong-temple"
+        }
+      ],
+      "scope": "December 4 original posts, Bilibili, original GIF, author ZIP and two interactive checks"
     }
   ]
 }

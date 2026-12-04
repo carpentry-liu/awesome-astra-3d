@@ -2,6 +2,25 @@
 
 按本库收录日期排列，不等同于作品首次发布日期。更新由事实源生成。[浏览网站](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection) · [收录规则](CONTRIBUTING.md)
 
+## 2026-12-04 · 14 个案例
+
+| 作品 / Example | 作者 | 可用材料 |
+| --- | --- | --- |
+| [绕着克尔黑洞看光子环 / Orbit the Photon Ring of a Kerr Black Hole](https://carpentry-liu.github.io/awesome-astra-3d/cases/alesha-kerr-black-hole/) | Alexey Fateev / @superalesha | 演示入口 · 完整视频 |
+| [从绝壁里拆出悬空寺的飞梁 / Pull the Hanging Temple Apart, Beam by Beam](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-xuankong-temple/) | Fini.Yang / @FiniYang | 源码 / 工程 · 演示入口 · 完整视频 · 提示词 / 过程 |
+| [大阪道顿堀的三个雨夜 / Three Blender Takes on Rainy Dotonbori](https://carpentry-liu.github.io/awesome-astra-3d/cases/mizugame-dotonbori/) | MizuGame / @mizugame_22 | 完整视频 |
+| [用三维动效讲维生素 C / A 3D Motion Study of Vitamin C](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-organic-astra-modeling/) | 某有机物C6H8O6 | 作者展示 |
+| [把《神奈川冲浪里》翻成三维浪涌 / Hokusai’s Great Wave Becomes a 3D Crest](https://carpentry-liu.github.io/awesome-astra-3d/cases/alesha-hokusai-great-wave/) | Alexey Fateev / @superalesha | 完整视频 |
+| [坐着热气球升上卡帕多奇亚 / A Sunrise Balloon Ride Over Cappadocia](https://carpentry-liu.github.io/awesome-astra-3d/cases/diego-cappadocia-balloons/) | Diego \| AI 🚀 - e/acc / @diegocabezas01 | 完整视频 · 提示词 / 过程 |
+| [两只果冻抹香鲸怎么晃 / Two Jelly Sperm Whales Wobble Side by Side](https://carpentry-liu.github.io/awesome-astra-3d/cases/vib3-jelly-whale/) | Vib3Coded / @vib3coded | 完整视频 |
+| [《B4 Passage》的 MiniDV 走廊 / B4 Passage: A Three.js MiniDV Short](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-b4-passage/) | Teddy / @teddyaisi | 完整视频 |
+| [把四层灯塔拖过开合桥 / Tow a Four-Story Lighthouse Under a Drawbridge](https://carpentry-liu.github.io/awesome-astra-3d/cases/kaji-lighthouse-tow/) | Kaji / @kaji0x | 完整视频 |
+| [两张 VTuber 设定图变成三维角色 / Two VTuber Character Sheets Turned into 3D](https://carpentry-liu.github.io/awesome-astra-3d/cases/hajime-vtuber-design/) | ついはじめ \| Hajime Tsui / @hajimetwi3 | 完整视频 |
+| [在风筝之间追铃铛 / Chase Bells from Kite to Kite](https://carpentry-liu.github.io/awesome-astra-3d/cases/happycapy-kite-bell-chase/) | Happycapy / @happycapyai | 完整视频 |
+| [Imperial Riviera 海岸漫游 / Imperial Riviera: A Surreal Three.js Coast](https://carpentry-liu.github.io/awesome-astra-3d/cases/scott-imperial-riviera/) | Scott / @scottstts | 完整视频 · Fable 5.2 |
+| [Blender 街区从灰模到落日 / A Blender City Block from Graybox to Sunset](https://carpentry-liu.github.io/awesome-astra-3d/cases/kenny-colonial-block/) | Kenny1st / @0xKenny1st | 完整视频 · Fable 5.2 |
+| [录音室 ON AIR 霓虹循环 / An ON AIR Recording Booth Loops in Nine Frames](https://carpentry-liu.github.io/awesome-astra-3d/cases/chatcut-flare-on-air/) | ChatCut | GIF 动图（独立分组） · 提示词 / 过程 |
+
 ## 2026-12-03 · 13 个案例
 
 | 作品 / Example | 作者 | 可用材料 |

@@ -1,5 +1,768 @@
 [
   {
+    "id": "alesha-kerr-black-hole",
+    "group": "astra",
+    "title": "绕着克尔黑洞看光子环",
+    "titleEn": "Orbit the Photon Ring of a Kerr Black Hole",
+    "category": "科学与教育",
+    "modelLabel": "GPT-6.2 Astra · Factory",
+    "summary": "浏览器用 WebGL 绘制旋转黑洞和吸积盘，可换视角、叠加光子环标记。",
+    "evidenceNote": "主帖明确标注 Astra xhigh 与 Factory，作者接着贴出浏览器入口和 30 秒录像。作品展示的是作者实现的可视化。",
+    "outputType": [
+      "纯代码三维场景",
+      "着色器",
+      "完整运行录像"
+    ],
+    "addedAt": "2026-12-04",
+    "observedAt": "2026-12-04",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "licenseNotes": "第三方作品和媒体保留各自权利。本库 MIT 许可适用于本库自身代码。",
+    "sourceDate": "2026-12-04",
+    "videoUrl": "https://x.com/superalesha/status/2128658764018421946",
+    "demoUrl": "https://bench-portal.pages.dev/games/kerr-black-hole-astra/",
+    "repositoryUrl": null,
+    "promptUrl": null,
+    "promptSummary": null,
+    "promptAvailability": "author-description",
+    "outcome": "showcase",
+    "evidenceUrls": [
+      "https://x.com/superalesha/status/2128658764018421946"
+    ],
+    "author": "Alexey Fateev / @superalesha",
+    "platform": "X",
+    "sourceUrl": "https://x.com/superalesha/status/2128658573836063208",
+    "sourceAccess": "核对原帖作者、时间和完整附件。最高码率原版与原平台播放版均通过全长解码。模型归属见同一作者主帖；录像和演示链接随回复发布。实测切换顶部视角及光子环叠层。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/alesha-kerr-black-hole-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者原片第 8.7 秒。",
+    "archivedVideos": [
+      {
+        "label": "原帖完整录像",
+        "posterUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/alesha-kerr-black-hole-preview.jpg",
+        "sourceUrl": "https://x.com/superalesha/status/2128658764018421946",
+        "playbackUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/alesha-kerr-black-hole-1-web.mp4",
+        "downloadUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/alesha-kerr-black-hole-1-original.mp4",
+        "durationSeconds": 30.0,
+        "bytes": 6928218,
+        "sha256": "d4c23b63652501768c91b1d87cc4e4bb0fd260480e5c2e52cb99e913a88a84ee"
+      }
+    ],
+    "platforms": [
+      "X"
+    ]
+  },
+  {
+    "id": "fini-xuankong-temple",
+    "group": "astra",
+    "title": "从绝壁里拆出悬空寺的飞梁",
+    "titleEn": "Pull the Hanging Temple Apart, Beam by Beam",
+    "category": "拆解与剖面",
+    "modelLabel": "GPT-6.2 Astra · Gemini 4 Neon",
+    "summary": "把恒山悬空寺做成可旋转的绝壁沙盘，拆开三教殿、栈道和悬臂插梁。作者还公开 Gemini 同题版本。",
+    "evidenceNote": "作者实测馆明确标注 GPT-6.2 Astra 和 Gemini 4 Neon。按 4 实测进入拆解，显示铁杉悬臂梁等八组构件。",
+    "outputType": [
+      "交互式三维场景",
+      "场景源码",
+      "多模型对照",
+      "完整运行录像"
+    ],
+    "addedAt": "2026-12-04",
+    "observedAt": "2026-12-04",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "licenseNotes": "第三方作品和媒体保留各自权利。本库 MIT 许可适用于本库自身代码。",
+    "sourceDate": "2026-12-03",
+    "videoUrl": "https://x.com/FiniYang/status/2128430165277511744",
+    "demoUrl": "https://lab.finiyang.com/play/xuankong-temple-astra/",
+    "repositoryUrl": "https://lab.finiyang.com/play/xuankong-temple-astra/source.zip",
+    "promptUrl": "https://lab.finiyang.com/demos.json",
+    "promptSummary": "零外部资产 · 金龙峡垂直绝壁与「壮观」摩崖 + 27 根铁杉半插飞梁与纤细立木 + 南北楼三教殿悬空木构水平拆解",
+    "promptAvailability": "linked",
+    "outcome": "showcase",
+    "evidenceUrls": [
+      "https://lab.finiyang.com/demos.json",
+      "https://lab.finiyang.com/play/xuankong-temple-neon/",
+      "https://lab.finiyang.com/play/xuankong-temple-astra/showcase.mp4",
+      "https://atlas.finiyang.com/works/xuankong-temple/"
+    ],
+    "author": "Fini.Yang / @FiniYang",
+    "platform": "X",
+    "sourceUrl": "https://x.com/FiniYang/status/2128430165277511744",
+    "sourceAccess": "核对原帖作者、时间和完整附件。最高码率原版与原平台播放版均通过全长解码。实测按 4 进入悬臂拆解并呈现八组构件标注，源码 ZIP 的 12 项通过 CRC。",
+    "imageUrl": "https://lab.finiyang.com/play/xuankong-temple-astra/cover.jpg",
+    "imageKind": "author-result",
+    "imageCaption": "作者实测馆的 Astra 版本预览。",
+    "archivedVideos": [
+      {
+        "label": "原帖完整录像",
+        "posterUrl": "https://lab.finiyang.com/play/xuankong-temple-astra/cover.jpg",
+        "sourceUrl": "https://x.com/FiniYang/status/2128430165277511744",
+        "playbackUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/fini-xuankong-temple-1-web.mp4",
+        "downloadUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/fini-xuankong-temple-1-original.mp4",
+        "durationSeconds": 24.04,
+        "bytes": 16530884,
+        "sha256": "af6519c594c92abc44b3d307f4e9d10a404533d0f1b61a6640798fd12f819e9d"
+      }
+    ],
+    "platforms": [
+      "X"
+    ]
+  },
+  {
+    "id": "mizugame-dotonbori",
+    "group": "astra",
+    "title": "大阪道顿堀的三个雨夜",
+    "titleEn": "Three Blender Takes on Rainy Dotonbori",
+    "category": "Blender 建模",
+    "modelLabel": "GPT-6.2 Astra · Claude Fable 5.2 · Gemini 4 Neon",
+    "summary": "同一句话交给三个模型，在 Blender 中重现大阪道顿堀雨夜。可以比较川面倒影、招牌以及各自的取景位置。",
+    "evidenceNote": "原片从上往下是 Fable 5.2、Astra、Neon。作者说明三个版本都经 Blender 渲染，并披露了使用 Poly Haven 的 CC0 素材。",
+    "outputType": [
+      "Blender 渲染",
+      "多模型对照",
+      "完整运行录像"
+    ],
+    "addedAt": "2026-12-04",
+    "observedAt": "2026-12-04",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "licenseNotes": "第三方作品和媒体保留各自权利。本库 MIT 许可适用于本库自身代码。",
+    "sourceDate": "2026-12-03",
+    "videoUrl": "https://x.com/mizugame_22/status/2128466784365735960",
+    "demoUrl": null,
+    "repositoryUrl": null,
+    "promptUrl": null,
+    "promptSummary": null,
+    "promptAvailability": "author-description",
+    "outcome": "showcase",
+    "evidenceUrls": [],
+    "author": "MizuGame / @mizugame_22",
+    "platform": "X",
+    "sourceUrl": "https://x.com/mizugame_22/status/2128466784365735960",
+    "sourceAccess": "核对原帖作者、时间和完整附件。最高码率原版与原平台播放版均通过全长解码。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/mizugame-dotonbori-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者原片第 5.65 秒。",
+    "archivedVideos": [
+      {
+        "label": "原帖完整录像",
+        "posterUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/mizugame-dotonbori-preview.jpg",
+        "sourceUrl": "https://x.com/mizugame_22/status/2128466784365735960",
+        "playbackUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/mizugame-dotonbori-1-web.mp4",
+        "downloadUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/mizugame-dotonbori-1-original.mp4",
+        "durationSeconds": 10.09,
+        "bytes": 10144501,
+        "sha256": "ec15d70e403a996a33be12400e784225b41ae56ade8b2f7fc11bc444862bae6f"
+      }
+    ],
+    "platforms": [
+      "X"
+    ]
+  },
+  {
+    "id": "bili-organic-astra-modeling",
+    "group": "astra",
+    "title": "用三维动效讲维生素 C",
+    "titleEn": "A 3D Motion Study of Vitamin C",
+    "category": "角色与动画",
+    "modelLabel": "GPT-6.2 Astra",
+    "summary": "红色立体方块与黑白网点图形穿过镜头，用抽象动画呈现维生素 C 的主题。",
+    "evidenceNote": "B 站原标题标注 GPT 6.2 Astra 和 AI 三维建模，片中水印与作者账号一致。模型参与范围来自作者标题。",
+    "outputType": [
+      "三维动画",
+      "视觉短片"
+    ],
+    "addedAt": "2026-12-04",
+    "observedAt": "2026-12-04",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "licenseNotes": "第三方作品和媒体保留各自权利。本库 MIT 许可适用于本库自身代码。",
+    "sourceDate": "2026-12-04",
+    "videoUrl": "https://www.bilibili.com/video/BV1WnkHz4Ehb/",
+    "demoUrl": null,
+    "repositoryUrl": null,
+    "promptUrl": null,
+    "promptSummary": null,
+    "promptAvailability": "author-description",
+    "outcome": "showcase",
+    "evidenceUrls": [
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1WnkHz4Ehb"
+    ],
+    "author": "某有机物C6H8O6",
+    "platform": "Bilibili",
+    "sourceUrl": "https://www.bilibili.com/video/BV1WnkHz4Ehb/",
+    "sourceAccess": "作者 B 站原片已在 Chrome 启动播放，54.93 秒录像通过全长解码。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/bili-organic-astra-modeling-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者原片第 31.31 秒。",
+    "platforms": [
+      "Bilibili"
+    ]
+  },
+  {
+    "id": "alesha-hokusai-great-wave",
+    "group": "astra",
+    "title": "把《神奈川冲浪里》翻成三维浪涌",
+    "titleEn": "Hokusai’s Great Wave Becomes a 3D Crest",
+    "category": "程序化场景",
+    "modelLabel": "GPT-6.2 Astra · Factory",
+    "summary": "从浮世绘构图切到立体海浪，浪头抬起，船身随浪倾斜，富士山留在画面远处。",
+    "evidenceNote": "作者说明使用 Factory Droid 内的 GPT-6.2 Astra 与 Three.js 着色器。",
+    "outputType": [
+      "纯代码三维场景",
+      "着色器",
+      "完整运行录像"
+    ],
+    "addedAt": "2026-12-04",
+    "observedAt": "2026-12-04",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "licenseNotes": "第三方作品和媒体保留各自权利。本库 MIT 许可适用于本库自身代码。",
+    "sourceDate": "2026-12-03",
+    "videoUrl": "https://x.com/superalesha/status/2128290690601775274",
+    "demoUrl": null,
+    "repositoryUrl": null,
+    "promptUrl": null,
+    "promptSummary": null,
+    "promptAvailability": "author-description",
+    "outcome": "showcase",
+    "evidenceUrls": [],
+    "author": "Alexey Fateev / @superalesha",
+    "platform": "X",
+    "sourceUrl": "https://x.com/superalesha/status/2128290690601775274",
+    "sourceAccess": "核对原帖作者、时间和完整附件。最高码率原版与原平台播放版均通过全长解码。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/alesha-hokusai-great-wave-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者原片第 8.7 秒。",
+    "archivedVideos": [
+      {
+        "label": "原帖完整录像",
+        "posterUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/alesha-hokusai-great-wave-preview.jpg",
+        "sourceUrl": "https://x.com/superalesha/status/2128290690601775274",
+        "playbackUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/alesha-hokusai-great-wave-1-web.mp4",
+        "downloadUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/alesha-hokusai-great-wave-1-original.mp4",
+        "durationSeconds": 30.0,
+        "bytes": 5528189,
+        "sha256": "f8166159ea3bc8579738a5d8735394d76599232b3ed44da080de86f26ee3d9eb"
+      }
+    ],
+    "platforms": [
+      "X"
+    ]
+  },
+  {
+    "id": "diego-cappadocia-balloons",
+    "group": "astra",
+    "title": "坐着热气球升上卡帕多奇亚",
+    "titleEn": "A Sunrise Balloon Ride Over Cappadocia",
+    "category": "程序化场景",
+    "modelLabel": "GPT-6.2 Astra · Claude Opus 5.5",
+    "summary": "把镜头放到吊篮里，从卡帕多奇亚日出上空看热气球升起。可对照两个模型如何安排近景气球与远处山谷。",
+    "evidenceNote": "作者在 Astra 原帖公开自包含 HTML 任务，次帖引用同一原帖并明确标注 Claude Opus 5.5 和相同提示。",
+    "outputType": [
+      "纯代码三维场景",
+      "多模型对照",
+      "完整运行录像"
+    ],
+    "addedAt": "2026-12-04",
+    "observedAt": "2026-12-04",
+    "secondaryPublishedAt": "2026-12-04",
+    "promptExcerpt": null,
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "licenseNotes": "第三方作品和媒体保留各自权利。本库 MIT 许可适用于本库自身代码。",
+    "sourceDate": "2026-12-03",
+    "videoUrl": "https://x.com/diegocabezas01/status/2128473827659448439",
+    "demoUrl": null,
+    "repositoryUrl": null,
+    "promptUrl": "https://x.com/diegocabezas01/status/2128473827659448439",
+    "promptSummary": "用自包含 HTML 从吊篮视角重现卡帕多奇亚日出；镜头缓慢漂移，支持拖动环视和缩放。",
+    "promptAvailability": "linked",
+    "outcome": "showcase",
+    "evidenceUrls": [
+      "https://x.com/diegocabezas01/status/2128531960389603526"
+    ],
+    "author": "Diego | AI 🚀 - e/acc / @diegocabezas01",
+    "platform": "X",
+    "sourceUrl": "https://x.com/diegocabezas01/status/2128473827659448439",
+    "sourceAccess": "核对原帖作者、时间和完整附件。最高码率原版与原平台播放版均通过全长解码。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/diego-cappadocia-balloons-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者原片第 40.856 秒。",
+    "archivedVideos": [
+      {
+        "label": "Astra 日出版本",
+        "posterUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/diego-cappadocia-balloons-preview.jpg",
+        "sourceUrl": "https://x.com/diegocabezas01/status/2128473827659448439",
+        "playbackUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/diego-cappadocia-balloons-1-web.mp4",
+        "downloadUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/diego-cappadocia-balloons-1-original.mp4",
+        "durationSeconds": 51.07,
+        "bytes": 58427746,
+        "sha256": "c03f30c2578bfecd3d0c92b5f87c21f844230eb1637f67c33e8cc611bff9b14b"
+      },
+      {
+        "label": "同提示词的 Opus 5.5 版本",
+        "posterUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/diego-cappadocia-balloons-2-preview.jpg",
+        "sourceUrl": "https://x.com/diegocabezas01/status/2128531960389603526",
+        "playbackUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/diego-cappadocia-balloons-2-web.mp4",
+        "downloadUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/diego-cappadocia-balloons-2-original.mp4",
+        "durationSeconds": 45.89,
+        "bytes": 57170140,
+        "sha256": "e9932b69fb0ae50501d1afed346b4a440fa4780fd94b0d0e19dd44a3519c3517"
+      }
+    ],
+    "platforms": [
+      "X"
+    ]
+  },
+  {
+    "id": "vib3-jelly-whale",
+    "group": "astra",
+    "title": "两只果冻抹香鲸怎么晃",
+    "titleEn": "Two Jelly Sperm Whales Wobble Side by Side",
+    "category": "产品与角色",
+    "modelLabel": "GPT-6.2 Astra · Claude Opus 5.5",
+    "summary": "给两个模型同一个果冻抹香鲸任务，看看外形、材质和变形反馈如何不同。",
+    "evidenceNote": "原作者给出同题对照顺序，上方是 Astra，下方是 Opus 5.5。",
+    "outputType": [
+      "三维角色",
+      "多模型对照",
+      "完整运行录像"
+    ],
+    "addedAt": "2026-12-04",
+    "observedAt": "2026-12-04",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "licenseNotes": "第三方作品和媒体保留各自权利。本库 MIT 许可适用于本库自身代码。",
+    "sourceDate": "2026-12-04",
+    "videoUrl": "https://x.com/vib3coded/status/2128629865507082687",
+    "demoUrl": null,
+    "repositoryUrl": null,
+    "promptUrl": null,
+    "promptSummary": null,
+    "promptAvailability": "author-description",
+    "outcome": "showcase",
+    "evidenceUrls": [],
+    "author": "Vib3Coded / @vib3coded",
+    "platform": "X",
+    "sourceUrl": "https://x.com/vib3coded/status/2128629865507082687",
+    "sourceAccess": "核对原帖作者、时间和完整附件。最高码率原版与原平台播放版均通过全长解码。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/vib3-jelly-whale-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者原片第 10.668 秒。",
+    "archivedVideos": [
+      {
+        "label": "原帖完整录像",
+        "posterUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/vib3-jelly-whale-preview.jpg",
+        "sourceUrl": "https://x.com/vib3coded/status/2128629865507082687",
+        "playbackUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/vib3-jelly-whale-1-web.mp4",
+        "downloadUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/vib3-jelly-whale-1-original.mp4",
+        "durationSeconds": 19.05,
+        "bytes": 6639260,
+        "sha256": "4f94c711780c4bbd544e40bbd94897d2b16629335bc23c5df8b7ef4fe2065ec1"
+      }
+    ],
+    "platforms": [
+      "X"
+    ]
+  },
+  {
+    "id": "teddy-b4-passage",
+    "group": "astra",
+    "title": "《B4 Passage》的 MiniDV 走廊",
+    "titleEn": "B4 Passage: A Three.js MiniDV Short",
+    "category": "程序化场景",
+    "modelLabel": "GPT-6.2 Astra · Claude Opus 5.5 · Gemini 4 Neon · ElevenLabs",
+    "summary": "用 Three.js 做出一段 45 秒手持摄像机视角短片，把灯光和录像颗粒放进同一条地下走廊。",
+    "evidenceNote": "作者将 Astra、Neon、Opus 5.5 和 ElevenLabs 都列入制作栈，并明确为代码场景。",
+    "outputType": [
+      "纯代码三维场景",
+      "三维短片",
+      "完整运行录像"
+    ],
+    "addedAt": "2026-12-04",
+    "observedAt": "2026-12-04",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "licenseNotes": "第三方作品和媒体保留各自权利。本库 MIT 许可适用于本库自身代码。",
+    "sourceDate": "2026-12-03",
+    "videoUrl": "https://x.com/teddyaisi/status/2128496526779728055",
+    "demoUrl": null,
+    "repositoryUrl": null,
+    "promptUrl": null,
+    "promptSummary": null,
+    "promptAvailability": "author-description",
+    "outcome": "showcase",
+    "evidenceUrls": [],
+    "author": "Teddy / @teddyaisi",
+    "platform": "X",
+    "sourceUrl": "https://x.com/teddyaisi/status/2128496526779728055",
+    "sourceAccess": "核对原帖作者、时间和完整附件。最高码率原版与原平台播放版均通过全长解码。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/teddy-b4-passage-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者原片第 25.2 秒。",
+    "archivedVideos": [
+      {
+        "label": "原帖完整录像",
+        "posterUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/teddy-b4-passage-preview.jpg",
+        "sourceUrl": "https://x.com/teddyaisi/status/2128496526779728055",
+        "playbackUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/teddy-b4-passage-1-web.mp4",
+        "downloadUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/teddy-b4-passage-1-original.mp4",
+        "durationSeconds": 45.0,
+        "bytes": 60053112,
+        "sha256": "563f3a7fa67c80a3b96347c57f1593133ba07768726139c6b58561eecac2483a"
+      }
+    ],
+    "platforms": [
+      "X"
+    ]
+  },
+  {
+    "id": "kaji-lighthouse-tow",
+    "group": "astra",
+    "title": "把四层灯塔拖过开合桥",
+    "titleEn": "Tow a Four-Story Lighthouse Under a Drawbridge",
+    "category": "3D 游戏",
+    "modelLabel": "GPT-6.2 Astra",
+    "summary": "小艇牵着一座四层灯塔穿过开合桥，把狭窄航道和拖曳做成浏览器游戏。",
+    "evidenceNote": "作者原帖明确为 GPT-6.2 Astra 与 Three.js，完整录像展示拖曳过程。",
+    "outputType": [
+      "三维游戏",
+      "纯代码三维场景",
+      "完整运行录像"
+    ],
+    "addedAt": "2026-12-04",
+    "observedAt": "2026-12-04",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "licenseNotes": "第三方作品和媒体保留各自权利。本库 MIT 许可适用于本库自身代码。",
+    "sourceDate": "2026-12-03",
+    "videoUrl": "https://x.com/kaji0x/status/2128291240563089759",
+    "demoUrl": null,
+    "repositoryUrl": null,
+    "promptUrl": null,
+    "promptSummary": null,
+    "promptAvailability": "author-description",
+    "outcome": "showcase",
+    "evidenceUrls": [],
+    "author": "Kaji / @kaji0x",
+    "platform": "X",
+    "sourceUrl": "https://x.com/kaji0x/status/2128291240563089759",
+    "sourceAccess": "核对原帖作者、时间和完整附件。最高码率原版与原平台播放版均通过全长解码。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/kaji-lighthouse-tow-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者原片第 7.984 秒。",
+    "archivedVideos": [
+      {
+        "label": "原帖完整录像",
+        "posterUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/kaji-lighthouse-tow-preview.jpg",
+        "sourceUrl": "https://x.com/kaji0x/status/2128291240563089759",
+        "playbackUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/kaji-lighthouse-tow-1-web.mp4",
+        "downloadUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/kaji-lighthouse-tow-1-original.mp4",
+        "durationSeconds": 27.53,
+        "bytes": 3625573,
+        "sha256": "dfc0652c183b4fc996962307992ea7eb4ea03883108b53eb2562eb7df610abd0"
+      }
+    ],
+    "platforms": [
+      "X"
+    ]
+  },
+  {
+    "id": "hajime-vtuber-design",
+    "group": "astra",
+    "title": "两张 VTuber 设定图变成三维角色",
+    "titleEn": "Two VTuber Character Sheets Turned into 3D",
+    "category": "产品与角色",
+    "modelLabel": "GPT-6.2 Astra Max · Codex",
+    "summary": "两段转台录像分别展示男女角色。可对照概念图、立体轮廓和细节还原。",
+    "evidenceNote": "作者两帖均标注 Codex 的 SVG & 3D Design 插件和 GPT-6.2 Astra Max，女性角色一帖引用此前的男性角色。",
+    "outputType": [
+      "图生三维",
+      "三维角色",
+      "完整运行录像"
+    ],
+    "addedAt": "2026-12-04",
+    "observedAt": "2026-12-04",
+    "secondaryPublishedAt": "2026-12-03",
+    "promptExcerpt": null,
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "licenseNotes": "第三方作品和媒体保留各自权利。本库 MIT 许可适用于本库自身代码。",
+    "sourceDate": "2026-12-03",
+    "videoUrl": "https://x.com/hajimetwi3/status/2128342229815292409",
+    "demoUrl": null,
+    "repositoryUrl": null,
+    "promptUrl": null,
+    "promptSummary": null,
+    "promptAvailability": "author-description",
+    "outcome": "showcase",
+    "evidenceUrls": [
+      "https://x.com/hajimetwi3/status/2128429529807098015"
+    ],
+    "author": "ついはじめ | Hajime Tsui / @hajimetwi3",
+    "platform": "X",
+    "sourceUrl": "https://x.com/hajimetwi3/status/2128342229815292409",
+    "sourceAccess": "核对原帖作者、时间和完整附件。最高码率原版与原平台播放版均通过全长解码。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/hajime-vtuber-design-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者原片第 23.968 秒。",
+    "archivedVideos": [
+      {
+        "label": "男性 VTuber 模型转台",
+        "posterUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/hajime-vtuber-design-preview.jpg",
+        "sourceUrl": "https://x.com/hajimetwi3/status/2128342229815292409",
+        "playbackUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/hajime-vtuber-design-1-web.mp4",
+        "downloadUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/hajime-vtuber-design-1-original.mp4",
+        "durationSeconds": 42.8,
+        "bytes": 9289203,
+        "sha256": "62af472bd997b2fdea2d8a892c8eccf7e1ae9c551aba9bbd49690fb6ff79ef43"
+      },
+      {
+        "label": "女性 VTuber 模型转台",
+        "posterUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/hajime-vtuber-design-2-preview.jpg",
+        "sourceUrl": "https://x.com/hajimetwi3/status/2128429529807098015",
+        "playbackUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/hajime-vtuber-design-2-web.mp4",
+        "downloadUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/hajime-vtuber-design-2-original.mp4",
+        "durationSeconds": 52.05,
+        "bytes": 7228316,
+        "sha256": "92a16db7218de4dad9b62650d23364245f584150e30b3779af7dd0e05acdbde5"
+      }
+    ],
+    "platforms": [
+      "X"
+    ]
+  },
+  {
+    "id": "happycapy-kite-bell-chase",
+    "group": "astra",
+    "title": "在风筝之间追铃铛",
+    "titleEn": "Chase Bells from Kite to Kite",
+    "category": "3D 游戏",
+    "modelLabel": "GPT-6.2 Astra · GLM-5.4",
+    "summary": "以同一参考图为起点构建追铃铛游戏，对照两版风筝之间的移动和场景还原。",
+    "evidenceNote": "原作者明确标注 Astra 与 GLM-5.4。录像用于对照成果，费用为作者披露。",
+    "outputType": [
+      "图生三维",
+      "多模型对照",
+      "三维游戏",
+      "完整运行录像"
+    ],
+    "addedAt": "2026-12-04",
+    "observedAt": "2026-12-04",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "licenseNotes": "第三方作品和媒体保留各自权利。本库 MIT 许可适用于本库自身代码。",
+    "sourceDate": "2026-12-03",
+    "videoUrl": "https://x.com/happycapyai/status/2128439718513914203",
+    "demoUrl": null,
+    "repositoryUrl": null,
+    "promptUrl": null,
+    "promptSummary": null,
+    "promptAvailability": "author-description",
+    "outcome": "showcase",
+    "evidenceUrls": [],
+    "author": "Happycapy / @happycapyai",
+    "platform": "X",
+    "sourceUrl": "https://x.com/happycapyai/status/2128439718513914203",
+    "sourceAccess": "核对原帖作者、时间和完整附件。最高码率原版与原平台播放版均通过全长解码。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/happycapy-kite-bell-chase-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者原片第 21.258 秒。",
+    "archivedVideos": [
+      {
+        "label": "原帖完整录像",
+        "posterUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/happycapy-kite-bell-chase-preview.jpg",
+        "sourceUrl": "https://x.com/happycapyai/status/2128439718513914203",
+        "playbackUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/happycapy-kite-bell-chase-1-web.mp4",
+        "downloadUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/happycapy-kite-bell-chase-1-original.mp4",
+        "durationSeconds": 37.96,
+        "bytes": 52475091,
+        "sha256": "e7bf0eedc5362135e1ec9149f51723dc4bad2583729177f5e6f286aff3ad8ed8"
+      }
+    ],
+    "platforms": [
+      "X"
+    ]
+  },
+  {
+    "id": "scott-imperial-riviera",
+    "group": "fable",
+    "title": "Imperial Riviera 海岸漫游",
+    "titleEn": "Imperial Riviera: A Surreal Three.js Coast",
+    "category": "建筑可视化",
+    "modelLabel": "Claude Fable 5.2",
+    "summary": "两分钟漫游穿过绿帘厅堂、临水建筑与棕榈海滩。",
+    "evidenceNote": "作者原帖明确标注 Fable 5.2 和 Three.js，画面是作者发布的完整漫游录像。",
+    "outputType": [
+      "纯代码三维场景",
+      "漫游",
+      "完整运行录像"
+    ],
+    "addedAt": "2026-12-04",
+    "observedAt": "2026-12-04",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-fable",
+    "licenseNotes": "第三方作品和媒体保留各自权利。本库 MIT 许可适用于本库自身代码。",
+    "sourceDate": "2026-12-04",
+    "videoUrl": "https://x.com/scottstts/status/2128550217502900642",
+    "demoUrl": null,
+    "repositoryUrl": null,
+    "promptUrl": null,
+    "promptSummary": null,
+    "promptAvailability": "author-description",
+    "outcome": "showcase",
+    "evidenceUrls": [],
+    "author": "Scott / @scottstts",
+    "platform": "X",
+    "sourceUrl": "https://x.com/scottstts/status/2128550217502900642",
+    "sourceAccess": "核对原帖作者、时间和完整附件。最高码率原版与原平台播放版均通过全长解码。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/scott-imperial-riviera-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者原片第 34.812 秒。",
+    "archivedVideos": [
+      {
+        "label": "原帖完整录像",
+        "posterUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/scott-imperial-riviera-preview.jpg",
+        "sourceUrl": "https://x.com/scottstts/status/2128550217502900642",
+        "playbackUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/scott-imperial-riviera-1-web.mp4",
+        "downloadUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/scott-imperial-riviera-1-original.mp4",
+        "durationSeconds": 120.04,
+        "bytes": 370714277,
+        "sha256": "793cde2206dad7daa73bfede6f06e30498a450f9a60be7a6ab898affcf8b4b62"
+      }
+    ],
+    "platforms": [
+      "X"
+    ]
+  },
+  {
+    "id": "kenny-colonial-block",
+    "group": "fable",
+    "title": "Blender 街区从灰模到落日",
+    "titleEn": "A Blender City Block from Graybox to Sunset",
+    "category": "Blender 建模",
+    "modelLabel": "Claude Fable 5.2 · Blender",
+    "summary": "有绿圆顶、柱廊与棕榈的街区。灰模与完成稿同屏，可以看出建筑轮廓和手调灯光之间的变化。",
+    "evidenceNote": "作者说明 Fable 5.2 编写 Blender Python 脚本搭建主体，创作者迭代窗户、灯光与天空。",
+    "outputType": [
+      "Blender 渲染",
+      "灰模与成品对照",
+      "完整运行录像"
+    ],
+    "addedAt": "2026-12-04",
+    "observedAt": "2026-12-04",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-fable",
+    "licenseNotes": "第三方作品和媒体保留各自权利。本库 MIT 许可适用于本库自身代码。",
+    "sourceDate": "2026-12-04",
+    "videoUrl": "https://x.com/0xKenny1st/status/2128603976295940287",
+    "demoUrl": null,
+    "repositoryUrl": null,
+    "promptUrl": null,
+    "promptSummary": null,
+    "promptAvailability": "author-description",
+    "outcome": "showcase",
+    "evidenceUrls": [],
+    "author": "Kenny1st / @0xKenny1st",
+    "platform": "X",
+    "sourceUrl": "https://x.com/0xKenny1st/status/2128603976295940287",
+    "sourceAccess": "核对原帖作者、时间和完整附件。最高码率原版与原平台播放版均通过全长解码。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/kenny-colonial-block-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者原片第 11.25 秒。",
+    "archivedVideos": [
+      {
+        "label": "原帖完整录像",
+        "posterUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/kenny-colonial-block-preview.jpg",
+        "sourceUrl": "https://x.com/0xKenny1st/status/2128603976295940287",
+        "playbackUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/kenny-colonial-block-1-web.mp4",
+        "downloadUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/kenny-colonial-block-1-original.mp4",
+        "durationSeconds": 20.09,
+        "bytes": 8854859,
+        "sha256": "021e8543758d8113c7ce043f7b137b9154c422b1881a1380aa7551af5026ec9e"
+      }
+    ],
+    "platforms": [
+      "X"
+    ]
+  },
+  {
+    "id": "chatcut-flare-on-air",
+    "group": "gif",
+    "title": "录音室 ON AIR 霓虹循环",
+    "titleEn": "An ON AIR Recording Booth Loops in Nine Frames",
+    "category": "场景动图",
+    "modelLabel": "GPT-Image-2.6 Flare",
+    "summary": "录音室玻璃上的 ON AIR 霓虹与电平表在 9 帧里循环变化，每帧 180 毫秒。",
+    "evidenceNote": "ChatCut 原文第三项列出 Flare 测试与原始 GIF，1280 × 720、9 个不同帧和 1.62 秒循环均已解码验证。",
+    "outputType": [
+      "原生 GIF",
+      "循环动图"
+    ],
+    "addedAt": "2026-12-04",
+    "observedAt": "2026-12-04",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "evidenceLevel": "author",
+    "evidenceStatus": "作者公开的 GPT-Image-2.6 Flare 原生 GIF",
+    "licenseNotes": "第三方作品和媒体保留各自权利。本库 MIT 许可适用于本库自身代码。",
+    "sourceDate": "2026-11-15",
+    "videoUrl": null,
+    "demoUrl": null,
+    "repositoryUrl": null,
+    "promptUrl": "https://chatcut.io/blog/gpt-image-2-6",
+    "promptSummary": null,
+    "promptAvailability": "linked",
+    "outcome": "showcase",
+    "evidenceUrls": [
+      "https://chatcut.io/blog/images/gpt-image-2-6/t03-neon-on-air.gif"
+    ],
+    "author": "ChatCut",
+    "platform": "ChatCut",
+    "sourceUrl": "https://chatcut.io/blog/gpt-image-2-6",
+    "animatedGif": {
+      "url": "https://chatcut.io/blog/images/gpt-image-2-6/t03-neon-on-air.gif",
+      "frames": 9,
+      "durationMs": 1620,
+      "width": 1280,
+      "height": 720,
+      "bytes": 1180610,
+      "sha256": "c48fdeed64aac81028a9cabfbcd458f03b36f2201ab6fcf31f82ab0714fafd0c",
+      "checkedAt": "2026-12-04"
+    },
+    "sourceAccess": "原始 GIF 为 1280 × 720，共 9 帧，全帧解码通过。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/chatcut-flare-on-air-preview.jpg",
+    "imageKind": "gif-frame",
+    "imageCaption": "ChatCut 发布的 ON AIR 原生 GIF 首帧。",
+    "platforms": [
+      "ChatCut"
+    ]
+  },
+  {
     "id": "hajime-codex-aquarium",
     "group": "astra",
     "title": "在浏览器里俯瞰三维水族馆",
@@ -605,7 +1368,7 @@
     "category": "3D 游戏",
     "modelLabel": "Claude Fable 5.2 · Spawn 7",
     "summary": "在断裂金环下的世界探索遗迹、野外与地下场景。实录以第三人称穿过沙地、岩墙和地下空间，能看到地标巨像与远处断环。",
-    "evidenceNote": "创作者在 X 说明使用 Fable 5.2 和 Spawn 7，原游戏发布页可核对作品与作者。",
+    "evidenceNote": "创作者在 X 说明使用 Fable 5.2 和 Spawn 7，原游戏发布页可核对作品与作者。12 月 4 日的新实录加入空中掠过环瀑城和近景法术展示。",
     "outputType": [
       "浏览器游戏",
       "程序地形",
@@ -613,8 +1376,8 @@
       "完整运行录像"
     ],
     "addedAt": "2026-12-03",
-    "observedAt": "2026-12-03",
-    "secondaryPublishedAt": "2026-12-02",
+    "observedAt": "2026-12-04",
+    "secondaryPublishedAt": "2026-12-04",
     "promptExcerpt": null,
     "evidenceLevel": "author",
     "evidenceStatus": "explicit-fable",
@@ -628,12 +1391,13 @@
     "promptAvailability": "author-description",
     "outcome": "showcase-with-limitations",
     "evidenceUrls": [
-      "https://www.spawn.co/@izkimar/serpent-s-sun"
+      "https://www.spawn.co/@izkimar/serpent-s-sun",
+      "https://x.com/Izkimar/status/2128555326815273055"
     ],
     "author": "Izkimar / @Izkimar",
     "platform": "X",
     "sourceUrl": "https://x.com/Izkimar/status/2127835103841681724",
-    "sourceAccess": "核对原帖作者、时间和完整附件。最高码率原版与原平台播放版均通过全长解码。Spawn 发行页标注 12 月 1 日发布。自动化访客被试玩入口拦截，作品页保留完整原帖录像。",
+    "sourceAccess": "核对原帖作者、时间和完整附件。最高码率原版与原平台播放版均通过全长解码。Spawn 发行页标注 12 月 1 日发布。自动化访客被试玩入口拦截，作品页保留完整原帖录像。本轮增加同一作者发布的 47.51 秒实录。",
     "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/izkimar-serpents-sun-preview.jpg",
     "imageKind": "source-video-still",
     "imageCaption": "本库截取自作者原片第 65.72 秒。",
@@ -647,6 +1411,16 @@
         "durationSeconds": 82.15,
         "bytes": 227202653,
         "sha256": "9807db2161da988543997d37ca327712bdfd810136a1685dc82b84b1bf4a44c8"
+      },
+      {
+        "label": "环瀑城与法术实录",
+        "posterUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/izkimar-serpents-sun-2-preview.jpg",
+        "sourceUrl": "https://x.com/Izkimar/status/2128555326815273055",
+        "playbackUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/izkimar-serpents-sun-2-web.mp4",
+        "downloadUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/izkimar-serpents-sun-2-original.mp4",
+        "durationSeconds": 47.55,
+        "bytes": 60306692,
+        "sha256": "3d3da89b663ff59330ca40756d2e60beecb156b700f64abaf701c16ae4dc9787"
       }
     ],
     "platforms": [

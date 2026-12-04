@@ -15,7 +15,7 @@
 </div>
 
 <!-- atlas:summary:start -->
-更新于 **2026-12-03（Asia/Shanghai）** · **656** 条 Astra 案例（137 条源码 / 工程、155 个演示入口、425 个完整视频） · **51** 条 Fable 5.2 案例 · **28** 件 GIF 动图 · **12** 条方法参考。
+更新于 **2026-12-04（Asia/Shanghai）** · **667** 条 Astra 案例（138 条源码 / 工程、157 个演示入口、437 个完整视频） · **53** 条 Fable 5.2 案例 · **29** 件 GIF 动图 · **12** 条方法参考。
 <!-- atlas:summary:end -->
 
 源码 / 工程数表示作者公开材料的入口，演示数表示作者运行入口；不代表所有工程均已独立复现。完整录像保留原帖片段的全部时长。每条案例注明来源与模型证据。
@@ -38,15 +38,15 @@
 
 [GIF 动图分类](https://carpentry-liu.github.io/awesome-astra-3d/?group=gif&order=newest#collection) · [官方生成说明](https://developers.openai.com/api/docs/guides/image-generation#generate-animated-gif-output)
 
-现有 28 件原生 GIF。本轮补录 Runway 发布的 12 帧向日葵生长循环。
+现有 29 件原生 GIF。本轮补录 ChatCut 用 Flare 生成的 9 帧 ON AIR 霓虹循环。
 
 | 纸狐狸 Sunburst：九帧剪纸循环 | 复古熔岩灯：气泡升降的 16 帧循环 | 磨砂香氛瓶 Flare：九帧商品动效 | 轻晃水壶 · Kingy AI |
 | --- | --- | --- | --- |
 | [<img src="https://omniakey.com/blog/gpt-image-2-6-review/paper-fox.gif" height="186" alt="纸狐狸 Sunburst：九帧剪纸循环">](https://carpentry-liu.github.io/awesome-astra-3d/cases/omniakey-paper-fox-gif/) | [<img src="https://storage.ghost.io/c/bc/24/bc2443b9-eb39-4b32-b473-8eb4576181dd/content/images/2026/11/20261109-012500_a-retro-1970s-lava-lamp-on-a-woo.gif" height="186" alt="复古熔岩灯：气泡升降的 16 帧循环">](https://carpentry-liu.github.io/awesome-astra-3d/cases/oxen-retro-lava-lamp-gif/) | [<img src="https://cdn.veevid.ai/gpt-image-2-6-samples/blog/gif-perfume-loop.gif" height="186" alt="磨砂香氛瓶 Flare：九帧商品动效">](https://carpentry-liu.github.io/awesome-astra-3d/cases/veevid-frosted-perfume-gif/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-27/kingy-rocking-bottle-original.gif" height="186" alt="轻晃水壶 · Kingy AI">](https://carpentry-liu.github.io/awesome-astra-3d/cases/kingy-rocking-bottle-gif/) |
 
-| 复古眼镜舞步：12 帧 Sunburst 循环 | 提灯橘猫 · Lightlyn | 像素爆炸原始素材 · Kasper Zack Games | 向日葵生长 · Runway |
+| 复古眼镜舞步：12 帧 Sunburst 循环 | 提灯橘猫 · Lightlyn | 像素爆炸原始素材 · Kasper Zack Games | ON AIR 霓虹循环 · ChatCut |
 | --- | --- | --- | --- |
-| [<img src="https://media.useapi.net/pixverse/2026-11-23-gpt-image-2-6-gif-article/gpt-image-2-6-sunburst-gif-christmas-disco-576x1024.gif" height="200" alt="复古眼镜舞步：12 帧 Sunburst 循环">](https://carpentry-liu.github.io/awesome-astra-3d/cases/useapi-retro-disco-gif/) | [<img src="https://image.lightlyn.com/examples/gpt-image-2-6/gif-mascot.gif" height="200" alt="提灯橘猫 · Lightlyn">](https://carpentry-liu.github.io/awesome-astra-3d/cases/lightlyn-lantern-cat-gif/) | [<img src="https://raw.githubusercontent.com/kasperzackgames/chatgpt-pixel-effects/d25ce128ac5f2487e8187d0f1c6f4ac27dced599/example/explosion.gif" height="200" alt="像素爆炸原始素材 · Kasper Zack Games">](https://carpentry-liu.github.io/awesome-astra-3d/cases/kasper-pixel-explosion-gif/) | [<img src="https://d3phaj0sisr2ct.cloudfront.net/devportal/learn/images/gpt-image-2-6-api/gif-sunflower-7961c31f.gif" height="200" alt="向日葵生长 · Runway">](https://carpentry-liu.github.io/awesome-astra-3d/cases/runway-sunflower-cycle/) |
+| [<img src="https://media.useapi.net/pixverse/2026-11-23-gpt-image-2-6-gif-article/gpt-image-2-6-sunburst-gif-christmas-disco-576x1024.gif" height="200" alt="复古眼镜舞步：12 帧 Sunburst 循环">](https://carpentry-liu.github.io/awesome-astra-3d/cases/useapi-retro-disco-gif/) | [<img src="https://image.lightlyn.com/examples/gpt-image-2-6/gif-mascot.gif" height="200" alt="提灯橘猫 · Lightlyn">](https://carpentry-liu.github.io/awesome-astra-3d/cases/lightlyn-lantern-cat-gif/) | [<img src="https://raw.githubusercontent.com/kasperzackgames/chatgpt-pixel-effects/d25ce128ac5f2487e8187d0f1c6f4ac27dced599/example/explosion.gif" height="200" alt="像素爆炸原始素材 · Kasper Zack Games">](https://carpentry-liu.github.io/awesome-astra-3d/cases/kasper-pixel-explosion-gif/) | [<img src="https://chatcut.io/blog/images/gpt-image-2-6/t03-neon-on-air.gif" height="200" alt="ON AIR 霓虹循环 · ChatCut">](https://carpentry-liu.github.io/awesome-astra-3d/cases/chatcut-flare-on-air/) |
 
 GIF 分类预览与详情自动播放，支持停止与播放。系统开启减少动态效果时默认显示首帧。作品权利归原作者。
 
@@ -76,18 +76,18 @@ GIF 分类预览与详情自动播放，支持停止与播放。系统开启减�
 
 ## 网站实拍
 
-[![Astra 3D Atlas 首页：六件精选与材料入口](docs/media/homepage-2026-12-03.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
+[![Astra 3D Atlas 首页：六件精选与材料入口](docs/media/homepage-2026-12-04.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
 
-网站实拍更新于 **2026-12-03**，取自当前版本的本地生产构建；新增内容见下方成果预览与目录。中文 / 英文浏览、任务专题和作品详情页提供可分享的真实地址；首页首批展示 36 条，继续加载后可浏览其余匹配作品。
+网站实拍更新于 **2026-12-04**，取自当前版本的本地生产构建；新增内容见下方成果预览与目录。中文 / 英文浏览、任务专题和作品详情页提供可分享的真实地址；首页首批展示 36 条，继续加载后可浏览其余匹配作品。
 
 <details>
-<summary>查看案例区、手机与作品详情实拍 · 2026-12-03</summary>
+<summary>查看案例区、手机与作品详情实拍 · 2026-12-04</summary>
 
-[![Astra 最新作品](docs/media/collection-2026-12-03.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection)
+[![Astra 最新作品](docs/media/collection-2026-12-04.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection)
 
-![手机端 Fable 5.2 最新案例](docs/media/mobile-2026-12-03.jpg)
+![手机端 Fable 5.2 最新案例](docs/media/mobile-2026-12-04.jpg)
 
-[![红岸基地作品页](docs/media/case-2026-12-03.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-redcoast-three-body/)
+[![恒山悬空寺作品页](docs/media/case-2026-12-04.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-xuankong-temple/)
 
 </details>
 
@@ -95,42 +95,42 @@ GIF 分类预览与详情自动播放，支持停止与播放。系统开启减�
 
 这里按本库收录日期排列；作品首次发布、模型配置与核查日期在各档案中分别记录。稳定精选不随日更替换。
 
-12 月 3 日更新新增 **10 件 Astra、2 件 Fable 5.2 和 1 件原生 GIF**。**14 段 X 完整录像**包含《Exponential》完工版和雪橇提示词新对照。
+12 月 4 日更新新增 **11 件 Astra、2 件 Fable 5.2 和 1 件原生 GIF**。悬空寺和克尔黑洞可直接体验，还收录了 **15 段 X 完整录像**和一条 B 站三维动效。
 
 <!-- atlas:update-previews:start -->
 **Astra 新收录**
 
-| 在浏览器里俯瞰三维水族馆 | 旋转除雪车沿雪山铁路清出通道 | 红斗篷科莫多巨蜥走过宫殿 |
+| 绕着克尔黑洞看光子环 | 从绝壁里拆出悬空寺的飞梁 | 大阪道顿堀的三个雨夜 |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/hajime-codex-aquarium-preview.jpg" height="154" alt="在浏览器里俯瞰三维水族馆">](https://carpentry-liu.github.io/awesome-astra-3d/cases/hajime-codex-aquarium/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/envol-rotary-snowplow-preview.jpg" height="154" alt="旋转除雪车沿雪山铁路清出通道">](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-rotary-snowplow/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/kenny-komodo-palace-preview.jpg" height="154" alt="红斗篷科莫多巨蜥走过宫殿">](https://carpentry-liu.github.io/awesome-astra-3d/cases/kenny-komodo-palace/) |
-| [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/hajime-codex-aquarium/#videos) | [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-rotary-snowplow/#videos) | [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/kenny-komodo-palace/#videos) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/alesha-kerr-black-hole-preview.jpg" height="154" alt="绕着克尔黑洞看光子环">](https://carpentry-liu.github.io/awesome-astra-3d/cases/alesha-kerr-black-hole/) | [<img src="https://lab.finiyang.com/play/xuankong-temple-astra/cover.jpg" height="154" alt="从绝壁里拆出悬空寺的飞梁">](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-xuankong-temple/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/mizugame-dotonbori-preview.jpg" height="154" alt="大阪道顿堀的三个雨夜">](https://carpentry-liu.github.io/awesome-astra-3d/cases/mizugame-dotonbori/) |
+| [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/alesha-kerr-black-hole/#videos) · [在线体验](https://bench-portal.pages.dev/games/kerr-black-hole-astra/) | [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-xuankong-temple/#videos) · [在线体验](https://lab.finiyang.com/play/xuankong-temple-astra/) · [源码与工程](https://lab.finiyang.com/play/xuankong-temple-astra/source.zip) | [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/mizugame-dotonbori/#videos) |
 
-| 拆开《三体》红岸基地的三层沙盘 | 午后走进圣家堂中殿 | 从里约云海上空看四种布景 |
+| 用三维动效讲维生素 C | 把《神奈川冲浪里》翻成三维浪涌 | 坐着热气球升上卡帕多奇亚 |
 | --- | --- | --- |
-| [<img src="https://lab.finiyang.com/play/three-body-redcoast-astra/cover.jpg" height="154" alt="拆开《三体》红岸基地的三层沙盘">](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-redcoast-three-body/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/happycapy-sagrada-nave-preview.jpg" height="154" alt="午后走进圣家堂中殿">](https://carpentry-liu.github.io/awesome-astra-3d/cases/happycapy-sagrada-nave/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/envol-rio-clouds-preview.jpg" height="154" alt="从里约云海上空看四种布景">](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-rio-clouds/) |
-| [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-redcoast-three-body/#videos) · [在线体验](https://lab.finiyang.com/play/three-body-redcoast-astra/) · [源码与工程](https://lab.finiyang.com/play/three-body-redcoast-astra/source.zip) | [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/happycapy-sagrada-nave/#videos) | [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-rio-clouds/#videos) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/bili-organic-astra-modeling-preview.jpg" height="154" alt="用三维动效讲维生素 C">](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-organic-astra-modeling/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/alesha-hokusai-great-wave-preview.jpg" height="154" alt="把《神奈川冲浪里》翻成三维浪涌">](https://carpentry-liu.github.io/awesome-astra-3d/cases/alesha-hokusai-great-wave/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/diego-cappadocia-balloons-preview.jpg" height="154" alt="坐着热气球升上卡帕多奇亚">](https://carpentry-liu.github.io/awesome-astra-3d/cases/diego-cappadocia-balloons/) |
+| [在 B 站播放](https://www.bilibili.com/video/BV1WnkHz4Ehb/) | [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/alesha-hokusai-great-wave/#videos) | [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/diego-cappadocia-balloons/#videos) |
 
 **Fable 5.2 新收录**
 
-| 暴雪里的北极工业站 | 《Serpent’s Sun》的青铜时代开放世界 |
+| Imperial Riviera 海岸漫游 | Blender 街区从灰模到落日 |
 | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/kenny-arctic-blender-preview.jpg" height="154" alt="暴雪里的北极工业站">](https://carpentry-liu.github.io/awesome-astra-3d/cases/kenny-arctic-blender/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-03/izkimar-serpents-sun-preview.jpg" height="154" alt="《Serpent’s Sun》的青铜时代开放世界">](https://carpentry-liu.github.io/awesome-astra-3d/cases/izkimar-serpents-sun/) |
-| [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/kenny-arctic-blender/#videos) | [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/izkimar-serpents-sun/#videos) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/scott-imperial-riviera-preview.jpg" height="154" alt="Imperial Riviera 海岸漫游">](https://carpentry-liu.github.io/awesome-astra-3d/cases/scott-imperial-riviera/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-04/kenny-colonial-block-preview.jpg" height="154" alt="Blender 街区从灰模到落日">](https://carpentry-liu.github.io/awesome-astra-3d/cases/kenny-colonial-block/) |
+| [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/scott-imperial-riviera/#videos) | [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/kenny-colonial-block/#videos) |
 
-[查看本轮全部 13 个新案例](UPDATES.md#2026-12-03--13-个案例) · [Exponential 完工版](https://carpentry-liu.github.io/awesome-astra-3d/cases/scott-exponential/#videos) · [下载完整原版](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-03)
+[查看本轮全部 14 个新案例](UPDATES.md#2026-12-04--14-个案例) · [《Serpent’s Sun》新录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/izkimar-serpents-sun/#videos) · [下载完整原版](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-04)
 <!-- atlas:update-previews:end -->
 
 <!-- atlas:latest:start -->
 | 作品 | 原作者 | 直接入口 |
 | --- | --- | --- |
-| [在浏览器里俯瞰三维水族馆](https://carpentry-liu.github.io/awesome-astra-3d/cases/hajime-codex-aquarium/) | ついはじめ \| Hajime Tsui / @hajimetwi3 | [原始来源](https://x.com/hajimetwi3/status/2128175815607394556) |
-| [旋转除雪车沿雪山铁路清出通道](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-rotary-snowplow/) | Tony / @EnvolDev | [原始来源](https://x.com/EnvolDev/status/2128225947094806840) |
-| [红斗篷科莫多巨蜥走过宫殿](https://carpentry-liu.github.io/awesome-astra-3d/cases/kenny-komodo-palace/) | Kenny1st / @0xKenny1st | [原始来源](https://x.com/0xKenny1st/status/2128243202062770182) |
-| [拆开《三体》红岸基地的三层沙盘](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-redcoast-three-body/) | Fini.Yang / @FiniYang | [演示](https://lab.finiyang.com/play/three-body-redcoast-astra/) · [源码](https://lab.finiyang.com/play/three-body-redcoast-astra/source.zip) · [原始来源](https://x.com/FiniYang/status/2128032410897936473) |
-| [午后走进圣家堂中殿](https://carpentry-liu.github.io/awesome-astra-3d/cases/happycapy-sagrada-nave/) | Happycapy / @HappycapyAI | [原始来源](https://x.com/HappycapyAI/status/2128092619805012285) |
-| [从里约云海上空看四种布景](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-rio-clouds/) | Tony / @EnvolDev | [原始来源](https://x.com/EnvolDev/status/2128164287726469589) |
-| [红车登上渡轮，三模型做水面](https://carpentry-liu.github.io/awesome-astra-3d/cases/kaji-red-car-ferry/) | Kaji / @kaji0x | [原始来源](https://x.com/kaji0x/status/2128163524979405177) |
-| [月光下的罗马斗兽场微缩模型](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-colosseum-moonlight/) | Fini.Yang / @FiniYang | [原始来源](https://x.com/FiniYang/status/2128131096177004668) |
+| [绕着克尔黑洞看光子环](https://carpentry-liu.github.io/awesome-astra-3d/cases/alesha-kerr-black-hole/) | Alexey Fateev / @superalesha | [演示](https://bench-portal.pages.dev/games/kerr-black-hole-astra/) · [原始来源](https://x.com/superalesha/status/2128658573836063208) |
+| [从绝壁里拆出悬空寺的飞梁](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-xuankong-temple/) | Fini.Yang / @FiniYang | [演示](https://lab.finiyang.com/play/xuankong-temple-astra/) · [源码](https://lab.finiyang.com/play/xuankong-temple-astra/source.zip) · [原始来源](https://x.com/FiniYang/status/2128430165277511744) |
+| [大阪道顿堀的三个雨夜](https://carpentry-liu.github.io/awesome-astra-3d/cases/mizugame-dotonbori/) | MizuGame / @mizugame_22 | [原始来源](https://x.com/mizugame_22/status/2128466784365735960) |
+| [用三维动效讲维生素 C](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-organic-astra-modeling/) | 某有机物C6H8O6 | [原始来源](https://www.bilibili.com/video/BV1WnkHz4Ehb/) |
+| [把《神奈川冲浪里》翻成三维浪涌](https://carpentry-liu.github.io/awesome-astra-3d/cases/alesha-hokusai-great-wave/) | Alexey Fateev / @superalesha | [原始来源](https://x.com/superalesha/status/2128290690601775274) |
+| [坐着热气球升上卡帕多奇亚](https://carpentry-liu.github.io/awesome-astra-3d/cases/diego-cappadocia-balloons/) | Diego \| AI 🚀 - e/acc / @diegocabezas01 | [原始来源](https://x.com/diegocabezas01/status/2128473827659448439) |
+| [两只果冻抹香鲸怎么晃](https://carpentry-liu.github.io/awesome-astra-3d/cases/vib3-jelly-whale/) | Vib3Coded / @vib3coded | [原始来源](https://x.com/vib3coded/status/2128629865507082687) |
+| [《B4 Passage》的 MiniDV 走廊](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-b4-passage/) | Teddy / @teddyaisi | [原始来源](https://x.com/teddyaisi/status/2128496526779728055) |
 <!-- atlas:latest:end -->
 
 [完整更新目录 →](UPDATES.md) · [维护与核查说明](docs/maintenance.md)

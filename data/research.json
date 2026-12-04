@@ -1,5 +1,5 @@
 {
-  "observedAt": "2026-12-03",
+  "observedAt": "2026-12-04",
   "officialSources": [
     "https://developers.openai.com/showcase/all",
     "https://developers.openai.com/api/docs/models/gpt-6-astra"
@@ -22866,6 +22866,589 @@
       "newMediaFiles": 28,
       "newMediaBytes": 803819598,
       "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-03"
+    },
+    {
+      "observedAt": "2026-12-04",
+      "timezone": "Asia/Shanghai",
+      "round": "daily",
+      "baselineCommit": "2187e787b7e32ebe03052f43d549c1a273771761",
+      "baselineCount": 747,
+      "resultingCount": 761,
+      "addedCaseIds": [
+        "alesha-kerr-black-hole",
+        "fini-xuankong-temple",
+        "mizugame-dotonbori",
+        "bili-organic-astra-modeling",
+        "alesha-hokusai-great-wave",
+        "diego-cappadocia-balloons",
+        "vib3-jelly-whale",
+        "teddy-b4-passage",
+        "kaji-lighthouse-tow",
+        "hajime-vtuber-design",
+        "happycapy-kite-bell-chase",
+        "scott-imperial-riviera",
+        "kenny-colonial-block",
+        "chatcut-flare-on-air"
+      ],
+      "updatedCaseIds": [
+        "izkimar-serpents-sun"
+      ],
+      "removedCaseIds": [],
+      "observations": [
+        {
+          "id": "alesha-kerr-black-hole",
+          "sourceUrl": "https://x.com/superalesha/status/2128658573836063208",
+          "sourceDate": "2026-12-04",
+          "modelLabel": "GPT-6.2 Astra · Factory",
+          "group": "astra"
+        },
+        {
+          "id": "fini-xuankong-temple",
+          "sourceUrl": "https://x.com/FiniYang/status/2128430165277511744",
+          "sourceDate": "2026-12-03",
+          "modelLabel": "GPT-6.2 Astra · Gemini 4 Neon",
+          "group": "astra"
+        },
+        {
+          "id": "mizugame-dotonbori",
+          "sourceUrl": "https://x.com/mizugame_22/status/2128466784365735960",
+          "sourceDate": "2026-12-03",
+          "modelLabel": "GPT-6.2 Astra · Claude Fable 5.2 · Gemini 4 Neon",
+          "group": "astra"
+        },
+        {
+          "id": "bili-organic-astra-modeling",
+          "sourceUrl": "https://www.bilibili.com/video/BV1WnkHz4Ehb/",
+          "sourceDate": "2026-12-04",
+          "modelLabel": "GPT-6.2 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "alesha-hokusai-great-wave",
+          "sourceUrl": "https://x.com/superalesha/status/2128290690601775274",
+          "sourceDate": "2026-12-03",
+          "modelLabel": "GPT-6.2 Astra · Factory",
+          "group": "astra"
+        },
+        {
+          "id": "diego-cappadocia-balloons",
+          "sourceUrl": "https://x.com/diegocabezas01/status/2128473827659448439",
+          "sourceDate": "2026-12-03",
+          "modelLabel": "GPT-6.2 Astra · Claude Opus 5.5",
+          "group": "astra"
+        },
+        {
+          "id": "vib3-jelly-whale",
+          "sourceUrl": "https://x.com/vib3coded/status/2128629865507082687",
+          "sourceDate": "2026-12-04",
+          "modelLabel": "GPT-6.2 Astra · Claude Opus 5.5",
+          "group": "astra"
+        },
+        {
+          "id": "teddy-b4-passage",
+          "sourceUrl": "https://x.com/teddyaisi/status/2128496526779728055",
+          "sourceDate": "2026-12-03",
+          "modelLabel": "GPT-6.2 Astra · Claude Opus 5.5 · Gemini 4 Neon · ElevenLabs",
+          "group": "astra"
+        },
+        {
+          "id": "kaji-lighthouse-tow",
+          "sourceUrl": "https://x.com/kaji0x/status/2128291240563089759",
+          "sourceDate": "2026-12-03",
+          "modelLabel": "GPT-6.2 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "hajime-vtuber-design",
+          "sourceUrl": "https://x.com/hajimetwi3/status/2128342229815292409",
+          "sourceDate": "2026-12-03",
+          "modelLabel": "GPT-6.2 Astra Max · Codex",
+          "group": "astra"
+        },
+        {
+          "id": "happycapy-kite-bell-chase",
+          "sourceUrl": "https://x.com/happycapyai/status/2128439718513914203",
+          "sourceDate": "2026-12-03",
+          "modelLabel": "GPT-6.2 Astra · GLM-5.4",
+          "group": "astra"
+        },
+        {
+          "id": "scott-imperial-riviera",
+          "sourceUrl": "https://x.com/scottstts/status/2128550217502900642",
+          "sourceDate": "2026-12-04",
+          "modelLabel": "Claude Fable 5.2",
+          "group": "fable"
+        },
+        {
+          "id": "kenny-colonial-block",
+          "sourceUrl": "https://x.com/0xKenny1st/status/2128603976295940287",
+          "sourceDate": "2026-12-04",
+          "modelLabel": "Claude Fable 5.2 · Blender",
+          "group": "fable"
+        },
+        {
+          "id": "chatcut-flare-on-air",
+          "sourceUrl": "https://chatcut.io/blog/gpt-image-2-6",
+          "sourceDate": "2026-11-15",
+          "modelLabel": "GPT-Image-2.6 Flare",
+          "group": "gif"
+        }
+      ],
+      "queries": [
+        "December 4 Asia/Shanghai creator posts and additional work published after the previous refresh",
+        "X creator timelines, Bilibili, Xiaohongshu and Douyin public search, GitHub, Reddit, creator demo sites and native GIF publishers"
+      ],
+      "discoverySources": [
+        "https://raw.githubusercontent.com/sandbase-lab/awesome-gpt-6-2-astra/main/README.md",
+        "https://raw.githubusercontent.com/sandbase-lab/awesome-gpt-6-2-astra/main/docs/prompts.md",
+        "https://cheerselfai.com/en/usecase/gpt-6-2-astra",
+        "https://raw.githubusercontent.com/cheercheung/awesome-gpt-6-2-astra-guide-and-use-cases/main/README.md",
+        "https://raw.githubusercontent.com/AI-Terrarium/awesome-gpt-6.2/main/README.md",
+        "https://maomaoailab.com/zh/news/",
+        "https://lgtm.news/daily",
+        "https://raw.githubusercontent.com/VibeClip/awesome-fable-5-2-videos/main/README.md",
+        "https://raw.githubusercontent.com/mofa-si/awesome-fable-5-2-videos/main/README.md",
+        "https://raw.githubusercontent.com/hideewsj-maker/awesome-fable-5-2-videos/main/README.md",
+        "https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/main/README.md",
+        "https://raw.githubusercontent.com/ygx2378/awesome-fable-5-2-games/master/README.md",
+        "https://fablelist.000ooo.ooo/video-demos/",
+        "https://fablelist.000ooo.ooo/",
+        "https://madewiththreejs.com/",
+        "https://threejs.cc/en/topic/gpt-6-2-astra/",
+        "https://threejs.cc/en/topic/fable-5-2/",
+        "https://claude-motion.com/gpt-6-2-videos",
+        "https://claude-motion.com/fable-5-2-videos",
+        "https://claude-motion.com/zh/gpt-6-2-videos",
+        "https://www.blume.cafe/api/blooms",
+        "https://agihunt.info/en/daily/2026-12-04",
+        "https://agihunt.info/en/daily/2026-12-03",
+        "https://dropday.ai/editions/daily-2026-12-04",
+        "https://dropday.ai/editions/daily-2026-11-30",
+        "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra",
+        "https://www.teapawt.net/search?q=%22GPT-6.2+Astra%22+%28%223D%22+OR+Three.js+OR+Blender+OR+WebGPU%29+since%3A2026-12-03&f=tweets",
+        "https://www.teapawt.net/search?q=%22Fable+5.2%22+%28Three.js+OR+Blender%29+since%3A2026-12-03&f=tweets",
+        "https://aivs.tv/",
+        "https://lab.finiyang.com/demos.json",
+        "https://aivs.tv/category/3d-shaders/",
+        "https://raw.githubusercontent.com/jiachengliu12345/awesome-code-native-3d/main/README.md",
+        "https://dropday.ai/model-drops/drop-openai-gpt62astra",
+        "https://dropday.ai/model-drops/drop-anthropic-fable-52",
+        "https://note.com/search?context=note&q=GPT-6.2+Astra+Blender",
+        "https://www.douyin.com/search/Astra%20Blender",
+        "https://search.bilibili.com/all?keyword=GPT-6.2%20Astra&order=pubdate",
+        "https://note.com/npaka/n/n7e86091b23c3?hl=en",
+        "https://raw.githubusercontent.com/Evolink-AI/awesome-gpt-image-2-6-prompts-and-api/main/README.md",
+        "https://oraclip.com/blog/how-to-make-gpt-image-2-6-gifs",
+        "https://sparkpix.ai/gpt-image-2-6",
+        "https://useapi.net/docs/articles/gpt-image-2-6-gif-api",
+        "https://apiko.app/gpt-image-2-6-prompts",
+        "https://gptimagegif.com/gpt-image-2-6-gif",
+        "https://www.reddit.com/r/TopologyAI/new/",
+        "https://www.reddit.com/r/OpenAIAstra/new/",
+        "https://www.reddit.com/r/vibecoding/new/",
+        "https://www.reddit.com/r/codex/new/",
+        "https://www.reddit.com/r/ClaudeGameDev/new/",
+        "https://www.reddit.com/r/aigamedev/new/",
+        "https://www.reddit.com/r/ClaudeAI/new/",
+        "https://www.reddit.com/r/claude/new/",
+        "https://www.reddit.com/r/threejs/new/",
+        "https://www.reddit.com/r/blender/new/",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.2+Astra&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT+6.2+Astra+Three.js&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT+6.2+Astra&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Fable+5.2+Blender&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.2+Astra+%E5%BB%BA%E6%A8%A1&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT+6.2+3D&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.2+Astra+Blender&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Claude+Fable+5.2+%E4%B8%89%E7%BB%B4&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Fable+5.2&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT+Image+2.6+%E5%8A%A8%E5%9B%BE&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra%E4%B8%89%E7%BB%B4&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.2+Astra+%E7%9F%AD%E7%89%87&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.2+%E4%B8%89%E7%BB%B4&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Codex+%E4%B8%89%E7%BB%B4&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Claude+Fable+%E5%8A%A8%E7%94%BB&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-Image-2.6+GIF&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+%E9%AB%98%E6%A8%A1&order=pubdate&page=1",
+        "https://raw.githubusercontent.com/sandbase-lab/awesome-fable-5-2/main/README.md",
+        "https://sandbase.ai/lab/ai-videos/gpt-6-2-astra",
+        "https://sandbase.ai/lab/ai-videos/claude-fable-5-2",
+        "https://api.github.com/repos/realcodebear/saltline-fable-5.2",
+        "https://www.reddit.com/r/TopologyAI/comments/1ya6og1/no_gpu_old_2core_intel_mac_fable_52_sculpted_this.json?raw_json=1",
+        "https://www.reddit.com/r/threejs/comments/1ya2ohw/just_pushed_the_limits_with_threejs_r187.json?raw_json=1",
+        "https://www.reddit.com/r/aigamedev/comments/1y7fzyl/i_used_fable_52_to_make_this_wizard_sandbox_game.json?raw_json=1",
+        "https://www.reddit.com/r/TopologyAI/comments/1y7tewl/photorealistic_lamb_made_with_fable_52_i_never.json?raw_json=1",
+        "https://www.reddit.com/r/aifilmmaking/comments/1y8xj6o/why_do_some_aimade_videos_look_like_a_film_and.json?raw_json=1",
+        "https://arxiv.org/html/2611.36353v1",
+        "https://arxiv.org/html/2611.36327v1",
+        "https://image-2.net/zh-cn/blog/gpt-image-2-6-gif-animation-tutorial/",
+        "https://www.segmind.com/%40shrey/gpt-image-2-6",
+        "https://aimlapi.com/blog/gpt-image-2-6-review",
+        "https://dev.runwayml.com/learn/gpt-image-2-6-api",
+        "https://blog.sogni.ai/blogs/gpt-image-2-6/",
+        "https://raw.githubusercontent.com/xianyu110/awesome-gpt-images-2.6/main/README.md",
+        "https://aivs.tv/explore/",
+        "https://aivs.tv/category/blender/",
+        "https://aivs.tv/category/claude-fable-5-2/",
+        "https://aivs.tv/category/gpt-6-2-astra/",
+        "https://note.com/search?context=note&q=Astra%20Codex%203D",
+        "https://lab.finiyang.com/",
+        "https://www.douyin.com/search/ChatGPT%20GIF",
+        "https://nitter.tiekoetter.com/search?q=%22GPT-6.2+Astra%22+%28Three.js+OR+Blender+OR+3D%29+since%3A2026-12-03&f=tweets",
+        "https://nitter.tiekoetter.com/search?q=%22Fable+5.2%22+%283D+OR+Blender+OR+Three.js%29+since%3A2026-12-03&f=tweets",
+        "https://www.nitter.cf/search?q=%28Astra+OR+Fable%29+%28Blender+OR+Three.js+OR+WebGPU%29+since%3A2026-12-03&f=tweets",
+        "https://www.teapawt.net/search?q=%28Astra+OR+Fable%29+%28Blender+OR+Three.js+OR+cinematic%29+since%3A2026-12-03&f=tweets",
+        "https://www.nitter.cf/search?q=%22GPT-Image-2.6%22+GIF+since%3A2026-11-28&f=tweets",
+        "https://www.nitter.cf/search?q=%22GPT-6.2+Astra%22+%283D+OR+Blender+OR+%E4%B8%89%E7%BB%B4+OR+%E5%BB%BA%E6%A8%A1%29+since%3A2026-12-03&f=tweets",
+        "https://chatcut.io/blog/gpt-image-2-6",
+        "https://cvy.ai/blog/gpt-image-2-6-gif",
+        "https://sceneform.ai/changelog/gpt-image-2-6",
+        "https://codexradar.com/en/",
+        "https://www.whatpeoplemade.com/made-with/blender.html",
+        "https://compo.tv/works",
+        "https://news.ycombinator.com/shownew",
+        "https://www.imageat.ai/blog/gpt-image-2-6-gif",
+        "https://lightlyn.com/blog/gpt-image-2-6",
+        "https://www.photoworkout.com/gpt-image-26-test/",
+        "https://atlas.finiyang.com/",
+        "https://search.bilibili.com/all?keyword=GPT-6.2%20Astra%20Blender&order=pubdate",
+        "https://search.bilibili.com/all?keyword=Claude%20Fable%205.2%20Three.js&order=pubdate",
+        "https://www.reddit.com/r/proceduralgeneration/new/",
+        "https://bench-portal.pages.dev/games/kerr-black-hole-astra/",
+        "https://api.bilibili.com/x/web-interface/view?bvid=BV1WnkHz4Ehb"
+      ],
+      "discoveryProbeSummary": {
+        "requestCount": 368,
+        "httpStatuses": {
+          "200": 303,
+          "404": 24,
+          "403": 24,
+          "000": 3,
+          "412": 14
+        },
+        "timelinesWithPosts": 60
+      },
+      "sourceChecks": [
+        {
+          "caseId": "alesha-kerr-black-hole",
+          "sourceUrl": "https://x.com/superalesha/status/2128658764018421946",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-04T09:12:52+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128658575983554560",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "fini-xuankong-temple",
+          "sourceUrl": "https://x.com/FiniYang/status/2128430165277511744",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T18:04:30+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128429669921718272",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "mizugame-dotonbori",
+          "sourceUrl": "https://x.com/mizugame_22/status/2128466784365735960",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T20:30:01+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2126981189277990912",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "alesha-hokusai-great-wave",
+          "sourceUrl": "https://x.com/superalesha/status/2128290690601775274",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T08:50:17+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128290459776663552",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "diego-cappadocia-balloons",
+          "sourceUrl": "https://x.com/diegocabezas01/status/2128473827659448439",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T20:58:00+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128312324645597184",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "diego-cappadocia-balloons",
+          "sourceUrl": "https://x.com/diegocabezas01/status/2128531960389603526",
+          "archiveOrdinal": 2,
+          "createdAtShanghai": "2026-12-04T00:49:00+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128486880119324672",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "vib3-jelly-whale",
+          "sourceUrl": "https://x.com/vib3coded/status/2128629865507082687",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-04T07:18:02+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128629810733715456",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "teddy-b4-passage",
+          "sourceUrl": "https://x.com/teddyaisi/status/2128496526779728055",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T22:28:12+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128492553754558465",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "kaji-lighthouse-tow",
+          "sourceUrl": "https://x.com/kaji0x/status/2128291240563089759",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T08:52:28+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128290489875001344",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "hajime-vtuber-design",
+          "sourceUrl": "https://x.com/hajimetwi3/status/2128342229815292409",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T12:15:04+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128340752648622080",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "hajime-vtuber-design",
+          "sourceUrl": "https://x.com/hajimetwi3/status/2128429529807098015",
+          "archiveOrdinal": 2,
+          "createdAtShanghai": "2026-12-03T18:01:58+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128428362968535040",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "happycapy-kite-bell-chase",
+          "sourceUrl": "https://x.com/happycapyai/status/2128439718513914203",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-03T18:42:28+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128437886773329920",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "scott-imperial-riviera",
+          "sourceUrl": "https://x.com/scottstts/status/2128550217502900642",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-04T02:01:33+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128548777090846720",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "kenny-colonial-block",
+          "sourceUrl": "https://x.com/0xKenny1st/status/2128603976295940287",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-04T05:35:10+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128603932813295616",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "izkimar-serpents-sun",
+          "sourceUrl": "https://x.com/Izkimar/status/2128555326815273055",
+          "archiveOrdinal": 2,
+          "createdAtShanghai": "2026-12-04T02:21:51+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128553414955048960",
+          "originalHtmlMediaMatched": true
+        }
+      ],
+      "perCaseExternalChecks": [
+        {
+          "caseId": "bili-organic-astra-modeling",
+          "sourceUrl": "https://www.bilibili.com/video/BV1WnkHz4Ehb/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WnkHz4Ehb",
+          "author": "某有机物C6H8O6",
+          "sourceDate": "2026-12-04",
+          "publishedAtShanghai": "2026-12-04T09:20:26+08:00",
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "mediaId": 44149637431,
+          "durationSeconds": 54.93,
+          "expectedDurationSeconds": 54.933,
+          "bytes": 8212799,
+          "sha256": "d799b1d0d4974353d869972451575d353bde00160ee24acab59e96ef8973a51c",
+          "decodeChecked": true,
+          "complete": true,
+          "browserPlaybackStarted": true
+        }
+      ],
+      "authorDemos": [
+        {
+          "caseId": "alesha-kerr-black-hole",
+          "url": "https://bench-portal.pages.dev/games/kerr-black-hole-astra/",
+          "checkedAt": "2026-12-04",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "Pole-on preset, then photon ring switch",
+          "result": "The camera preset and overlay changed state and the WebGL view changed."
+        },
+        {
+          "caseId": "fini-xuankong-temple",
+          "url": "https://lab.finiyang.com/play/xuankong-temple-astra/",
+          "checkedAt": "2026-12-04",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "Digit4",
+          "result": "Eight labeled structural groups including timber cantilevers, rock sockets and Sanjiao Hall frame",
+          "sourceArchiveCrcChecked": true
+        }
+      ],
+      "sourceDownloads": [
+        {
+          "key": "xuankong-temple-source",
+          "url": "https://lab.finiyang.com/play/xuankong-temple-astra/source.zip",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "83bf10f85b07f9d5b3d256167af76eb2e7abcf5f6bddd1cc29c375634a8bdda5",
+          "bytes": 39161,
+          "entries": 12,
+          "crcChecked": true,
+          "caseId": "fini-xuankong-temple"
+        },
+        {
+          "key": "xuankong-temple-showcase",
+          "url": "https://lab.finiyang.com/play/xuankong-temple-astra/showcase.mp4",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "88b3abbd3587657ba4e35fbad1f2ffd45bf3d60d54e84c93b18425b92e7e3ede",
+          "bytes": 5377613,
+          "durationSeconds": 24.07,
+          "decoded": true,
+          "contentType": "video/mp4",
+          "caseId": "fini-xuankong-temple"
+        }
+      ],
+      "animatedGifs": [
+        {
+          "caseId": "chatcut-flare-on-air",
+          "sourceUrl": "https://chatcut.io/blog/gpt-image-2-6",
+          "sourceDate": "2026-11-15",
+          "author": "ChatCut",
+          "model": "GPT-Image-2.6 Flare",
+          "distinctFrames": 9,
+          "allFramesDecoded": true,
+          "frameDurations": [
+            180,
+            180,
+            180,
+            180,
+            180,
+            180,
+            180,
+            180,
+            180
+          ],
+          "animatedGif": {
+            "url": "https://chatcut.io/blog/images/gpt-image-2-6/t03-neon-on-air.gif",
+            "frames": 9,
+            "durationMs": 1620,
+            "width": 1280,
+            "height": 720,
+            "bytes": 1180610,
+            "sha256": "c48fdeed64aac81028a9cabfbcd458f03b36f2201ab6fcf31f82ab0714fafd0c",
+            "checkedAt": "2026-12-04"
+          },
+          "contentType": "image/gif",
+          "httpStatus": 200
+        }
+      ],
+      "excludedOrDeferred": [
+        {
+          "url": "https://x.com/EnvolDev/status/2128526675747144172",
+          "reason": "A rerun of two existing Alpine Gold and Cathedral of Ice subjects. No independent conclusion about model changes."
+        },
+        {
+          "url": "https://x.com/0xmurasame",
+          "reason": "Kraken comparison reused previously seen content without a distinct new case."
+        },
+        {
+          "url": "https://x.com/p_rabtsevich",
+          "reason": "No explicit Astra or Fable model credit for the star visualization."
+        }
+      ],
+      "platformLimits": [
+        "Some social search endpoints rate-limited public queries; no additional original case was confirmed from Xiaohongshu or Douyin.",
+        "ChatCut published the verified nine-frame Flare GIF on November 15.",
+        "Serpent’s Sun has a previously tested restricted Spawn guest entry. This round adds the released X update video."
+      ],
+      "completeSourceClips": 15,
+      "newGifWorks": 1,
+      "newMediaFiles": 30,
+      "newMediaBytes": 768648063,
+      "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-04"
     }
   ]
 }
