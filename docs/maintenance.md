@@ -63,6 +63,22 @@ npm start
 
 面向 `main` 的 PR 运行检查、lint 和 Pages 构建，并用 `git diff --exit-code --stat` 确认受控的派生文件已随源数据提交。PR 不下载视频、不部署，也没有 Pages 写权限。[Pages 工作流](../.github/workflows/pages.yml) 在推送 `main` 或手动发布时才获取并校验完整播放文件，再部署。部署后核对公开 JSON、双语详情、metadata、截图和媒体地址；必要时全量 GET 新视频并比对 hash。
 
+## 内容验证（2026-12-04）
+
+新增 11 件 Astra、2 件 Claude Fable 5.2 和 1 件原生 GIF。三维作品中，12 月 4 日原帖 5 件、12 月 3 日 8 件。另补录 ChatCut 11 月 15 日发布的 ON AIR 动图和《Serpent’s Sun》的后续录像，目录共 761 条。
+
+| 范围 | 实际检查 |
+| --- | --- |
+| X 完整录像 | 15 段各保留最高码率原版和原平台播放版，30 个 MP4 共 768,648,063 字节。FFmpeg 全长解码通过，47 个 Release 附件的字节数和 SHA-256 与本地一致。 [媒体 Release](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-04) |
+| 演示与工程 | 悬空寺实测按 4 拆解并显示八组构件，12 项源码 ZIP 通过 CRC，24.07 秒作者展示片全长解码通过。克尔黑洞的顶部视角和光子环开关实测生效。 |
+| B 站原片 | 54.93 秒维生素 C 短片通过全长解码，Chrome 打开作者页后实际起播。 |
+| 原生 GIF | ChatCut Flare 的 1280 × 720 动图共 9 帧，1.62 秒循环。Chrome 验证分类与详情自动播放、暂停、恢复和减少动态效果设置。 |
+| 构建 | `npm.cmd run catalog`、`npm.cmd run check` 和 `npm.cmd run lint` 通过，共 35 项测试。普通和 Pages 子路径构建各核对 1,574 个静态页、34,126 条本地引用、761 份详情 JSON 与 1,575 个 sitemap URL。 |
+| 浏览器 | `node work/2026-12-04/browser-qa.mjs` 本地通过 27 项场景，15 段新录像、四段历史录像和一个详情弹窗播到结尾。桌面、手机和窄屏无横向溢出，控制台错误与警告均为零。 |
+| 发布体积 | 估算 Pages 构建内容为 991,308,545 字节，包含 405 段历史播放文件。新增录像通过本仓库 Release 播放。 |
+
+两份 README 的预览跳转和四张截图已更新。 [网站实拍](media/README.md)
+
 ## 内容验证（2026-12-03）
 
 新增 10 件 Astra、2 件 Claude Fable 5.2 和 1 件原生 GIF，补充雪橇对照和《Exponential》飞船完工版，目录共 747 条。新收录的三维作品中，12 月 3 日原帖 5 件、12 月 2 日 6 件、12 月 1 日 1 件。向日葵 GIF 补录自 11 月 9 日 Runway 原文。
