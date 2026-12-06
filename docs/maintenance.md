@@ -63,6 +63,22 @@ npm start
 
 面向 `main` 的 PR 运行检查、lint 和 Pages 构建，并用 `git diff --exit-code --stat` 确认受控的派生文件已随源数据提交。PR 不下载视频、不部署，也没有 Pages 写权限。[Pages 工作流](../.github/workflows/pages.yml) 在推送 `main` 或手动发布时才获取并校验完整播放文件，再部署。部署后核对公开 JSON、双语详情、metadata、截图和媒体地址；必要时全量 GET 新视频并比对 hash。
 
+## 内容验证（2026-12-06）
+
+覆盖北京时间 12 月 5 日和 6 日。新增 14 件 Astra 和 3 件 Claude Fable 5.2，其中 5 日首发 9 件、6 日首发 8 件。蒸汽火车和 Toycraft 各补一段新录像，目录共 778 条。
+
+| 范围 | 实际检查 |
+| --- | --- |
+| X 完整录像 | 13 段各保留最高码率原版和原平台播放版，26 个 MP4 共 401,777,637 字节。执行 FFmpeg 全长解码，GitHub 返回的 44 个 Release 附件尺寸与 SHA-256 均匹配。 [媒体 Release](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-06) |
+| B 站原片 | 5 个新案例和 Toycraft 的原片均通过全长解码，Chrome 在原作者页验证实际起播，其中 Toycraft 实机长 30 分 47.7 秒。 |
+| 演示与工程 | 九龙城寨浏览器实测按 4 显示八组拆解标注，13 项源码 ZIP 通过 CRC，24.07 秒作者展示片通过全长解码。 |
+| 模型与动图 | 两件标为 GPT-6.3 Astra 的作品记录作者自己的灰测或路由标注。ChatCut 原有 9 帧 GIF 在分类和详情的自动播放、暂停、恢复和减少动态效果设置均实测通过。 |
+| 构建 | `npm.cmd run catalog`、`npm.cmd run check` 和 `npm.cmd run lint` 通过，共 35 项测试。普通和 Pages 子路径构建各核查 1,608 个静态页、34,840 条本地引用、778 份详情 JSON 与 1,609 个 sitemap URL。 |
+| 浏览器 | `node work/2026-12-06/browser-qa.mjs` 本地通过 25 项检查。13 段新录像、四段历史录像和一个详情弹窗播到结尾。桌面、手机和窄屏无横向溢出，控制台错误与警告均为零。 |
+| 发布体积 | Pages 内容估算为 991,742,080 字节，包含 405 段旧播放文件。新增 13 段通过本仓库 Release 播放。 |
+
+中英文 README 更新了预览和跳转。 [四张实拍](media/README.md)
+
 ## 内容验证（2026-12-04）
 
 新增 11 件 Astra、2 件 Claude Fable 5.2 和 1 件原生 GIF。三维作品中，12 月 4 日原帖 5 件、12 月 3 日 8 件。另补录 ChatCut 11 月 15 日发布的 ON AIR 动图和《Serpent’s Sun》的后续录像，目录共 761 条。

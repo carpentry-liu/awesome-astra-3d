@@ -2,6 +2,28 @@
 
 按本库收录日期排列，不等同于作品首次发布日期。更新由事实源生成。[浏览网站](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection) · [收录规则](CONTRIBUTING.md)
 
+## 2026-12-06 · 17 个案例
+
+| 作品 / Example | 作者 | 可用材料 |
+| --- | --- | --- |
+| [从暗巷拆开九龙城寨 / An Exploded View of Kowloon Walled City](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-kowloon-walled-city/) | Fini.Yang / @FiniYang | 源码 / 工程 · 演示入口 · 完整视频 · 提示词 / 过程 |
+| [雨滴从 Exuvia 的玻璃按钮滑落 / Exuvia: Rain on a 3D Robot and Its UI](https://carpentry-liu.github.io/awesome-astra-3d/cases/mengto-rain-robot/) | Meng To / @MengTo | 完整视频 · 提示词 / 过程 |
+| [同一座花房的人工与 Astra 两版 / One Glasshouse Brief, Two Blender Scenes](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-human-astra-blender/) | 大鹅追鸭 | 作者展示 |
+| [金沙酒店天台的悬浮泳池 / A Floating Cutaway of Marina Bay Sands](https://carpentry-liu.github.io/awesome-astra-3d/cases/diego-marina-bay-infinity/) | Diego \| AI 🚀 - e/acc / @diegocabezas01 | 完整视频 · 提示词 / 过程 |
+| [Blender 机库里的飞机短片 / A Blender Hangar Film with an AI-Assisted Workflow](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-zhang-aircraft-animation/) | zhangfyart | 作者展示 |
+| [飞进《星际穿越》的库珀空间站 / Fly into Interstellar’s Cooper Station](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-gargantua-cooper-station/) | Fini.Yang / @FiniYang | 完整视频 |
+| [穿越树林与瓦顶的 FPV 镜头 / An FPV Flythrough over a Woodland Pavilion](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-forma-drone-scene/) | 断肠人在刷牙z | 作者展示 |
+| [用 Rust 做 G1 动作跟踪 / Rust-Based G1 Motion Tracking on Apple Metal](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-surprise-mimic/) | 美得清新不流俗 | 源码 / 工程 |
+| [黄色角色在海岸圆台骑车 / A Yellow Cyclist on a Coastal Diorama](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-frog-bike/) | 璃橴 | 作者展示 |
+| [雷雨夜的黄铜行星仪 / Four Brass Orreries in a Victorian Observatory](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-victorian-orrery/) | Teddy / @Teddyaisi | 完整视频 |
+| [四个模型拍小马过溪 / Four Model Takes on a Foal Crossing a Stream](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-stream-horses/) | Tony / @EnvolDev | 完整视频 |
+| [果冻鱿鱼的拖拽和变色 / A Jelly Squid Changes Color and Wobbles](https://carpentry-liu.github.io/awesome-astra-3d/cases/vib3-jelly-squid/) | Vib3Coded / @vib3coded | 完整视频 |
+| [两版轨道空间站的内外景 / Two Takes on an Orbital Space Station](https://carpentry-liu.github.io/awesome-astra-3d/cases/vib3-orbital-station/) | Vib3Coded / @vib3coded | 完整视频 |
+| [月夜城堡的两次龙降落 / Two Dragons Land on a Moonlit Castle](https://carpentry-liu.github.io/awesome-astra-3d/cases/spinzu-castle-dragon/) | Spinzu / @Spinzu | 完整视频 |
+| [河谷城镇的中世纪晨光 / Morning Light in a Medieval River Town](https://carpentry-liu.github.io/awesome-astra-3d/cases/kenny-river-valley-town/) | Kenny1st / @0xKenny1st | 完整视频 · Fable 5.2 |
+| [红海礁湖上的蝠鲼别墅 / Manta-Shaped Villas over a Red Sea Reef](https://carpentry-liu.github.io/awesome-astra-3d/cases/kenny-manta-reef-resort/) | Kenny1st / @0xKenny1st | 完整视频 · Fable 5.2 |
+| [海岸赛车换上 Tripo 车模 / A Coastal Racer Before and After Tripo Cars](https://carpentry-liu.github.io/awesome-astra-3d/cases/vib3-coastal-tripo-race/) | Vib3Coded / @vib3coded | 完整视频 · Fable 5.2 |
+
 ## 2026-12-04 · 14 个案例
 
 | 作品 / Example | 作者 | 可用材料 |

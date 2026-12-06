@@ -39038,6 +39038,628 @@
         }
       ],
       "scope": "December 4 original posts, Bilibili, original GIF, author ZIP and two interactive checks"
+    },
+    {
+      "checkedAt": "2026-12-06",
+      "round": "daily",
+      "addedCaseIds": [
+        "fini-kowloon-walled-city",
+        "mengto-rain-robot",
+        "bili-human-astra-blender",
+        "diego-marina-bay-infinity",
+        "bili-zhang-aircraft-animation",
+        "fini-gargantua-cooper-station",
+        "bili-forma-drone-scene",
+        "bili-surprise-mimic",
+        "bili-frog-bike",
+        "teddy-victorian-orrery",
+        "envol-stream-horses",
+        "vib3-jelly-squid",
+        "vib3-orbital-station",
+        "spinzu-castle-dragon",
+        "kenny-river-valley-town",
+        "kenny-manta-reef-resort",
+        "vib3-coastal-tripo-race"
+      ],
+      "updatedCaseIds": [
+        "envol-iron-viaduct",
+        "yangzi-toycraft-bear"
+      ],
+      "previewChecks": [
+        {
+          "key": "kowloon-walled-cover",
+          "url": "https://lab.finiyang.com/play/kowloon-walled-astra/cover.jpg",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "4837d0c3db3b1432a2bd7423a41460d53671821192daa43c4714f6ba79c0a7d2",
+          "bytes": 154041,
+          "dimensions": [
+            1280,
+            720
+          ],
+          "contentType": "image/jpeg",
+          "decoded": true,
+          "caseId": "fini-kowloon-walled-city",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "fini-kowloon-walled-city",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "fini-kowloon-walled-city-preview.jpg",
+          "sourceUrl": "https://x.com/FiniYang/status/2129047851720474944",
+          "timestampSeconds": 19.232,
+          "archiveOrdinal": 1,
+          "bytes": 182207,
+          "sha256": "f0b27ab5f24305d96fc8cafa78ded1f40048045bb09596c6218f1708b9d00887",
+          "dimensions": [
+            1200,
+            1470
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 839174309,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/fini-kowloon-walled-city-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "mengto-rain-robot",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "mengto-rain-robot-preview.jpg",
+          "sourceUrl": "https://x.com/MengTo/status/2129137723466539450",
+          "timestampSeconds": 30.8,
+          "archiveOrdinal": 1,
+          "bytes": 110714,
+          "sha256": "51483cc623503336ca17ca0df25e0a6f38087fbc097e4b6d706e2f58502ea558",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 839174460,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/mengto-rain-robot-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bili-human-astra-blender",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bili-human-astra-blender-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV14oCTz8EZ7/",
+          "timestampSeconds": 68,
+          "archiveOrdinal": 1,
+          "bytes": 135110,
+          "sha256": "b16f60b26f91e87cf3e869793abdce7693838455628c56ba7d297e52cb822289",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 839174375,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/bili-human-astra-blender-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "diego-marina-bay-infinity",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "diego-marina-bay-infinity-preview.jpg",
+          "sourceUrl": "https://x.com/diegocabezas01/status/2129199610413388192",
+          "timestampSeconds": 18.841,
+          "archiveOrdinal": 1,
+          "bytes": 69623,
+          "sha256": "e103401c1b40d212fb684eb1fdfb7d21560e4bf748afdbc7bd04716e53aabb76",
+          "dimensions": [
+            1200,
+            658
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 839174534,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/diego-marina-bay-infinity-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bili-zhang-aircraft-animation",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bili-zhang-aircraft-animation-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1pPkezoE6s/",
+          "timestampSeconds": 44.751,
+          "archiveOrdinal": 1,
+          "bytes": 97786,
+          "sha256": "2629a1abcbd22f5edcffc4f7f078bf0f5fccd18bc35fc720e198566643c6f7d4",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 839174523,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/bili-zhang-aircraft-animation-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "fini-gargantua-cooper-station",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "fini-gargantua-cooper-station-preview.jpg",
+          "sourceUrl": "https://x.com/FiniYang/status/2129293127714324836",
+          "timestampSeconds": 30.4,
+          "archiveOrdinal": 1,
+          "bytes": 81191,
+          "sha256": "3ffb4de9aaa673b746e05d14274cafc654f733223aef41edca604be15a91460d",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 839174521,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/fini-gargantua-cooper-station-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bili-forma-drone-scene",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bili-forma-drone-scene-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1CZCAzGEZG/",
+          "timestampSeconds": 13.5,
+          "archiveOrdinal": 1,
+          "bytes": 199070,
+          "sha256": "0580fd7cadc68245f20a298688322f65b7de874a532d8f21f9afd1898e83be74",
+          "dimensions": [
+            1200,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 839174296,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/bili-forma-drone-scene-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bili-surprise-mimic",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bili-surprise-mimic-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1hsCPz9EL9/",
+          "timestampSeconds": 74.966,
+          "archiveOrdinal": 1,
+          "bytes": 27755,
+          "sha256": "9c9143fc716e3bed4ab79ea88a5f75ee3e11bebf78dd4facf3a11de85e7e4422",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 839174591,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/bili-surprise-mimic-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bili-frog-bike",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bili-frog-bike-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1YECPzZErj/",
+          "timestampSeconds": 8.3,
+          "archiveOrdinal": 1,
+          "bytes": 276286,
+          "sha256": "7249d37c39dffff1520c3500b84a6c0908a8a3c099134bdb673749d28ec85679",
+          "dimensions": [
+            1200,
+            2676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 839174140,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/bili-frog-bike-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "teddy-victorian-orrery",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "teddy-victorian-orrery-preview.jpg",
+          "sourceUrl": "https://x.com/Teddyaisi/status/2129068450081292694",
+          "timestampSeconds": 11.2,
+          "archiveOrdinal": 1,
+          "bytes": 220105,
+          "sha256": "c963e01c8bb533da989ff0c5449fb3c90b0b27b2b3f6f9b24fe6162659134002",
+          "dimensions": [
+            1200,
+            1200
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 839174247,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/teddy-victorian-orrery-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "envol-stream-horses",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "envol-stream-horses-preview.jpg",
+          "sourceUrl": "https://x.com/EnvolDev/status/2129261414904922309",
+          "timestampSeconds": 14.0,
+          "archiveOrdinal": 1,
+          "bytes": 130025,
+          "sha256": "da3b91d634439fdaecf6f8f41685c1d0864acd6d7409cd2bb6b9ca7f6fc4d496",
+          "dimensions": [
+            1200,
+            1070
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 839174384,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/envol-stream-horses-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "vib3-jelly-squid",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "vib3-jelly-squid-preview.jpg",
+          "sourceUrl": "https://x.com/vib3coded/status/2129359644329910463",
+          "timestampSeconds": 5.8,
+          "archiveOrdinal": 1,
+          "bytes": 42005,
+          "sha256": "efea302e445cb8df1f4723213904da7d7b4c72403316e9f6cb5fca0135ab2b24",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 839174547,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/vib3-jelly-squid-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "vib3-orbital-station",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "vib3-orbital-station-preview.jpg",
+          "sourceUrl": "https://x.com/vib3coded/status/2128906056843632815",
+          "timestampSeconds": 16.0,
+          "archiveOrdinal": 1,
+          "bytes": 158700,
+          "sha256": "fdee3fc3859ac59d5cd49f3bb397e621fd7c554a8cc6010165d28d5d8ed8e7e8",
+          "dimensions": [
+            1200,
+            1500
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 839174303,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/vib3-orbital-station-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "spinzu-castle-dragon",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "spinzu-castle-dragon-preview.jpg",
+          "sourceUrl": "https://x.com/Spinzu/status/2128937804100944289",
+          "timestampSeconds": 6.44,
+          "archiveOrdinal": 1,
+          "bytes": 141282,
+          "sha256": "1331a6290f7b01a711121e9c6dcc67b162f2e35e41b12badb7867c2023e23a64",
+          "dimensions": [
+            1200,
+            1500
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 839174380,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/spinzu-castle-dragon-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "kenny-river-valley-town",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "kenny-river-valley-town-preview.jpg",
+          "sourceUrl": "https://x.com/0xKenny1st/status/2129325334570909866",
+          "timestampSeconds": 2.033,
+          "archiveOrdinal": 1,
+          "bytes": 106432,
+          "sha256": "7de6f84a57521add1c0c44d953a37d19b6ae1775f2a2575106df1c76cba815de",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 839174465,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/kenny-river-valley-town-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "kenny-manta-reef-resort",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "kenny-manta-reef-resort-preview.jpg",
+          "sourceUrl": "https://x.com/0xKenny1st/status/2128968125031039373",
+          "timestampSeconds": 9.386,
+          "archiveOrdinal": 1,
+          "bytes": 144532,
+          "sha256": "eb3596a65b728f8ece5863f3361584f618fbea85fc014688949f25d87b55b7b6",
+          "dimensions": [
+            1200,
+            2130
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 839174308,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/kenny-manta-reef-resort-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "vib3-coastal-tripo-race",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "vib3-coastal-tripo-race-preview.jpg",
+          "sourceUrl": "https://x.com/vib3coded/status/2129178128782127250",
+          "timestampSeconds": 5.614,
+          "archiveOrdinal": 1,
+          "bytes": 122780,
+          "sha256": "ed495dee3f88392c4afbf5893a1b656cf0da56dd48f72bcb5765d0d65a07d9b4",
+          "dimensions": [
+            1200,
+            1476
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 839174450,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/vib3-coastal-tripo-race-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "envol-iron-viaduct",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "envol-iron-viaduct-2-preview.jpg",
+          "sourceUrl": "https://x.com/EnvolDev/status/2128889063713419755",
+          "timestampSeconds": 20.0,
+          "archiveOrdinal": 2,
+          "bytes": 233954,
+          "sha256": "48b06880e5ac286bbe338e0ec7b6bbdde4a1d3e124c7ce4675368d31a1c207ac",
+          "dimensions": [
+            1200,
+            2130
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 839174242,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/envol-iron-viaduct-2-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        }
+      ],
+      "sourceChecks": [
+        {
+          "caseId": "fini-kowloon-walled-city",
+          "sourceUrl": "https://x.com/FiniYang/status/2129047851720474944",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-05T10:58:58+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128886266745794560",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "mengto-rain-robot",
+          "sourceUrl": "https://x.com/MengTo/status/2129137723466539450",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-05T16:56:05+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2129137586602135552",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "diego-marina-bay-infinity",
+          "sourceUrl": "https://x.com/diegocabezas01/status/2129199610413388192",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-05T21:02:00+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128936779969409024",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "fini-gargantua-cooper-station",
+          "sourceUrl": "https://x.com/FiniYang/status/2129293127714324836",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-06T03:13:36+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2129292702558699521",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "teddy-victorian-orrery",
+          "sourceUrl": "https://x.com/Teddyaisi/status/2129068450081292694",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-05T12:20:49+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2129066770086699008",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "envol-stream-horses",
+          "sourceUrl": "https://x.com/EnvolDev/status/2129261414904922309",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-06T01:07:35+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2129260578975965184",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "vib3-jelly-squid",
+          "sourceUrl": "https://x.com/vib3coded/status/2129359644329910463",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-06T07:37:55+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2129358793242787840",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "vib3-orbital-station",
+          "sourceUrl": "https://x.com/vib3coded/status/2128906056843632815",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-05T01:35:31+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128905101133701120",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "spinzu-castle-dragon",
+          "sourceUrl": "https://x.com/Spinzu/status/2128937804100944289",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-05T03:41:40+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128937696840007680",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "kenny-river-valley-town",
+          "sourceUrl": "https://x.com/0xKenny1st/status/2129325334570909866",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-06T05:21:35+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2129325269483687936",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "kenny-manta-reef-resort",
+          "sourceUrl": "https://x.com/0xKenny1st/status/2128968125031039373",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-05T05:42:09+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128967640941027328",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "vib3-coastal-tripo-race",
+          "sourceUrl": "https://x.com/vib3coded/status/2129178128782127250",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-05T19:36:38+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2129177176956088320",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "envol-iron-viaduct",
+          "sourceUrl": "https://x.com/EnvolDev/status/2128889063713419755",
+          "archiveOrdinal": 2,
+          "createdAtShanghai": "2026-12-05T00:28:00+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2128887466799333382",
+          "originalHtmlMediaMatched": true
+        }
+      ],
+      "authorDemos": [
+        {
+          "caseId": "fini-kowloon-walled-city",
+          "url": "https://lab.finiyang.com/play/kowloon-walled-astra/",
+          "checkedAt": "2026-12-06",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "Digit4",
+          "result": "Exploded view with eight callouts, from Kai Tak approach to foundations and water pipes",
+          "sourceArchiveCrcChecked": true
+        },
+        {
+          "caseId": "mengto-rain-robot",
+          "url": "https://threeui.com/landing-pages/exuvia",
+          "checkedAt": "2026-12-06",
+          "httpStatus": 200,
+          "canvasRendered": false,
+          "result": "The published description loaded. The live renderer did not load in the test."
+        }
+      ],
+      "sourceDownloads": [
+        {
+          "key": "kowloon-walled-source",
+          "url": "https://lab.finiyang.com/play/kowloon-walled-astra/source.zip",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "af39983d40c4d6809dd42161f1fefe07bc5497e2e5c47d477ce157b450b15606",
+          "bytes": 42538,
+          "entries": 13,
+          "crcChecked": true,
+          "caseId": "fini-kowloon-walled-city"
+        },
+        {
+          "key": "kowloon-walled-showcase",
+          "url": "https://lab.finiyang.com/play/kowloon-walled-astra/showcase.mp4",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "f9b4f313f9feb904a2b78ef930edea1040320916d08f83af90fe6478d5d3bb46",
+          "bytes": 3545130,
+          "durationSeconds": 24.07,
+          "decoded": true,
+          "contentType": "video/mp4",
+          "caseId": "fini-kowloon-walled-city"
+        }
+      ],
+      "scope": "December 5 and 6 original sources, six Bilibili playback checks, and author source links"
     }
   ]
 }
