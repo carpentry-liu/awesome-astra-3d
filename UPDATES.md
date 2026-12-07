@@ -2,6 +2,29 @@
 
 按本库收录日期排列，不等同于作品首次发布日期。更新由事实源生成。[浏览网站](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection) · [收录规则](CONTRIBUTING.md)
 
+## 2026-12-07 · 18 个案例
+
+| 作品 / Example | 作者 | 可用材料 |
+| --- | --- | --- |
+| [穿过云海仰看昆仑天宫 / Look Up at Kunlun Palace from a Bridge in the Clouds](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-kunlun-palace/) | Fini.Yang / @FiniYang | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [切开夜色街区看地下地铁 / Cut Away a City Block to Reveal Its Subway at Night](https://carpentry-liu.github.io/awesome-astra-3d/cases/diego-night-subway/) | Diego \| AI 🚀 - e/acc / @diegocabezas01 | 完整视频 · 提示词 / 过程 |
+| [从伞体到微丝，拆看绮缘水母 / Seven Visible Layers of the Frilled Jellyfish](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-jellyfish-layers/) | Fini.Yang / @FiniYang | 完整视频 |
+| [拆开《流浪地球》的领航员号 / An Exploded View of The Wandering Earth’s Navigator Station](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-navigator-station/) | Fini.Yang / @FiniYang | 源码 / 工程 · 演示入口 · 完整视频 · 提示词 / 过程 |
+| [戳一戳，果冻河豚鼓起来 / Poke a Jelly Pufferfish and Watch It Inflate](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-puffer-jelly/) | Fini.Yang / @FiniYang | 源码 / 工程 · 演示入口 · 完整视频 · 提示词 / 过程 |
+| [四版雪夜温泉旅馆 / Four Snowy Onsen Dioramas at Midnight](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-snowy-onsen/) | Teddy / @teddyaisi | 完整视频 |
+| [从岸上到水下的海啸短片 / A First-Person Tsunami in Three.js](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-pancake-tsunami/) | Pancake_Reserve | 作者展示 |
+| [走进海边的旧天文台 / Inside an Old Coastal Observatory](https://carpentry-liu.github.io/awesome-astra-3d/cases/lexn-coastal-observatory/) | Leon Lin / @LexnLin | 完整视频 |
+| [在网页风洞里观察激波 / Watching Shock Patterns in a Web-Based Schlieren Tunnel](https://carpentry-liu.github.io/awesome-astra-3d/cases/alesha-schlieren-wind-tunnel/) | Alexey Fateev / @superalesha | 完整视频 |
+| [同一句话做京都的六条雨巷 / Six Blender Takes on a Rainy Kyoto Alley](https://carpentry-liu.github.io/awesome-astra-3d/cases/mizugame-kyoto-alleys/) | MizuGame / @mizugame_22 | 完整视频 |
+| [从卫星碎片到行星环 / From Satellite Debris to a Planetary Ring](https://carpentry-liu.github.io/awesome-astra-3d/cases/vekn-tidal-ring-formation/) | VkDream / @VeknQAQ | 完整视频 |
+| [把风浪和灯塔装进一只玻璃瓶 / A Lighthouse and Sailing Ship Inside a Glass Bottle](https://carpentry-liu.github.io/awesome-astra-3d/cases/cfeng-bottle-world/) | CF长风 / @cfenghub | 完整视频 |
+| [雪雾中的两版冰面拉力赛 / Two Takes on an Ice Rally in Snow and Fog](https://carpentry-liu.github.io/awesome-astra-3d/cases/promptcat-ice-rally/) | PromptCat / @pr0mptcat | 完整视频 |
+| [佩丽卡在雨夜骑行 / Pelika Cycles into a Rainy Night](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-pelika-bike/) | supercoko | 作者展示 |
+| [给 GPT 做一个紫发三维虚拟形象 / A Purple-Haired 3D Avatar for GPT](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-gpt-avatar/) | nbd假的大会员 | 作者展示 |
+| [夕阳下的中世纪港口 / A Medieval Harbor at Golden Hour](https://carpentry-liu.github.io/awesome-astra-3d/cases/kenny-medieval-port/) | Kenny1st / @0xKenny1st | 完整视频 · Fable 5.2 |
+| [走进可组合的三维花园 / Walk Through a Composable Three.js Garden](https://carpentry-liu.github.io/awesome-astra-3d/cases/chetan-composable-garden/) | Chetan Ankola / @chetanankola | 完整视频 · Fable 5.2 |
+| [转动磁带卷轴的透明贴纸 / A Transparent Cassette Sticker with Spinning Reels](https://carpentry-liu.github.io/awesome-astra-3d/cases/chatcut-flare-cassette-sticker/) | ChatCut | GIF 动图（独立分组） · 提示词 / 过程 |
+
 ## 2026-12-06 · 17 个案例
 
 | 作品 / Example | 作者 | 可用材料 |

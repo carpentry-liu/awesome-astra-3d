@@ -39660,6 +39660,769 @@
         }
       ],
       "scope": "December 5 and 6 original sources, six Bilibili playback checks, and author source links"
+    },
+    {
+      "checkedAt": "2026-12-07",
+      "round": "daily",
+      "addedCaseIds": [
+        "fini-kunlun-palace",
+        "diego-night-subway",
+        "fini-jellyfish-layers",
+        "fini-navigator-station",
+        "fini-puffer-jelly",
+        "teddy-snowy-onsen",
+        "bili-pancake-tsunami",
+        "lexn-coastal-observatory",
+        "alesha-schlieren-wind-tunnel",
+        "mizugame-kyoto-alleys",
+        "vekn-tidal-ring-formation",
+        "cfeng-bottle-world",
+        "promptcat-ice-rally",
+        "bili-pelika-bike",
+        "bili-gpt-avatar",
+        "kenny-medieval-port",
+        "chetan-composable-garden",
+        "chatcut-flare-cassette-sticker"
+      ],
+      "updatedCaseIds": [],
+      "previewChecks": [
+        {
+          "key": "kunlun-palace-cover",
+          "url": "https://lab.finiyang.com/play/kunlun-palace-astra/cover.jpg",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "94697a279f9fdf381151154d161a4a127689a85ce20967ced193b1f579f42d92",
+          "bytes": 246526,
+          "dimensions": [
+            1440,
+            810
+          ],
+          "contentType": "image/jpeg",
+          "decoded": true,
+          "caseId": "fini-kunlun-palace",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "diego-night-subway",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "diego-night-subway-preview.jpg",
+          "sourceUrl": "https://x.com/diegocabezas01/status/2129638501801144751",
+          "timestampSeconds": 39.088,
+          "archiveOrdinal": 1,
+          "bytes": 109931,
+          "sha256": "950d52148c43d92f86d1d4471790df9dcc6c7f3a7e11f336fd6a9c83d3e2e965",
+          "dimensions": [
+            1200,
+            658
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 843505921,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/diego-night-subway-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "fini-jellyfish-layers",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "fini-jellyfish-layers-preview.jpg",
+          "sourceUrl": "https://x.com/FiniYang/status/2129754671460016167",
+          "timestampSeconds": 20.8,
+          "archiveOrdinal": 1,
+          "bytes": 96479,
+          "sha256": "9bfd0c4a18de3f9d4f1014c1241605fdd4fa058a25d10dbbbc207d9d46772ca8",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 843506139,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/fini-jellyfish-layers-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "fini-jellyfish-layers",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "fini-jellyfish-layers-2-preview.jpg",
+          "sourceUrl": "https://x.com/FiniYang/status/2129754926989656223",
+          "timestampSeconds": 4.497,
+          "archiveOrdinal": 2,
+          "bytes": 54642,
+          "sha256": "8fef2a34bdf074ce30965f8e44a674dc5af7f0e04992e9a7189e6c502d591c4f",
+          "dimensions": [
+            1200,
+            912
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 843506297,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/fini-jellyfish-layers-2-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "key": "navigator-station-cover",
+          "url": "https://lab.finiyang.com/play/navigator-station-astra/cover.jpg",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "140af43b9f82b376e29758bb34840ee41d5fc919ae1b528f85b03fb2250f2b82",
+          "bytes": 240781,
+          "dimensions": [
+            1440,
+            810
+          ],
+          "contentType": "image/jpeg",
+          "decoded": true,
+          "caseId": "fini-navigator-station",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "fini-navigator-station",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "fini-navigator-station-preview.jpg",
+          "sourceUrl": "https://x.com/FiniYang/status/2129454274044133750",
+          "timestampSeconds": 22.4,
+          "archiveOrdinal": 1,
+          "bytes": 108803,
+          "sha256": "dd2304eee199412539ed6653b610f355f15f857b8675f2f8f400b1893c4e1454",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 843505971,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/fini-navigator-station-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "fini-navigator-station",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "fini-navigator-station-2-preview.jpg",
+          "sourceUrl": "https://x.com/FiniYang/status/2129492154401624361",
+          "timestampSeconds": 8.12,
+          "archiveOrdinal": 2,
+          "bytes": 248014,
+          "sha256": "af79ae5f84f44a2b53ecd5e9dac77d4f4873e6c2dec933c37221bfd95277fe4f",
+          "dimensions": [
+            1200,
+            1470
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 843505819,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/fini-navigator-station-2-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "key": "puffer-jelly-cover",
+          "url": "https://lab.finiyang.com/play/puffer-jelly-astra/cover.jpg",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "e4ee22d52a932eeb49219d14bc379bb635563057c5c81808dd4a51d05f2ac677",
+          "bytes": 55638,
+          "dimensions": [
+            960,
+            540
+          ],
+          "contentType": "image/jpeg",
+          "decoded": true,
+          "caseId": "fini-puffer-jelly",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "fini-puffer-jelly",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "fini-puffer-jelly-preview.jpg",
+          "sourceUrl": "https://x.com/FiniYang/status/2129611977307643910",
+          "timestampSeconds": 7.569,
+          "archiveOrdinal": 1,
+          "bytes": 55936,
+          "sha256": "4641d6d520781f3df0c87eb8c9afff4ebd63eebd38fb024aa9991ca785a6436e",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 843506280,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/fini-puffer-jelly-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "teddy-snowy-onsen",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "teddy-snowy-onsen-preview.jpg",
+          "sourceUrl": "https://x.com/teddyaisi/status/2129682299402752085",
+          "timestampSeconds": 11.2,
+          "archiveOrdinal": 1,
+          "bytes": 182664,
+          "sha256": "e5aad4e220a7bc18867417ed838e51940962765c8142b1bf318b4876e73cdec1",
+          "dimensions": [
+            1200,
+            1200
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 843505798,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/teddy-snowy-onsen-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bili-pancake-tsunami",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bili-pancake-tsunami-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1CMCgzfEvc/",
+          "timestampSeconds": 7.2,
+          "archiveOrdinal": 1,
+          "bytes": 107762,
+          "sha256": "d5ac08a0ac79ea402df8b1608fbb29196571ce51d174102417b907896d00dc99",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 843505996,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/bili-pancake-tsunami-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "lexn-coastal-observatory",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "lexn-coastal-observatory-preview.jpg",
+          "sourceUrl": "https://x.com/LexnLin/status/2129656420106997770",
+          "timestampSeconds": 11.6,
+          "archiveOrdinal": 1,
+          "bytes": 103113,
+          "sha256": "300e318243c44765af3529ffe8e44afe28717c2ff3ad15ebb13b3b6ac4bb1670",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 843506047,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/lexn-coastal-observatory-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "alesha-schlieren-wind-tunnel",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "alesha-schlieren-wind-tunnel-preview.jpg",
+          "sourceUrl": "https://x.com/superalesha/status/2129742221045837978",
+          "timestampSeconds": 24.0,
+          "archiveOrdinal": 1,
+          "bytes": 62142,
+          "sha256": "1e9ef6e15ceb54593311027b1b685c8c3a55dddd02669e8a696149cf14cf53af",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 843506217,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/alesha-schlieren-wind-tunnel-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "mizugame-kyoto-alleys",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "mizugame-kyoto-alleys-preview.jpg",
+          "sourceUrl": "https://x.com/mizugame_22/status/2129553946456846624",
+          "timestampSeconds": 5.628,
+          "archiveOrdinal": 1,
+          "bytes": 115060,
+          "sha256": "d63b5d29d653a2e39c1537dc8c4e16ddd9ea81029a52532ea7ee20f2932302bb",
+          "dimensions": [
+            1200,
+            1120
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 843505913,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/mizugame-kyoto-alleys-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "vekn-tidal-ring-formation",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "vekn-tidal-ring-formation-preview.jpg",
+          "sourceUrl": "https://x.com/VeknQAQ/status/2129398917817381027",
+          "timestampSeconds": 36.0,
+          "archiveOrdinal": 1,
+          "bytes": 99141,
+          "sha256": "de1e3d5073b84e1833579dcac20ca1dc320da275a3b73f37b8cf8c444ab52989",
+          "dimensions": [
+            1200,
+            750
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 843506048,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/vekn-tidal-ring-formation-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "cfeng-bottle-world",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "cfeng-bottle-world-preview.jpg",
+          "sourceUrl": "https://x.com/cfenghub/status/2129400134681382945",
+          "timestampSeconds": 9.445,
+          "archiveOrdinal": 1,
+          "bytes": 69689,
+          "sha256": "7c8c29f7b4c76d58c3799f2194ac214704cba898e8fadf865c908345025f920c",
+          "dimensions": [
+            1200,
+            628
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 843506227,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/cfeng-bottle-world-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "promptcat-ice-rally",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "promptcat-ice-rally-preview.jpg",
+          "sourceUrl": "https://x.com/pr0mptcat/status/2129349900185858255",
+          "timestampSeconds": 20.0,
+          "archiveOrdinal": 1,
+          "bytes": 114204,
+          "sha256": "8c62370e91cc934ef7e4b8b11c7c3e70d20ba6bd30b7234251bfd6bf4d9abdeb",
+          "dimensions": [
+            1200,
+            1496
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 843505906,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/promptcat-ice-rally-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bili-pelika-bike",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bili-pelika-bike-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1xSCGzzEkW/",
+          "timestampSeconds": 25.918,
+          "archiveOrdinal": 1,
+          "bytes": 98830,
+          "sha256": "1a9e9b6003cc15342abe48bb5f229915102be15dd6b96c53bbc146705158c768",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 843506052,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/bili-pelika-bike-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bili-gpt-avatar",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bili-gpt-avatar-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1VtCMzuEsm/",
+          "timestampSeconds": 14.182,
+          "archiveOrdinal": 1,
+          "bytes": 98715,
+          "sha256": "1eda160f6457d4b65a206714bb007cbd44d105f9cf3c7386ee0d499087c69bb6",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 843506159,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/bili-gpt-avatar-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "kenny-medieval-port",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "kenny-medieval-port-preview.jpg",
+          "sourceUrl": "https://x.com/0xKenny1st/status/2129680251663864009",
+          "timestampSeconds": 2.033,
+          "archiveOrdinal": 1,
+          "bytes": 108382,
+          "sha256": "9b06544334d4cfdacb640a4be76c7bf57a1e212749d5906005196b486322be7a",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 843505993,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/kenny-medieval-port-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "chetan-composable-garden",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "chetan-composable-garden-preview.jpg",
+          "sourceUrl": "https://x.com/chetanankola/status/2129498931055001721",
+          "timestampSeconds": 44.776,
+          "archiveOrdinal": 1,
+          "bytes": 78188,
+          "sha256": "c953486888dab16142cfe3ab921ddc60fa5c9871fc4b980ced82b9ebc3a587e1",
+          "dimensions": [
+            1200,
+            870
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 843506136,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/chetan-composable-garden-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "chatcut-flare-cassette-sticker",
+          "kind": "frame",
+          "mediaKind": "gif-first-frame",
+          "filename": "chatcut-flare-cassette-sticker-preview.jpg",
+          "sourceUrl": "https://chatcut.io/blog/images/gpt-image-2-6/t04-cassette-sticker.gif",
+          "timestampSeconds": 0,
+          "archiveOrdinal": 1,
+          "bytes": 134867,
+          "sha256": "65c029366f7254f2bc915a396f9e0f1cbdeab1a53c4822b48eccada67e3907f3",
+          "dimensions": [
+            960,
+            960
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 843505835,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/chatcut-flare-cassette-sticker-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        }
+      ],
+      "sourceChecks": [
+        {
+          "caseId": "diego-night-subway",
+          "sourceUrl": "https://x.com/diegocabezas01/status/2129638501801144751",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-07T02:06:00+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2129411932213948416",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "fini-jellyfish-layers",
+          "sourceUrl": "https://x.com/FiniYang/status/2129754671460016167",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-07T09:47:37+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2129616815764500480",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "fini-jellyfish-layers",
+          "sourceUrl": "https://x.com/FiniYang/status/2129754926989656223",
+          "archiveOrdinal": 2,
+          "createdAtShanghai": "2026-12-07T09:48:38+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2129754866872713216",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "fini-navigator-station",
+          "sourceUrl": "https://x.com/FiniYang/status/2129454274044133750",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-06T13:53:56+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2129453604494860288",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "fini-navigator-station",
+          "sourceUrl": "https://x.com/FiniYang/status/2129492154401624361",
+          "archiveOrdinal": 2,
+          "createdAtShanghai": "2026-12-06T16:24:28+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2129490707928719360",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "fini-puffer-jelly",
+          "sourceUrl": "https://x.com/FiniYang/status/2129611977307643910",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-07T00:20:36+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2129611279174082560",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "teddy-snowy-onsen",
+          "sourceUrl": "https://x.com/teddyaisi/status/2129682299402752085",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-07T05:00:02+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2129612170321399808",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "lexn-coastal-observatory",
+          "sourceUrl": "https://x.com/LexnLin/status/2129656420106997770",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-07T03:17:12+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2129656024495702016",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "alesha-schlieren-wind-tunnel",
+          "sourceUrl": "https://x.com/superalesha/status/2129742221045837978",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-07T08:58:08+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2129742185742438400",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "mizugame-kyoto-alleys",
+          "sourceUrl": "https://x.com/mizugame_22/status/2129553946456846624",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-06T20:30:00+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2127526407429566464",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "vekn-tidal-ring-formation",
+          "sourceUrl": "https://x.com/VeknQAQ/status/2129398917817381027",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-06T10:13:58+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2129398410088488960",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "cfeng-bottle-world",
+          "sourceUrl": "https://x.com/cfenghub/status/2129400134681382945",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-06T10:18:49+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2129396904471801856",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "promptcat-ice-rally",
+          "sourceUrl": "https://x.com/pr0mptcat/status/2129349900185858255",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-06T06:59:12+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2129349512040747008",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "kenny-medieval-port",
+          "sourceUrl": "https://x.com/0xKenny1st/status/2129680251663864009",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-07T04:51:54+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2129680174606118912",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "chetan-composable-garden",
+          "sourceUrl": "https://x.com/chetanankola/status/2129498931055001721",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-06T16:51:23+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2129495751839670272",
+          "originalHtmlMediaMatched": true
+        }
+      ],
+      "authorDemos": [
+        {
+          "caseId": "fini-kunlun-palace",
+          "url": "https://lab.finiyang.com/play/kunlun-palace-astra/",
+          "checkedAt": "2026-12-07",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "Digit2",
+          "result": "Switched to the viewpoint underneath the jade bridge",
+          "sourceArchiveCrcChecked": true
+        },
+        {
+          "caseId": "fini-kunlun-palace",
+          "url": "https://lab.finiyang.com/#kunlun-palace:split",
+          "checkedAt": "2026-12-07",
+          "httpStatus": 200,
+          "result": "Both Astra and Neon frames were visible in the author comparison."
+        },
+        {
+          "caseId": "fini-navigator-station",
+          "url": "https://lab.finiyang.com/play/navigator-station-astra/",
+          "checkedAt": "2026-12-07",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "Digit4",
+          "result": "Exploded the station into eight labeled assemblies",
+          "sourceArchiveCrcChecked": true
+        },
+        {
+          "caseId": "fini-puffer-jelly",
+          "url": "https://lab.finiyang.com/play/puffer-jelly-astra/",
+          "checkedAt": "2026-12-07",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "Digit1",
+          "result": "Increased the inflation readout from 0% to 35%",
+          "sourceArchiveCrcChecked": true
+        }
+      ],
+      "sourceDownloads": [
+        {
+          "key": "kunlun-palace-source",
+          "url": "https://lab.finiyang.com/play/kunlun-palace-astra/source.zip",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "d8745a0c6ce108106e71c618d8c60e7dcb38137f0ddac1592cfa8b126bc3aa21",
+          "bytes": 36203,
+          "entries": 15,
+          "crcChecked": true,
+          "caseId": "fini-kunlun-palace"
+        },
+        {
+          "key": "kunlun-palace-showcase",
+          "url": "https://lab.finiyang.com/play/kunlun-palace-astra/showcase.mp4",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "8b61727abc30cec569c60bea8db20d437cf9f28d543d9908dbb2767289018d5f",
+          "bytes": 7988213,
+          "durationSeconds": 28.0,
+          "decoded": true,
+          "contentType": "video/mp4",
+          "caseId": "fini-kunlun-palace"
+        },
+        {
+          "key": "navigator-station-source",
+          "url": "https://lab.finiyang.com/play/navigator-station-astra/source.zip",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "afb073e9f6205fa2c027892efb99f06b2543ce0459a577b2322c033fe90d1dda",
+          "bytes": 44820,
+          "entries": 13,
+          "crcChecked": true,
+          "caseId": "fini-navigator-station"
+        },
+        {
+          "key": "navigator-station-showcase",
+          "url": "https://lab.finiyang.com/play/navigator-station-astra/showcase.mp4",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "ab5a56fcc588339c519c0b19853f5f7a7e7646a34833c4206dac1a9eb2e7f437",
+          "bytes": 12214001,
+          "durationSeconds": 28.01,
+          "decoded": true,
+          "contentType": "video/mp4",
+          "caseId": "fini-navigator-station"
+        },
+        {
+          "key": "puffer-jelly-source",
+          "url": "https://lab.finiyang.com/play/puffer-jelly-astra/source.zip",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "ad17e93ba5eb874924674d6faf42fcf1fbe07a148666b9817bfffee28e9b05e6",
+          "bytes": 38307,
+          "entries": 13,
+          "crcChecked": true,
+          "caseId": "fini-puffer-jelly"
+        },
+        {
+          "key": "puffer-jelly-showcase",
+          "url": "https://lab.finiyang.com/play/puffer-jelly-astra/showcase.mp4",
+          "ok": true,
+          "httpStatus": 200,
+          "sha256": "706e8474d8cc0d4625d3a90cc8fcdc3eac46a300fa063242c2d021a8e09009a2",
+          "bytes": 2350938,
+          "durationSeconds": 26.0,
+          "decoded": true,
+          "contentType": "video/mp4",
+          "caseId": "fini-puffer-jelly"
+        }
+      ],
+      "scope": "December 7 update; primary X and Bilibili, three interactive controls, author downloads, and a native GIF"
     }
   ]
 }
