@@ -15,7 +15,7 @@ Explore Blender models, Three.js games, architectural worlds and exploded assemb
 </div>
 
 <!-- atlas:summary:start -->
-Updated **2026-12-06 (Asia/Shanghai)** · **681 Astra examples** (140 source / project links, 158 demo links, 447 complete clips) · **56 Fable 5.2 examples** · **29 GIF animations** · **12 method references**.
+Updated **2026-12-07 (Asia/Shanghai)** · **696 Astra examples** (143 source / project links, 161 demo links, 460 complete clips) · **58 Fable 5.2 examples** · **30 GIF animations** · **12 method references**.
 <!-- atlas:summary:end -->
 
 Source / project totals count public material links; demo totals count creator-hosted entry points. They do not establish independent reproduction of every project. Complete videos retain the full posted clip. Each case records attribution and model evidence.
@@ -38,15 +38,15 @@ Source / project totals count public material links; demo totals count creator-h
 
 [GIF collection](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=gif&order=newest#collection) · [Official generation guide](https://developers.openai.com/api/docs/guides/image-generation#generate-animated-gif-output)
 
-The collection has 29 native GIFs. The ON AIR neon loop below is a nine-frame example from ChatCut’s Flare test.
+The collection has 30 native GIFs. The cassette sticker from ChatCut’s Flare test has a transparent background across all eight frames.
 
 | Sunburst Paper Fox: A Nine-Frame Papercraft Loop | Retro Lava Lamp: Sixteen Frames of Rising Wax | Flare: A Nine-Frame Frosted Perfume Loop | Rocking Bottle · Kingy AI |
 | --- | --- | --- | --- |
 | [<img src="https://omniakey.com/blog/gpt-image-2-6-review/paper-fox.gif" height="186" alt="Sunburst Paper Fox: A Nine-Frame Papercraft Loop">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/omniakey-paper-fox-gif/) | [<img src="https://storage.ghost.io/c/bc/24/bc2443b9-eb39-4b32-b473-8eb4576181dd/content/images/2026/11/20261109-012500_a-retro-1970s-lava-lamp-on-a-woo.gif" height="186" alt="Retro Lava Lamp: Sixteen Frames of Rising Wax">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/oxen-retro-lava-lamp-gif/) | [<img src="https://cdn.veevid.ai/gpt-image-2-6-samples/blog/gif-perfume-loop.gif" height="186" alt="Flare: A Nine-Frame Frosted Perfume Loop">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/veevid-frosted-perfume-gif/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-11-27/kingy-rocking-bottle-original.gif" height="186" alt="Rocking Bottle · Kingy AI">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/kingy-rocking-bottle-gif/) |
 
-| Retro Disco: A Twelve-Frame Sunburst GIF | Lantern Cat · Lightlyn | Raw Pixel Explosion · Kasper Zack Games | ON AIR Neon Loop · ChatCut |
+| Retro Disco: A Twelve-Frame Sunburst GIF | Lantern Cat · Lightlyn | Raw Pixel Explosion · Kasper Zack Games | Transparent Cassette Sticker · ChatCut |
 | --- | --- | --- | --- |
-| [<img src="https://media.useapi.net/pixverse/2026-11-23-gpt-image-2-6-gif-article/gpt-image-2-6-sunburst-gif-christmas-disco-576x1024.gif" height="200" alt="Retro Disco: A Twelve-Frame Sunburst GIF">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/useapi-retro-disco-gif/) | [<img src="https://image.lightlyn.com/examples/gpt-image-2-6/gif-mascot.gif" height="200" alt="Lantern Cat · Lightlyn">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/lightlyn-lantern-cat-gif/) | [<img src="https://raw.githubusercontent.com/kasperzackgames/chatgpt-pixel-effects/d25ce128ac5f2487e8187d0f1c6f4ac27dced599/example/explosion.gif" height="200" alt="Raw Pixel Explosion · Kasper Zack Games">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/kasper-pixel-explosion-gif/) | [<img src="https://chatcut.io/blog/images/gpt-image-2-6/t03-neon-on-air.gif" height="200" alt="ON AIR Neon Loop · ChatCut">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/chatcut-flare-on-air/) |
+| [<img src="https://media.useapi.net/pixverse/2026-11-23-gpt-image-2-6-gif-article/gpt-image-2-6-sunburst-gif-christmas-disco-576x1024.gif" height="200" alt="Retro Disco: A Twelve-Frame Sunburst GIF">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/useapi-retro-disco-gif/) | [<img src="https://image.lightlyn.com/examples/gpt-image-2-6/gif-mascot.gif" height="200" alt="Lantern Cat · Lightlyn">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/lightlyn-lantern-cat-gif/) | [<img src="https://raw.githubusercontent.com/kasperzackgames/chatgpt-pixel-effects/d25ce128ac5f2487e8187d0f1c6f4ac27dced599/example/explosion.gif" height="200" alt="Raw Pixel Explosion · Kasper Zack Games">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/kasper-pixel-explosion-gif/) | [<img src="https://chatcut.io/blog/images/gpt-image-2-6/t04-cassette-sticker.gif" height="200" alt="Transparent Cassette Sticker · ChatCut">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/chatcut-flare-cassette-sticker/) |
 
 GIF previews and case pages play automatically, with Stop / Play controls. Reduced-motion preferences start on the still frame. Works remain the creators’ property.
 
@@ -76,18 +76,18 @@ Select a title or image to open the creator's demo directly. Case pages retain s
 
 ## Website preview
 
-[![Astra 3D Atlas homepage: featured works and material links](docs/media/homepage-2026-12-06.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
+[![Astra 3D Atlas homepage: featured works and material links](docs/media/homepage-2026-12-07.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
 
-The screenshots are from the **December 6, 2026** local production build. Browse in Chinese or English, open topics and share individual case pages.
+The screenshots are from the **December 7, 2026** local production build. Browse in Chinese or English, open topics and share individual case pages.
 
 <details>
-<summary>Gallery, mobile and case screenshots · December 6, 2026</summary>
+<summary>Gallery, mobile and case screenshots · December 7, 2026</summary>
 
-[![Latest Astra works](docs/media/collection-2026-12-06.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&order=newest#collection)
+[![Latest Astra works](docs/media/collection-2026-12-07.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&order=newest#collection)
 
-![Latest Fable 5.2 works on mobile](docs/media/mobile-2026-12-06.jpg)
+![Latest Fable 5.2 works on mobile](docs/media/mobile-2026-12-07.jpg)
 
-[![Kowloon Walled City case page](docs/media/case-2026-12-06.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-kowloon-walled-city/)
+[![Kunlun Palace case page](docs/media/case-2026-12-07.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-kunlun-palace/)
 
 </details>
 
@@ -95,42 +95,42 @@ The screenshots are from the **December 6, 2026** local production build. Browse
 
 Ordered by collection date, separate from each work's original publication and verification dates. Featured works stay independent of daily additions.
 
-The December 5–6 update adds **14 Astra cases and 3 Fable 5.2 cases**, with **13 full X recordings**. Two Astra cases carry the creators’ 6.3 routing labels.
+The December 7 update adds **15 Astra cases, 2 Fable 5.2 cases, and 1 native GIF**, with **15 full X recordings**. Kunlun Palace, Navigator Station and Puffer Jelly have tested interactive demos.
 
 <!-- atlas:update-previews:start -->
 **New Astra cases**
 
-| An Exploded View of Kowloon Walled City | Exuvia: Rain on a 3D Robot and Its UI | One Glasshouse Brief, Two Blender Scenes |
+| Look Up at Kunlun Palace from a Bridge in the Clouds | Cut Away a City Block to Reveal Its Subway at Night | Seven Visible Layers of the Frilled Jellyfish |
 | --- | --- | --- |
-| [<img src="https://lab.finiyang.com/play/kowloon-walled-astra/cover.jpg" height="154" alt="An Exploded View of Kowloon Walled City">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-kowloon-walled-city/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/mengto-rain-robot-preview.jpg" height="154" alt="Exuvia: Rain on a 3D Robot and Its UI">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/mengto-rain-robot/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/bili-human-astra-blender-preview.jpg" height="154" alt="One Glasshouse Brief, Two Blender Scenes">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-human-astra-blender/) |
-| [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-kowloon-walled-city/#videos) · [Try the demo](https://lab.finiyang.com/play/kowloon-walled-astra/) · [Source](https://lab.finiyang.com/play/kowloon-walled-astra/source.zip) | [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/mengto-rain-robot/#videos) | [Watch on Bilibili](https://www.bilibili.com/video/BV14oCTz8EZ7/) |
+| [<img src="https://lab.finiyang.com/play/kunlun-palace-astra/cover.jpg" height="154" alt="Look Up at Kunlun Palace from a Bridge in the Clouds">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-kunlun-palace/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/diego-night-subway-preview.jpg" height="154" alt="Cut Away a City Block to Reveal Its Subway at Night">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/diego-night-subway/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/fini-jellyfish-layers-preview.jpg" height="154" alt="Seven Visible Layers of the Frilled Jellyfish">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-jellyfish-layers/) |
+| [Try the demo](https://lab.finiyang.com/play/kunlun-palace-astra/) · [Source](https://lab.finiyang.com/play/kunlun-palace-astra/source.zip) | [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/diego-night-subway/#videos) | [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-jellyfish-layers/#videos) |
 
-| A Floating Cutaway of Marina Bay Sands | A Blender Hangar Film with an AI-Assisted Workflow | Fly into Interstellar’s Cooper Station |
+| An Exploded View of The Wandering Earth’s Navigator Station | Poke a Jelly Pufferfish and Watch It Inflate | Four Snowy Onsen Dioramas at Midnight |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/diego-marina-bay-infinity-preview.jpg" height="154" alt="A Floating Cutaway of Marina Bay Sands">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/diego-marina-bay-infinity/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/bili-zhang-aircraft-animation-preview.jpg" height="154" alt="A Blender Hangar Film with an AI-Assisted Workflow">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-zhang-aircraft-animation/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/fini-gargantua-cooper-station-preview.jpg" height="154" alt="Fly into Interstellar’s Cooper Station">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-gargantua-cooper-station/) |
-| [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/diego-marina-bay-infinity/#videos) | [Watch on Bilibili](https://www.bilibili.com/video/BV1pPkezoE6s/) | [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-gargantua-cooper-station/#videos) |
+| [<img src="https://lab.finiyang.com/play/navigator-station-astra/cover.jpg" height="154" alt="An Exploded View of The Wandering Earth’s Navigator Station">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-navigator-station/) | [<img src="https://lab.finiyang.com/play/puffer-jelly-astra/cover.jpg" height="154" alt="Poke a Jelly Pufferfish and Watch It Inflate">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-puffer-jelly/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/teddy-snowy-onsen-preview.jpg" height="154" alt="Four Snowy Onsen Dioramas at Midnight">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/teddy-snowy-onsen/) |
+| [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-navigator-station/#videos) · [Try the demo](https://lab.finiyang.com/play/navigator-station-astra/) · [Source](https://lab.finiyang.com/play/navigator-station-astra/source.zip) | [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-puffer-jelly/#videos) · [Try the demo](https://lab.finiyang.com/play/puffer-jelly-astra/) · [Source](https://lab.finiyang.com/play/puffer-jelly-astra/source.zip) | [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/teddy-snowy-onsen/#videos) |
 
 **New Fable 5.2 cases**
 
-| Morning Light in a Medieval River Town | Manta-Shaped Villas over a Red Sea Reef | A Coastal Racer Before and After Tripo Cars |
-| --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/kenny-river-valley-town-preview.jpg" height="154" alt="Morning Light in a Medieval River Town">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/kenny-river-valley-town/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/kenny-manta-reef-resort-preview.jpg" height="154" alt="Manta-Shaped Villas over a Red Sea Reef">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/kenny-manta-reef-resort/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-06/vib3-coastal-tripo-race-preview.jpg" height="154" alt="A Coastal Racer Before and After Tripo Cars">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/vib3-coastal-tripo-race/) |
-| [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/kenny-river-valley-town/#videos) | [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/kenny-manta-reef-resort/#videos) | [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/vib3-coastal-tripo-race/#videos) |
+| A Medieval Harbor at Golden Hour | Walk Through a Composable Three.js Garden |
+| --- | --- |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/kenny-medieval-port-preview.jpg" height="154" alt="A Medieval Harbor at Golden Hour">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/kenny-medieval-port/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-07/chetan-composable-garden-preview.jpg" height="154" alt="Walk Through a Composable Three.js Garden">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/chetan-composable-garden/) |
+| [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/kenny-medieval-port/#videos) | [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/chetan-composable-garden/#videos) |
 
-[All 17 new cases](UPDATES.md#2026-12-06--17-个案例) · [Steam locomotive comparison](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/envol-iron-viaduct/#videos) · [Toycraft gameplay](https://www.bilibili.com/video/BV1HzCwziEVG/) · [Download full originals](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-06)
+[All 18 new cases](UPDATES.md#2026-12-07--18-个案例) · [Download full originals](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-07)
 <!-- atlas:update-previews:end -->
 
 <!-- atlas:latest:start -->
 | Example | Creator | Resources |
 | --- | --- | --- |
-| [An Exploded View of Kowloon Walled City](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-kowloon-walled-city/) | Fini.Yang / @FiniYang | [Demo](https://lab.finiyang.com/play/kowloon-walled-astra/) · [Source](https://lab.finiyang.com/play/kowloon-walled-astra/source.zip) · [Original](https://x.com/FiniYang/status/2129047851720474944) |
-| [Exuvia: Rain on a 3D Robot and Its UI](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/mengto-rain-robot/) | Meng To / @MengTo | [Original](https://x.com/MengTo/status/2129137723466539450) |
-| [One Glasshouse Brief, Two Blender Scenes](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-human-astra-blender/) | 大鹅追鸭 | [Original](https://www.bilibili.com/video/BV14oCTz8EZ7/) |
-| [A Floating Cutaway of Marina Bay Sands](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/diego-marina-bay-infinity/) | Diego \| AI 🚀 - e/acc / @diegocabezas01 | [Original](https://x.com/diegocabezas01/status/2129199610413388192) |
-| [A Blender Hangar Film with an AI-Assisted Workflow](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-zhang-aircraft-animation/) | zhangfyart | [Original](https://www.bilibili.com/video/BV1pPkezoE6s/) |
-| [Fly into Interstellar’s Cooper Station](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-gargantua-cooper-station/) | Fini.Yang / @FiniYang | [Original](https://x.com/FiniYang/status/2129293127714324836) |
-| [An FPV Flythrough over a Woodland Pavilion](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-forma-drone-scene/) | 断肠人在刷牙z | [Original](https://www.bilibili.com/video/BV1CZCAzGEZG/) |
-| [Rust-Based G1 Motion Tracking on Apple Metal](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-surprise-mimic/) | 美得清新不流俗 | [Source](https://github.com/XiaoPengYouCode/surprise-mimic) · [Original](https://www.bilibili.com/video/BV1hsCPz9EL9/) |
+| [Look Up at Kunlun Palace from a Bridge in the Clouds](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-kunlun-palace/) | Fini.Yang / @FiniYang | [Demo](https://lab.finiyang.com/play/kunlun-palace-astra/) · [Source](https://lab.finiyang.com/play/kunlun-palace-astra/source.zip) · [Original](https://lab.finiyang.com/#kunlun-palace:split) |
+| [Cut Away a City Block to Reveal Its Subway at Night](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/diego-night-subway/) | Diego \| AI 🚀 - e/acc / @diegocabezas01 | [Original](https://x.com/diegocabezas01/status/2129638501801144751) |
+| [Seven Visible Layers of the Frilled Jellyfish](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-jellyfish-layers/) | Fini.Yang / @FiniYang | [Original](https://x.com/FiniYang/status/2129754671460016167) |
+| [An Exploded View of The Wandering Earth’s Navigator Station](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-navigator-station/) | Fini.Yang / @FiniYang | [Demo](https://lab.finiyang.com/play/navigator-station-astra/) · [Source](https://lab.finiyang.com/play/navigator-station-astra/source.zip) · [Original](https://x.com/FiniYang/status/2129454274044133750) |
+| [Poke a Jelly Pufferfish and Watch It Inflate](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-puffer-jelly/) | Fini.Yang / @FiniYang | [Demo](https://lab.finiyang.com/play/puffer-jelly-astra/) · [Source](https://lab.finiyang.com/play/puffer-jelly-astra/source.zip) · [Original](https://x.com/FiniYang/status/2129611977307643910) |
+| [Four Snowy Onsen Dioramas at Midnight](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/teddy-snowy-onsen/) | Teddy / @teddyaisi | [Original](https://x.com/teddyaisi/status/2129682299402752085) |
+| [A First-Person Tsunami in Three.js](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-pancake-tsunami/) | Pancake_Reserve | [Original](https://www.bilibili.com/video/BV1CMCgzfEvc/) |
+| [Inside an Old Coastal Observatory](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/lexn-coastal-observatory/) | Leon Lin / @LexnLin | [Original](https://x.com/LexnLin/status/2129656420106997770) |
 <!-- atlas:latest:end -->
 
 [Full update history →](UPDATES.md) · [Maintenance and verification](docs/maintenance.md)

@@ -63,6 +63,22 @@ npm start
 
 面向 `main` 的 PR 运行检查、lint 和 Pages 构建，并用 `git diff --exit-code --stat` 确认受控的派生文件已随源数据提交。PR 不下载视频、不部署，也没有 Pages 写权限。[Pages 工作流](../.github/workflows/pages.yml) 在推送 `main` 或手动发布时才获取并校验完整播放文件，再部署。部署后核对公开 JSON、双语详情、metadata、截图和媒体地址；必要时全量 GET 新视频并比对 hash。
 
+## 内容验证（2026-12-07）
+
+新增 15 件 Astra、2 件 Claude Fable 5.2 和 1 件原生 GIF，目录共 796 条。17 件三维作品中，7 日首发 6 件、6 日首发 11 件。磁带贴纸补录自 ChatCut 11 月 15 日的原文。
+
+| 范围 | 实际检查 |
+| --- | --- |
+| X 完整录像 | 15 段各保留最高码率原版和原平台播放版。30 个 MP4 共 627,343,979 字节，通过 FFmpeg 全长解码。Release 共 49 个附件，GitHub 返回的文件大小与 SHA-256 均匹配。 [媒体 Release](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-07) |
+| 来源与 B 站录像 | 冰面拉力赛按 X 附件 ID 追溯到原视频发布者。3 条 B 站原帖的完整文件通过解码，Chrome 实测在原作者页起播。 |
+| 作者演示与工程 | 昆仑天宫按 2 切到玉桥，同屏对照加载了 Astra 与 Neon，领航员号按 4 显示八组标注，果冻河豚按 1 后膨胀读数从 0% 到 35%。3 个源码 ZIP 共 41 项通过 CRC，3 段作者展示片完成全长解码。 |
+| 原生 GIF | 960 × 960、8 个不同帧，每帧 150 毫秒且含透明背景。Chrome 验证分类和详情自动播放、暂停、恢复与减少动态效果设置。 |
+| 构建 | `npm.cmd run catalog`、`npm.cmd run check` 和 `npm.cmd run lint` 通过，共 35 项测试。普通和 Pages 构建各核查 1,646 个静态页、35,726 条本地引用、796 份详情 JSON 与 1,647 个 sitemap URL。 |
+| 浏览器 | `node work/2026-12-07/browser-qa.mjs` 本地通过 26 项检查。15 段新录像、三段历史录像和一个详情弹窗播到结尾。桌面、手机和窄屏无横向溢出，控制台错误与警告均为零。 |
+| 发布体积 | Pages 内容估算为 992,225,292 字节，包含 405 段历史播放文件。新增录像通过本仓库 Release 播放。 |
+
+中英文 README 更新了预览和跳转。 [四张实拍](media/README.md)
+
 ## 内容验证（2026-12-06）
 
 覆盖北京时间 12 月 5 日和 6 日。新增 14 件 Astra 和 3 件 Claude Fable 5.2，其中 5 日首发 9 件、6 日首发 8 件。蒸汽火车和 Toycraft 各补一段新录像，目录共 778 条。
