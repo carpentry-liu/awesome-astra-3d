@@ -40423,6 +40423,919 @@
         }
       ],
       "scope": "December 7 update; primary X and Bilibili, three interactive controls, author downloads, and a native GIF"
+    },
+    {
+      "checkedAt": "2026-12-12",
+      "round": "multi-day",
+      "addedCaseIds": [
+        "fini-floating-mountains",
+        "sharif-sutro-baths",
+        "pvncher-coral-reef",
+        "fini-space-elevator",
+        "dimillian-crystal-palace",
+        "bili-astra-goldfish",
+        "berman-model-train",
+        "davis-orbit-station",
+        "thtbee-dusk-world",
+        "voyager-four-worlds",
+        "chris-claymation",
+        "kingy-portrait-paperclip",
+        "fini-methalox-rocket",
+        "fini-first-fleet",
+        "bili-astra-tennis",
+        "bili-astra-tianhuan",
+        "bili-astra-aquatic-chapel",
+        "bili-astra-fishing-harbor",
+        "aimore-arctic-worlds",
+        "vib3coded-jelly-island",
+        "max-schumacher-helmet",
+        "bili-fluter-bottle",
+        "stefan-metahuman-sailor",
+        "sugargeddon-fable",
+        "runblob-planetarium-gif",
+        "runblob-bouldering-vhs-gif"
+      ],
+      "updatedCaseIds": [],
+      "previewChecks": [
+        {
+          "url": "https://lab.finiyang.com/play/hallelujah-floating-mountains-astra/cover.jpg",
+          "bytes": 119518,
+          "sha256": "46f319883b1df8b3046a7aaf48c923706abc182e07c76cdef7c4e34ca8b4ef5a",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "slug": "hallelujah-floating-mountains",
+          "kind": "cover",
+          "caseId": "fini-floating-mountains",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "sharif-sutro-baths",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "sharif-sutro-baths-preview.jpg",
+          "sourceUrl": "https://x.com/sharifshameem/status/2131470229683548483",
+          "timestampSeconds": 33.6,
+          "archiveOrdinal": 1,
+          "bytes": 132939,
+          "sha256": "6671e3ad1d3ec346a2918fba0b5573633c4412e49e78b6c17928bcbacabf27ed",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 868455700,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/sharif-sutro-baths-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "pvncher-coral-reef",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "pvncher-coral-reef-preview.jpg",
+          "sourceUrl": "https://x.com/pvncher/status/2131468714155622405",
+          "timestampSeconds": 85.6,
+          "archiveOrdinal": 1,
+          "bytes": 85279,
+          "sha256": "441316fcafcef0f09d53470ab93aafe18bdf4b384caae171e2249fa3ba42899c",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 868457615,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/pvncher-coral-reef-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://lab.finiyang.com/play/space-elevator-drydock-astra/cover.jpg",
+          "bytes": 126340,
+          "sha256": "51f284db25efc6bf32ba16e21a2d318b4d389e45ad596896f52a2dbbc34146b9",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "slug": "space-elevator-drydock",
+          "kind": "cover",
+          "caseId": "fini-space-elevator",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "dimillian-crystal-palace",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "dimillian-crystal-palace-preview.jpg",
+          "sourceUrl": "https://x.com/Dimillian/status/2131468152685121921",
+          "timestampSeconds": 48.0,
+          "archiveOrdinal": 1,
+          "bytes": 112102,
+          "sha256": "45fecdfda39b0d255e1f4e76557b737512ee632841ff1cc2f4a061f6d63b1e4c",
+          "dimensions": [
+            1200,
+            504
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 868456149,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/dimillian-crystal-palace-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bili-astra-goldfish",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bili-astra-goldfish-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1jYyFzdE3A/",
+          "timestampSeconds": 71,
+          "archiveOrdinal": 1,
+          "bytes": 70294,
+          "sha256": "f0e4d01df76ea9dbb16faf0f289f22a312b74214f5f8f76a35dabc0faf1bd341",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 868457672,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/bili-astra-goldfish-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "berman-model-train",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "berman-model-train-preview.jpg",
+          "sourceUrl": "https://x.com/MatthewBerman/status/2131479836329963803",
+          "timestampSeconds": 12.18,
+          "archiveOrdinal": 1,
+          "bytes": 120290,
+          "sha256": "f47763fc0c6729c4044370417fa707de8b3724ce785188b0f15e257b60be5cfe",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 868455749,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/berman-model-train-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "davis-orbit-station",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "davis-orbit-station-preview.jpg",
+          "sourceUrl": "https://x.com/davis7/status/2131482130106773628",
+          "timestampSeconds": 96.32,
+          "archiveOrdinal": 1,
+          "bytes": 96234,
+          "sha256": "902a937a134f5d07a7a735538d7141a559d5935c906b1e6f0e7b1b19dbd9afa7",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 868457364,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/davis-orbit-station-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "thtbee-dusk-world",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "thtbee-dusk-world-preview.jpg",
+          "sourceUrl": "https://x.com/thtbee_/status/2131487743868051797",
+          "timestampSeconds": 22.054,
+          "archiveOrdinal": 1,
+          "bytes": 49899,
+          "sha256": "b08b3fdbcafbc82d92cba04246716a1b39f32186bfbed5cb8691217477fa8644",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 868457790,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/thtbee-dusk-world-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "voyager-four-worlds",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "voyager-four-worlds-preview.jpg",
+          "sourceUrl": "https://x.com/startvoyager/status/2131502380827164701",
+          "timestampSeconds": 16.0,
+          "archiveOrdinal": 1,
+          "bytes": 54359,
+          "sha256": "11ed9a7cdd828adadc20d843d19fcb5851861348aa647fc7b044d238213d3940",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 868457709,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/voyager-four-worlds-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "chris-claymation",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "chris-claymation-preview.jpg",
+          "sourceUrl": "https://x.com/ChrisGPT/status/2131497771006046484",
+          "timestampSeconds": 5.6,
+          "archiveOrdinal": 1,
+          "bytes": 118865,
+          "sha256": "f39c1baa19ace4726132468953480f4289c211d95512c0b3a909df4b73d5daa8",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 868456016,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/chris-claymation-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "kingy-portrait-paperclip",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "kingy-portrait-paperclip-preview.jpg",
+          "sourceUrl": "https://kingy.ai/wp-content/uploads/astra-wire-20261211-b571987b2e/portrait.mp4",
+          "timestampSeconds": 6,
+          "archiveOrdinal": 1,
+          "bytes": 100043,
+          "sha256": "016bf688505d4571b54ab1fc85f7b9587e7b9717607c5c33cc554e687265717b",
+          "dimensions": [
+            810,
+            1440
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 868457020,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/kingy-portrait-paperclip-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://lab.finiyang.com/play/methalox-rocket-astra/cover.jpg",
+          "bytes": 99014,
+          "sha256": "e9395d7b60cc10cb4b4f592a2dd78fa5f0ad38862972de74948a29fed55ad29b",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "slug": "methalox-rocket",
+          "kind": "cover",
+          "caseId": "fini-methalox-rocket",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://lab.finiyang.com/play/trisolaris-first-fleet-astra/cover.jpg",
+          "bytes": 146048,
+          "sha256": "cdaa327c379f345b092b5f520551dd437291d7347a2ff5481107a13ae67192ff",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "slug": "trisolaris-first-fleet",
+          "kind": "cover",
+          "caseId": "fini-first-fleet",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/archive/58fe6708668be9577fc7c875e60517714f405157.jpg",
+          "bytes": 143157,
+          "sha256": "3f99dec748ad60de942bc185cb6caf40a41513f2415ea854536db3162c6b9c95",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "JPEG",
+          "caseId": "bili-astra-tennis",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bili-astra-tianhuan",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bili-astra-tianhuan-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1MbCfz6EkN/",
+          "timestampSeconds": 25,
+          "archiveOrdinal": 1,
+          "bytes": 94597,
+          "sha256": "84400b94d1b7f776af1b672b08fd7e3cb69fe85811b3f772c26d9c581728e3d3",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 868457620,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/bili-astra-tianhuan-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://i2.hdslb.com/bfs/archive/28efd3f8b97d56856a7daa8905b8ec4d5d96a487.jpg",
+          "bytes": 95846,
+          "sha256": "3a7099441f135d0deadabff86bd8daefce66fb21ec96a59c425c22656019d31a",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1080,
+            607
+          ],
+          "format": "JPEG",
+          "caseId": "bili-astra-aquatic-chapel",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://i1.hdslb.com/bfs/archive/d4a4bad2d6a4689358769fccce6977696e6a8d42.jpg",
+          "bytes": 90132,
+          "sha256": "d7dadeadbdeb96044aadaae659938cb10454e23cdb9433a15960cb1c953c6fe7",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1175,
+            661
+          ],
+          "format": "JPEG",
+          "caseId": "bili-astra-fishing-harbor",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "aimore-arctic-worlds",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "aimore-arctic-worlds-preview.jpg",
+          "sourceUrl": "https://x.com/aimorebou/status/2130626627822350390",
+          "timestampSeconds": 14.0,
+          "archiveOrdinal": 1,
+          "bytes": 148941,
+          "sha256": "9c2d2dcf178b1c00e978da074ea82a52296ec1123fe4df323d583090c042548a",
+          "dimensions": [
+            1200,
+            1350
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 868455670,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/aimore-arctic-worlds-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "vib3coded-jelly-island",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "vib3coded-jelly-island-preview.jpg",
+          "sourceUrl": "https://x.com/vib3coded/status/2130625902057070867",
+          "timestampSeconds": 5.8,
+          "archiveOrdinal": 1,
+          "bytes": 101323,
+          "sha256": "c45c18ba06ab6d4e401d0d57bd46af684d708b71278572eacf8352d7ddac0122",
+          "dimensions": [
+            1200,
+            1490
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 868456811,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/vib3coded-jelly-island-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "max-schumacher-helmet",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "max-schumacher-helmet-preview.jpg",
+          "sourceUrl": "https://x.com/maxt3chno/status/2130306311766020606",
+          "timestampSeconds": 5.603,
+          "archiveOrdinal": 1,
+          "bytes": 123228,
+          "sha256": "2299291989f0631005c55ac9410f640688fe8c54c7cb7a89747f5a7bd67de8c3",
+          "dimensions": [
+            1200,
+            848
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 868455717,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/max-schumacher-helmet-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://i2.hdslb.com/bfs/archive/fff8753ef30d4c23d080324310b630ad0edc91c2.jpg",
+          "bytes": 186077,
+          "sha256": "e01196c7f0964f379f97b31db8ea68d9ae429dc9162934febb16a852979ef20f",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "JPEG",
+          "caseId": "bili-fluter-bottle",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "stefan-metahuman-sailor",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "stefan-metahuman-sailor-preview.jpg",
+          "sourceUrl": "https://x.com/Stefan_3D_AI/status/2131301826431705456",
+          "timestampSeconds": 22.792,
+          "archiveOrdinal": 1,
+          "bytes": 50911,
+          "sha256": "0d46502beda272e479a64621c1d3bfb690f8623714ba6e14d7dfea90926d0ef2",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 868457770,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/stefan-metahuman-sailor-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://sugargeddon.com/assets/opt/01_town_smash-800.webp",
+          "bytes": 81440,
+          "sha256": "ad85578b91bfc7ed179af338926b7b56783f887642a4319d8215caaedee5a6e9",
+          "httpStatus": 200,
+          "contentType": "image/webp",
+          "dimensions": [
+            800,
+            450
+          ],
+          "format": "WEBP",
+          "key": "sugar-cover",
+          "caseId": "sugargeddon-fable",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "runblob-planetarium-gif",
+          "kind": "frame",
+          "mediaKind": "gif-first-frame",
+          "filename": "runblob-planetarium-gif-preview.jpg",
+          "sourceUrl": "https://runblob.io/model-guides/chatgpt-image-2-6-gif-sunburst/planetarium-member-dome-glance.gif",
+          "timestampSeconds": 0,
+          "archiveOrdinal": 1,
+          "bytes": 55443,
+          "sha256": "95af13cf8a86e3cde368e627385fe9a68ea695e2837b6d6e8d6b2534baf40853",
+          "dimensions": [
+            448,
+            560
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 868457826,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/runblob-planetarium-gif-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "runblob-bouldering-vhs-gif",
+          "kind": "frame",
+          "mediaKind": "gif-first-frame",
+          "filename": "runblob-bouldering-vhs-gif-preview.jpg",
+          "sourceUrl": "https://runblob.io/model-guides/chatgpt-image-2-6-gif-sunburst/bouldering-gym-vhs-tracking-ident.gif",
+          "timestampSeconds": 0,
+          "archiveOrdinal": 1,
+          "bytes": 402683,
+          "sha256": "7ff490c130ba4dde35059e8936577f29e3143ea23e077178afaf47e53c174907",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 868462650,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/runblob-bouldering-vhs-gif-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        }
+      ],
+      "sourceChecks": [
+        {
+          "caseId": "sharif-sutro-baths",
+          "sourceUrl": "https://x.com/sharifshameem/status/2131470229683548483",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T03:24:38+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131468268355637248",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "pvncher-coral-reef",
+          "sourceUrl": "https://x.com/pvncher/status/2131468714155622405",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T03:18:36+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131466233220300800",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "dimillian-crystal-palace",
+          "sourceUrl": "https://x.com/Dimillian/status/2131468152685121921",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T03:16:23+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131286426536792064",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "berman-model-train",
+          "sourceUrl": "https://x.com/MatthewBerman/status/2131479836329963803",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T04:02:48+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131479785985765376",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "davis-orbit-station",
+          "sourceUrl": "https://x.com/davis7/status/2131482130106773628",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T04:11:55+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131474850430803968",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "thtbee-dusk-world",
+          "sourceUrl": "https://x.com/thtbee_/status/2131487743868051797",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T04:34:13+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131484988722053120",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "voyager-four-worlds",
+          "sourceUrl": "https://x.com/startvoyager/status/2131502380827164701",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T05:32:23+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131501669250928640",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "chris-claymation",
+          "sourceUrl": "https://x.com/ChrisGPT/status/2131497771006046484",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T05:14:04+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131497751225503744",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "aimore-arctic-worlds",
+          "sourceUrl": "https://x.com/aimorebou/status/2130626627822350390",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-09T19:32:27+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2130626082533462016",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "vib3coded-jelly-island",
+          "sourceUrl": "https://x.com/vib3coded/status/2130625902057070867",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-09T19:29:34+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2130625676256464896",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "max-schumacher-helmet",
+          "sourceUrl": "https://x.com/maxt3chno/status/2130306311766020606",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-08T22:19:38+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2130305594481426432",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "stefan-metahuman-sailor",
+          "sourceUrl": "https://x.com/Stefan_3D_AI/status/2131301826431705456",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-11T16:15:27+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131301621183471617",
+          "originalHtmlMediaMatched": true
+        }
+      ],
+      "authorDemos": [
+        {
+          "caseId": "fini-floating-mountains",
+          "url": "https://lab.finiyang.com/play/hallelujah-floating-mountains-astra/",
+          "checkedAt": "2026-12-12",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "2",
+          "result": "按 2 切到飞瀑石拱",
+          "thirdPartyRendererWarnings": [
+            "THREE.WebGLProgram: Program Info Log: (198,12-86): warning X3595: gradient instruction used in a loop with varying itera"
+          ],
+          "sourceArchiveCrcChecked": true
+        },
+        {
+          "caseId": "fini-space-elevator",
+          "url": "https://lab.finiyang.com/play/space-elevator-drydock-astra/",
+          "checkedAt": "2026-12-12",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "4",
+          "result": "按 4 拆开太空电梯的轨道系统",
+          "thirdPartyRendererWarnings": [
+            "THREE.WebGLProgram: Program Info Log: (221,66-102): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represent"
+          ],
+          "sourceArchiveCrcChecked": true
+        },
+        {
+          "caseId": "fini-methalox-rocket",
+          "url": "https://lab.finiyang.com/play/methalox-rocket-astra/",
+          "checkedAt": "2026-12-12",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "4",
+          "result": "按 4 观察展开的发动机部件",
+          "thirdPartyRendererWarnings": [],
+          "sourceArchiveCrcChecked": true
+        },
+        {
+          "caseId": "fini-first-fleet",
+          "url": "https://lab.finiyang.com/play/trisolaris-first-fleet-astra/",
+          "checkedAt": "2026-12-12",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "3",
+          "result": "按 3 切到前锋水滴视角",
+          "thirdPartyRendererWarnings": [],
+          "sourceArchiveCrcChecked": true
+        }
+      ],
+      "sourceDownloads": [
+        {
+          "url": "https://lab.finiyang.com/play/hallelujah-floating-mountains-astra/source.zip",
+          "bytes": 30535,
+          "sha256": "5d693a9e68b3fb5a72f4494b9d03b484eaf7bf45657b264deb0b9da78695980c",
+          "httpStatus": 200,
+          "contentType": "application/zip",
+          "entries": 13,
+          "slug": "hallelujah-floating-mountains",
+          "kind": "archive",
+          "caseId": "fini-floating-mountains"
+        },
+        {
+          "url": "https://lab.finiyang.com/play/hallelujah-floating-mountains-astra/showcase.mp4",
+          "bytes": 4851699,
+          "sha256": "fc1af8eab405640734198e7ded24a4310fee20ddb6d5fc92efd1a629088d21f0",
+          "httpStatus": 200,
+          "contentType": "video/mp4",
+          "durationSeconds": 28.01,
+          "decodeChecked": true,
+          "decodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -fps_mode passthrough -enc_time_base demux -f null -",
+          "slug": "hallelujah-floating-mountains",
+          "kind": "showcase",
+          "caseId": "fini-floating-mountains"
+        },
+        {
+          "url": "https://lab.finiyang.com/play/space-elevator-drydock-astra/source.zip",
+          "bytes": 48194,
+          "sha256": "2887c27b0cd024adcfc67086a608ea7ff9a5454d1f4ebe500b6a6a3343fd1531",
+          "httpStatus": 200,
+          "contentType": "application/zip",
+          "entries": 14,
+          "slug": "space-elevator-drydock",
+          "kind": "archive",
+          "caseId": "fini-space-elevator"
+        },
+        {
+          "url": "https://lab.finiyang.com/play/space-elevator-drydock-astra/showcase.mp4",
+          "bytes": 4755446,
+          "sha256": "02822b3f19bf2f8f1f51e5f2354ca5bc982ef2b4548843cb35bdcf792aa49379",
+          "httpStatus": 200,
+          "contentType": "video/mp4",
+          "durationSeconds": 28.01,
+          "decodeChecked": true,
+          "decodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -fps_mode passthrough -enc_time_base demux -f null -",
+          "slug": "space-elevator-drydock",
+          "kind": "showcase",
+          "caseId": "fini-space-elevator"
+        },
+        {
+          "url": "https://kingy.ai/wp-content/uploads/astra-wire-20261211-b571987b2e/evidence.zip",
+          "bytes": 3310282,
+          "sha256": "92be2a49c432970f304ba405bedbed095297629e85db24542ec9b52cf90042c6",
+          "httpStatus": 200,
+          "contentType": "application/zip",
+          "entries": 37,
+          "key": "paperclip-source",
+          "caseId": "kingy-portrait-paperclip"
+        },
+        {
+          "url": "https://kingy.ai/wp-content/uploads/astra-wire-20261211-b571987b2e/portrait.mp4",
+          "bytes": 4679499,
+          "sha256": "4e3829f9ed904f8fbed7e8a37ee8a2c7fb49b7aaac83cbbb33d9409e369fd240",
+          "httpStatus": 200,
+          "contentType": "video/mp4",
+          "durationSeconds": 8.0,
+          "decodeChecked": true,
+          "decodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -fps_mode passthrough -enc_time_base demux -f null -",
+          "key": "paperclip",
+          "caseId": "kingy-portrait-paperclip"
+        },
+        {
+          "url": "https://lab.finiyang.com/play/methalox-rocket-astra/source.zip",
+          "bytes": 43479,
+          "sha256": "f7e8d3e9693bd5d4504b60011c196bf2ff6957645c77ff1f6203432164dc5a51",
+          "httpStatus": 200,
+          "contentType": "application/zip",
+          "entries": 16,
+          "slug": "methalox-rocket",
+          "kind": "archive",
+          "caseId": "fini-methalox-rocket"
+        },
+        {
+          "url": "https://lab.finiyang.com/play/methalox-rocket-astra/showcase.mp4",
+          "bytes": 2273708,
+          "sha256": "1b14bf06727b98785861203e47c2c6a03f8c9ebe4925e6a5e6f323349319e4dc",
+          "httpStatus": 200,
+          "contentType": "video/mp4",
+          "durationSeconds": 24.0,
+          "decodeChecked": true,
+          "decodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -fps_mode passthrough -enc_time_base demux -f null -",
+          "slug": "methalox-rocket",
+          "kind": "showcase",
+          "caseId": "fini-methalox-rocket"
+        },
+        {
+          "url": "https://lab.finiyang.com/play/trisolaris-first-fleet-astra/source.zip",
+          "bytes": 23450,
+          "sha256": "5e1f0bc4ecbffed001e5e7bc440e1382a45d65d28af396ca8aa16aee76c63e65",
+          "httpStatus": 200,
+          "contentType": "application/zip",
+          "entries": 11,
+          "slug": "trisolaris-first-fleet",
+          "kind": "archive",
+          "caseId": "fini-first-fleet"
+        },
+        {
+          "url": "https://lab.finiyang.com/play/trisolaris-first-fleet-astra/showcase.mp4",
+          "bytes": 10485902,
+          "sha256": "3031474673a44fa2281f26094e224bd31e52a2560377d0ba4570cbf512fa72da",
+          "httpStatus": 200,
+          "contentType": "video/mp4",
+          "durationSeconds": 26.01,
+          "decodeChecked": true,
+          "decodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -fps_mode passthrough -enc_time_base demux -f null -",
+          "slug": "trisolaris-first-fleet",
+          "kind": "showcase",
+          "caseId": "fini-first-fleet"
+        },
+        {
+          "url": "https://sugargeddon.com/assets/trailer.mp4",
+          "bytes": 15480173,
+          "sha256": "8b4662eeeefb3f75e86924e0076be9ba44508e66a06c1c951e75dc9cb7d54c28",
+          "httpStatus": 200,
+          "contentType": "video/mp4",
+          "durationSeconds": 34.8,
+          "decodeChecked": true,
+          "decodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -fps_mode passthrough -enc_time_base demux -f null -",
+          "key": "sugar-video",
+          "caseId": "sugargeddon-fable"
+        }
+      ],
+      "scope": "December 8–12 update. X recordings, Bilibili playback, author-site demos and original GIFs.",
+      "authorComparisons": [
+        {
+          "caseId": "fini-floating-mountains",
+          "url": "https://lab.finiyang.com/#hallelujah-floating-mountains:split",
+          "status": 200,
+          "frames": [
+            {
+              "src": "https://lab.finiyang.com/play/hallelujah-floating-mountains-astra/",
+              "visible": true
+            },
+            {
+              "src": "https://lab.finiyang.com/play/hallelujah-floating-mountains-neon/",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "caseId": "fini-space-elevator",
+          "url": "https://lab.finiyang.com/#space-elevator-drydock:split",
+          "status": 200,
+          "frames": [
+            {
+              "src": "https://lab.finiyang.com/play/space-elevator-drydock-astra/",
+              "visible": true
+            },
+            {
+              "src": "https://lab.finiyang.com/play/space-elevator-drydock-neon/",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "caseId": "fini-methalox-rocket",
+          "url": "https://lab.finiyang.com/#methalox-rocket:split",
+          "status": 200,
+          "frames": [
+            {
+              "src": "https://lab.finiyang.com/play/methalox-rocket-astra/",
+              "visible": true
+            },
+            {
+              "src": "https://lab.finiyang.com/play/methalox-rocket-neon/",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "caseId": "fini-first-fleet",
+          "url": "https://lab.finiyang.com/#trisolaris-first-fleet:split",
+          "status": 200,
+          "frames": [
+            {
+              "src": "https://lab.finiyang.com/play/trisolaris-first-fleet-astra/",
+              "visible": true
+            },
+            {
+              "src": "https://lab.finiyang.com/play/trisolaris-first-fleet-neon/",
+              "visible": true
+            }
+          ]
+        }
+      ]
     }
   ]
 }

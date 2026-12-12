@@ -1,5 +1,5 @@
 {
-  "observedAt": "2026-12-07",
+  "observedAt": "2026-12-12",
   "officialSources": [
     "https://developers.openai.com/showcase/all",
     "https://developers.openai.com/api/docs/models/gpt-6-astra"
@@ -24871,6 +24871,919 @@
       "newMediaFiles": 30,
       "newMediaBytes": 627343979,
       "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-07"
+    },
+    {
+      "observedAt": "2026-12-12",
+      "timezone": "Asia/Shanghai",
+      "round": "multi-day",
+      "baselineCommit": "7ac93b7aa813dee03d636379482e017d3b2df72e",
+      "baselineCount": 796,
+      "resultingCount": 822,
+      "addedCaseIds": [
+        "fini-floating-mountains",
+        "sharif-sutro-baths",
+        "pvncher-coral-reef",
+        "fini-space-elevator",
+        "dimillian-crystal-palace",
+        "bili-astra-goldfish",
+        "berman-model-train",
+        "davis-orbit-station",
+        "thtbee-dusk-world",
+        "voyager-four-worlds",
+        "chris-claymation",
+        "kingy-portrait-paperclip",
+        "fini-methalox-rocket",
+        "fini-first-fleet",
+        "bili-astra-tennis",
+        "bili-astra-tianhuan",
+        "bili-astra-aquatic-chapel",
+        "bili-astra-fishing-harbor",
+        "aimore-arctic-worlds",
+        "vib3coded-jelly-island",
+        "max-schumacher-helmet",
+        "bili-fluter-bottle",
+        "stefan-metahuman-sailor",
+        "sugargeddon-fable",
+        "runblob-planetarium-gif",
+        "runblob-bouldering-vhs-gif"
+      ],
+      "updatedCaseIds": [],
+      "removedCaseIds": [],
+      "observations": [
+        {
+          "id": "fini-floating-mountains",
+          "sourceUrl": "https://lab.finiyang.com/#hallelujah-floating-mountains:split",
+          "sourceDate": "2026-12-11",
+          "modelLabel": "GPT-6.3 Astra（作者标注） · Gemini 4 Neon · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "sharif-sutro-baths",
+          "sourceUrl": "https://x.com/sharifshameem/status/2131470229683548483",
+          "sourceDate": "2026-12-12",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "pvncher-coral-reef",
+          "sourceUrl": "https://x.com/pvncher/status/2131468714155622405",
+          "sourceDate": "2026-12-12",
+          "modelLabel": "GPT-6.3 Astra · Metal 4",
+          "group": "astra"
+        },
+        {
+          "id": "fini-space-elevator",
+          "sourceUrl": "https://lab.finiyang.com/#space-elevator-drydock:split",
+          "sourceDate": "2026-12-10",
+          "modelLabel": "GPT-6.3 Astra（作者标注） · Gemini 4 Neon · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "dimillian-crystal-palace",
+          "sourceUrl": "https://x.com/Dimillian/status/2131468152685121921",
+          "sourceDate": "2026-12-12",
+          "modelLabel": "GPT-6.3 Astra · Blender Cycles",
+          "group": "astra"
+        },
+        {
+          "id": "bili-astra-goldfish",
+          "sourceUrl": "https://www.bilibili.com/video/BV1jYyFzdE3A/",
+          "sourceDate": "2026-12-12",
+          "modelLabel": "GPT-6.3 Astra · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "berman-model-train",
+          "sourceUrl": "https://x.com/MatthewBerman/status/2131479836329963803",
+          "sourceDate": "2026-12-12",
+          "modelLabel": "GPT-6.3 Astra · 模型铁路",
+          "group": "astra"
+        },
+        {
+          "id": "davis-orbit-station",
+          "sourceUrl": "https://x.com/davis7/status/2131482130106773628",
+          "sourceDate": "2026-12-12",
+          "modelLabel": "GPT-6.3 Astra · 三维动画",
+          "group": "astra"
+        },
+        {
+          "id": "thtbee-dusk-world",
+          "sourceUrl": "https://x.com/thtbee_/status/2131487743868051797",
+          "sourceDate": "2026-12-12",
+          "modelLabel": "GPT-6.3 Astra · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "voyager-four-worlds",
+          "sourceUrl": "https://x.com/startvoyager/status/2131502380827164701",
+          "sourceDate": "2026-12-12",
+          "modelLabel": "GPT-6.3 Astra · Blender · Voyager",
+          "group": "astra"
+        },
+        {
+          "id": "chris-claymation",
+          "sourceUrl": "https://x.com/ChrisGPT/status/2131497771006046484",
+          "sourceDate": "2026-12-12",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "kingy-portrait-paperclip",
+          "sourceUrl": "https://kingy.ai/blog/gpt-6-3-astra-blender-portrait-shot-test/",
+          "sourceDate": "2026-12-11",
+          "modelLabel": "GPT-6.3 Astra High · Blender Eevee",
+          "group": "astra"
+        },
+        {
+          "id": "fini-methalox-rocket",
+          "sourceUrl": "https://lab.finiyang.com/#methalox-rocket:split",
+          "sourceDate": "2026-12-12",
+          "modelLabel": "GPT-6.3 Astra · GPT-6.2 Astra · Gemini 4 Neon · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "fini-first-fleet",
+          "sourceUrl": "https://lab.finiyang.com/#trisolaris-first-fleet:split",
+          "sourceDate": "2026-12-10",
+          "modelLabel": "GPT-6.3 Astra（作者标注） · Gemini 4 Neon · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "bili-astra-tennis",
+          "sourceUrl": "https://www.bilibili.com/video/BV17bCZzDEHt/",
+          "sourceDate": "2026-12-12",
+          "modelLabel": "GPT-6.3 Astra · 三维轨迹估算",
+          "group": "astra"
+        },
+        {
+          "id": "bili-astra-tianhuan",
+          "sourceUrl": "https://www.bilibili.com/video/BV1MbCfz6EkN/",
+          "sourceDate": "2026-12-12",
+          "modelLabel": "GPT-6.3 Astra · C++ · Metal",
+          "group": "astra"
+        },
+        {
+          "id": "bili-astra-aquatic-chapel",
+          "sourceUrl": "https://www.bilibili.com/video/BV1npCZzREco/",
+          "sourceDate": "2026-12-12",
+          "modelLabel": "GPT-6.3 Astra · GPT-6.2 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "bili-astra-fishing-harbor",
+          "sourceUrl": "https://www.bilibili.com/video/BV1npCZzRE5D/",
+          "sourceDate": "2026-12-12",
+          "modelLabel": "GPT-6.3 Astra · GPT-6.2 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "aimore-arctic-worlds",
+          "sourceUrl": "https://x.com/aimorebou/status/2130626627822350390",
+          "sourceDate": "2026-12-09",
+          "modelLabel": "GPT-6.2 Astra · Claude Opus 5.5",
+          "group": "astra"
+        },
+        {
+          "id": "vib3coded-jelly-island",
+          "sourceUrl": "https://x.com/vib3coded/status/2130625902057070867",
+          "sourceDate": "2026-12-09",
+          "modelLabel": "GPT-6.3 Astra（作者标注路由） · MiniMax M4",
+          "group": "astra"
+        },
+        {
+          "id": "max-schumacher-helmet",
+          "sourceUrl": "https://x.com/maxt3chno/status/2130306311766020606",
+          "sourceDate": "2026-12-08",
+          "modelLabel": "GPT-6.2 Astra X-High · Gemini 4 Neon X-High",
+          "group": "astra"
+        },
+        {
+          "id": "bili-fluter-bottle",
+          "sourceUrl": "https://www.bilibili.com/video/BV1wECczwEaF/",
+          "sourceDate": "2026-12-08",
+          "modelLabel": "GPT-6.2 Astra Ultra",
+          "group": "astra"
+        },
+        {
+          "id": "stefan-metahuman-sailor",
+          "sourceUrl": "https://x.com/Stefan_3D_AI/status/2131301826431705456",
+          "sourceDate": "2026-12-11",
+          "modelLabel": "Claude Fable 5.2 Max · Meshy 7.5 · Blender · Unreal Engine",
+          "group": "fable"
+        },
+        {
+          "id": "sugargeddon-fable",
+          "sourceUrl": "https://www.reddit.com/r/aigamedev/comments/1yfj71t/my_first_unreal_engine_game_made_mostly_with/",
+          "sourceDate": "2026-12-08",
+          "modelLabel": "Claude Fable 5.2 · Unreal Engine · Blender",
+          "group": "fable"
+        },
+        {
+          "id": "runblob-planetarium-gif",
+          "sourceUrl": "https://runblob.io/en/models/chatgpt-image-2-6-gif-sunburst#results-03-title",
+          "sourceDate": "2026-12-06",
+          "modelLabel": "GPT-Image-2.6 Sunburst",
+          "group": "gif"
+        },
+        {
+          "id": "runblob-bouldering-vhs-gif",
+          "sourceUrl": "https://runblob.io/en/models/chatgpt-image-2-6-gif-sunburst#results-01-title",
+          "sourceDate": "2026-12-06",
+          "modelLabel": "GPT-Image-2.6 Sunburst",
+          "group": "gif"
+        }
+      ],
+      "queries": [
+        "December 8–12 3D work, including the GPT-6.3 Astra launch and pre-release tests",
+        "X creator posts, Bilibili, Reddit, GitHub, Xiaohongshu, Douyin, Note, comparison sites, creator labs and native GIFs"
+      ],
+      "discoverySources": [
+        "https://www.teapaw.org/search?q=%22GPT-6.3+Astra%22+%22Blender%22+since%3A2026-12-07+until%3A2026-12-13&f=tweets",
+        "https://www.teapaw.org/search?q=%22GPT-6.3+Astra%22+%22Three.js%22+since%3A2026-12-07+until%3A2026-12-13&f=tweets",
+        "https://www.teapaw.org/search?q=%226.2+Astra%22+%28Blender+OR+Three.js%29+since%3A2026-12-07+until%3A2026-12-13&f=tweets",
+        "https://www.teapaw.org/search?q=%22Fable+5.2%22+%28three.js+OR+Blender+OR+Unreal%29+since%3A2026-12-07+until%3A2026-12-13&f=tweets",
+        "https://www.teapaw.org/search?q=%22GPT+Image+2.6%22+GIF+since%3A2026-12-07+until%3A2026-12-13&f=tweets",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.3+Astra&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+6.3+Blender&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT+6.3+Three.js&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.2+Astra&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Fable+5.2+Blender&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-Image-2.6+GIF&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+%E4%B8%89%E7%BB%B4&order=pubdate&page=1",
+        "https://www.reddit.com/r/OpenAI/new.json?limit=60&raw_json=1",
+        "https://www.reddit.com/r/codex/new.json?limit=60&raw_json=1",
+        "https://www.reddit.com/r/TopologyAI/new.json?limit=60&raw_json=1",
+        "https://www.reddit.com/r/aigamedev/new.json?limit=60&raw_json=1",
+        "https://www.reddit.com/r/threejs/new.json?limit=60&raw_json=1",
+        "https://www.reddit.com/r/ClaudeGameDev/new.json?limit=60&raw_json=1",
+        "https://www.reddit.com/r/OpenAIAstra/new.json?limit=60&raw_json=1",
+        "https://api.github.com/search/repositories?q=Astra+6.3+created%3A2026-12-08..2026-12-12&sort=updated&per_page=20",
+        "https://api.github.com/search/repositories?q=Fable+5.2+three.js+created%3A2026-12-08..2026-12-12&sort=updated&per_page=20",
+        "https://api.github.com/search/repositories?q=GPT-6.3+Astra+Blender+created%3A2026-12-08..2026-12-12&sort=updated&per_page=20",
+        "https://lab.finiyang.com/demos.json",
+        "https://threejseval.com/",
+        "https://www.startvoyager.com/",
+        "https://kiwoche.com/1680/gpt-6-3-astra-beeindruckendste-3d-demos/",
+        "https://app.crawpress.com/articles/fable-5-2-you-xi-guan-cong-liu-lan-qi-you-xi-dao-3d-shi-jie",
+        "https://kingy.ai/blog/gpt-6-3-astra-blender-portrait-shot-test/",
+        "https://kubeez.com/school/tutorials/how-to-use-gpt-image-2-6",
+        "https://developers.openai.com/api/docs/guides/image-prompting",
+        "https://www.techtwitter.com/pulse/gpt-6-3-astra?filter=all&window=24h",
+        "https://www.sandbase.ai/lab/ai-videos/gpt-6-3-astra",
+        "https://www.sandbase.ai/lab/ai-videos/claude-fable-5-2",
+        "https://fablelist.000ooo.ooo/",
+        "https://claude-motion.com/fable-5-2-videos",
+        "https://www.xiaohongshu.com/search_result?keyword=GPT-6.3+Astra+Blender",
+        "https://www.douyin.com/search/GPT-6.3%20Astra",
+        "https://note.com/search?q=GPT-6.3+Astra+Blender&context=note",
+        "https://www.reddit.com/r/OpenAI/comments/1yit6ab.json?raw_json=1",
+        "https://www.reddit.com/r/OpenAI/comments/1yioji0.json?raw_json=1",
+        "https://www.reddit.com/r/codex/comments/1yiq5wn.json?raw_json=1",
+        "https://www.reddit.com/r/TopologyAI/comments/1yim8x0.json?raw_json=1",
+        "https://www.reddit.com/r/TopologyAI/comments/1yfswbh.json?raw_json=1",
+        "https://www.reddit.com/r/ChatGPT/comments/1yitjdp.json?raw_json=1",
+        "https://www.reddit.com/r/TopologyAI/comments/1yc3kgz.json?raw_json=1",
+        "https://www.reddit.com/r/threejs/comments/1yiszuv.json?raw_json=1",
+        "https://www.reddit.com/r/PakGameDev/comments/1yir193.json?raw_json=1",
+        "https://teapaw.org/startvoyager",
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://sugargeddon.com/",
+        "https://www.simonwillison.net/2026/Dec/11/gpt-6-3-astra/",
+        "https://api.bilibili.com/x/web-interface/view?bvid=BV1MbCfz6EkN",
+        "https://api.bilibili.com/x/web-interface/view?bvid=BV1npCZzREco",
+        "https://api.bilibili.com/x/web-interface/view?bvid=BV1npCZzRE5D",
+        "https://api.bilibili.com/x/web-interface/view?bvid=BV1jYyFzdE3A",
+        "https://api.bilibili.com/x/web-interface/view?bvid=BV17bCZzDEHt",
+        "https://api.bilibili.com/x/web-interface/view?bvid=BV1wECczwEaF",
+        "https://api.bilibili.com/x/web-interface/view?bvid=BV1usCfzVEyp",
+        "https://api.bilibili.com/x/web-interface/view?bvid=BV1NZyFzzECK",
+        "https://developers.openai.com/showcase/the-little-door",
+        "https://www.reddit.com/r/aigamedev/comments/1yfj71t/my_first_unreal_engine_game_made_mostly_with/",
+        "https://www.reddit.com/r/TopologyAI/comments/1yfjudx/raw_gameplay_from_my_first_unreal_engine_game/",
+        "https://www.reddit.com/r/ClaudeAI/comments/1yhdrax/one_photo_to_a_rigged_character_with_facial/",
+        "https://runblob.io/en/models/chatgpt-image-2-6-gif-sunburst",
+        "https://threejseval.com/models/gpt-6.3-astra"
+      ],
+      "discoveryProbeSummary": {
+        "requestCount": 187,
+        "httpStatuses": {
+          "429": 118,
+          "200": 44,
+          "412": 5,
+          "403": 16,
+          "000": 1,
+          "404": 3
+        },
+        "xMetadataScreened": 28
+      },
+      "sourceChecks": [
+        {
+          "caseId": "sharif-sutro-baths",
+          "sourceUrl": "https://x.com/sharifshameem/status/2131470229683548483",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T03:24:38+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131468268355637248",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "pvncher-coral-reef",
+          "sourceUrl": "https://x.com/pvncher/status/2131468714155622405",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T03:18:36+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131466233220300800",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "dimillian-crystal-palace",
+          "sourceUrl": "https://x.com/Dimillian/status/2131468152685121921",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T03:16:23+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131286426536792064",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "berman-model-train",
+          "sourceUrl": "https://x.com/MatthewBerman/status/2131479836329963803",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T04:02:48+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131479785985765376",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "davis-orbit-station",
+          "sourceUrl": "https://x.com/davis7/status/2131482130106773628",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T04:11:55+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131474850430803968",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "thtbee-dusk-world",
+          "sourceUrl": "https://x.com/thtbee_/status/2131487743868051797",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T04:34:13+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131484988722053120",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "voyager-four-worlds",
+          "sourceUrl": "https://x.com/startvoyager/status/2131502380827164701",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T05:32:23+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131501669250928640",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "chris-claymation",
+          "sourceUrl": "https://x.com/ChrisGPT/status/2131497771006046484",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T05:14:04+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131497751225503744",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "aimore-arctic-worlds",
+          "sourceUrl": "https://x.com/aimorebou/status/2130626627822350390",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-09T19:32:27+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2130626082533462016",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "vib3coded-jelly-island",
+          "sourceUrl": "https://x.com/vib3coded/status/2130625902057070867",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-09T19:29:34+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2130625676256464896",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "max-schumacher-helmet",
+          "sourceUrl": "https://x.com/maxt3chno/status/2130306311766020606",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-08T22:19:38+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2130305594481426432",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "stefan-metahuman-sailor",
+          "sourceUrl": "https://x.com/Stefan_3D_AI/status/2131301826431705456",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-11T16:15:27+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131301621183471617",
+          "originalHtmlMediaMatched": true
+        }
+      ],
+      "perCaseExternalChecks": [
+        {
+          "caseId": "bili-astra-goldfish",
+          "sourceUrl": "https://www.bilibili.com/video/BV1jYyFzdE3A/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jYyFzdE3A",
+          "sourceDate": "2026-12-12",
+          "author": "玩游戏就像开盲盒",
+          "durationSeconds": 95,
+          "parts": [
+            {
+              "title": "金鱼炸场 · 逆鳞",
+              "duration": 95
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 95,
+          "observedSeconds": 71
+        },
+        {
+          "caseId": "bili-astra-tennis",
+          "sourceUrl": "https://www.bilibili.com/video/BV17bCZzDEHt/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17bCZzDEHt",
+          "sourceDate": "2026-12-12",
+          "author": "Ariescoco7",
+          "durationSeconds": 120,
+          "parts": [
+            {
+              "title": "中网五佳球_三视角回放",
+              "duration": 42
+            },
+            {
+              "title": "中网五佳球_原片黄线版",
+              "duration": 78
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 42,
+          "observedSeconds": null
+        },
+        {
+          "caseId": "bili-astra-tianhuan",
+          "sourceUrl": "https://www.bilibili.com/video/BV1MbCfz6EkN/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MbCfz6EkN",
+          "sourceDate": "2026-12-12",
+          "author": "倒悬山QAQ",
+          "durationSeconds": 34,
+          "parts": [
+            {
+              "title": "【6.3Astra 科幻短片】天环｜用178万个三角面，想象2036年的中国",
+              "duration": 34
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 32.899812499999996,
+          "observedSeconds": 25
+        },
+        {
+          "caseId": "bili-astra-aquatic-chapel",
+          "sourceUrl": "https://www.bilibili.com/video/BV1npCZzREco/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1npCZzREco",
+          "sourceDate": "2026-12-12",
+          "author": "DensityAI魔法师",
+          "durationSeconds": 37,
+          "parts": [
+            {
+              "title": "22分钟吊打1小时23分钟！GPT-6.3 Astra vs 6.2 Astra 同提示词一次直出 3D 海底大教堂",
+              "duration": 37
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 37,
+          "observedSeconds": null
+        },
+        {
+          "caseId": "bili-astra-fishing-harbor",
+          "sourceUrl": "https://www.bilibili.com/video/BV1npCZzRE5D/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1npCZzRE5D",
+          "sourceDate": "2026-12-12",
+          "author": "凌风的季节的时候",
+          "durationSeconds": 61,
+          "parts": [
+            {
+              "title": "小渔港·Astra6.2与Astra6.3对比",
+              "duration": 61
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 61,
+          "observedSeconds": null
+        },
+        {
+          "caseId": "bili-fluter-bottle",
+          "sourceUrl": "https://www.bilibili.com/video/BV1wECczwEaF/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wECczwEaF",
+          "sourceDate": "2026-12-08",
+          "author": "Fluter_ain",
+          "durationSeconds": 32,
+          "parts": [
+            {
+              "title": "瓶中沧海｜GPT-6.2 Astra Ultra 模型表现测试",
+              "duration": 32
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 32,
+          "observedSeconds": null
+        }
+      ],
+      "authorDemos": [
+        {
+          "caseId": "fini-floating-mountains",
+          "url": "https://lab.finiyang.com/play/hallelujah-floating-mountains-astra/",
+          "checkedAt": "2026-12-12",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "2",
+          "result": "按 2 切到飞瀑石拱",
+          "thirdPartyRendererWarnings": [
+            "THREE.WebGLProgram: Program Info Log: (198,12-86): warning X3595: gradient instruction used in a loop with varying itera"
+          ],
+          "sourceArchiveCrcChecked": true
+        },
+        {
+          "caseId": "fini-space-elevator",
+          "url": "https://lab.finiyang.com/play/space-elevator-drydock-astra/",
+          "checkedAt": "2026-12-12",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "4",
+          "result": "按 4 拆开太空电梯的轨道系统",
+          "thirdPartyRendererWarnings": [
+            "THREE.WebGLProgram: Program Info Log: (221,66-102): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represent"
+          ],
+          "sourceArchiveCrcChecked": true
+        },
+        {
+          "caseId": "fini-methalox-rocket",
+          "url": "https://lab.finiyang.com/play/methalox-rocket-astra/",
+          "checkedAt": "2026-12-12",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "4",
+          "result": "按 4 观察展开的发动机部件",
+          "thirdPartyRendererWarnings": [],
+          "sourceArchiveCrcChecked": true
+        },
+        {
+          "caseId": "fini-first-fleet",
+          "url": "https://lab.finiyang.com/play/trisolaris-first-fleet-astra/",
+          "checkedAt": "2026-12-12",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "3",
+          "result": "按 3 切到前锋水滴视角",
+          "thirdPartyRendererWarnings": [],
+          "sourceArchiveCrcChecked": true
+        }
+      ],
+      "sourceDownloads": [
+        {
+          "url": "https://lab.finiyang.com/play/hallelujah-floating-mountains-astra/source.zip",
+          "bytes": 30535,
+          "sha256": "5d693a9e68b3fb5a72f4494b9d03b484eaf7bf45657b264deb0b9da78695980c",
+          "httpStatus": 200,
+          "contentType": "application/zip",
+          "entries": 13,
+          "slug": "hallelujah-floating-mountains",
+          "kind": "archive",
+          "caseId": "fini-floating-mountains"
+        },
+        {
+          "url": "https://lab.finiyang.com/play/hallelujah-floating-mountains-astra/showcase.mp4",
+          "bytes": 4851699,
+          "sha256": "fc1af8eab405640734198e7ded24a4310fee20ddb6d5fc92efd1a629088d21f0",
+          "httpStatus": 200,
+          "contentType": "video/mp4",
+          "durationSeconds": 28.01,
+          "decodeChecked": true,
+          "decodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -fps_mode passthrough -enc_time_base demux -f null -",
+          "slug": "hallelujah-floating-mountains",
+          "kind": "showcase",
+          "caseId": "fini-floating-mountains"
+        },
+        {
+          "url": "https://lab.finiyang.com/play/space-elevator-drydock-astra/source.zip",
+          "bytes": 48194,
+          "sha256": "2887c27b0cd024adcfc67086a608ea7ff9a5454d1f4ebe500b6a6a3343fd1531",
+          "httpStatus": 200,
+          "contentType": "application/zip",
+          "entries": 14,
+          "slug": "space-elevator-drydock",
+          "kind": "archive",
+          "caseId": "fini-space-elevator"
+        },
+        {
+          "url": "https://lab.finiyang.com/play/space-elevator-drydock-astra/showcase.mp4",
+          "bytes": 4755446,
+          "sha256": "02822b3f19bf2f8f1f51e5f2354ca5bc982ef2b4548843cb35bdcf792aa49379",
+          "httpStatus": 200,
+          "contentType": "video/mp4",
+          "durationSeconds": 28.01,
+          "decodeChecked": true,
+          "decodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -fps_mode passthrough -enc_time_base demux -f null -",
+          "slug": "space-elevator-drydock",
+          "kind": "showcase",
+          "caseId": "fini-space-elevator"
+        },
+        {
+          "url": "https://kingy.ai/wp-content/uploads/astra-wire-20261211-b571987b2e/evidence.zip",
+          "bytes": 3310282,
+          "sha256": "92be2a49c432970f304ba405bedbed095297629e85db24542ec9b52cf90042c6",
+          "httpStatus": 200,
+          "contentType": "application/zip",
+          "entries": 37,
+          "key": "paperclip-source",
+          "caseId": "kingy-portrait-paperclip"
+        },
+        {
+          "url": "https://kingy.ai/wp-content/uploads/astra-wire-20261211-b571987b2e/portrait.mp4",
+          "bytes": 4679499,
+          "sha256": "4e3829f9ed904f8fbed7e8a37ee8a2c7fb49b7aaac83cbbb33d9409e369fd240",
+          "httpStatus": 200,
+          "contentType": "video/mp4",
+          "durationSeconds": 8.0,
+          "decodeChecked": true,
+          "decodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -fps_mode passthrough -enc_time_base demux -f null -",
+          "key": "paperclip",
+          "caseId": "kingy-portrait-paperclip"
+        },
+        {
+          "url": "https://lab.finiyang.com/play/methalox-rocket-astra/source.zip",
+          "bytes": 43479,
+          "sha256": "f7e8d3e9693bd5d4504b60011c196bf2ff6957645c77ff1f6203432164dc5a51",
+          "httpStatus": 200,
+          "contentType": "application/zip",
+          "entries": 16,
+          "slug": "methalox-rocket",
+          "kind": "archive",
+          "caseId": "fini-methalox-rocket"
+        },
+        {
+          "url": "https://lab.finiyang.com/play/methalox-rocket-astra/showcase.mp4",
+          "bytes": 2273708,
+          "sha256": "1b14bf06727b98785861203e47c2c6a03f8c9ebe4925e6a5e6f323349319e4dc",
+          "httpStatus": 200,
+          "contentType": "video/mp4",
+          "durationSeconds": 24.0,
+          "decodeChecked": true,
+          "decodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -fps_mode passthrough -enc_time_base demux -f null -",
+          "slug": "methalox-rocket",
+          "kind": "showcase",
+          "caseId": "fini-methalox-rocket"
+        },
+        {
+          "url": "https://lab.finiyang.com/play/trisolaris-first-fleet-astra/source.zip",
+          "bytes": 23450,
+          "sha256": "5e1f0bc4ecbffed001e5e7bc440e1382a45d65d28af396ca8aa16aee76c63e65",
+          "httpStatus": 200,
+          "contentType": "application/zip",
+          "entries": 11,
+          "slug": "trisolaris-first-fleet",
+          "kind": "archive",
+          "caseId": "fini-first-fleet"
+        },
+        {
+          "url": "https://lab.finiyang.com/play/trisolaris-first-fleet-astra/showcase.mp4",
+          "bytes": 10485902,
+          "sha256": "3031474673a44fa2281f26094e224bd31e52a2560377d0ba4570cbf512fa72da",
+          "httpStatus": 200,
+          "contentType": "video/mp4",
+          "durationSeconds": 26.01,
+          "decodeChecked": true,
+          "decodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -fps_mode passthrough -enc_time_base demux -f null -",
+          "slug": "trisolaris-first-fleet",
+          "kind": "showcase",
+          "caseId": "fini-first-fleet"
+        },
+        {
+          "url": "https://sugargeddon.com/assets/trailer.mp4",
+          "bytes": 15480173,
+          "sha256": "8b4662eeeefb3f75e86924e0076be9ba44508e66a06c1c951e75dc9cb7d54c28",
+          "httpStatus": 200,
+          "contentType": "video/mp4",
+          "durationSeconds": 34.8,
+          "decodeChecked": true,
+          "decodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -fps_mode passthrough -enc_time_base demux -f null -",
+          "key": "sugar-video",
+          "caseId": "sugargeddon-fable"
+        }
+      ],
+      "animatedGifs": [
+        {
+          "caseId": "runblob-planetarium-gif",
+          "sourceUrl": "https://runblob.io/en/models/chatgpt-image-2-6-gif-sunburst",
+          "sourceDate": "2026-12-06",
+          "author": "Runblob",
+          "distinctFrames": 12,
+          "allFramesDecoded": true,
+          "frameDurations": [
+            160,
+            160,
+            160,
+            160,
+            160,
+            160,
+            160,
+            160,
+            160,
+            160,
+            160,
+            160
+          ],
+          "loopCount": 0,
+          "contentType": "image/gif",
+          "httpStatus": 200,
+          "animatedGif": {
+            "url": "https://runblob.io/model-guides/chatgpt-image-2-6-gif-sunburst/planetarium-member-dome-glance.gif",
+            "width": 448,
+            "height": 560,
+            "frames": 12,
+            "durationMs": 1920,
+            "bytes": 1464770,
+            "sha256": "b3cd715bfb7a0e6f78c9bf4fd6bea32ad0a0d6e4bedf1c590b33900a1ca16fdb",
+            "checkedAt": "2026-12-12"
+          }
+        },
+        {
+          "caseId": "runblob-bouldering-vhs-gif",
+          "sourceUrl": "https://runblob.io/en/models/chatgpt-image-2-6-gif-sunburst",
+          "sourceDate": "2026-12-06",
+          "author": "Runblob",
+          "distinctFrames": 10,
+          "allFramesDecoded": true,
+          "frameDurations": [
+            180,
+            180,
+            180,
+            180,
+            180,
+            180,
+            180,
+            180,
+            180,
+            180
+          ],
+          "loopCount": 0,
+          "contentType": "image/gif",
+          "httpStatus": 200,
+          "animatedGif": {
+            "url": "https://runblob.io/model-guides/chatgpt-image-2-6-gif-sunburst/bouldering-gym-vhs-tracking-ident.gif",
+            "width": 1280,
+            "height": 720,
+            "frames": 10,
+            "durationMs": 1800,
+            "bytes": 9373051,
+            "sha256": "53392c198928cc3948c469fd4c00ad3eeb8e1515ff3dfc85f2c148cc07434a00",
+            "checkedAt": "2026-12-12"
+          }
+        }
+      ],
+      "excludedOrDeferred": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "reason": "The reviewed December pelican comparison used two-dimensional SVG."
+        },
+        {
+          "url": "https://runblob.io/model-guides/chatgpt-image-2-6-gif-sunburst/umbrella-gust-fisheye-plaza.gif",
+          "reason": "The author identifies its frames as grid crops from one still image. The source GIF is excluded from the gallery."
+        },
+        {
+          "url": "https://lab.finiyang.com/#nb3-changan-papercut",
+          "reason": "The author credits Nano Banana 3 and Gemini Neon for this independent project."
+        },
+        {
+          "url": "https://threejseval.com/models/gpt-6.3-astra",
+          "reason": "The benchmark was reviewed as discovery, without counting its same-model scenes as separate submissions."
+        }
+      ],
+      "platformLimits": [
+        "Some search endpoints returned rate limits. No original Xiaohongshu or Douyin result was added after source review.",
+        "The launch notice verifies the release. Model configuration for creator work follows the records from its authors.",
+        "Two native Runblob GIF loops were first published December 6 and backfilled in this update."
+      ],
+      "completeSourceClips": 12,
+      "newGifWorks": 2,
+      "newMediaFiles": 24,
+      "newMediaBytes": 1199881370,
+      "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-12",
+      "authorComparisons": [
+        {
+          "caseId": "fini-floating-mountains",
+          "url": "https://lab.finiyang.com/#hallelujah-floating-mountains:split",
+          "status": 200,
+          "frames": [
+            {
+              "src": "https://lab.finiyang.com/play/hallelujah-floating-mountains-astra/",
+              "visible": true
+            },
+            {
+              "src": "https://lab.finiyang.com/play/hallelujah-floating-mountains-neon/",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "caseId": "fini-space-elevator",
+          "url": "https://lab.finiyang.com/#space-elevator-drydock:split",
+          "status": 200,
+          "frames": [
+            {
+              "src": "https://lab.finiyang.com/play/space-elevator-drydock-astra/",
+              "visible": true
+            },
+            {
+              "src": "https://lab.finiyang.com/play/space-elevator-drydock-neon/",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "caseId": "fini-methalox-rocket",
+          "url": "https://lab.finiyang.com/#methalox-rocket:split",
+          "status": 200,
+          "frames": [
+            {
+              "src": "https://lab.finiyang.com/play/methalox-rocket-astra/",
+              "visible": true
+            },
+            {
+              "src": "https://lab.finiyang.com/play/methalox-rocket-neon/",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "caseId": "fini-first-fleet",
+          "url": "https://lab.finiyang.com/#trisolaris-first-fleet:split",
+          "status": 200,
+          "frames": [
+            {
+              "src": "https://lab.finiyang.com/play/trisolaris-first-fleet-astra/",
+              "visible": true
+            },
+            {
+              "src": "https://lab.finiyang.com/play/trisolaris-first-fleet-neon/",
+              "visible": true
+            }
+          ]
+        }
+      ]
     }
   ]
 }

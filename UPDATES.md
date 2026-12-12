@@ -2,6 +2,37 @@
 
 按本库收录日期排列，不等同于作品首次发布日期。更新由事实源生成。[浏览网站](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection) · [收录规则](CONTRIBUTING.md)
 
+## 2026-12-12 · 26 个案例
+
+| 作品 / Example | 作者 | 可用材料 |
+| --- | --- | --- |
+| [潘多拉悬浮山与云海飞瀑 / Floating Mountains and Waterfalls Above the Clouds](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-floating-mountains/) | Fini.Yang / @FiniYang | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [在 Blender 里重建 Sutro Baths 浴场 / Rebuilding the Sutro Baths in Blender](https://carpentry-liu.github.io/awesome-astra-3d/cases/sharif-sutro-baths/) | Sharif Shameem / @sharifshameem | 完整视频 |
+| [《小门》与珊瑚礁里的黄鱼 / The Little Door: A Short Film in a Coral Reef](https://carpentry-liu.github.io/awesome-astra-3d/cases/pvncher-coral-reef/) | eric provencher / @pvncher | 完整视频 · 提示词 / 过程 |
+| [拆开赤道太空电梯与轨道船坞 / An Exploded Tour of a Space Elevator and Orbital Drydock](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-space-elevator/) | Fini.Yang / @FiniYang | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [重建伦敦水晶宫的玻璃长廊 / Reconstructing London’s Crystal Palace in Blender](https://carpentry-liu.github.io/awesome-astra-3d/cases/dimillian-crystal-palace/) | Thomas Ricouard / @Dimillian | 完整视频 |
+| [让 4,021 条金鱼变成水下波纹 / 4,021 Goldfish Form a Wave Underwater](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-astra-goldfish/) | 玩游戏就像开盲盒 | 作者展示 |
+| [从车库铁道模型切到驾驶室 / From a Garage Model Railway to the Driver’s Cab](https://carpentry-liu.github.io/awesome-astra-3d/cases/berman-model-train/) | Matthew Berman / @MatthewBerman | 完整视频 |
+| [从轨道空间站到再入的科幻短片 / A Sci-Fi Short from Orbital Station to Re-entry](https://carpentry-liu.github.io/awesome-astra-3d/cases/davis-orbit-station/) | Ben Davis / @davis7 | 完整视频 |
+| [暮色里发光的树与蓝色河流 / A Glowing Tree and a Blue River at Dusk](https://carpentry-liu.github.io/awesome-astra-3d/cases/thtbee-dusk-world/) | Bee / @thtbee_ | 完整视频 |
+| [用同一套 Blender 流程渲染四个世界 / Four Worlds Rendered in One Blender Workflow](https://carpentry-liu.github.io/awesome-astra-3d/cases/voyager-four-worlds/) | Voyager / @startvoyager | 完整视频 |
+| [钻过烟囱的圣诞老人黏土动画 / Santa’s Chimney Trip in Blender Claymation](https://carpentry-liu.github.io/awesome-astra-3d/cases/chris-claymation/) | Chris / @ChrisGPT | 完整视频 |
+| [同一个回形针的三次竖屏改造 / Three Portrait Revisions of a Paper-Clip Commercial](https://carpentry-liu.github.io/awesome-astra-3d/cases/kingy-portrait-paperclip/) | Curtis Pyke / Kingy Labs | 源码 / 工程 · 提示词 / 过程 |
+| [从整机视角拆解液氧甲烷发动机 / Tour a Methalox Engine in an Exploded 3D Display](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-methalox-rocket/) | Fini.Yang / @FiniYang | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [三体第一舰队穿过星际尘埃云 / The Trisolaran First Fleet Crosses an Interstellar Dust Cloud](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-first-fleet/) | Fini.Yang / @FiniYang | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [从单机位重建五个网球回合 / Reconstruct Five Tennis Rallies from One Camera](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-astra-tennis/) | Ariescoco7 | 作者展示 |
+| [《天环》里的环形轨道站 / Sky Ring: A Circular Orbital Station in Code](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-astra-tianhuan/) | 倒悬山QAQ | 作者展示 |
+| [同题对照两座水下大教堂 / Two Underwater Cathedrals from the Same Brief](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-astra-aquatic-chapel/) | DensityAI魔法师 | 作者展示 |
+| [一个任务，两座等距小渔港 / One Brief, Two Isometric Fishing Harbors](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-astra-fishing-harbor/) | 凌风的季节的时候 | 作者展示 |
+| [同题生成的两座北极世界 / Two Models Build Arctic Worlds from the Same Brief](https://carpentry-liu.github.io/awesome-astra-3d/cases/aimore-arctic-worlds/) | Aimore / @aimorebou | 完整视频 |
+| [果冻岛的两种材质与视角 / Two Takes on a Translucent Jelly Island](https://carpentry-liu.github.io/awesome-astra-3d/cases/vib3coded-jelly-island/) | Vib3Coded / @vib3coded | 完整视频 |
+| [在 Blender 里对照两顶赛车头盔 / Comparing Two Schumacher Helmet Models in Blender](https://carpentry-liu.github.io/awesome-astra-3d/cases/max-schumacher-helmet/) | Max / @maxt3chno | 完整视频 |
+| [横放玻璃瓶里的微缩群岛 / A Miniature Archipelago Inside a Glass Bottle](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-fluter-bottle/) | Fluter_ain | 作者展示 |
+| [从水手肖像到能做表情的 MetaHuman / From a Sailor Portrait to a Rigged MetaHuman](https://carpentry-liu.github.io/awesome-astra-3d/cases/stefan-metahuman-sailor/) | Stefan 3D AI / @Stefan_3D_AI | 完整视频 · Fable 5.2 · 提示词 / 过程 |
+| [把糖果物理碰撞做成 Unreal 游戏 / Sugargeddon: Candy Physics in Unreal Engine](https://carpentry-liu.github.io/awesome-astra-3d/cases/sugargeddon-fable/) | u/AccordingScallion677 | Fable 5.2 |
+| [星象馆里抬眼的观众 / A Visitor Looks Up in the Planetarium](https://carpentry-liu.github.io/awesome-astra-3d/cases/runblob-planetarium-gif/) | Runblob | GIF 动图（独立分组） · 提示词 / 过程 |
+| [攀岩馆里的 VHS 扫描线 / VHS Tracking Lines in a Bouldering Gym](https://carpentry-liu.github.io/awesome-astra-3d/cases/runblob-bouldering-vhs-gif/) | Runblob | GIF 动图（独立分组） · 提示词 / 过程 |
+
 ## 2026-12-07 · 18 个案例
 
 | 作品 / Example | 作者 | 可用材料 |
