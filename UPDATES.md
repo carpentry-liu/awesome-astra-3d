@@ -2,6 +2,34 @@
 
 按本库收录日期排列，不等同于作品首次发布日期。更新由事实源生成。[浏览网站](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection) · [收录规则](CONTRIBUTING.md)
 
+## 2026-12-14 · 23 个案例
+
+| 作品 / Example | 作者 | 可用材料 |
+| --- | --- | --- |
+| [《桃花源记》走进四种实时三维画面 / The Peach Blossom Spring in Four Real-Time 3D Styles](https://carpentry-liu.github.io/awesome-astra-3d/cases/dotey-peach-blossom/) | 宝玉 / @dotey | 源码 / 工程 · 演示入口 · 完整视频 · 提示词 / 过程 |
+| [《山海经》扶桑神树与十日 / The Fusang Tree and the Ten Suns](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-fusang-suns/) | Fini.Yang / @FiniYang | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [A Year in Blossom：一座花园的四季 / A Year in Blossom: Four Seasons in One Garden](https://carpentry-liu.github.io/awesome-astra-3d/cases/nunez-year-in-blossom/) | Victor E. Nunez / @victornunez | 完整视频 |
+| [走进《千里江山图》的青绿山水 / Inside A Thousand Li of Rivers and Mountains](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-qianli-jiangshan/) | KrillinAI俊希 | 作者展示 |
+| [Afterlight：废弃泳池里的实时全局光照 / Afterlight: Real-Time Global Illumination in an Abandoned Pool](https://carpentry-liu.github.io/awesome-astra-3d/cases/dimillian-afterlight-piscine/) | Thomas Ricouard / @Dimillian | 完整视频 |
+| [用三张参考图拆开一台胶片相机 / Exploding a Film Camera from Three Reference Images](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-film-camera-explode/) | chuckbruno | 作者展示 |
+| [用两分钟看东方明珠从桩基到点亮 / Building Shanghai’s Oriental Pearl Tower in Two Minutes](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-oriental-pearl-build/) | 无尾熊熊7 | 作者展示 |
+| [华中科技大学主校区的三维预告 / A 3D Trailer for Huazhong University of Science and Technology](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-hust-campus/) | 流形涌现 | 提示词 / 过程 |
+| [《灵笼》灯塔同人短片《门外》 / Beyond the Door: A Ling Cage Lighthouse Fan Film](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-ling-cage-lighthouse/) | SGLang-Decoded | 提示词 / 过程 |
+| [雨夜重庆、黑洞和赛车的五题实测 / Five 3D Tests: Rainy Chongqing, a Black Hole, and More](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-astrophysics-city-benchmark/) | AI上车指南 | 作者展示 |
+| [《汴水春晓·虹桥》：清晨坐船穿过虹桥 / A Morning Under the Rainbow Bridge](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-a-morning-under-rainbow-bridge/) | _不是小火龙 | 作者展示 |
+| [《星河渡》：从白模走到星鲸 / The Starry Crossing: From Clay Models to a Celestial Whale](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-starlit-whale/) | Misaka_Ai | 作者展示 |
+| [DeepSeek-chan：三视图角色建模与绑定 / Rigging DeepSeek-chan from Three Reference Views](https://carpentry-liu.github.io/awesome-astra-3d/cases/banipest-deepseek-chan/) | Banipest | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [南天门计划：鸾鸟空天平台 / Nantianmen: The Luanniao Aerospace Carrier](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-nantianmen-airship/) | Fini.Yang / @FiniYang | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [在云海上荡一次日出秋千 / A Sunrise Rope Swing Above the Clouds](https://carpentry-liu.github.io/awesome-astra-3d/cases/vetra-sunrise-rope-swing/) | VETRA / @0X_Vetra | 完整视频 |
+| [《八王子，最后一堂课之后》 / Hachioji, After the Last Class](https://carpentry-liu.github.io/awesome-astra-3d/cases/piano-hachioji-campus/) | 中西 崇文@ChatGPTはどのように動いているのか？2026年1月20日発売 / @piano_lullaby | 完整视频 |
+| [用 WebGPU 做一段湖面快艇演示 / A WebGPU Speedboat and Water Rendering Demo](https://carpentry-liu.github.io/awesome-astra-3d/cases/chetan-webgpu-water/) | Chetan Ankola / @chetanankola | 完整视频 |
+| [在现在和废弃未来之间切换高圆寺站 / Kōenji Station: The Present and an Abandoned Future](https://carpentry-liu.github.io/awesome-astra-3d/cases/norio-abandoned-platform/) | norio / @norio | 完整视频 |
+| [用 iPad 的三维住宅视图控制智能家居 / A 3D Smart-Home Interface for iPad](https://carpentry-liu.github.io/awesome-astra-3d/cases/jarrad-home-automation/) | Jarrad Grigg / @jarradgrigg | 完整视频 |
+| [把《清明上河图》搭成可穿行的汴河街市 / Along the Bian River: Rebuilding a Qingming Festival Market](https://carpentry-liu.github.io/awesome-astra-3d/cases/khazix-qingming-blender/) | 数字生命卡兹克 / @Khazix0918 | 完整视频 · 提示词 / 过程 |
+| [马里亚纳海沟下的玻璃穹顶城 / A Glass-Domed City in the Mariana Trench](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-mariana-deep-city/) | Fini.Yang / @FiniYang | 完整视频 |
+| [划进日落后的日式水村 / Boating Through a Japanese Village at Sunset](https://carpentry-liu.github.io/awesome-astra-3d/cases/vib3coded-sunset-village/) | Vib3Coded / @vib3coded | 完整视频 |
+| [三模型同题测试：低多边形灯塔 / Three Models, One Low-Poly Lighthouse Prompt](https://carpentry-liu.github.io/awesome-astra-3d/cases/i10x-threejs-lighthouse/) | i10X News Desk | Fable 5.2 · 提示词 / 过程 |
+
 ## 2026-12-12 · 26 个案例
 
 | 作品 / Example | 作者 | 可用材料 |

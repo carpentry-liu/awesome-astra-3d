@@ -41336,6 +41336,712 @@
           ]
         }
       ]
+    },
+    {
+      "checkedAt": "2026-12-14",
+      "round": "multi-day",
+      "addedCaseIds": [
+        "dotey-peach-blossom",
+        "fini-fusang-suns",
+        "nunez-year-in-blossom",
+        "bili-qianli-jiangshan",
+        "dimillian-afterlight-piscine",
+        "bili-film-camera-explode",
+        "bili-oriental-pearl-build",
+        "bili-hust-campus",
+        "bili-ling-cage-lighthouse",
+        "bili-astrophysics-city-benchmark",
+        "bili-a-morning-under-rainbow-bridge",
+        "bili-starlit-whale",
+        "banipest-deepseek-chan",
+        "fini-nantianmen-airship",
+        "vetra-sunrise-rope-swing",
+        "piano-hachioji-campus",
+        "chetan-webgpu-water",
+        "norio-abandoned-platform",
+        "jarrad-home-automation",
+        "khazix-qingming-blender",
+        "fini-mariana-deep-city",
+        "vib3coded-sunset-village",
+        "i10x-threejs-lighthouse"
+      ],
+      "updatedCaseIds": [],
+      "previewChecks": [
+        {
+          "caseId": "dotey-peach-blossom",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "dotey-peach-blossom-preview.jpg",
+          "sourceUrl": "https://x.com/dotey/status/2131909617349480880",
+          "timestampSeconds": 138.88,
+          "archiveOrdinal": 1,
+          "bytes": 134661,
+          "sha256": "0834ee0b6d6db1a3742cea8f5189eadd168f676136a9705eeecd1400ad4696e2",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 877611458,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/dotey-peach-blossom-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "fini-fusang-suns",
+          "slug": "fusang-ten-suns",
+          "kind": "cover",
+          "url": "https://lab.finiyang.com/play/fusang-ten-suns-astra/cover.jpg",
+          "bytes": 232609,
+          "sha256": "a068774f8b7df0af92facbc0437bbc4b95965b8c784067b9a24c18266bb639e6",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "nunez-year-in-blossom",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "nunez-year-in-blossom-preview.jpg",
+          "sourceUrl": "https://x.com/victornunez/status/2132140748183109859",
+          "timestampSeconds": 17.4,
+          "archiveOrdinal": 1,
+          "bytes": 143030,
+          "sha256": "88480f5f529cf75440e5b35cfdd463ca53c3421a9d771543878861b52d7af3ba",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 877611388,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/nunez-year-in-blossom-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bili-qianli-jiangshan",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bili-qianli-jiangshan-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1LXC1z2Egq/",
+          "timestampSeconds": 29.9,
+          "archiveOrdinal": 1,
+          "bytes": 87630,
+          "sha256": "0c7b1ca3fb894cef9c2bc60b2a876338015864b2b3e4b3d6e1eb4746f3e3e84e",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 877611584,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/bili-qianli-jiangshan-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "dimillian-afterlight-piscine",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "dimillian-afterlight-piscine-preview.jpg",
+          "sourceUrl": "https://x.com/Dimillian/status/2131676819099361417",
+          "timestampSeconds": 24.0,
+          "archiveOrdinal": 1,
+          "bytes": 113903,
+          "sha256": "f5997885ba82f8a9135d541b20444a3026395668ec665eaf7c958835ee74aa6d",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 877611476,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/dimillian-afterlight-piscine-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bili-film-camera-explode",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bili-film-camera-explode-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV11gC2zPEiE/",
+          "timestampSeconds": 14.3,
+          "archiveOrdinal": 1,
+          "bytes": 36718,
+          "sha256": "27c85f57d4cc51d4c594b1edf660998ccf5028add2669c204dad2fc873c85f1d",
+          "dimensions": [
+            640,
+            320
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 877611829,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/bili-film-camera-explode-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bili-oriental-pearl-build",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bili-oriental-pearl-build-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1SvCQzpEu5/",
+          "timestampSeconds": 88.8,
+          "archiveOrdinal": 1,
+          "bytes": 67874,
+          "sha256": "8d239114382006f8b581391b92994ad7261595bf4729a00819df73fb534c217a",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 877611719,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/bili-oriental-pearl-build-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bili-hust-campus",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bili-hust-campus-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1jLCSztEXY/",
+          "timestampSeconds": 14,
+          "archiveOrdinal": 1,
+          "bytes": 49460,
+          "sha256": "9e791613a0d31fff7d40cc5ee3224f8075673d839996316d0b213a7610df12ab",
+          "dimensions": [
+            641,
+            338
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 877611807,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/bili-hust-campus-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bili-ling-cage-lighthouse",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bili-ling-cage-lighthouse-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV138CQzdEEs/",
+          "timestampSeconds": 17.1,
+          "archiveOrdinal": 1,
+          "bytes": 52956,
+          "sha256": "1689804014c6e0cb67d9e2d56cf1d541e5a76c88ed881fcd14636e33687b5d38",
+          "dimensions": [
+            640,
+            266
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 877611718,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/bili-ling-cage-lighthouse-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bili-astrophysics-city-benchmark",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bili-astrophysics-city-benchmark-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1rWCUzAENe/",
+          "timestampSeconds": 46.2,
+          "archiveOrdinal": 1,
+          "bytes": 64961,
+          "sha256": "a19646dd20d8e6d4713e837ab0ad3bad79536381f689b10dba044df833cae0da",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 877611701,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/bili-astrophysics-city-benchmark-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bili-a-morning-under-rainbow-bridge",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bili-a-morning-under-rainbow-bridge-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1VDCCzgEkj/",
+          "timestampSeconds": 34,
+          "archiveOrdinal": 1,
+          "bytes": 69322,
+          "sha256": "732484a26467c20c97b0109fa3b0c80b290dc2c75c54824a2dd58afce311019d",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 877611699,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/bili-a-morning-under-rainbow-bridge-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bili-starlit-whale",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bili-starlit-whale-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1zWC2zsEsL/",
+          "timestampSeconds": 57.5,
+          "archiveOrdinal": 1,
+          "bytes": 48237,
+          "sha256": "3ac4b61eb6587a0b1031579600b3d763f86e93c1d6bed3002c723092430dbb58",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 877611792,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/bili-starlit-whale-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/banipest/deepseek-chan-3d/main/assets/hero.webp",
+          "bytes": 3750232,
+          "sha256": "9ea1a1e59d347a453987d8d679712b9805f7340b8829791eef649ee006949561",
+          "httpStatus": 200,
+          "contentType": "image/webp",
+          "dimensions": [
+            600,
+            558
+          ],
+          "format": "WEBP",
+          "caseId": "banipest-deepseek-chan",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "fini-nantianmen-airship",
+          "slug": "nantianmen-carrier",
+          "kind": "cover",
+          "url": "https://lab.finiyang.com/play/nantianmen-carrier-astra/cover.jpg",
+          "bytes": 182088,
+          "sha256": "b5593fccdd10f609c9df0a97badd0c35eb4d04fcac3f8b36a57c32bb1028f1dd",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "vetra-sunrise-rope-swing",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "vetra-sunrise-rope-swing-preview.jpg",
+          "sourceUrl": "https://x.com/0X_Vetra/status/2132130748630995250",
+          "timestampSeconds": 11.026,
+          "archiveOrdinal": 1,
+          "bytes": 71191,
+          "sha256": "f947131d4eb5bd39affa7eb062eb974b0ff1b5a181a9c79f72d881a82a4e9ff1",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 877611663,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/vetra-sunrise-rope-swing-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "piano-hachioji-campus",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "piano-hachioji-campus-preview.jpg",
+          "sourceUrl": "https://x.com/piano_lullaby/status/2132061893867278398",
+          "timestampSeconds": 12.32,
+          "archiveOrdinal": 1,
+          "bytes": 87290,
+          "sha256": "3e0ee84141344fb2dfc0f9b34250bb23935a2341c7dbac7f62bf3d0fae996f80",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 877611554,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/piano-hachioji-campus-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "chetan-webgpu-water",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "chetan-webgpu-water-preview.jpg",
+          "sourceUrl": "https://x.com/chetanankola/status/2132068458120847505",
+          "timestampSeconds": 12.779,
+          "archiveOrdinal": 1,
+          "bytes": 74050,
+          "sha256": "65824ffd0f5f926db1cc68ffb80699d55b94a1d9a89d45b791e3fdf5ac8d4dc1",
+          "dimensions": [
+            1200,
+            782
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 877611598,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/chetan-webgpu-water-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "norio-abandoned-platform",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "norio-abandoned-platform-preview.jpg",
+          "sourceUrl": "https://x.com/norio/status/2131761656107839488",
+          "timestampSeconds": 9.135,
+          "archiveOrdinal": 1,
+          "bytes": 105523,
+          "sha256": "6b2a7ff4fec8c232fe22fd829aeb06da14c25223e58724683d7b45a9aa144be6",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 877611473,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/norio-abandoned-platform-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "jarrad-home-automation",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "jarrad-home-automation-preview.jpg",
+          "sourceUrl": "https://x.com/jarradgrigg/status/2132039077658853573",
+          "timestampSeconds": 27.55,
+          "archiveOrdinal": 1,
+          "bytes": 109547,
+          "sha256": "0fc4366077986740a210053ede3947f14bb2985ab51780c8780f6b4e08a0a926",
+          "dimensions": [
+            1200,
+            834
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 877611499,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/jarrad-home-automation-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "khazix-qingming-blender",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "khazix-qingming-blender-preview.jpg",
+          "sourceUrl": "https://x.com/Khazix0918/status/2131535183144996911",
+          "timestampSeconds": 48.0,
+          "archiveOrdinal": 1,
+          "bytes": 140778,
+          "sha256": "577bda63db29760a5968a12d3ee59bc2154cfc98424ab947d2ee88385506c558",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 877611396,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/khazix-qingming-blender-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "fini-mariana-deep-city",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "fini-mariana-deep-city-preview.jpg",
+          "sourceUrl": "https://x.com/FiniYang/status/2131626907305431518",
+          "timestampSeconds": 7.54,
+          "archiveOrdinal": 1,
+          "bytes": 103817,
+          "sha256": "5883459800cd0c7957dc87a268a57141b021fd06f82b6dfc9199823f2485e392",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 877611531,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/fini-mariana-deep-city-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "vib3coded-sunset-village",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "vib3coded-sunset-village-preview.jpg",
+          "sourceUrl": "https://x.com/vib3coded/status/2132091411948261602",
+          "timestampSeconds": 17.6,
+          "archiveOrdinal": 1,
+          "bytes": 76752,
+          "sha256": "2fd54d38316b65cacbc59ff3a1f78a6288c6bf0b0c6d5a86eb4f12b0e35e1f58",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 877611580,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/vib3coded-sunset-village-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://i10x.ai/news/wp-content/uploads/2026/12/claude-threejs-test-comparison-scaled.webp",
+          "bytes": 140974,
+          "sha256": "e8371ed9ea4a7853857bb05d7253ca5a4c52bbeb5acf24d597bae3bdd757b467",
+          "httpStatus": 200,
+          "contentType": "image/webp",
+          "dimensions": [
+            1301,
+            2560
+          ],
+          "format": "WEBP",
+          "caseId": "i10x-threejs-lighthouse",
+          "visuallyReviewed": true
+        }
+      ],
+      "sourceChecks": [
+        {
+          "caseId": "dotey-peach-blossom",
+          "sourceUrl": "https://x.com/dotey/status/2131909617349480880",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-13T08:30:36+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131908161095221248",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "nunez-year-in-blossom",
+          "sourceUrl": "https://x.com/victornunez/status/2132140748183109859",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-13T23:49:02+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2132132104230027265",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "dimillian-afterlight-piscine",
+          "sourceUrl": "https://x.com/Dimillian/status/2131676819099361417",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T17:05:32+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131676259318939648",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "vetra-sunrise-rope-swing",
+          "sourceUrl": "https://x.com/0X_Vetra/status/2132130748630995250",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-13T23:09:18+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2132130596721664000",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "piano-hachioji-campus",
+          "sourceUrl": "https://x.com/piano_lullaby/status/2132061893867278398",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-13T18:35:41+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2132061698932756480",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "chetan-webgpu-water",
+          "sourceUrl": "https://x.com/chetanankola/status/2132068458120847505",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-13T19:01:46+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2132068272992641024",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "norio-abandoned-platform",
+          "sourceUrl": "https://x.com/norio/status/2131761656107839488",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T22:42:39+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131761552344899584",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "jarrad-home-automation",
+          "sourceUrl": "https://x.com/jarradgrigg/status/2132039077658853573",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-13T17:05:02+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2132038816395563008",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "khazix-qingming-blender",
+          "sourceUrl": "https://x.com/Khazix0918/status/2131535183144996911",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T07:42:44+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131534807645696000",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "fini-mariana-deep-city",
+          "sourceUrl": "https://x.com/FiniYang/status/2131626907305431518",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T13:47:13+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131626117010456576",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "vib3coded-sunset-village",
+          "sourceUrl": "https://x.com/vib3coded/status/2132091411948261602",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-13T20:32:59+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2132090638032101376",
+          "originalHtmlMediaMatched": true
+        }
+      ],
+      "authorDemos": [
+        {
+          "caseId": "dotey-peach-blossom",
+          "url": "https://jimliu.github.io/taohuayuan/film/3d.html?style=petal",
+          "checkedAt": "2026-12-14",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "从头朗读",
+          "result": "动画版从 00:00 开始，观察到 00:02 / 04:08"
+        },
+        {
+          "caseId": "fini-fusang-suns",
+          "url": "https://lab.finiyang.com/play/fusang-ten-suns-astra/",
+          "checkedAt": "2026-12-14",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "3",
+          "result": "切到十日树冠"
+        },
+        {
+          "caseId": "banipest-deepseek-chan",
+          "url": "https://banipest.github.io/deepseek-chan-3d/",
+          "checkedAt": "2026-12-14",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "拖动",
+          "result": "浏览器模型画布发生变化"
+        },
+        {
+          "caseId": "fini-nantianmen-airship",
+          "url": "https://lab.finiyang.com/play/nantianmen-carrier-astra/",
+          "checkedAt": "2026-12-14",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "3",
+          "result": "切到装甲拆解并显示 8 条标注"
+        }
+      ],
+      "sourceDownloads": [
+        {
+          "caseId": "fini-fusang-suns",
+          "slug": "fusang-ten-suns",
+          "kind": "source",
+          "url": "https://lab.finiyang.com/play/fusang-ten-suns-astra/source.zip",
+          "bytes": 42112,
+          "sha256": "d864fa0100f9b8e6d8d5d9d4e0a79b8a9a0de13164304d7e5d7d06af0e14bc96",
+          "httpStatus": 200,
+          "contentType": "application/zip",
+          "entries": 15
+        },
+        {
+          "caseId": "fini-fusang-suns",
+          "slug": "fusang-ten-suns",
+          "kind": "video",
+          "url": "https://lab.finiyang.com/play/fusang-ten-suns-astra/showcase.mp4",
+          "bytes": 10013524,
+          "sha256": "eee56c2509afeccade274193c6efd178f1cccbe51dc664c5c4f35debba70c148",
+          "httpStatus": 200,
+          "contentType": "video/mp4",
+          "durationSeconds": 22.02,
+          "decodeChecked": true,
+          "decodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -fps_mode passthrough -enc_time_base demux -f null -"
+        },
+        {
+          "caseId": "fini-nantianmen-airship",
+          "slug": "nantianmen-carrier",
+          "kind": "source",
+          "url": "https://lab.finiyang.com/play/nantianmen-carrier-astra/source.zip",
+          "bytes": 53218,
+          "sha256": "a557e45e90122851331b1cb478e425cb11393b7acd0d8e58241ad8f38c79c99c",
+          "httpStatus": 200,
+          "contentType": "application/zip",
+          "entries": 13
+        },
+        {
+          "caseId": "fini-nantianmen-airship",
+          "slug": "nantianmen-carrier",
+          "kind": "video",
+          "url": "https://lab.finiyang.com/play/nantianmen-carrier-astra/showcase.mp4",
+          "bytes": 5147827,
+          "sha256": "353370f2a9f446668a4e3e13ff73c45b7c10d52fcac21a38f69601a02084ab10",
+          "httpStatus": 200,
+          "contentType": "video/mp4",
+          "durationSeconds": 24.0,
+          "decodeChecked": true,
+          "decodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -fps_mode passthrough -enc_time_base demux -f null -"
+        }
+      ],
+      "scope": "December 12–14. Public author material, playable demos, 11 X originals and Bilibili playback."
     }
   ]
 }

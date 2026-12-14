@@ -1,5 +1,5 @@
 {
-  "observedAt": "2026-12-12",
+  "observedAt": "2026-12-14",
   "officialSources": [
     "https://developers.openai.com/showcase/all",
     "https://developers.openai.com/api/docs/models/gpt-6-astra"
@@ -25784,6 +25784,643 @@
           ]
         }
       ]
+    },
+    {
+      "observedAt": "2026-12-14",
+      "timezone": "Asia/Shanghai",
+      "round": "multi-day",
+      "baselineCommit": "7c520a4cf69811570e08dad3ba645445c0314401",
+      "baselineCount": 822,
+      "resultingCount": 845,
+      "addedCaseIds": [
+        "dotey-peach-blossom",
+        "fini-fusang-suns",
+        "nunez-year-in-blossom",
+        "bili-qianli-jiangshan",
+        "dimillian-afterlight-piscine",
+        "bili-film-camera-explode",
+        "bili-oriental-pearl-build",
+        "bili-hust-campus",
+        "bili-ling-cage-lighthouse",
+        "bili-astrophysics-city-benchmark",
+        "bili-a-morning-under-rainbow-bridge",
+        "bili-starlit-whale",
+        "banipest-deepseek-chan",
+        "fini-nantianmen-airship",
+        "vetra-sunrise-rope-swing",
+        "piano-hachioji-campus",
+        "chetan-webgpu-water",
+        "norio-abandoned-platform",
+        "jarrad-home-automation",
+        "khazix-qingming-blender",
+        "fini-mariana-deep-city",
+        "vib3coded-sunset-village",
+        "i10x-threejs-lighthouse"
+      ],
+      "updatedCaseIds": [],
+      "removedCaseIds": [],
+      "observations": [
+        {
+          "id": "dotey-peach-blossom",
+          "sourceUrl": "https://x.com/dotey/status/2131909617349480880",
+          "sourceDate": "2026-12-13",
+          "modelLabel": "GPT-6.3 Astra · Blender · WebGPU",
+          "group": "astra"
+        },
+        {
+          "id": "fini-fusang-suns",
+          "sourceUrl": "https://lab.finiyang.com/#fusang-ten-suns:astra",
+          "sourceDate": "2026-12-13",
+          "modelLabel": "GPT-6.3 Astra · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "nunez-year-in-blossom",
+          "sourceUrl": "https://x.com/victornunez/status/2132140748183109859",
+          "sourceDate": "2026-12-13",
+          "modelLabel": "GPT-6.3 Astra · Three.js · Codex",
+          "group": "astra"
+        },
+        {
+          "id": "bili-qianli-jiangshan",
+          "sourceUrl": "https://www.bilibili.com/video/BV1LXC1z2Egq/",
+          "sourceDate": "2026-12-13",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "dimillian-afterlight-piscine",
+          "sourceUrl": "https://x.com/Dimillian/status/2131676819099361417",
+          "sourceDate": "2026-12-12",
+          "modelLabel": "GPT-6.3 Astra · C++ · GLSL · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "bili-film-camera-explode",
+          "sourceUrl": "https://www.bilibili.com/video/BV11gC2zPEiE/",
+          "sourceDate": "2026-12-13",
+          "modelLabel": "GPT-6.3 Astra · Blender Cycles · Python",
+          "group": "astra"
+        },
+        {
+          "id": "bili-oriental-pearl-build",
+          "sourceUrl": "https://www.bilibili.com/video/BV1SvCQzpEu5/",
+          "sourceDate": "2026-12-14",
+          "modelLabel": "GPT-6.3 Astra · 三维动画",
+          "group": "astra"
+        },
+        {
+          "id": "bili-hust-campus",
+          "sourceUrl": "https://www.bilibili.com/video/BV1jLCSztEXY/",
+          "sourceDate": "2026-12-14",
+          "modelLabel": "GPT-6.3 Astra · Blender Cycles",
+          "group": "astra"
+        },
+        {
+          "id": "bili-ling-cage-lighthouse",
+          "sourceUrl": "https://www.bilibili.com/video/BV138CQzdEEs/",
+          "sourceDate": "2026-12-14",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "bili-astrophysics-city-benchmark",
+          "sourceUrl": "https://www.bilibili.com/video/BV1rWCUzAENe/",
+          "sourceDate": "2026-12-14",
+          "modelLabel": "GPT-6.3 Astra · 代码生成",
+          "group": "astra"
+        },
+        {
+          "id": "bili-a-morning-under-rainbow-bridge",
+          "sourceUrl": "https://www.bilibili.com/video/BV1VDCCzgEkj/",
+          "sourceDate": "2026-12-13",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "bili-starlit-whale",
+          "sourceUrl": "https://www.bilibili.com/video/BV1zWC2zsEsL/",
+          "sourceDate": "2026-12-13",
+          "modelLabel": "GPT-6.3 Astra · 三维动画",
+          "group": "astra"
+        },
+        {
+          "id": "banipest-deepseek-chan",
+          "sourceUrl": "https://banipest.com/posts/deepseek-chan-3d/en/",
+          "sourceDate": "2026-12-13",
+          "modelLabel": "GPT-6.3 Astra · Blender Python · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "fini-nantianmen-airship",
+          "sourceUrl": "https://lab.finiyang.com/#nantianmen-carrier:astra",
+          "sourceDate": "2026-12-13",
+          "modelLabel": "GPT-6.3 Astra · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "vetra-sunrise-rope-swing",
+          "sourceUrl": "https://x.com/0X_Vetra/status/2132130748630995250",
+          "sourceDate": "2026-12-13",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "piano-hachioji-campus",
+          "sourceUrl": "https://x.com/piano_lullaby/status/2132061893867278398",
+          "sourceDate": "2026-12-13",
+          "modelLabel": "GPT-6.3 Astra · C++ · Metal",
+          "group": "astra"
+        },
+        {
+          "id": "chetan-webgpu-water",
+          "sourceUrl": "https://x.com/chetanankola/status/2132068458120847505",
+          "sourceDate": "2026-12-13",
+          "modelLabel": "GPT-6.3 Astra · Three.js · WebGPU",
+          "group": "astra"
+        },
+        {
+          "id": "norio-abandoned-platform",
+          "sourceUrl": "https://x.com/norio/status/2131761656107839488",
+          "sourceDate": "2026-12-12",
+          "modelLabel": "GPT-6.3 Astra · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "jarrad-home-automation",
+          "sourceUrl": "https://x.com/jarradgrigg/status/2132039077658853573",
+          "sourceDate": "2026-12-13",
+          "modelLabel": "GPT-6.3 Astra · SwiftUI · Three.js · WebKit",
+          "group": "astra"
+        },
+        {
+          "id": "khazix-qingming-blender",
+          "sourceUrl": "https://x.com/Khazix0918/status/2131535183144996911",
+          "sourceDate": "2026-12-12",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "fini-mariana-deep-city",
+          "sourceUrl": "https://x.com/FiniYang/status/2131626907305431518",
+          "sourceDate": "2026-12-12",
+          "modelLabel": "GPT-6.3 Astra · Three.js · WebAudio",
+          "group": "astra"
+        },
+        {
+          "id": "vib3coded-sunset-village",
+          "sourceUrl": "https://x.com/vib3coded/status/2132091411948261602",
+          "sourceDate": "2026-12-13",
+          "modelLabel": "GPT-6.3 Astra · 3D 场景",
+          "group": "astra"
+        },
+        {
+          "id": "i10x-threejs-lighthouse",
+          "sourceUrl": "https://i10x.ai/news/claude-threejs-test-opus-5-5-fable-5-2-gpt-6-3-astra-cost-3d-scene",
+          "sourceDate": "2026-12-13",
+          "modelLabel": "Claude Fable 5.2 · Claude Opus 5.5 · GPT-6.3 Astra · Three.js",
+          "group": "fable"
+        }
+      ],
+      "queries": [
+        "December 12–14 3D work, GPT-6.3 Astra creator posts, Blender reconstructions, WebGPU and browser 3D",
+        "Claude Fable 5.2 same-prompt comparisons and native animated GIFs",
+        "X, Bilibili, GitHub, Reddit, Xiaohongshu, Douyin and independent author sites"
+      ],
+      "discoverySources": [
+        "https://lab.finiyang.com/demos.json",
+        "https://madewiththreejs.com/",
+        "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/games.md",
+        "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/3d.md",
+        "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/README.md",
+        "https://raw.githubusercontent.com/coolbat/awesome-gpt-6-3-astra/main/README.md",
+        "https://trymodel.chat/zh-tw/blog/gpt-6-3-astra-3d-threejs-blender",
+        "https://www.good.box/horizon/2026-12-14-5",
+        "https://reader.mx/p/17972109572986",
+        "https://xabcnews.com/articles/7b04109b-98a0-4976-85d4-1f4c5027db84",
+        "https://forum.trae.cn/t/topic/611938",
+        "https://vibegamer.io/blog/gpt-astra-6-3-blender-3d-modeling",
+        "https://www.douyin.com/video/7718588713722842058",
+        "https://www.xiaohongshu.com/search_result?keyword=GPT-6.3%20Astra%20Blender",
+        "https://www.reddit.com/r/TopologyAI/new/",
+        "https://www.segmind.com/%40shrey/gpt-image-2-6",
+        "https://frameloop.ai/research/gpt-image-2-6-vs-2-5-comprehensive-benchmark",
+        "https://fablelist.000ooo.ooo/",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.3+Astra&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+6.3+Blender&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+%E4%B8%89%E7%BB%B4&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.3+%E7%BA%AF%E4%BB%A3%E7%A0%81&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Fable+5.2+%E4%B8%89%E7%BB%B4&order=pubdate&page=1",
+        "https://api.github.com/search/repositories?q=GPT-6.3+Astra+Blender+created%3A2026-12-12..2026-12-14&sort=updated&per_page=20",
+        "https://api.github.com/search/repositories?q=Fable+5.2+game+created%3A2026-12-12..2026-12-14&sort=updated&per_page=20",
+        "https://api.github.com/search/repositories?q=Astra+Three.js+created%3A2026-12-12..2026-12-14&sort=updated&per_page=20",
+        "https://i10x.ai/news/claude-threejs-test-opus-5-5-fable-5-2-gpt-6-3-astra-cost-3d-scene",
+        "https://banipest.com/posts/deepseek-chan-3d/en/",
+        "https://jimliu.github.io/taohuayuan/"
+      ],
+      "discoveryProbeSummary": {
+        "requestCount": 61,
+        "httpStatuses": {
+          "200": 21,
+          "403": 2,
+          "000": 1,
+          "429": 35,
+          "412": 2
+        },
+        "xMetadataScreened": 26
+      },
+      "sourceChecks": [
+        {
+          "caseId": "dotey-peach-blossom",
+          "sourceUrl": "https://x.com/dotey/status/2131909617349480880",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-13T08:30:36+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131908161095221248",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "nunez-year-in-blossom",
+          "sourceUrl": "https://x.com/victornunez/status/2132140748183109859",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-13T23:49:02+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2132132104230027265",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "dimillian-afterlight-piscine",
+          "sourceUrl": "https://x.com/Dimillian/status/2131676819099361417",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T17:05:32+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131676259318939648",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "vetra-sunrise-rope-swing",
+          "sourceUrl": "https://x.com/0X_Vetra/status/2132130748630995250",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-13T23:09:18+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2132130596721664000",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "piano-hachioji-campus",
+          "sourceUrl": "https://x.com/piano_lullaby/status/2132061893867278398",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-13T18:35:41+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2132061698932756480",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "chetan-webgpu-water",
+          "sourceUrl": "https://x.com/chetanankola/status/2132068458120847505",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-13T19:01:46+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2132068272992641024",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "norio-abandoned-platform",
+          "sourceUrl": "https://x.com/norio/status/2131761656107839488",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T22:42:39+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131761552344899584",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "jarrad-home-automation",
+          "sourceUrl": "https://x.com/jarradgrigg/status/2132039077658853573",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-13T17:05:02+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2132038816395563008",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "khazix-qingming-blender",
+          "sourceUrl": "https://x.com/Khazix0918/status/2131535183144996911",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T07:42:44+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131534807645696000",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "fini-mariana-deep-city",
+          "sourceUrl": "https://x.com/FiniYang/status/2131626907305431518",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-12T13:47:13+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2131626117010456576",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "vib3coded-sunset-village",
+          "sourceUrl": "https://x.com/vib3coded/status/2132091411948261602",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-13T20:32:59+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2132090638032101376",
+          "originalHtmlMediaMatched": true
+        }
+      ],
+      "perCaseExternalChecks": [
+        {
+          "caseId": "bili-qianli-jiangshan",
+          "sourceUrl": "https://www.bilibili.com/video/BV1LXC1z2Egq/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LXC1z2Egq",
+          "sourceDate": "2026-12-13",
+          "author": "KrillinAI俊希",
+          "durationSeconds": 61,
+          "parts": [
+            {
+              "title": "美哭！我让 GPT-6.3 Astra 用 Blender，将北宋王希孟的《千里江山图》重建成一个可以自由穿行的三维山水世界",
+              "duration": 61
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 61,
+          "observedSeconds": 29.9
+        },
+        {
+          "caseId": "bili-film-camera-explode",
+          "sourceUrl": "https://www.bilibili.com/video/BV11gC2zPEiE/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11gC2zPEiE",
+          "sourceDate": "2026-12-13",
+          "author": "chuckbruno",
+          "durationSeconds": 31,
+          "parts": [
+            {
+              "title": "【4K】GPT-6.3 Astra × Blender 建模渲染有多强？用 3 张参考图复刻一台能拆开的胶片相机",
+              "duration": 31
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 31,
+          "observedSeconds": 14.3
+        },
+        {
+          "caseId": "bili-oriental-pearl-build",
+          "sourceUrl": "https://www.bilibili.com/video/BV1SvCQzpEu5/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SvCQzpEu5",
+          "sourceDate": "2026-12-14",
+          "author": "无尾熊熊7",
+          "durationSeconds": 120,
+          "parts": [
+            {
+              "title": "从第一根桩到468米！2分钟看完东方明珠建造全过程｜Astra 6.3 生成",
+              "duration": 120
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 120,
+          "observedSeconds": 88.8
+        },
+        {
+          "caseId": "bili-hust-campus",
+          "sourceUrl": "https://www.bilibili.com/video/BV1jLCSztEXY/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jLCSztEXY",
+          "sourceDate": "2026-12-14",
+          "author": "流形涌现",
+          "durationSeconds": 61,
+          "parts": [
+            {
+              "title": "再次眩瘫！GPT-6.3 Astra 超写实建模还原华中科技大学",
+              "duration": 61
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 61,
+          "observedSeconds": 14
+        },
+        {
+          "caseId": "bili-ling-cage-lighthouse",
+          "sourceUrl": "https://www.bilibili.com/video/BV138CQzdEEs/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV138CQzdEEs",
+          "sourceDate": "2026-12-14",
+          "author": "SGLang-Decoded",
+          "durationSeconds": 59,
+          "parts": [
+            {
+              "title": "12小时，GPT-6.3 Astra 建模高清《灵笼II》灯塔",
+              "duration": 59
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 59,
+          "observedSeconds": 17.1
+        },
+        {
+          "caseId": "bili-astrophysics-city-benchmark",
+          "sourceUrl": "https://www.bilibili.com/video/BV1rWCUzAENe/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rWCUzAENe",
+          "sourceDate": "2026-12-14",
+          "author": "AI上车指南",
+          "durationSeconds": 210,
+          "parts": [
+            {
+              "title": "【模型深测09】GPT-6.3 Astra 极限挑战：黑洞、山城、赛车，全是代码现写的",
+              "duration": 210
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 210,
+          "observedSeconds": 46.2
+        },
+        {
+          "caseId": "bili-a-morning-under-rainbow-bridge",
+          "sourceUrl": "https://www.bilibili.com/video/BV1VDCCzgEkj/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VDCCzgEkj",
+          "sourceDate": "2026-12-13",
+          "author": "_不是小火龙",
+          "durationSeconds": 55,
+          "parts": [
+            {
+              "title": "坐船穿过《清明上河图》的虹桥，是种什么体验？｜GPT-6.3 Astra × Blender 4K 漫游",
+              "duration": 55
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 53.8995625,
+          "observedSeconds": 34
+        },
+        {
+          "caseId": "bili-starlit-whale",
+          "sourceUrl": "https://www.bilibili.com/video/BV1zWC2zsEsL/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zWC2zsEsL",
+          "sourceDate": "2026-12-13",
+          "author": "Misaka_Ai",
+          "durationSeconds": 71,
+          "parts": [
+            {
+              "title": "奇幻风格动画短片-星河渡【6.3ASTRA建模渲染】",
+              "duration": 71
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 71,
+          "observedSeconds": 57.5
+        }
+      ],
+      "authorDemos": [
+        {
+          "caseId": "dotey-peach-blossom",
+          "url": "https://jimliu.github.io/taohuayuan/film/3d.html?style=petal",
+          "checkedAt": "2026-12-14",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "从头朗读",
+          "result": "动画版从 00:00 开始，观察到 00:02 / 04:08"
+        },
+        {
+          "caseId": "fini-fusang-suns",
+          "url": "https://lab.finiyang.com/play/fusang-ten-suns-astra/",
+          "checkedAt": "2026-12-14",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "3",
+          "result": "切到十日树冠"
+        },
+        {
+          "caseId": "banipest-deepseek-chan",
+          "url": "https://banipest.github.io/deepseek-chan-3d/",
+          "checkedAt": "2026-12-14",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "拖动",
+          "result": "浏览器模型画布发生变化"
+        },
+        {
+          "caseId": "fini-nantianmen-airship",
+          "url": "https://lab.finiyang.com/play/nantianmen-carrier-astra/",
+          "checkedAt": "2026-12-14",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "input": "3",
+          "result": "切到装甲拆解并显示 8 条标注"
+        }
+      ],
+      "sourceDownloads": [
+        {
+          "caseId": "fini-fusang-suns",
+          "slug": "fusang-ten-suns",
+          "kind": "source",
+          "url": "https://lab.finiyang.com/play/fusang-ten-suns-astra/source.zip",
+          "bytes": 42112,
+          "sha256": "d864fa0100f9b8e6d8d5d9d4e0a79b8a9a0de13164304d7e5d7d06af0e14bc96",
+          "httpStatus": 200,
+          "contentType": "application/zip",
+          "entries": 15
+        },
+        {
+          "caseId": "fini-fusang-suns",
+          "slug": "fusang-ten-suns",
+          "kind": "video",
+          "url": "https://lab.finiyang.com/play/fusang-ten-suns-astra/showcase.mp4",
+          "bytes": 10013524,
+          "sha256": "eee56c2509afeccade274193c6efd178f1cccbe51dc664c5c4f35debba70c148",
+          "httpStatus": 200,
+          "contentType": "video/mp4",
+          "durationSeconds": 22.02,
+          "decodeChecked": true,
+          "decodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -fps_mode passthrough -enc_time_base demux -f null -"
+        },
+        {
+          "caseId": "fini-nantianmen-airship",
+          "slug": "nantianmen-carrier",
+          "kind": "source",
+          "url": "https://lab.finiyang.com/play/nantianmen-carrier-astra/source.zip",
+          "bytes": 53218,
+          "sha256": "a557e45e90122851331b1cb478e425cb11393b7acd0d8e58241ad8f38c79c99c",
+          "httpStatus": 200,
+          "contentType": "application/zip",
+          "entries": 13
+        },
+        {
+          "caseId": "fini-nantianmen-airship",
+          "slug": "nantianmen-carrier",
+          "kind": "video",
+          "url": "https://lab.finiyang.com/play/nantianmen-carrier-astra/showcase.mp4",
+          "bytes": 5147827,
+          "sha256": "353370f2a9f446668a4e3e13ff73c45b7c10d52fcac21a38f69601a02084ab10",
+          "httpStatus": 200,
+          "contentType": "video/mp4",
+          "durationSeconds": 24.0,
+          "decodeChecked": true,
+          "decodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -fps_mode passthrough -enc_time_base demux -f null -"
+        }
+      ],
+      "animatedGifs": [],
+      "excludedOrDeferred": [
+        {
+          "url": "https://x.com/SashaSawX/status/2131923400427753764",
+          "reason": "The author mentions Astra discussion as inspiration without establishing that the model built the scene."
+        },
+        {
+          "url": "https://runblob.io/en/models/chatgpt-image-2-6-gif-sunburst",
+          "reason": "Reviewed native GIF examples are already catalogued or predate this update."
+        }
+      ],
+      "platformLimits": [
+        "Some search endpoints returned rate limits. Xiaohongshu and Douyin discovery did not yield verified new originals.",
+        "The two Rainbow Bridge works represent independent authors and projects.",
+        "Afterlight and Kōenji Station offer complete recordings. Chrome timed out before confirming their external 3D demos."
+      ],
+      "completeSourceClips": 11,
+      "newGifWorks": 0,
+      "newMediaFiles": 22,
+      "newMediaBytes": 736442645,
+      "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-14"
     }
   ]
 }
