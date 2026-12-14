@@ -57,6 +57,61 @@
     ]
   },
   {
+    "id": "khazix-yuanmingyuan",
+    "group": "astra",
+    "title": "圆明园 1860：从遗址走回复原园林",
+    "titleEn": "Yuanmingyuan 1860: Reconstructing the Old Summer Palace",
+    "category": "建筑可视化",
+    "modelLabel": "GPT-6.3 Astra · Blender",
+    "summary": "镜头从遗址进入复原的园林，经过大水法喷泉、海晏堂和宫室，最后飞越福海。作者公开一分半的三维成片及重建过程。",
+    "evidenceNote": "数字生命卡兹克说明以建筑图纸、宫廷绘画与考古报告等资料组织场景。档案记录作者的数字复原演绎。",
+    "outputType": [
+      "Blender 渲染",
+      "建筑重建",
+      "完整运行录像"
+    ],
+    "addedAt": "2026-12-14",
+    "observedAt": "2026-12-14",
+    "sourceDate": "2026-12-14",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "promptSummary": null,
+    "promptUrl": "https://mp.weixin.qq.com/s/SfWJWb4JotCmONPz5g2N3g",
+    "repositoryUrl": null,
+    "demoUrl": null,
+    "videoUrl": "https://x.com/Khazix0918/status/2132275712455540912",
+    "promptAvailability": "linked",
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "evidenceUrls": [
+      "https://mp.weixin.qq.com/s/SfWJWb4JotCmONPz5g2N3g"
+    ],
+    "licenseNotes": "作品与原始媒体权利归作者。使用作者素材时遵循来源页的权利说明。",
+    "outcome": "showcase",
+    "author": "数字生命卡兹克 / @Khazix0918",
+    "platform": "X",
+    "sourceUrl": "https://x.com/Khazix0918/status/2132275712455540912",
+    "sourceAccess": "已核对原帖作者、发布日期及视频附件。完整原版与播放版均通过全长解码。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/khazix-yuanmingyuan-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者录像第 74 秒。",
+    "archivedVideos": [
+      {
+        "label": "原帖完整录像",
+        "sourceUrl": "https://x.com/Khazix0918/status/2132275712455540912",
+        "posterUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/khazix-yuanmingyuan-preview.jpg",
+        "playbackUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/khazix-yuanmingyuan-1-web.mp4",
+        "downloadUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/khazix-yuanmingyuan-1-original.mp4",
+        "durationSeconds": 92.5,
+        "bytes": 211346831,
+        "sha256": "6bc80c70eebc561617ee56fe8a160becb2bcd9ad0f5070bf2c7af66047593d01"
+      }
+    ],
+    "platforms": [
+      "X"
+    ]
+  },
+  {
     "id": "fini-fusang-suns",
     "group": "astra",
     "title": "《山海经》扶桑神树与十日",
@@ -903,8 +958,8 @@
     "titleEn": "Along the Bian River: Rebuilding a Qingming Festival Market",
     "category": "建筑可视化",
     "modelLabel": "GPT-6.3 Astra · Blender",
-    "summary": "从桥洞、水道和船只逐步转入招牌林立的宋代街市。早期录像可以看到镜头如何串起河面与店铺。",
-    "evidenceNote": "数字生命卡兹克在 12 月 12 日原帖标注模型。后续文章介绍接着迭代的布景和镜头。图库保存的是原帖早期版本。",
+    "summary": "从桥洞、水道和船只逐步转入招牌林立的宋代街市。早期录像侧重河道和店铺，12 月 14 日的新版增加熙攘人群与街边小吃的近距离镜头。",
+    "evidenceNote": "数字生命卡兹克在两次发布中都标注使用 Astra。档案保留 12 月 12 日早期试片、12 月 14 日新版和作者制作文章。",
     "outputType": [
       "Blender 渲染",
       "建筑重建",
@@ -916,15 +971,16 @@
     "secondaryPublishedAt": "2026-12-14",
     "promptExcerpt": null,
     "promptSummary": null,
-    "promptUrl": "https://reader.mx/p/17972109572986",
+    "promptUrl": "https://mp.weixin.qq.com/s/SfWJWb4JotCmONPz5g2N3g",
     "repositoryUrl": null,
     "demoUrl": null,
-    "videoUrl": "https://x.com/Khazix0918/status/2131535183144996911",
+    "videoUrl": "https://x.com/Khazix0918/status/2132283582483996773",
     "promptAvailability": "linked",
     "evidenceLevel": "author",
     "evidenceStatus": "explicit-astra",
     "evidenceUrls": [
-      "https://reader.mx/p/17972109572986"
+      "https://x.com/Khazix0918/status/2132283582483996773",
+      "https://mp.weixin.qq.com/s/SfWJWb4JotCmONPz5g2N3g"
     ],
     "licenseNotes": "作品与原始媒体权利归作者。使用作者素材时遵循来源页的权利说明。",
     "outcome": "showcase",
@@ -932,12 +988,22 @@
     "platform": "X",
     "sourceUrl": "https://x.com/Khazix0918/status/2131535183144996911",
     "sourceAccess": "已核对原帖作者、发布日期及视频附件。完整原版与播放版均通过全长解码。",
-    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/khazix-qingming-blender-preview.jpg",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/khazix-qingming-blender-2-preview.jpg",
     "imageKind": "source-video-still",
-    "imageCaption": "本库截取自作者录像第 48 秒。",
+    "imageCaption": "本库截取自作者录像第 17.4 秒。",
     "archivedVideos": [
       {
-        "label": "原帖完整录像",
+        "label": "12 月 14 日新版",
+        "sourceUrl": "https://x.com/Khazix0918/status/2132283582483996773",
+        "posterUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/khazix-qingming-blender-2-preview.jpg",
+        "playbackUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/khazix-qingming-blender-2-web.mp4",
+        "downloadUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/khazix-qingming-blender-2-original.mp4",
+        "durationSeconds": 60.0,
+        "bytes": 136154866,
+        "sha256": "8fa7e3310f9de88eda26620aa0551ca3c2afcf70e08e7b3f8139b44cb3f591b4"
+      },
+      {
+        "label": "12 月 12 日早期试片",
         "sourceUrl": "https://x.com/Khazix0918/status/2131535183144996911",
         "posterUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/khazix-qingming-blender-preview.jpg",
         "playbackUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/khazix-qingming-blender-1-web.mp4",

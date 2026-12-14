@@ -25791,9 +25791,10 @@
       "round": "multi-day",
       "baselineCommit": "7c520a4cf69811570e08dad3ba645445c0314401",
       "baselineCount": 822,
-      "resultingCount": 845,
+      "resultingCount": 846,
       "addedCaseIds": [
         "dotey-peach-blossom",
+        "khazix-yuanmingyuan",
         "fini-fusang-suns",
         "nunez-year-in-blossom",
         "bili-qianli-jiangshan",
@@ -25825,6 +25826,13 @@
           "sourceUrl": "https://x.com/dotey/status/2131909617349480880",
           "sourceDate": "2026-12-13",
           "modelLabel": "GPT-6.3 Astra · Blender · WebGPU",
+          "group": "astra"
+        },
+        {
+          "id": "khazix-yuanmingyuan",
+          "sourceUrl": "https://x.com/Khazix0918/status/2132275712455540912",
+          "sourceDate": "2026-12-14",
+          "modelLabel": "GPT-6.3 Astra · Blender",
           "group": "astra"
         },
         {
@@ -26016,7 +26024,9 @@
         "https://api.github.com/search/repositories?q=Astra+Three.js+created%3A2026-12-12..2026-12-14&sort=updated&per_page=20",
         "https://i10x.ai/news/claude-threejs-test-opus-5-5-fable-5-2-gpt-6-3-astra-cost-3d-scene",
         "https://banipest.com/posts/deepseek-chan-3d/en/",
-        "https://jimliu.github.io/taohuayuan/"
+        "https://jimliu.github.io/taohuayuan/",
+        "https://mp.weixin.qq.com/s/SfWJWb4JotCmONPz5g2N3g",
+        "https://xzhishu.com/tweets/00f8136c-5661-4870-ab5d-2b9848dc9640"
       ],
       "discoveryProbeSummary": {
         "requestCount": 61,
@@ -26027,7 +26037,7 @@
           "429": 35,
           "412": 2
         },
-        "xMetadataScreened": 26
+        "xMetadataScreened": 28
       },
       "sourceChecks": [
         {
@@ -26041,6 +26051,19 @@
           "httpStatus": 200,
           "contentType": "text/html",
           "selectedMediaId": "2131908161095221248",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "khazix-yuanmingyuan",
+          "sourceUrl": "https://x.com/Khazix0918/status/2132275712455540912",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-14T08:45:20+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2132274300627615744",
           "originalHtmlMediaMatched": true
         },
         {
@@ -26145,6 +26168,19 @@
           "httpStatus": 200,
           "contentType": "text/html",
           "selectedMediaId": "2131534807645696000",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "khazix-qingming-blender",
+          "sourceUrl": "https://x.com/Khazix0918/status/2132283582483996773",
+          "archiveOrdinal": 2,
+          "createdAtShanghai": "2026-12-14T09:16:36+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2132282441197043712",
           "originalHtmlMediaMatched": true
         },
         {
@@ -26416,10 +26452,10 @@
         "The two Rainbow Bridge works represent independent authors and projects.",
         "Afterlight and Kōenji Station offer complete recordings. Chrome timed out before confirming their external 3D demos."
       ],
-      "completeSourceClips": 11,
+      "completeSourceClips": 13,
       "newGifWorks": 0,
-      "newMediaFiles": 22,
-      "newMediaBytes": 736442645,
+      "newMediaFiles": 26,
+      "newMediaBytes": 1093238254,
       "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-14"
     }
   ]

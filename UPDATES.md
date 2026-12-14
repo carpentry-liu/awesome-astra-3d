@@ -2,11 +2,12 @@
 
 按本库收录日期排列，不等同于作品首次发布日期。更新由事实源生成。[浏览网站](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection) · [收录规则](CONTRIBUTING.md)
 
-## 2026-12-14 · 23 个案例
+## 2026-12-14 · 24 个案例
 
 | 作品 / Example | 作者 | 可用材料 |
 | --- | --- | --- |
 | [《桃花源记》走进四种实时三维画面 / The Peach Blossom Spring in Four Real-Time 3D Styles](https://carpentry-liu.github.io/awesome-astra-3d/cases/dotey-peach-blossom/) | 宝玉 / @dotey | 源码 / 工程 · 演示入口 · 完整视频 · 提示词 / 过程 |
+| [圆明园 1860：从遗址走回复原园林 / Yuanmingyuan 1860: Reconstructing the Old Summer Palace](https://carpentry-liu.github.io/awesome-astra-3d/cases/khazix-yuanmingyuan/) | 数字生命卡兹克 / @Khazix0918 | 完整视频 · 提示词 / 过程 |
 | [《山海经》扶桑神树与十日 / The Fusang Tree and the Ten Suns](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-fusang-suns/) | Fini.Yang / @FiniYang | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
 | [A Year in Blossom：一座花园的四季 / A Year in Blossom: Four Seasons in One Garden](https://carpentry-liu.github.io/awesome-astra-3d/cases/nunez-year-in-blossom/) | Victor E. Nunez / @victornunez | 完整视频 |
 | [走进《千里江山图》的青绿山水 / Inside A Thousand Li of Rivers and Mountains](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-qianli-jiangshan/) | KrillinAI俊希 | 作者展示 |

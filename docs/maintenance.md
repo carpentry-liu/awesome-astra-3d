@@ -65,17 +65,17 @@ npm start
 
 ## 内容验证（2026-12-14）
 
-收录 12 月 12 日至 14 日首发的 23 个案例。Astra 新增 22 件，Fable 5.2 新增一项三模型灯塔对照，总计 845 条记录。
+收录 12 月 12 日至 14 日首发的 24 个案例。Astra 新增 23 件，Fable 5.2 新增一项三模型灯塔对照，总计 846 条记录。
 
 | 范围 | 实际检查 |
 | --- | --- |
-| X 原片与预览 | 11 段录像各保留最高码率原版和原平台完整播放版。22 份 MP4 共 736,442,645 字节，经严格 FFmpeg 全长解码。GitHub 返回的大小和 SHA-256 与 22 份视频及 19 张预览一致。[媒体 Release](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-14) |
+| X 原片与预览 | 13 段录像各保留最高码率原版和原平台完整播放版。26 份 MP4 共 1,093,238,254 字节，经严格 FFmpeg 全长解码。圆明园与新版《清明上河图》保留原帖完整成片，同一份清明档案提供两版。GitHub 返回的大小和 SHA-256 与 26 份视频及 21 张预览一致。[媒体 Release](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-14) |
 | B 站来源 | 8 条原作者录像在 Chrome 起播，页面的 8 张剧照取自对应视频。两个虹桥版本分别来自数字生命卡兹克和 _不是小火龙。 |
 | 作者演示与工程 | 《桃花源记》动画版完成启动，扶桑神树切到十日树冠，鸾鸟切到装甲拆解，DeepSeek-chan 角色在拖动时响应。两份作者 ZIP 通过 CRC，两段原站录像通过全长解码。Afterlight 和高圆寺站的公开录像均可在档案中播放。 |
-| 本地命令 | `npm.cmd run catalog`、`npm.cmd run check` 与 `npm.cmd run lint` 通过，35 项测试通过。普通与 Pages 构建各核查 1,746 个静态页、37,918 条本地引用、845 份详情 JSON 和 1,747 个 sitemap URL。 |
+| 本地命令 | `npm.cmd run catalog`、`npm.cmd run check` 与 `npm.cmd run lint` 通过，35 项测试通过。普通与 Pages 构建各核查 1,748 个静态页、37,960 条本地引用、846 份详情 JSON 和 1,749 个 sitemap URL。 |
 | 页面与截图 | 1440 像素桌面、390 与 320 像素移动端通过宽度检查，双语独立档案及浏览器入口核对通过。更新四张生产页面实拍和网站分享图。 |
 
-[四张网站实拍](media/README.md) · [本轮收录](../UPDATES.md#2026-12-14--23-个案例)
+[四张网站实拍](media/README.md) · [本轮收录](../UPDATES.md#2026-12-14--24-个案例)
 
 ## 内容验证（2026-12-12）
 

@@ -2,7 +2,7 @@
 
 由 `data/cases.json` 生成。最近核查：2026-12-14。[上手路线](START_HERE.md) · [最新收录](UPDATES.md)。作品归属基于公开来源，不代表独立复现。
 
-## GPT-6 系列 Astra 案例（740）
+## GPT-6 系列 Astra 案例（741）
 
 ### 角色与动画
 
@@ -94,6 +94,54 @@
 | [FORM / 001：照片参考到程序化三维人物与 GLB](https://github.com/ecooxai/gpt6-astra-pro-colabdev-web-rgirljk) | ecooxai · GitHub | 作者自述 | [在线作品](https://ecooxai.github.io/gpt6-astra-pro-colabdev-web-rgirljk/) · [源码](https://github.com/ecooxai/gpt6-astra-pro-colabdev-web-rgirljk) · [提示词/过程](https://github.com/ecooxai/gpt6-astra-pro-colabdev-web-rgirljk/blob/f5779cff2d13ee71f42ec4b499ae1d3ed0548738/README.md) |
 | [毛绒 Agent Dot：Blender 到 Gaussian Splat](https://superspl.at/scene/ca6a4c9b) | abstrakt / u/OkTechnician7827 · 作者网站 | 作者自述 | [在线作品](https://superspl.at/scene/ca6a4c9b) · [提示词/过程](https://www.reddit.com/r/OpenAI/comments/1wvfapq/used_gpt6_astra_to_recreate_an_agent_dot_as_a_3d/) |
 | [粉发头像：Astra 建模与 Tripo 混合改进](https://qiita.com/Nob_Hi/items/17d9703c460122c15612) | Nob_Hi · Qiita | 作者自述 | [提示词/过程](https://qiita.com/Nob_Hi/items/17d9703c460122c15612) |
+
+### 建筑可视化
+
+| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
+|---|---|---|---|
+| [圆明园 1860：从遗址走回复原园林](https://x.com/Khazix0918/status/2132275712455540912) | 数字生命卡兹克 / @Khazix0918 · X | 作者自述 | [视频](https://x.com/Khazix0918/status/2132275712455540912) · [提示词/过程](https://mp.weixin.qq.com/s/SfWJWb4JotCmONPz5g2N3g) |
+| [走进《千里江山图》的青绿山水](https://www.bilibili.com/video/BV1LXC1z2Egq/) | KrillinAI俊希 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1LXC1z2Egq/) |
+| [用两分钟看东方明珠从桩基到点亮](https://www.bilibili.com/video/BV1SvCQzpEu5/) | 无尾熊熊7 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1SvCQzpEu5/) |
+| [华中科技大学主校区的三维预告](https://www.bilibili.com/video/BV1jLCSztEXY/) | 流形涌现 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1jLCSztEXY/) · [提示词/过程](https://www.bilibili.com/video/BV1jLCSztEXY/) |
+| [《灵笼》灯塔同人短片《门外》](https://www.bilibili.com/video/BV138CQzdEEs/) | SGLang-Decoded · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV138CQzdEEs/) · [提示词/过程](https://www.bilibili.com/video/BV138CQzdEEs/) |
+| [《汴水春晓·虹桥》：清晨坐船穿过虹桥](https://www.bilibili.com/video/BV1VDCCzgEkj/) | _不是小火龙 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1VDCCzgEkj/) |
+| [《八王子，最后一堂课之后》](https://x.com/piano_lullaby/status/2132061893867278398) | 中西 崇文@ChatGPTはどのように動いているのか？2026年1月20日発売 / @piano_lullaby · X | 作者自述 | [视频](https://x.com/piano_lullaby/status/2132061893867278398) |
+| [把《清明上河图》搭成可穿行的汴河街市](https://x.com/Khazix0918/status/2131535183144996911) | 数字生命卡兹克 / @Khazix0918 · X | 作者自述 | [视频](https://x.com/Khazix0918/status/2132283582483996773) · [提示词/过程](https://mp.weixin.qq.com/s/SfWJWb4JotCmONPz5g2N3g) |
+| [在 Blender 里重建 Sutro Baths 浴场](https://x.com/sharifshameem/status/2131470229683548483) | Sharif Shameem / @sharifshameem · X | 作者自述 | [视频](https://x.com/sharifshameem/status/2131470229683548483) |
+| [重建伦敦水晶宫的玻璃长廊](https://x.com/Dimillian/status/2131468152685121921) | Thomas Ricouard / @Dimillian · X | 作者自述 | [视频](https://x.com/Dimillian/status/2131468152685121921) |
+| [同题对照两座水下大教堂](https://www.bilibili.com/video/BV1npCZzREco/) | DensityAI魔法师 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1npCZzREco/) |
+| [穿过云海仰看昆仑天宫](https://lab.finiyang.com/#kunlun-palace:split) | Fini.Yang / @FiniYang · 作者网站 | 作者自述 | [在线作品](https://lab.finiyang.com/play/kunlun-palace-astra/) · [源码](https://lab.finiyang.com/play/kunlun-palace-astra/source.zip) · [视频](https://lab.finiyang.com/play/kunlun-palace-astra/showcase.mp4) · [提示词/过程](https://lab.finiyang.com/demos.json) |
+| [四版雪夜温泉旅馆](https://x.com/teddyaisi/status/2129682299402752085) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2129682299402752085) |
+| [走进海边的旧天文台](https://x.com/LexnLin/status/2129656420106997770) | Leon Lin / @LexnLin · X | 作者自述 | [视频](https://x.com/LexnLin/status/2129656420106997770) |
+| [同一座花房的人工与 Astra 两版](https://www.bilibili.com/video/BV14oCTz8EZ7/) | 大鹅追鸭 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV14oCTz8EZ7/) |
+| [金沙酒店天台的悬浮泳池](https://x.com/diegocabezas01/status/2129199610413388192) | Diego \| AI 🚀 - e/acc / @diegocabezas01 · X | 作者自述 | [视频](https://x.com/diegocabezas01/status/2129199610413388192) · [提示词/过程](https://x.com/diegocabezas01/status/2129199610413388192) |
+| [两版轨道空间站的内外景](https://x.com/vib3coded/status/2128906056843632815) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2128906056843632815) |
+| [月光下的罗马斗兽场微缩模型](https://x.com/FiniYang/status/2128131096177004668) | Fini.Yang / @FiniYang · X | 作者自述 | [视频](https://x.com/FiniYang/status/2128131096177004668) |
+| [写实圣城从渡槽白模生长到 Cycles 成片](https://www.bilibili.com/video/BV1Ls13zREJQ/) | Pancake_Reserve · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1Ls13zREJQ/) |
+| [自由女神像：同一视角下的两代 Astra](https://x.com/N1njaCodex/status/2126395225430216902) | NinjaCodex / @N1njaCodex · X | 作者自述 | [视频](https://x.com/N1njaCodex/status/2126395225430216902) |
+| [特雷维喷泉：同一张照片，两版罗马暮色](https://x.com/happycapyai/status/2126264722492428688) | Happycapy / @happycapyai · X | 作者自述 | [视频](https://x.com/happycapyai/status/2126264722492428688) |
+| [巴黎歌剧院大楼梯：两版可步行的 Three.js 场景](https://x.com/happycapyai/status/2125900277408743935) | Happycapy / @happycapyai · X | 作者自述 | [视频](https://x.com/happycapyai/status/2125900277408743935) |
+| [Findeco House：用 Three.js 搭卢萨卡路口](https://x.com/SentimentalCook/status/2125826737703625091) | Sentimental Foodie / @SentimentalCook · X | 作者自述 | [视频](https://x.com/SentimentalCook/status/2125826737703625091) · [提示词/过程](https://x.com/SentimentalCook/status/2125826737703625091) |
+| [摩洛哥 Riad：两版围绕水池的庭院](https://x.com/teddyaisi/status/2125801723172467109) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2125801723172467109) |
+| [Winter Crown：四个模型各做一座雪堡](https://x.com/EnvolDev/status/2125633183161139699) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2125633183161139699) |
+| [Saffron Reach：彩色河湾城镇的美术方向](https://x.com/dannypostma/status/2125521082711244920) | Danny Postma / @dannypostma · X | 作者自述 | [视频](https://x.com/dannypostma/status/2125521082711244920) |
+| [伊斯坦布尔地下水宫：两次二十秒穿行](https://x.com/teddyaisi/status/2125260781176709333) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2125260781176709333) · [提示词/过程](https://x.com/teddyaisi/status/2125260781176709333) |
+| [圣米歇尔山风格岛镇：在 Unreal 里移动一条路](https://x.com/rewind02/status/2125243173651771643) | rewind / @rewind02 · X | 作者自述 | [视频](https://x.com/rewind02/status/2125243173651771643) · [提示词/过程](https://x.com/rewind02/status/2125243173651771643) |
+| [亚洲一号：圆筒太空城全景](https://www.bilibili.com/video/BV1YtyZzLEpY/) | w1379 · Bilibili | 作者自述 | [在线作品](https://w1379.com/asia-one/) · [视频](https://www.bilibili.com/video/BV1YtyZzLEpY/) |
+| [严岛潮汐：同题制作日落中的红鸟居](https://x.com/teddyaisi/status/2125167548702294506) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2125167548702294506) |
+| [同题重建游戏房屋：Astra 与 GLM-5.4](https://www.bilibili.com/video/BV1eQ1czxE7z/) | 人工大黑 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1eQ1czxE7z/?t=208) |
+| [1915 年旧金山世博会：用 Blender 重建历史影像](https://x.com/OpenAIDevs/status/2124944225955639430) | OpenAI Developers / @OpenAIDevs · X | 官方展示 | [视频](https://x.com/OpenAIDevs/status/2124944225955639430) |
+| [维多利亚玻璃温室：同题做两条清晨漫游](https://x.com/teddyaisi/status/2124721602856354005) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2124721602856354005) |
+| [《哈利·波特》陋居：暖窗光照亮夜间山谷](https://x.com/sshayahmet/status/2124623412882702825) | Serik / @sshayahmet · X | 作者自述 | [视频](https://x.com/sshayahmet/status/2124623412882702825) |
+| [公元 320 年的罗马：Astra 与 Fable 的两座城](https://x.com/petergostev/status/2123175702719824292) | Peter Gostev / @petergostev · X | 作者自述 | [在线作品](https://astra-rome.surge.sh/) · [视频](https://x.com/petergostev/status/2123175702719824292) · [提示词/过程](https://fable-rome.surge.sh/) |
+| [Paris Atlas：步行或开车穿过巴黎](https://x.com/Dimillian/status/2122753859281928626) | Thomas Ricouard / @Dimillian · X | 作者自述 | [在线作品](https://paris-atlas-street-explorer.openai.chatgpt.site/) · [视频](https://x.com/Dimillian/status/2122753859281928626) · [提示词/过程](https://developers.openai.com/showcase/paris-atlas) |
+| [埃菲尔铁塔如何建成：Astra 与 Fable 的两条时间轴](https://x.com/EphremLasme/status/2122908106065650173) | Lasme Ephrem / @EphremLasme · X | 作者自述 | [视频](https://x.com/EphremLasme/status/2122908106065650173) · [提示词/过程](https://x.com/EphremLasme/status/2122908106065650173) |
+| [巴黎圣母院：同一段分镜的 Unreal 与 Three.js 版本](https://x.com/Dimillian/status/2122750651998355800) | Thomas Ricouard / @Dimillian · X | 作者自述 | [视频](https://x.com/Dimillian/status/2122750651998355800) · [提示词/过程](https://developers.openai.com/showcase/notre-damn) |
+| [1:1 新加坡：用大量并行任务搭建城市数字孪生](https://x.com/gabrielchua/status/2122762679760883967) | Gabriel Chua / @gabrielchua · X | 作者自述 | [视频](https://x.com/gabrielchua/status/2122762679760883967) · [提示词/过程](https://x.com/gabrielchua/status/2122762679760883967) |
+| [灰姑娘城堡：从草地、船只到夜间烟花](https://x.com/abhinavflac/status/2122761702114828638) | Synopsis / @abhinavflac · X | 作者自述 | [视频](https://x.com/abhinavflac/status/2122761702114828638) · [提示词/过程](https://x.com/abhinavflac/status/2122761702114828638) |
+| [微缩罗马竞技场：从城墙拱廊到场内视角](https://x.com/rubenssoto_ai/status/2121792804301209874) | Rubens Soto \| AI & SaaS / @rubenssoto_ai · X | 作者自述 | [视频](https://x.com/rubenssoto_ai/status/2121792804301209874) · [提示词/过程](https://x.com/rubenssoto_ai/status/2121792804301209874) |
+| [云海中的里约基督像：Three.js 环绕镜头](https://x.com/EnvolDev/status/2119527377109672111) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2119527377109672111) |
+| [北大三维校园：建筑搜索与四季光景](https://github.com/sldyns/PKU-3D) | sldyns · GitHub | 作者自述 | [在线作品](https://sldyns.github.io/PKU-3D/) · [源码](https://github.com/sldyns/PKU-3D) |
 
 ### 程序化场景
 
@@ -252,53 +300,6 @@
 | [Cluj-Napoca 联合广场：同题体素场景对照](https://x.com/danmana/status/2096262733259837681) | Dan Manastireanu · X | 作者自述 | [在线作品](https://piata-unirii.vercel.app/runs/gpt-astra-xhigh-01/index.html) · [源码](https://github.com/danmana/piata-unirii/tree/main/runs/gpt-astra-xhigh-01) · [视频](https://x.com/danmana/status/2096262733259837681) · [提示词/过程](https://github.com/danmana/piata-unirii/blob/main/prompt.md) |
 | [贴附表面行走的程序化多足虫](https://x.com/leo_xiaolei/status/2096460081982304546) | leo / 小磊 (@leo_xiaolei) · X | 转引待复核 | [在线作品](https://threerocks.github.io/web-3d-pages/) · [视频](https://x.com/leo_xiaolei/status/2096460081982304546) |
 | [首尔 3D Atlas：从地图数据搭建城市微缩景观](https://x.com/synabreu/status/2096557555086725159) | synabreu / @synabreu · X | 转引待复核 | [在线作品](https://seoul-3d-atlas.synabreu.chatgpt.site/) · [视频](https://x.com/synabreu/status/2096557555086725159) |
-
-### 建筑可视化
-
-| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
-|---|---|---|---|
-| [走进《千里江山图》的青绿山水](https://www.bilibili.com/video/BV1LXC1z2Egq/) | KrillinAI俊希 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1LXC1z2Egq/) |
-| [用两分钟看东方明珠从桩基到点亮](https://www.bilibili.com/video/BV1SvCQzpEu5/) | 无尾熊熊7 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1SvCQzpEu5/) |
-| [华中科技大学主校区的三维预告](https://www.bilibili.com/video/BV1jLCSztEXY/) | 流形涌现 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1jLCSztEXY/) · [提示词/过程](https://www.bilibili.com/video/BV1jLCSztEXY/) |
-| [《灵笼》灯塔同人短片《门外》](https://www.bilibili.com/video/BV138CQzdEEs/) | SGLang-Decoded · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV138CQzdEEs/) · [提示词/过程](https://www.bilibili.com/video/BV138CQzdEEs/) |
-| [《汴水春晓·虹桥》：清晨坐船穿过虹桥](https://www.bilibili.com/video/BV1VDCCzgEkj/) | _不是小火龙 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1VDCCzgEkj/) |
-| [《八王子，最后一堂课之后》](https://x.com/piano_lullaby/status/2132061893867278398) | 中西 崇文@ChatGPTはどのように動いているのか？2026年1月20日発売 / @piano_lullaby · X | 作者自述 | [视频](https://x.com/piano_lullaby/status/2132061893867278398) |
-| [把《清明上河图》搭成可穿行的汴河街市](https://x.com/Khazix0918/status/2131535183144996911) | 数字生命卡兹克 / @Khazix0918 · X | 作者自述 | [视频](https://x.com/Khazix0918/status/2131535183144996911) · [提示词/过程](https://reader.mx/p/17972109572986) |
-| [在 Blender 里重建 Sutro Baths 浴场](https://x.com/sharifshameem/status/2131470229683548483) | Sharif Shameem / @sharifshameem · X | 作者自述 | [视频](https://x.com/sharifshameem/status/2131470229683548483) |
-| [重建伦敦水晶宫的玻璃长廊](https://x.com/Dimillian/status/2131468152685121921) | Thomas Ricouard / @Dimillian · X | 作者自述 | [视频](https://x.com/Dimillian/status/2131468152685121921) |
-| [同题对照两座水下大教堂](https://www.bilibili.com/video/BV1npCZzREco/) | DensityAI魔法师 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1npCZzREco/) |
-| [穿过云海仰看昆仑天宫](https://lab.finiyang.com/#kunlun-palace:split) | Fini.Yang / @FiniYang · 作者网站 | 作者自述 | [在线作品](https://lab.finiyang.com/play/kunlun-palace-astra/) · [源码](https://lab.finiyang.com/play/kunlun-palace-astra/source.zip) · [视频](https://lab.finiyang.com/play/kunlun-palace-astra/showcase.mp4) · [提示词/过程](https://lab.finiyang.com/demos.json) |
-| [四版雪夜温泉旅馆](https://x.com/teddyaisi/status/2129682299402752085) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2129682299402752085) |
-| [走进海边的旧天文台](https://x.com/LexnLin/status/2129656420106997770) | Leon Lin / @LexnLin · X | 作者自述 | [视频](https://x.com/LexnLin/status/2129656420106997770) |
-| [同一座花房的人工与 Astra 两版](https://www.bilibili.com/video/BV14oCTz8EZ7/) | 大鹅追鸭 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV14oCTz8EZ7/) |
-| [金沙酒店天台的悬浮泳池](https://x.com/diegocabezas01/status/2129199610413388192) | Diego \| AI 🚀 - e/acc / @diegocabezas01 · X | 作者自述 | [视频](https://x.com/diegocabezas01/status/2129199610413388192) · [提示词/过程](https://x.com/diegocabezas01/status/2129199610413388192) |
-| [两版轨道空间站的内外景](https://x.com/vib3coded/status/2128906056843632815) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2128906056843632815) |
-| [月光下的罗马斗兽场微缩模型](https://x.com/FiniYang/status/2128131096177004668) | Fini.Yang / @FiniYang · X | 作者自述 | [视频](https://x.com/FiniYang/status/2128131096177004668) |
-| [写实圣城从渡槽白模生长到 Cycles 成片](https://www.bilibili.com/video/BV1Ls13zREJQ/) | Pancake_Reserve · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1Ls13zREJQ/) |
-| [自由女神像：同一视角下的两代 Astra](https://x.com/N1njaCodex/status/2126395225430216902) | NinjaCodex / @N1njaCodex · X | 作者自述 | [视频](https://x.com/N1njaCodex/status/2126395225430216902) |
-| [特雷维喷泉：同一张照片，两版罗马暮色](https://x.com/happycapyai/status/2126264722492428688) | Happycapy / @happycapyai · X | 作者自述 | [视频](https://x.com/happycapyai/status/2126264722492428688) |
-| [巴黎歌剧院大楼梯：两版可步行的 Three.js 场景](https://x.com/happycapyai/status/2125900277408743935) | Happycapy / @happycapyai · X | 作者自述 | [视频](https://x.com/happycapyai/status/2125900277408743935) |
-| [Findeco House：用 Three.js 搭卢萨卡路口](https://x.com/SentimentalCook/status/2125826737703625091) | Sentimental Foodie / @SentimentalCook · X | 作者自述 | [视频](https://x.com/SentimentalCook/status/2125826737703625091) · [提示词/过程](https://x.com/SentimentalCook/status/2125826737703625091) |
-| [摩洛哥 Riad：两版围绕水池的庭院](https://x.com/teddyaisi/status/2125801723172467109) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2125801723172467109) |
-| [Winter Crown：四个模型各做一座雪堡](https://x.com/EnvolDev/status/2125633183161139699) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2125633183161139699) |
-| [Saffron Reach：彩色河湾城镇的美术方向](https://x.com/dannypostma/status/2125521082711244920) | Danny Postma / @dannypostma · X | 作者自述 | [视频](https://x.com/dannypostma/status/2125521082711244920) |
-| [伊斯坦布尔地下水宫：两次二十秒穿行](https://x.com/teddyaisi/status/2125260781176709333) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2125260781176709333) · [提示词/过程](https://x.com/teddyaisi/status/2125260781176709333) |
-| [圣米歇尔山风格岛镇：在 Unreal 里移动一条路](https://x.com/rewind02/status/2125243173651771643) | rewind / @rewind02 · X | 作者自述 | [视频](https://x.com/rewind02/status/2125243173651771643) · [提示词/过程](https://x.com/rewind02/status/2125243173651771643) |
-| [亚洲一号：圆筒太空城全景](https://www.bilibili.com/video/BV1YtyZzLEpY/) | w1379 · Bilibili | 作者自述 | [在线作品](https://w1379.com/asia-one/) · [视频](https://www.bilibili.com/video/BV1YtyZzLEpY/) |
-| [严岛潮汐：同题制作日落中的红鸟居](https://x.com/teddyaisi/status/2125167548702294506) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2125167548702294506) |
-| [同题重建游戏房屋：Astra 与 GLM-5.4](https://www.bilibili.com/video/BV1eQ1czxE7z/) | 人工大黑 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1eQ1czxE7z/?t=208) |
-| [1915 年旧金山世博会：用 Blender 重建历史影像](https://x.com/OpenAIDevs/status/2124944225955639430) | OpenAI Developers / @OpenAIDevs · X | 官方展示 | [视频](https://x.com/OpenAIDevs/status/2124944225955639430) |
-| [维多利亚玻璃温室：同题做两条清晨漫游](https://x.com/teddyaisi/status/2124721602856354005) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2124721602856354005) |
-| [《哈利·波特》陋居：暖窗光照亮夜间山谷](https://x.com/sshayahmet/status/2124623412882702825) | Serik / @sshayahmet · X | 作者自述 | [视频](https://x.com/sshayahmet/status/2124623412882702825) |
-| [公元 320 年的罗马：Astra 与 Fable 的两座城](https://x.com/petergostev/status/2123175702719824292) | Peter Gostev / @petergostev · X | 作者自述 | [在线作品](https://astra-rome.surge.sh/) · [视频](https://x.com/petergostev/status/2123175702719824292) · [提示词/过程](https://fable-rome.surge.sh/) |
-| [Paris Atlas：步行或开车穿过巴黎](https://x.com/Dimillian/status/2122753859281928626) | Thomas Ricouard / @Dimillian · X | 作者自述 | [在线作品](https://paris-atlas-street-explorer.openai.chatgpt.site/) · [视频](https://x.com/Dimillian/status/2122753859281928626) · [提示词/过程](https://developers.openai.com/showcase/paris-atlas) |
-| [埃菲尔铁塔如何建成：Astra 与 Fable 的两条时间轴](https://x.com/EphremLasme/status/2122908106065650173) | Lasme Ephrem / @EphremLasme · X | 作者自述 | [视频](https://x.com/EphremLasme/status/2122908106065650173) · [提示词/过程](https://x.com/EphremLasme/status/2122908106065650173) |
-| [巴黎圣母院：同一段分镜的 Unreal 与 Three.js 版本](https://x.com/Dimillian/status/2122750651998355800) | Thomas Ricouard / @Dimillian · X | 作者自述 | [视频](https://x.com/Dimillian/status/2122750651998355800) · [提示词/过程](https://developers.openai.com/showcase/notre-damn) |
-| [1:1 新加坡：用大量并行任务搭建城市数字孪生](https://x.com/gabrielchua/status/2122762679760883967) | Gabriel Chua / @gabrielchua · X | 作者自述 | [视频](https://x.com/gabrielchua/status/2122762679760883967) · [提示词/过程](https://x.com/gabrielchua/status/2122762679760883967) |
-| [灰姑娘城堡：从草地、船只到夜间烟花](https://x.com/abhinavflac/status/2122761702114828638) | Synopsis / @abhinavflac · X | 作者自述 | [视频](https://x.com/abhinavflac/status/2122761702114828638) · [提示词/过程](https://x.com/abhinavflac/status/2122761702114828638) |
-| [微缩罗马竞技场：从城墙拱廊到场内视角](https://x.com/rubenssoto_ai/status/2121792804301209874) | Rubens Soto \| AI & SaaS / @rubenssoto_ai · X | 作者自述 | [视频](https://x.com/rubenssoto_ai/status/2121792804301209874) · [提示词/过程](https://x.com/rubenssoto_ai/status/2121792804301209874) |
-| [云海中的里约基督像：Three.js 环绕镜头](https://x.com/EnvolDev/status/2119527377109672111) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2119527377109672111) |
-| [北大三维校园：建筑搜索与四季光景](https://github.com/sldyns/PKU-3D) | sldyns · GitHub | 作者自述 | [在线作品](https://sldyns.github.io/PKU-3D/) · [源码](https://github.com/sldyns/PKU-3D) |
 
 ### 拆解与剖面
 

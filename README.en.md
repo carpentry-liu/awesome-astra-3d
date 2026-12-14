@@ -15,7 +15,7 @@ Explore Blender models, Three.js games, architectural worlds and exploded assemb
 </div>
 
 <!-- atlas:summary:start -->
-Updated **2026-12-14 (Asia/Shanghai)** · **740 Astra examples** (152 source / project links, 169 demo links, 482 complete clips) · **61 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
+Updated **2026-12-14 (Asia/Shanghai)** · **741 Astra examples** (152 source / project links, 169 demo links, 484 complete clips) · **61 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
 <!-- atlas:summary:end -->
 
 Source / project totals count public material links; demo totals count creator-hosted entry points. They do not establish independent reproduction of every project. Complete videos retain the full posted clip. Each case records attribution and model evidence.
@@ -95,20 +95,20 @@ The screenshots are from the **December 14, 2026** local production build. Brows
 
 Ordered by collection date, separate from each work's original publication and verification dates. Featured works stay independent of daily additions.
 
-The December 12–14 update adds **22 Astra projects and one Fable 5.2 comparison**. Explore four takes on The Peach Blossom Spring, switch views on the Fusang tree, or see how a film camera comes apart. **11 full X recordings** are available to play and download, and **8 Bilibili originals** have been checked in the browser.
+The December 12–14 update adds **23 Astra projects and one Fable 5.2 comparison**. Explore four takes on The Peach Blossom Spring, watch the reconstructed Old Summer Palace, or see how a film camera comes apart. **13 full X recordings** are available to play and download, and **8 Bilibili originals** have been checked in the browser.
 
 <!-- atlas:update-previews:start -->
 **New Astra cases**
 
-| The Peach Blossom Spring in Four Real-Time 3D Styles | The Fusang Tree and the Ten Suns | A Year in Blossom: Four Seasons in One Garden |
+| The Peach Blossom Spring in Four Real-Time 3D Styles | Yuanmingyuan 1860: Reconstructing the Old Summer Palace | The Fusang Tree and the Ten Suns |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/dotey-peach-blossom-preview.jpg" height="155" alt="The Peach Blossom Spring in Four Real-Time 3D Styles">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/dotey-peach-blossom/) | [<img src="https://lab.finiyang.com/play/fusang-ten-suns-astra/cover.jpg" height="155" alt="The Fusang Tree and the Ten Suns">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-fusang-suns/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/nunez-year-in-blossom-preview.jpg" height="155" alt="A Year in Blossom: Four Seasons in One Garden">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/nunez-year-in-blossom/) |
-| [Try the demo](https://jimliu.github.io/taohuayuan/film/3d.html?style=petal) · [Source and assets](https://github.com/JimLiu/taohuayuan) · [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/dotey-peach-blossom/#videos) | [Try the demo](https://lab.finiyang.com/play/fusang-ten-suns-astra/) · [Source and assets](https://lab.finiyang.com/play/fusang-ten-suns-astra/source.zip) | [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/nunez-year-in-blossom/#videos) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/dotey-peach-blossom-preview.jpg" height="155" alt="The Peach Blossom Spring in Four Real-Time 3D Styles">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/dotey-peach-blossom/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/khazix-yuanmingyuan-preview.jpg" height="155" alt="Yuanmingyuan 1860: Reconstructing the Old Summer Palace">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/khazix-yuanmingyuan/) | [<img src="https://lab.finiyang.com/play/fusang-ten-suns-astra/cover.jpg" height="155" alt="The Fusang Tree and the Ten Suns">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-fusang-suns/) |
+| [Try the demo](https://jimliu.github.io/taohuayuan/film/3d.html?style=petal) · [Source and assets](https://github.com/JimLiu/taohuayuan) · [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/dotey-peach-blossom/#videos) | [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/khazix-yuanmingyuan/#videos) | [Try the demo](https://lab.finiyang.com/play/fusang-ten-suns-astra/) · [Source and assets](https://lab.finiyang.com/play/fusang-ten-suns-astra/source.zip) |
 
-| Inside A Thousand Li of Rivers and Mountains | Afterlight: Real-Time Global Illumination in an Abandoned Pool | Exploding a Film Camera from Three Reference Images |
+| A Year in Blossom: Four Seasons in One Garden | Inside A Thousand Li of Rivers and Mountains | Exploding a Film Camera from Three Reference Images |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/bili-qianli-jiangshan-preview.jpg" height="155" alt="Inside A Thousand Li of Rivers and Mountains">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-qianli-jiangshan/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/dimillian-afterlight-piscine-preview.jpg" height="155" alt="Afterlight: Real-Time Global Illumination in an Abandoned Pool">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/dimillian-afterlight-piscine/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/bili-film-camera-explode-preview.jpg" height="155" alt="Exploding a Film Camera from Three Reference Images">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-film-camera-explode/) |
-| [Creator video](https://www.bilibili.com/video/BV1LXC1z2Egq/) | [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/dimillian-afterlight-piscine/#videos) | [Creator video](https://www.bilibili.com/video/BV11gC2zPEiE/) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/nunez-year-in-blossom-preview.jpg" height="155" alt="A Year in Blossom: Four Seasons in One Garden">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/nunez-year-in-blossom/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/bili-qianli-jiangshan-preview.jpg" height="155" alt="Inside A Thousand Li of Rivers and Mountains">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-qianli-jiangshan/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/bili-film-camera-explode-preview.jpg" height="155" alt="Exploding a Film Camera from Three Reference Images">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-film-camera-explode/) |
+| [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/nunez-year-in-blossom/#videos) | [Creator video](https://www.bilibili.com/video/BV1LXC1z2Egq/) | [Creator video](https://www.bilibili.com/video/BV11gC2zPEiE/) |
 
 **New Fable 5.2 case**
 
@@ -117,20 +117,20 @@ The December 12–14 update adds **22 Astra projects and one Fable 5.2 compariso
 | [<img src="https://i10x.ai/news/wp-content/uploads/2026/12/claude-threejs-test-comparison-scaled.webp" height="155" alt="Three Models, One Low-Poly Lighthouse Prompt">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/i10x-threejs-lighthouse/) |
 | [Read the comparison](https://i10x.ai/news/claude-threejs-test-opus-5-5-fable-5-2-gpt-6-3-astra-cost-3d-scene#our-claude-threejs-test-one-prompt-three-models) |
 
-[All 23 new entries](UPDATES.md#2026-12-14--23-个案例) · [Download full originals](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-14)
+[All 24 new entries](UPDATES.md#2026-12-14--24-个案例) · [Download full originals](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-14)
 <!-- atlas:update-previews:end -->
 
 <!-- atlas:latest:start -->
 | Example | Creator | Resources |
 | --- | --- | --- |
 | [The Peach Blossom Spring in Four Real-Time 3D Styles](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/dotey-peach-blossom/) | 宝玉 / @dotey | [Demo](https://jimliu.github.io/taohuayuan/film/3d.html?style=petal) · [Source](https://github.com/JimLiu/taohuayuan) · [Original](https://x.com/dotey/status/2131909617349480880) |
+| [Yuanmingyuan 1860: Reconstructing the Old Summer Palace](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/khazix-yuanmingyuan/) | 数字生命卡兹克 / @Khazix0918 | [Original](https://x.com/Khazix0918/status/2132275712455540912) |
 | [The Fusang Tree and the Ten Suns](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-fusang-suns/) | Fini.Yang / @FiniYang | [Demo](https://lab.finiyang.com/play/fusang-ten-suns-astra/) · [Source](https://lab.finiyang.com/play/fusang-ten-suns-astra/source.zip) · [Original](https://lab.finiyang.com/#fusang-ten-suns:astra) |
 | [A Year in Blossom: Four Seasons in One Garden](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/nunez-year-in-blossom/) | Victor E. Nunez / @victornunez | [Original](https://x.com/victornunez/status/2132140748183109859) |
 | [Inside A Thousand Li of Rivers and Mountains](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-qianli-jiangshan/) | KrillinAI俊希 | [Original](https://www.bilibili.com/video/BV1LXC1z2Egq/) |
 | [Afterlight: Real-Time Global Illumination in an Abandoned Pool](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/dimillian-afterlight-piscine/) | Thomas Ricouard / @Dimillian | [Original](https://x.com/Dimillian/status/2131676819099361417) |
 | [Exploding a Film Camera from Three Reference Images](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-film-camera-explode/) | chuckbruno | [Original](https://www.bilibili.com/video/BV11gC2zPEiE/) |
 | [Building Shanghai’s Oriental Pearl Tower in Two Minutes](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-oriental-pearl-build/) | 无尾熊熊7 | [Original](https://www.bilibili.com/video/BV1SvCQzpEu5/) |
-| [A 3D Trailer for Huazhong University of Science and Technology](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-hust-campus/) | 流形涌现 | [Original](https://www.bilibili.com/video/BV1jLCSztEXY/) |
 <!-- atlas:latest:end -->
 
 [Full update history →](UPDATES.md) · [Maintenance and verification](docs/maintenance.md)

@@ -41342,6 +41342,7 @@
       "round": "multi-day",
       "addedCaseIds": [
         "dotey-peach-blossom",
+        "khazix-yuanmingyuan",
         "fini-fusang-suns",
         "nunez-year-in-blossom",
         "bili-qianli-jiangshan",
@@ -41384,6 +41385,26 @@
           "contentType": "image/jpeg",
           "assetId": 877611458,
           "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/dotey-peach-blossom-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "khazix-yuanmingyuan",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "khazix-yuanmingyuan-preview.jpg",
+          "sourceUrl": "https://x.com/Khazix0918/status/2132275712455540912",
+          "timestampSeconds": 74.0,
+          "archiveOrdinal": 1,
+          "bytes": 67303,
+          "sha256": "a7882c2e4a220433f4d32a3be50e1088620cb80fadf963b6f723342e0a309bb9",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 877647811,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/khazix-yuanmingyuan-preview.jpg",
           "releaseDigestMatched": true,
           "visuallyReviewed": true
         },
@@ -41754,6 +41775,26 @@
           "visuallyReviewed": true
         },
         {
+          "caseId": "khazix-qingming-blender",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "khazix-qingming-blender-2-preview.jpg",
+          "sourceUrl": "https://x.com/Khazix0918/status/2132283582483996773",
+          "timestampSeconds": 17.4,
+          "archiveOrdinal": 2,
+          "bytes": 105266,
+          "sha256": "e9a86d37d085475d68c585f48aadd6e8a8035cf293babb6b48e34988d72f84f3",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 877647675,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/khazix-qingming-blender-2-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
           "caseId": "fini-mariana-deep-city",
           "kind": "frame",
           "mediaKind": "source-video-still",
@@ -41820,6 +41861,19 @@
           "httpStatus": 200,
           "contentType": "text/html",
           "selectedMediaId": "2131908161095221248",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "khazix-yuanmingyuan",
+          "sourceUrl": "https://x.com/Khazix0918/status/2132275712455540912",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-14T08:45:20+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2132274300627615744",
           "originalHtmlMediaMatched": true
         },
         {
@@ -41924,6 +41978,19 @@
           "httpStatus": 200,
           "contentType": "text/html",
           "selectedMediaId": "2131534807645696000",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "khazix-qingming-blender",
+          "sourceUrl": "https://x.com/Khazix0918/status/2132283582483996773",
+          "archiveOrdinal": 2,
+          "createdAtShanghai": "2026-12-14T09:16:36+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2132282441197043712",
           "originalHtmlMediaMatched": true
         },
         {
@@ -42041,7 +42108,7 @@
           "decodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -fps_mode passthrough -enc_time_base demux -f null -"
         }
       ],
-      "scope": "December 12–14. Public author material, playable demos, 11 X originals and Bilibili playback."
+      "scope": "December 12–14. Public author material, playable demos, 13 X originals and Bilibili playback."
     }
   ]
 }
