@@ -15,7 +15,7 @@ Explore Blender models, Three.js games, architectural worlds and exploded assemb
 </div>
 
 <!-- atlas:summary:start -->
-Updated **2026-12-12 (Asia/Shanghai)** · **718 Astra examples** (148 source / project links, 165 demo links, 471 complete clips) · **60 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
+Updated **2026-12-14 (Asia/Shanghai)** · **741 Astra examples** (152 source / project links, 169 demo links, 484 complete clips) · **61 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
 <!-- atlas:summary:end -->
 
 Source / project totals count public material links; demo totals count creator-hosted entry points. They do not establish independent reproduction of every project. Complete videos retain the full posted clip. Each case records attribution and model evidence.
@@ -76,18 +76,18 @@ Select a title or image to open the creator's demo directly. Case pages retain s
 
 ## Website preview
 
-[![Astra 3D Atlas homepage: featured works and material links](docs/media/homepage-2026-12-12.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
+[![Astra 3D Atlas homepage: featured works and material links](docs/media/homepage-2026-12-14.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
 
-The screenshots are from the **December 12, 2026** local production build. Browse in Chinese or English, open topics and share individual case pages.
+The screenshots are from the **December 14, 2026** local production build. Browse in Chinese or English, open topics and share individual case pages.
 
 <details>
-<summary>Gallery, mobile and case screenshots · December 12, 2026</summary>
+<summary>Gallery, mobile and case screenshots · December 14, 2026</summary>
 
-[![Latest Astra works](docs/media/collection-2026-12-12.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&order=newest#collection)
+[![Latest Astra works](docs/media/collection-2026-12-14.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&order=newest#collection)
 
-![Latest Fable 5.2 works on mobile](docs/media/mobile-2026-12-12.jpg)
+![Latest Fable 5.2 works on mobile](docs/media/mobile-2026-12-14.jpg)
 
-[![Floating mountains case page](docs/media/case-2026-12-12.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-floating-mountains/)
+[![The Peach Blossom Spring case page](docs/media/case-2026-12-14.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/dotey-peach-blossom/)
 
 </details>
 
@@ -95,42 +95,42 @@ The screenshots are from the **December 12, 2026** local production build. Brows
 
 Ordered by collection date, separate from each work's original publication and verification dates. Featured works stay independent of daily additions.
 
-The December 8–12 update adds **22 Astra projects and 2 Fable 5.2 projects**, with **12 full X recordings**. It also backfills two native GIF loops from December 6. Try the floating mountains or the orbital drydock, or watch the full Sutro Baths reconstruction.
+The December 12–14 update adds **23 Astra projects and one Fable 5.2 comparison**. Explore four takes on The Peach Blossom Spring, watch the reconstructed Old Summer Palace, or see how a film camera comes apart. **13 full X recordings** are available to play and download, and **8 Bilibili originals** have been checked in the browser.
 
 <!-- atlas:update-previews:start -->
 **New Astra cases**
 
-| Floating Mountains and Waterfalls Above the Clouds | Rebuilding the Sutro Baths in Blender | The Little Door: A Short Film in a Coral Reef |
+| The Peach Blossom Spring in Four Real-Time 3D Styles | Yuanmingyuan 1860: Reconstructing the Old Summer Palace | The Fusang Tree and the Ten Suns |
 | --- | --- | --- |
-| [<img src="https://lab.finiyang.com/play/hallelujah-floating-mountains-astra/cover.jpg" height="155" alt="Floating Mountains and Waterfalls Above the Clouds">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-floating-mountains/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/sharif-sutro-baths-preview.jpg" height="155" alt="Rebuilding the Sutro Baths in Blender">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sharif-sutro-baths/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/pvncher-coral-reef-preview.jpg" height="155" alt="The Little Door: A Short Film in a Coral Reef">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/pvncher-coral-reef/) |
-| [Try the demo](https://lab.finiyang.com/play/hallelujah-floating-mountains-astra/) · [Source and assets](https://lab.finiyang.com/play/hallelujah-floating-mountains-astra/source.zip) | [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sharif-sutro-baths/#videos) | [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/pvncher-coral-reef/#videos) · [Production notes](https://developers.openai.com/showcase/the-little-door) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/dotey-peach-blossom-preview.jpg" height="155" alt="The Peach Blossom Spring in Four Real-Time 3D Styles">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/dotey-peach-blossom/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/khazix-yuanmingyuan-preview.jpg" height="155" alt="Yuanmingyuan 1860: Reconstructing the Old Summer Palace">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/khazix-yuanmingyuan/) | [<img src="https://lab.finiyang.com/play/fusang-ten-suns-astra/cover.jpg" height="155" alt="The Fusang Tree and the Ten Suns">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-fusang-suns/) |
+| [Try the demo](https://jimliu.github.io/taohuayuan/film/3d.html?style=petal) · [Source and assets](https://github.com/JimLiu/taohuayuan) · [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/dotey-peach-blossom/#videos) | [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/khazix-yuanmingyuan/#videos) | [Try the demo](https://lab.finiyang.com/play/fusang-ten-suns-astra/) · [Source and assets](https://lab.finiyang.com/play/fusang-ten-suns-astra/source.zip) |
 
-| An Exploded Tour of a Space Elevator and Orbital Drydock | Reconstructing London’s Crystal Palace in Blender | 4,021 Goldfish Form a Wave Underwater |
+| A Year in Blossom: Four Seasons in One Garden | Inside A Thousand Li of Rivers and Mountains | Exploding a Film Camera from Three Reference Images |
 | --- | --- | --- |
-| [<img src="https://lab.finiyang.com/play/space-elevator-drydock-astra/cover.jpg" height="155" alt="An Exploded Tour of a Space Elevator and Orbital Drydock">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-space-elevator/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/dimillian-crystal-palace-preview.jpg" height="155" alt="Reconstructing London’s Crystal Palace in Blender">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/dimillian-crystal-palace/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/bili-astra-goldfish-preview.jpg" height="155" alt="4,021 Goldfish Form a Wave Underwater">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-astra-goldfish/) |
-| [Try the demo](https://lab.finiyang.com/play/space-elevator-drydock-astra/) · [Source and assets](https://lab.finiyang.com/play/space-elevator-drydock-astra/source.zip) | [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/dimillian-crystal-palace/#videos) | [Creator video](https://www.bilibili.com/video/BV1jYyFzdE3A/) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/nunez-year-in-blossom-preview.jpg" height="155" alt="A Year in Blossom: Four Seasons in One Garden">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/nunez-year-in-blossom/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/bili-qianli-jiangshan-preview.jpg" height="155" alt="Inside A Thousand Li of Rivers and Mountains">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-qianli-jiangshan/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/bili-film-camera-explode-preview.jpg" height="155" alt="Exploding a Film Camera from Three Reference Images">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-film-camera-explode/) |
+| [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/nunez-year-in-blossom/#videos) | [Creator video](https://www.bilibili.com/video/BV1LXC1z2Egq/) | [Creator video](https://www.bilibili.com/video/BV11gC2zPEiE/) |
 
-**New Fable 5.2 cases**
+**New Fable 5.2 case**
 
-| From a Sailor Portrait to a Rigged MetaHuman | Sugargeddon: Candy Physics in Unreal Engine |
-| --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-12/stefan-metahuman-sailor-preview.jpg" height="155" alt="From a Sailor Portrait to a Rigged MetaHuman">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/stefan-metahuman-sailor/) | [<img src="https://sugargeddon.com/assets/opt/01_town_smash-800.webp" height="155" alt="Sugargeddon: Candy Physics in Unreal Engine">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sugargeddon-fable/) |
-| [Full recording](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/stefan-metahuman-sailor/#videos) | [Creator video](https://sugargeddon.com/assets/trailer.mp4) |
+| Three Models, One Low-Poly Lighthouse Prompt |
+| --- |
+| [<img src="https://i10x.ai/news/wp-content/uploads/2026/12/claude-threejs-test-comparison-scaled.webp" height="155" alt="Three Models, One Low-Poly Lighthouse Prompt">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/i10x-threejs-lighthouse/) |
+| [Read the comparison](https://i10x.ai/news/claude-threejs-test-opus-5-5-fable-5-2-gpt-6-3-astra-cost-3d-scene#our-claude-threejs-test-one-prompt-three-models) |
 
-[All 26 new entries](UPDATES.md#2026-12-12--26-个案例) · [Download full originals](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-12)
+[All 24 new entries](UPDATES.md#2026-12-14--24-个案例) · [Download full originals](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-14)
 <!-- atlas:update-previews:end -->
 
 <!-- atlas:latest:start -->
 | Example | Creator | Resources |
 | --- | --- | --- |
-| [Floating Mountains and Waterfalls Above the Clouds](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-floating-mountains/) | Fini.Yang / @FiniYang | [Demo](https://lab.finiyang.com/play/hallelujah-floating-mountains-astra/) · [Source](https://lab.finiyang.com/play/hallelujah-floating-mountains-astra/source.zip) · [Original](https://lab.finiyang.com/#hallelujah-floating-mountains:split) |
-| [Rebuilding the Sutro Baths in Blender](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sharif-sutro-baths/) | Sharif Shameem / @sharifshameem | [Original](https://x.com/sharifshameem/status/2131470229683548483) |
-| [The Little Door: A Short Film in a Coral Reef](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/pvncher-coral-reef/) | eric provencher / @pvncher | [Original](https://x.com/pvncher/status/2131468714155622405) |
-| [An Exploded Tour of a Space Elevator and Orbital Drydock](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-space-elevator/) | Fini.Yang / @FiniYang | [Demo](https://lab.finiyang.com/play/space-elevator-drydock-astra/) · [Source](https://lab.finiyang.com/play/space-elevator-drydock-astra/source.zip) · [Original](https://lab.finiyang.com/#space-elevator-drydock:split) |
-| [Reconstructing London’s Crystal Palace in Blender](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/dimillian-crystal-palace/) | Thomas Ricouard / @Dimillian | [Original](https://x.com/Dimillian/status/2131468152685121921) |
-| [4,021 Goldfish Form a Wave Underwater](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-astra-goldfish/) | 玩游戏就像开盲盒 | [Original](https://www.bilibili.com/video/BV1jYyFzdE3A/) |
-| [From a Garage Model Railway to the Driver’s Cab](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/berman-model-train/) | Matthew Berman / @MatthewBerman | [Original](https://x.com/MatthewBerman/status/2131479836329963803) |
-| [A Sci-Fi Short from Orbital Station to Re-entry](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/davis-orbit-station/) | Ben Davis / @davis7 | [Original](https://x.com/davis7/status/2131482130106773628) |
+| [The Peach Blossom Spring in Four Real-Time 3D Styles](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/dotey-peach-blossom/) | 宝玉 / @dotey | [Demo](https://jimliu.github.io/taohuayuan/film/3d.html?style=petal) · [Source](https://github.com/JimLiu/taohuayuan) · [Original](https://x.com/dotey/status/2131909617349480880) |
+| [Yuanmingyuan 1860: Reconstructing the Old Summer Palace](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/khazix-yuanmingyuan/) | 数字生命卡兹克 / @Khazix0918 | [Original](https://x.com/Khazix0918/status/2132275712455540912) |
+| [The Fusang Tree and the Ten Suns](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fini-fusang-suns/) | Fini.Yang / @FiniYang | [Demo](https://lab.finiyang.com/play/fusang-ten-suns-astra/) · [Source](https://lab.finiyang.com/play/fusang-ten-suns-astra/source.zip) · [Original](https://lab.finiyang.com/#fusang-ten-suns:astra) |
+| [A Year in Blossom: Four Seasons in One Garden](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/nunez-year-in-blossom/) | Victor E. Nunez / @victornunez | [Original](https://x.com/victornunez/status/2132140748183109859) |
+| [Inside A Thousand Li of Rivers and Mountains](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-qianli-jiangshan/) | KrillinAI俊希 | [Original](https://www.bilibili.com/video/BV1LXC1z2Egq/) |
+| [Afterlight: Real-Time Global Illumination in an Abandoned Pool](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/dimillian-afterlight-piscine/) | Thomas Ricouard / @Dimillian | [Original](https://x.com/Dimillian/status/2131676819099361417) |
+| [Exploding a Film Camera from Three Reference Images](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-film-camera-explode/) | chuckbruno | [Original](https://www.bilibili.com/video/BV11gC2zPEiE/) |
+| [Building Shanghai’s Oriental Pearl Tower in Two Minutes](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bili-oriental-pearl-build/) | 无尾熊熊7 | [Original](https://www.bilibili.com/video/BV1SvCQzpEu5/) |
 <!-- atlas:latest:end -->
 
 [Full update history →](UPDATES.md) · [Maintenance and verification](docs/maintenance.md)
