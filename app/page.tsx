@@ -36,6 +36,8 @@ import {
 } from '@/components/ui/dialog';
 import {
   filterCases,
+  BROWSE_GROUPS,
+  matchesGroup,
   readCatalogSearch,
   writeCatalogSearch,
   readLocale,
@@ -51,18 +53,17 @@ import { registerCatalogTool } from '@/src/webmcp';
 import casesData from '@/data/catalog-index.json';
 import { VideoPlayer, videoTime } from '@/src/video-player';
 import { GifPlayer, useGifPlayback } from '@/src/gif-player';
-import { Welcome } from './welcome';
+import { Editorial, Welcome } from './welcome';
 import { navigateToSection } from '@/src/section-navigation';
 import {
-  CASE_GROUPS,
   FABLE_RELEASE_URL,
   PAGE_SIZE as pageSize,
   REPOSITORY_URL as github,
 } from '@/src/site.mjs';
 
 const allCases = casesData as CaseIndex[];
-const groupCounts = Object.fromEntries(
-  CASE_GROUPS.map((group) => [group, allCases.filter((c) => c.group === group).length]),
+const groupCases = Object.fromEntries(
+  BROWSE_GROUPS.map((group) => [group, allCases.filter((c) => matchesGroup(c, group))]),
 );
 const latestAdded =
   allCases
@@ -80,6 +81,7 @@ const imageKinds: Record<string, [string, string]> = {
   'final-output': ['完成版本', 'Final output'],
   render: ['场景渲染', 'Scene render'],
   'gameplay-screenshot': ['实机截图', 'Gameplay screenshot'],
+  'source-video-still': ['原片截帧', 'Video still'],
   'source-media': ['来源媒体', 'Source media'],
   'author-screenshot': ['作者作品图', 'Creator screenshot'],
   'author-render': ['作者渲染图', 'Creator render'],
@@ -223,7 +225,7 @@ export default function Home() {
   }, []);
   const t = messages[locale];
   const selectedIndex = allCases.find((c) => c.id === selectedId);
-  const scoped = allCases.filter((c) => c.group === group);
+  const scoped = groupCases[group] ?? [];
   const categories = ['全部', ...new Set(scoped.map((c) => c.category))];
   const platforms = ['全部', ...new Set(scoped.map((c) => c.platform))];
   const cases = useMemo(
@@ -371,7 +373,7 @@ export default function Home() {
   function changeGroup(value: unknown) {
     setGroup(String(value));
     resetFilters();
-    setOrder('curated');
+    setOrder(value === 'astra63' || value === 'claude-code' ? 'newest' : 'curated');
   }
   const resourceOptions = {
     all: t.allMaterials,
@@ -490,7 +492,7 @@ export default function Home() {
                       <Preview
                         item={item}
                         locale={locale}
-                        priority={i < 3}
+                        priority={pageHash === '#collection' && i < 3}
                         animate={gifPlaying && !selectedId}
                       />
                       <span className="image-index">
@@ -544,7 +546,12 @@ export default function Home() {
                       </h3>
                       <p className="case-summary">{item.summary}</p>
                       <div className="tags">
-                        {item.outputType.slice(0, 2).map((tag) => (
+                        {item.claudeCode && (
+                          <span className="tool-tag">
+                            Claude Code · {item.claudeCode === 'comparison' ? t.comparedWith : t.madeWith}
+                          </span>
+                        )}
+                        {item.outputType.slice(0, item.claudeCode ? 1 : 2).map((tag) => (
                           <span key={tag}>{tag}</span>
                         ))}
                       </div>
@@ -645,6 +652,7 @@ export default function Home() {
           >
             {t.explore}
           </a>
+          <a className="picks-link" href="#featured">{t.picks}</a>
           <OutLink
             className="starter-link"
             href={`${github}/blob/main/START_HERE${locale === 'en' ? '.en' : ''}.md`}
@@ -679,7 +687,7 @@ export default function Home() {
         </nav>
       </header>
       <Welcome
-        cases={allCases}
+        groups={groupCases}
         locale={locale}
         search={activeSearch}
         onOpen={openCase}
@@ -723,34 +731,39 @@ export default function Home() {
           className="catalog-tabs"
         >
           <TabsList variant="line" className="group-tabs">
-            {CASE_GROUPS.map((value) => (
+            {BROWSE_GROUPS.map((value) => (
               <TabsTrigger key={value} value={value}>
-                {t[value]} <span>{groupCounts[value]}</span>
+                {t[value]} <span>{groupCases[value].length}</span>
               </TabsTrigger>
             ))}
             <TabsTrigger value="about">{t.about}</TabsTrigger>
           </TabsList>
-          <TabsContent value="astra">{grid}</TabsContent>
-          <TabsContent value="fable">
-            <p className="reference-notice">
-              {t.fableNotice}{' '}
-              <OutLink href={FABLE_RELEASE_URL}>{t.fableDocs} ↗</OutLink>
-            </p>
-            {grid}
-          </TabsContent>
-          <TabsContent value="gif">
-            <p className="reference-notice">
-              {t.gifNotice}{' '}
-              <OutLink href="https://developers.openai.com/api/docs/guides/image-generation#generate-animated-gif-output">
-                {t.gifDocs} ↗
-              </OutLink>
-            </p>
-            {grid}
-          </TabsContent>
-          <TabsContent value="reference">
-            <p className="reference-notice">{t.referenceNotice}</p>
-            {grid}
-          </TabsContent>
+          {BROWSE_GROUPS.map((value) => (
+            <TabsContent key={value} value={value}>
+              {value === 'claude-code' && (
+                <p className="reference-notice">{t.claudeNotice}</p>
+              )}
+              {value === 'fable' && (
+                <p className="reference-notice">
+                  {t.fableNotice}{' '}
+                  <OutLink href={FABLE_RELEASE_URL}>{t.fableDocs} ↗</OutLink>
+                </p>
+              )}
+              {value === 'gif' && (
+                <p className="reference-notice">
+                  {t.gifNotice}{' '}
+                  <OutLink href="https://developers.openai.com/api/docs/guides/image-generation#generate-animated-gif-output">
+                    {t.gifDocs} ↗
+                  </OutLink>
+                </p>
+              )}
+              {value === 'reference' && (
+                <p className="reference-notice">{t.referenceNotice}</p>
+              )}
+              {/* The outgoing panel can remain mounted during tab changes. */}
+              {group === value && grid}
+            </TabsContent>
+          ))}
           <TabsContent value="about">
             <section className="about">
               <div>
@@ -824,6 +837,7 @@ export default function Home() {
           </TabsContent>
         </Tabs>
       </section>
+      <Editorial astra={groupCases.astra} locale={locale} onOpen={openCase} />
       <footer>
         <span>ASTRA / 3D ATLAS</span>
         <p>{t.footerNote}</p>
@@ -1010,7 +1024,7 @@ export default function Home() {
                 )}
                 {selected.promptUrl && (
                   <OutLink className="text-link" href={selected.promptUrl}>
-                    {t.promptSource}
+                    {selected.promptLinkLabel?.[locale] ?? t.promptSource}
                     <ArrowUpRight size={15} />
                   </OutLink>
                 )}

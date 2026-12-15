@@ -30,6 +30,19 @@ for (const c of cases) {
   ])
     assert(typeof c[k] === 'string' && c[k].trim(), `${c.id}: missing ${k}`);
   assert(CASE_GROUPS.includes(c.group), `${c.id}: invalid case group`);
+  if (c.claudeCode !== undefined) {
+    assert(['creation', 'comparison'].includes(c.claudeCode), `${c.id}: invalid Claude Code role`);
+    assert(['author', 'official'].includes(c.evidenceLevel), `${c.id}: tool needs primary evidence`);
+    const evidence = [c.summary, c.evidenceNote, c.modelLabel, ...c.outputType].join(' ');
+    assert(/\bClaude Code\b/i.test(evidence), `${c.id}: missing Claude Code workflow`);
+  }
+  if (c.promptLinkLabel !== undefined) {
+    assert(c.promptUrl, `${c.id}: missing prompt link`);
+    for (const lang of ['zh', 'en']) {
+      const label = c.promptLinkLabel?.[lang];
+      assert(typeof label === 'string' && label.trim(), `${c.id}: missing ${lang} link label`);
+    }
+  }
   validateAnimatedGif(c);
   assert(
     ['official', 'author', 'secondary', 'reference'].includes(c.evidenceLevel),

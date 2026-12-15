@@ -1,6 +1,6 @@
 /* oxlint-disable next/no-img-element -- Original creator media is displayed with attribution. */
 'use client';
-import { useState, type MouseEvent } from 'react';
+import { useMemo, useState, type MouseEvent } from 'react';
 import {
   ArrowRight,
   ArrowUpRight,
@@ -13,10 +13,17 @@ import {
   Building2,
   Workflow,
 } from 'lucide-react';
-import { caseHref, type CaseIndex, type Locale } from '@/src/catalog';
+import {
+  caseHref,
+  latestAstraWorks,
+  type BrowseGroup,
+  type CaseIndex,
+  type Locale,
+} from '@/src/catalog';
 import { messages, workTitle } from '@/src/i18n';
 import { collectionHref, navigateToSection } from '@/src/section-navigation';
 
+import { videoTime } from '@/src/video-player';
 import { REPOSITORY_URL as github } from '@/src/site.mjs';
 const spotlights = [
   {
@@ -72,53 +79,197 @@ const spotlights = [
   },
 ];
 
+type WorkProps = {
+  locale: Locale;
+  onOpen: (event: MouseEvent<HTMLAnchorElement>, item: CaseIndex) => void;
+};
+
+const shortcuts = ['astra63', 'claude-code', 'fable', 'gif'] as const;
+
+function LatestWork({
+  item,
+  locale,
+  onOpen,
+  lead,
+}: WorkProps & {
+  item: CaseIndex;
+  lead: boolean;
+}) {
+  const [failed, setFailed] = useState(false);
+  const t = messages[locale];
+  const title = workTitle(item, locale);
+  const video = item.archivedVideos?.[0];
+  const original = !video && item.platform === 'Bilibili';
+  return (
+    <article className="latest-work">
+      <a
+        className="latest-art"
+        href={caseHref(item.id, locale)}
+        onClick={(event) => onOpen(event, item)}
+        aria-label={`${t.openArchive}: ${title}`}
+      >
+        {item.imageUrl && !failed ? (
+          <img
+            src={item.imageUrl}
+            referrerPolicy="no-referrer"
+            fetchPriority={lead ? 'high' : 'auto'}
+            alt={item.imageCaption}
+            onError={() => setFailed(true)}
+          />
+        ) : (
+          <span className="spotlight-fallback">
+            <Layers3 size={32} />
+            {t.imageFailed}
+          </span>
+        )}
+        <div className="latest-caption">
+          <span>{item.author ?? t.unknownAuthor}</span>
+          <h2>{title}</h2>
+        </div>
+        <span className="latest-open">
+          <ArrowUpRight size={21} />
+        </span>
+      </a>
+      {video ? (
+        <a
+          className="latest-format"
+          href={`${caseHref(item.id, locale)}#videos`}
+          aria-label={`${t.video}: ${title}`}
+        >
+          <Play size={13} fill="currentColor" />{' '}
+          {videoTime(video.durationSeconds)}
+        </a>
+      ) : (
+        original && (
+          <a
+            className="latest-format"
+            href={item.sourceUrl}
+            target="_blank"
+            rel="noreferrer"
+            aria-label={`${t.original}: ${title}`}
+          >
+            {item.platform}
+            <ArrowUpRight size={13} />
+          </a>
+        )
+      )}
+    </article>
+  );
+}
+
 export function Welcome({
-  cases,
+  groups,
   locale,
   search,
   onOpen,
   onExplore,
-}: {
-  cases: CaseIndex[];
-  locale: Locale;
+}: WorkProps & {
+  groups: Record<string, CaseIndex[]>;
   search: string;
-  onOpen: (event: MouseEvent<HTMLAnchorElement>, item: CaseIndex) => void;
-  onExplore: (
-    resource: string,
-    order?: string,
-    group?: CaseIndex['group'],
-  ) => void;
+  onExplore: (resource: string, order?: string, group?: BrowseGroup) => void;
 }) {
+  const t = messages[locale];
+  const latest = useMemo(() => latestAstraWorks(groups.astra63), [groups]);
+  const astra = groups.astra;
+  const resources = useMemo(
+    () => [
+      { value: 'all', count: astra.length, label: t.astra, icon: Layers3 },
+      {
+        value: 'source',
+        count: astra.filter((c) => c.repositoryUrl).length,
+        label: t.source,
+        icon: Code2,
+      },
+      {
+        value: 'demo',
+        count: astra.filter((c) => c.demoUrl).length,
+        label: t.demo,
+        icon: ArrowUpRight,
+      },
+      {
+        value: 'video',
+        count: astra.reduce((n, c) => n + (c.archivedVideos?.length ?? 0), 0),
+        label: t.video,
+        icon: Play,
+      },
+    ],
+    [astra, t],
+  );
+  return (
+    <section className="welcome" aria-labelledby="welcome-title">
+      <div className="welcome-intro">
+        <div>
+          <p className="eyebrow">
+            <span className="live-dot" />
+            {t.latestWork}
+            {latest[0] && (
+              <time dateTime={latest[0].addedAt}>
+                {latest[0].addedAt.replaceAll('-', '.')}
+              </time>
+            )}
+          </p>
+          <h1 id="welcome-title">
+            GPT-6.3 <span>Astra</span>
+          </h1>
+        </div>
+        <nav className="discovery-links" aria-label={t.byTool}>
+          {shortcuts.map((group) => (
+            <a
+              key={group}
+              href={collectionHref('all', 'newest', search, group)}
+              onClick={(event) => {
+                if (navigateToSection(event, 'collection'))
+                  onExplore('all', 'newest', group);
+              }}
+            >
+              {group === 'astra63' ? 'GPT-6.3' : t[group]}
+              <span>{groups[group].length}</span>
+              <ArrowUpRight size={15} />
+            </a>
+          ))}
+        </nav>
+      </div>
+      {!!latest.length && (
+        <div className="latest-grid">
+          {latest.map((item, index) => (
+            <LatestWork
+              key={item.id}
+              item={item}
+              lead={index === 0}
+              onOpen={onOpen}
+              locale={locale}
+            />
+          ))}
+        </div>
+      )}
+      <nav className="resource-paths" aria-label={t.allMaterials}>
+        {resources.map(({ value, count, label, icon: Icon }) => (
+          <a
+            key={value}
+            href={collectionHref(value, 'curated', search)}
+            onClick={(event) => {
+              if (navigateToSection(event, 'collection')) onExplore(value);
+            }}
+          >
+            <Icon size={19} />
+            <strong>{count}</strong>
+            <span>{label}</span>
+            <ArrowUpRight size={16} />
+          </a>
+        ))}
+      </nav>
+    </section>
+  );
+}
+
+export function Editorial({
+  astra,
+  locale,
+  onOpen,
+}: WorkProps & { astra: CaseIndex[] }) {
   const [failedImages, setFailedImages] = useState<string[]>([]);
   const t = messages[locale];
   const languageIndex = locale === 'en' ? 1 : 0;
-  const astra = cases.filter((c) => c.group === 'astra');
-  const latest =
-    astra
-      .map((c) => c.addedAt)
-      .sort()
-      .at(-1) ?? '';
-  const resources = [
-    { value: 'all', count: astra.length, label: t.astra, icon: Layers3 },
-    {
-      value: 'source',
-      count: astra.filter((c) => c.repositoryUrl).length,
-      label: t.source,
-      icon: Code2,
-    },
-    {
-      value: 'demo',
-      count: astra.filter((c) => c.demoUrl).length,
-      label: t.demo,
-      icon: ArrowUpRight,
-    },
-    {
-      value: 'video',
-      count: astra.reduce((n, c) => n + (c.archivedVideos?.length ?? 0), 0),
-      label: t.video,
-      icon: Play,
-    },
-  ];
   const starts = [
     {
       anchor: 'blender',
@@ -170,87 +321,17 @@ export function Welcome({
   ];
   return (
     <>
-      <section className="welcome" aria-labelledby="welcome-title">
-        <div className="welcome-intro">
-          <div>
-            <p className="eyebrow">
-              <span className="live-dot" /> THE OPEN 3D COLLECTION
-            </p>
-            <h1 id="welcome-title">
-              {t.hero}
-              <span>{t.heroAccent}</span>
-            </h1>
-            <p className="welcome-description">{t.description}</p>
-          </div>
-          <div className="welcome-actions">
-            <a
-              href={collectionHref('all', 'curated', search)}
-              className="primary-link"
-              onClick={(event) => {
-                if (navigateToSection(event, 'collection')) onExplore('all');
-              }}
-            >
-              {t.explore} <ArrowRight size={18} />
-            </a>
-            <a
-              href={collectionHref('all', 'newest', search)}
-              className="latest-link"
-              onClick={(event) => {
-                if (navigateToSection(event, 'collection'))
-                  onExplore('all', 'newest');
-              }}
-            >
-              {t.latest} <ArrowUpRight size={17} />
-            </a>
-            <a
-              className="latest-link collection-entry"
-              href={collectionHref('all', 'curated', search, 'fable')}
-              onClick={(event) => {
-                if (navigateToSection(event, 'collection'))
-                  onExplore('all', 'curated', 'fable');
-              }}
-            >
-              {t.fable} <ArrowUpRight size={17} />
-            </a>
-            <a
-              className="latest-link collection-entry"
-              href={collectionHref('all', 'newest', search, 'gif')}
-              onClick={(event) => {
-                if (navigateToSection(event, 'collection'))
-                  onExplore('all', 'newest', 'gif');
-              }}
-            >
-              {t.gif} · GPT-Image-2.6 <ArrowUpRight size={17} />
-            </a>
-          </div>
-        </div>
-        <nav className="resource-paths" aria-label={t.allMaterials}>
-          {resources.map(({ value, count, label, icon: Icon }) => (
-            <a
-              key={value}
-              href={collectionHref(value, 'curated', search)}
-              onClick={(event) => {
-                if (navigateToSection(event, 'collection')) onExplore(value);
-              }}
-            >
-              <Icon size={19} />
-              <strong>{count}</strong>
-              <span>{label}</span>
-              <ArrowUpRight size={16} />
-            </a>
-          ))}
-        </nav>
-        <div className="featured-heading">
-          <span>
-            {t.picks} <span className="featured-divider">/</span> SIX STARTING
-            POINTS
-          </span>
-          <span>
-            {t.updated} {latest.replaceAll('-', '.')}
-          </span>
-        </div>
+      <section
+        className="editorial"
+        id="featured"
+        aria-labelledby="picks-heading"
+      >
+        <h2 className="featured-heading" id="picks-heading">
+          {t.picks} <span className="featured-divider">/</span> SIX STARTING
+          POINTS
+        </h2>
         <div className="featured-grid">
-          {spotlights.map((entry, index) => {
+          {spotlights.map((entry) => {
             const item = astra.find((c) => c.id === entry.id);
             if (!item) return null;
             const href = caseHref(item.id, locale);
@@ -272,8 +353,7 @@ export function Welcome({
                     <img
                       src={item.imageUrl}
                       alt={item.imageCaption}
-                      loading={index < 3 ? 'eager' : 'lazy'}
-                      fetchPriority={index === 0 ? 'high' : 'auto'}
+                      loading="lazy"
                       referrerPolicy="no-referrer"
                       onError={() =>
                         setFailedImages((ids) => [...ids, item.id])

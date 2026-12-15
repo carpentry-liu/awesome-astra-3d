@@ -2,23 +2,77 @@
 
 # Awesome GPT-6.3 Astra & Claude Fable 5.2 3D
 
-### 找到下一次三维创作的起点：公开工程、试玩入口与完整录像。
+从 Blender 到 Three.js，按模型和工具找三维作品。
 
-从 Blender 模型到 Three.js 游戏、建筑漫游与机械拆解。先看作品，再找原作者、工程文件和制作过程，选择一个小改动开始。
+**[浏览作品库](https://carpentry-liu.github.io/awesome-astra-3d/) · [Claude Code](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code&order=newest#collection) · [Fable 5.2 专区](https://carpentry-liu.github.io/awesome-astra-3d/?group=fable#collection) · [三条上手路线](START_HERE.md) · [最新收录](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection) · [提交案例](CONTRIBUTING.md)**
 
-**[浏览作品库](https://carpentry-liu.github.io/awesome-astra-3d/) · [Fable 5.2 专区](https://carpentry-liu.github.io/awesome-astra-3d/?group=fable#collection) · [三条上手路线](START_HERE.md) · [最新收录](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection) · [提交案例](CONTRIBUTING.md)**
-
-简体中文 · [English README](README.en.md) · [English website](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
-
-**[浏览 GPT-6.3 Astra 案例](https://carpentry-liu.github.io/awesome-astra-3d/?q=GPT-6.3+Astra&order=newest#collection) · [OpenAI 发布说明](https://openai.com/index/introducing-gpt-6-3-astra/)**
+简体中文 · [English README](README.en.md) · [English website](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en) · [OpenAI 发布说明](https://openai.com/index/introducing-gpt-6-3-astra/)
 
 </div>
 
 <!-- atlas:summary:start -->
-更新于 **2026-12-14（Asia/Shanghai）** · **741** 条 Astra 案例（152 条源码 / 工程、169 个演示入口、484 个完整视频） · **61** 条 Fable 5.2 案例 · **32** 件 GIF 动图 · **12** 条方法参考。
+更新于 **2026-12-15（Asia/Shanghai）** · **758** 条 Astra 案例（153 条源码 / 工程、169 个演示入口、487 个完整视频） · **61** 条 Fable 5.2 案例 · **32** 件 GIF 动图 · **12** 条方法参考。
 <!-- atlas:summary:end -->
 
-源码 / 工程数表示作者公开材料的入口，演示数表示作者运行入口；不代表所有工程均已独立复现。完整录像保留原帖片段的全部时长。每条案例注明来源与模型证据。
+## GPT-6.3 Astra · 最新作品
+
+本次新增 17 件 GPT-6.3 Astra 作品。镰仓道口的飞船、天宫长廊和瀑布峡谷特效都能直接打开。
+
+<!-- atlas:update-previews:start -->
+[GPT-6.3 Astra · 68](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection) · [Claude Code · 11](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code&order=newest#collection)
+
+| [镰仓道口，海面升起一艘飞船](https://carpentry-liu.github.io/awesome-astra-3d/cases/norio-kamakura-crossing/) | [天宫长廊，云海之上](https://carpentry-liu.github.io/awesome-astra-3d/cases/heavenly-palace-corridor/) | [瀑布峡谷里的实时特效](https://carpentry-liu.github.io/awesome-astra-3d/cases/ashraf-browser-vfx/) |
+| --- | --- | --- |
+| [![镰仓道口，海面升起一艘飞船](https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/norio-kamakura-crossing-preview.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/norio-kamakura-crossing/) | [![天宫长廊，云海之上](https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/heavenly-palace-corridor-preview.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/heavenly-palace-corridor/) | [![瀑布峡谷里的实时特效](https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/ashraf-browser-vfx-preview.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/ashraf-browser-vfx/) |
+| norio / @norio · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/norio-kamakura-crossing/#videos) | 辣椒油chilioils · [Bilibili](https://www.bilibili.com/video/BV1gmUPzqEvq/) | Mohamed Ashraf / @MohammedAshraf · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/ashraf-browser-vfx/#videos) |
+
+| [JinYu 01 镂空腕表与幕后拆解](https://carpentry-liu.github.io/awesome-astra-3d/cases/jinyu-skeleton-watch/) | [穿过吉萨工地，走进国王墓室](https://carpentry-liu.github.io/awesome-astra-3d/cases/giza-pyramid-descent/) | [当奶蛙决定不再正常](https://carpentry-liu.github.io/awesome-astra-3d/cases/blender-frog-no-more/) |
+| --- | --- | --- |
+| [![JinYu 01 镂空腕表与幕后拆解](https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/jinyu-skeleton-watch-preview.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/jinyu-skeleton-watch/) | [![穿过吉萨工地，走进国王墓室](https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/giza-pyramid-descent-preview.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/giza-pyramid-descent/) | [![当奶蛙决定不再正常](https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/blender-frog-no-more-preview.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/blender-frog-no-more/) |
+| JinYu_emm · [Bilibili](https://www.bilibili.com/video/BV1RBUPzkEM9/) | kk和一群搭子 · [Bilibili](https://www.bilibili.com/video/BV1TVUKzBE2T/) | 绘梨衣SakuraQwQ · [Bilibili](https://www.bilibili.com/video/BV18YUTzCEnP/) |
+<!-- atlas:update-previews:end -->
+
+[2026-12-15 · 17 件新作](UPDATES.md#2026-12-15--17-个案例) · 3 段 X 原片可在站内播放和下载，另有 14 件作品链接到 B 站原视频。
+
+Claude Code 按作者披露的使用方式区分「参与制作」与「同题对照」。模型和工具筛选可能重叠。
+
+**作者补充** · [亚洲一号 · 圆筒太空城](https://carpentry-liu.github.io/awesome-astra-3d/cases/w1379-asia-one-space-city/) · [Blender 建模源码](https://github.com/w1379/Asia-One) · [两段原始提示词](https://github.com/w1379/Asia-One/blob/main/PROMPTS.md)
+
+## 网站实拍
+
+[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](docs/media/homepage-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
+
+<details>
+<summary>查看分类、手机首页与作品详情 · 2026-12-15</summary>
+
+[![GPT-6.3 Astra](docs/media/collection-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
+
+[![Astra 3D Atlas · Mobile](docs/media/mobile-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
+
+[![Kamakura · norio](docs/media/case-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/norio-kamakura-crossing/)
+
+</details>
+
+## 最新收录
+
+这里按本库收录日期排列；作品首次发布、模型配置与核查日期在各档案中分别记录。稳定精选不随日更替换。
+
+<!-- atlas:latest:start -->
+| 作品 | 原作者 | 直接入口 |
+| --- | --- | --- |
+| [镰仓道口，海面升起一艘飞船](https://carpentry-liu.github.io/awesome-astra-3d/cases/norio-kamakura-crossing/) | norio / @norio | [原始来源](https://x.com/norio/status/2132530014067609654) |
+| [天宫长廊，云海之上](https://carpentry-liu.github.io/awesome-astra-3d/cases/heavenly-palace-corridor/) | 辣椒油chilioils | [原始来源](https://www.bilibili.com/video/BV1gmUPzqEvq/) |
+| [瀑布峡谷里的实时特效](https://carpentry-liu.github.io/awesome-astra-3d/cases/ashraf-browser-vfx/) | Mohamed Ashraf / @MohammedAshraf | [原始来源](https://x.com/MohammedAshraf/status/2132580143944319407) |
+| [JinYu 01 镂空腕表与幕后拆解](https://carpentry-liu.github.io/awesome-astra-3d/cases/jinyu-skeleton-watch/) | JinYu_emm | [原始来源](https://www.bilibili.com/video/BV1RBUPzkEM9/) |
+| [穿过吉萨工地，走进国王墓室](https://carpentry-liu.github.io/awesome-astra-3d/cases/giza-pyramid-descent/) | kk和一群搭子 | [原始来源](https://www.bilibili.com/video/BV1TVUKzBE2T/) |
+| [当奶蛙决定不再正常](https://carpentry-liu.github.io/awesome-astra-3d/cases/blender-frog-no-more/) | 绘梨衣SakuraQwQ | [原始来源](https://www.bilibili.com/video/BV18YUTzCEnP/) |
+| [极地队员的两套建模路线](https://carpentry-liu.github.io/awesome-astra-3d/cases/shmopix-polar-study/) | shmopix / @shmopixbzn | [原始来源](https://x.com/shmopixbzn/status/2132580779712557136) |
+| [从宣传图走进哈尔滨冰雪大世界](https://carpentry-liu.github.io/awesome-astra-3d/cases/gis-harbin-ice-city/) | GIS小呲花 | [原始来源](https://www.bilibili.com/video/BV1Q1UKz1Eow/) |
+<!-- atlas:latest:end -->
+
+[完整更新目录 →](UPDATES.md) · [维护与核查说明](docs/maintenance.md)
+
+作品和素材归原作者。收录依据为公开来源，未逐项复现。
 
 ## Claude Fable 5.2 · 三维作品
 
@@ -73,67 +127,6 @@
 | 先体验、检索或引用 | [作者演示](https://carpentry-liu.github.io/awesome-astra-3d/?resource=demo#collection) · [全部目录](CATALOG.md) · [公开 JSON](https://carpentry-liu.github.io/awesome-astra-3d/cases.json) |
 
 [Star 收藏这份持续更新的 3D 工程与案例索引](https://github.com/carpentry-liu/awesome-astra-3d)。发现自己的作品或遗漏材料，可以[提交案例或纠错](https://github.com/carpentry-liu/awesome-astra-3d/issues/new?template=case.yml)。
-
-## 网站实拍
-
-[![Astra 3D Atlas 首页：六件精选与材料入口](docs/media/homepage-2026-12-14.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
-
-网站实拍更新于 **2026-12-14**，取自当前版本的本地生产构建；新增内容见下方成果预览与目录。中文 / 英文浏览、任务专题和作品详情页提供可分享的真实地址；首页首批展示 36 条，继续加载后可浏览其余匹配作品。
-
-<details>
-<summary>查看案例区、手机与作品详情实拍 · 2026-12-14</summary>
-
-[![Astra 最新作品](docs/media/collection-2026-12-14.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection)
-
-![手机端 Fable 5.2 最新案例](docs/media/mobile-2026-12-14.jpg)
-
-[![《桃花源记》作品页与完整录像](docs/media/case-2026-12-14.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/dotey-peach-blossom/)
-
-</details>
-
-## 最新收录
-
-这里按本库收录日期排列；作品首次发布、模型配置与核查日期在各档案中分别记录。稳定精选不随日更替换。
-
-12 月 12 日至 14 日新增 **23 件 Astra 作品和 1 项 Fable 5.2 同题实测**。可以走进《桃花源记》的四种三维画面、看圆明园从遗址回到复原园林，也可以看胶片相机拆开再装回去。本轮归档 **13 段 X 完整录像**，并实测 **8 条 B 站原片**可起播。
-
-<!-- atlas:update-previews:start -->
-**Astra 新收录**
-
-| 《桃花源记》走进四种实时三维画面 | 圆明园 1860：从遗址走回复原园林 | 《山海经》扶桑神树与十日 |
-| --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/dotey-peach-blossom-preview.jpg" height="155" alt="《桃花源记》走进四种实时三维画面">](https://carpentry-liu.github.io/awesome-astra-3d/cases/dotey-peach-blossom/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/khazix-yuanmingyuan-preview.jpg" height="155" alt="圆明园 1860：从遗址走回复原园林">](https://carpentry-liu.github.io/awesome-astra-3d/cases/khazix-yuanmingyuan/) | [<img src="https://lab.finiyang.com/play/fusang-ten-suns-astra/cover.jpg" height="155" alt="《山海经》扶桑神树与十日">](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-fusang-suns/) |
-| [在线体验](https://jimliu.github.io/taohuayuan/film/3d.html?style=petal) · [源码与工程](https://github.com/JimLiu/taohuayuan) · [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/dotey-peach-blossom/#videos) | [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/khazix-yuanmingyuan/#videos) | [在线体验](https://lab.finiyang.com/play/fusang-ten-suns-astra/) · [源码与工程](https://lab.finiyang.com/play/fusang-ten-suns-astra/source.zip) |
-
-| A Year in Blossom：一座花园的四季 | 走进《千里江山图》的青绿山水 | 用三张参考图拆开一台胶片相机 |
-| --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/nunez-year-in-blossom-preview.jpg" height="155" alt="A Year in Blossom：一座花园的四季">](https://carpentry-liu.github.io/awesome-astra-3d/cases/nunez-year-in-blossom/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/bili-qianli-jiangshan-preview.jpg" height="155" alt="走进《千里江山图》的青绿山水">](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-qianli-jiangshan/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-14/bili-film-camera-explode-preview.jpg" height="155" alt="用三张参考图拆开一台胶片相机">](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-film-camera-explode/) |
-| [完整录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/nunez-year-in-blossom/#videos) | [作者录像](https://www.bilibili.com/video/BV1LXC1z2Egq/) | [作者录像](https://www.bilibili.com/video/BV11gC2zPEiE/) |
-
-**Fable 5.2 新收录**
-
-| 三模型同题测试：低多边形灯塔 |
-| --- |
-| [<img src="https://i10x.ai/news/wp-content/uploads/2026/12/claude-threejs-test-comparison-scaled.webp" height="155" alt="三模型同题测试：低多边形灯塔">](https://carpentry-liu.github.io/awesome-astra-3d/cases/i10x-threejs-lighthouse/) |
-| [查看同题实测](https://i10x.ai/news/claude-threejs-test-opus-5-5-fable-5-2-gpt-6-3-astra-cost-3d-scene#our-claude-threejs-test-one-prompt-three-models) |
-
-[查看本轮全部 24 个条目](UPDATES.md#2026-12-14--24-个案例) · [下载 X 完整原版](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-14)
-<!-- atlas:update-previews:end -->
-
-<!-- atlas:latest:start -->
-| 作品 | 原作者 | 直接入口 |
-| --- | --- | --- |
-| [《桃花源记》走进四种实时三维画面](https://carpentry-liu.github.io/awesome-astra-3d/cases/dotey-peach-blossom/) | 宝玉 / @dotey | [演示](https://jimliu.github.io/taohuayuan/film/3d.html?style=petal) · [源码](https://github.com/JimLiu/taohuayuan) · [原始来源](https://x.com/dotey/status/2131909617349480880) |
-| [圆明园 1860：从遗址走回复原园林](https://carpentry-liu.github.io/awesome-astra-3d/cases/khazix-yuanmingyuan/) | 数字生命卡兹克 / @Khazix0918 | [原始来源](https://x.com/Khazix0918/status/2132275712455540912) |
-| [《山海经》扶桑神树与十日](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-fusang-suns/) | Fini.Yang / @FiniYang | [演示](https://lab.finiyang.com/play/fusang-ten-suns-astra/) · [源码](https://lab.finiyang.com/play/fusang-ten-suns-astra/source.zip) · [原始来源](https://lab.finiyang.com/#fusang-ten-suns:astra) |
-| [A Year in Blossom：一座花园的四季](https://carpentry-liu.github.io/awesome-astra-3d/cases/nunez-year-in-blossom/) | Victor E. Nunez / @victornunez | [原始来源](https://x.com/victornunez/status/2132140748183109859) |
-| [走进《千里江山图》的青绿山水](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-qianli-jiangshan/) | KrillinAI俊希 | [原始来源](https://www.bilibili.com/video/BV1LXC1z2Egq/) |
-| [Afterlight：废弃泳池里的实时全局光照](https://carpentry-liu.github.io/awesome-astra-3d/cases/dimillian-afterlight-piscine/) | Thomas Ricouard / @Dimillian | [原始来源](https://x.com/Dimillian/status/2131676819099361417) |
-| [用三张参考图拆开一台胶片相机](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-film-camera-explode/) | chuckbruno | [原始来源](https://www.bilibili.com/video/BV11gC2zPEiE/) |
-| [用两分钟看东方明珠从桩基到点亮](https://carpentry-liu.github.io/awesome-astra-3d/cases/bili-oriental-pearl-build/) | 无尾熊熊7 | [原始来源](https://www.bilibili.com/video/BV1SvCQzpEu5/) |
-<!-- atlas:latest:end -->
-
-[完整更新目录 →](UPDATES.md) · [维护与核查说明](docs/maintenance.md)
 
 ## 每条记录都能追溯
 

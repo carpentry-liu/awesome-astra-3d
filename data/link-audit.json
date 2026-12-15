@@ -42109,6 +42109,439 @@
         }
       ],
       "scope": "December 12–14. Public author material, playable demos, 13 X originals and Bilibili playback."
+    },
+    {
+      "checkedAt": "2026-12-15",
+      "round": "daily",
+      "addedCaseIds": [
+        "norio-kamakura-crossing",
+        "heavenly-palace-corridor",
+        "ashraf-browser-vfx",
+        "jinyu-skeleton-watch",
+        "giza-pyramid-descent",
+        "blender-frog-no-more",
+        "shmopix-polar-study",
+        "gis-harbin-ice-city",
+        "everest-descent",
+        "tang-hanyuan-hall",
+        "creo-parallel-platform",
+        "floorplan-folding-home",
+        "qishan-campus-sunset",
+        "chengdu-university-aerial",
+        "shanxi-cyber-city",
+        "nanjing-ming-palace",
+        "tokyo-edo-castle"
+      ],
+      "updatedCaseIds": [
+        "stefan-metahuman-sailor",
+        "hu-four-3d-worlds",
+        "w1379-asia-one-space-city",
+        "meng-threejs-turn-based-fable",
+        "duckett-boo-mas-fable",
+        "nanami-davinci-mechanics-fable",
+        "mengto-dark-fantasy-fable",
+        "lummox-alpine-lake-comparison",
+        "agentsky-steampunk-clock-tower",
+        "kongo-charakuru-vrm-workflow",
+        "machikita-orbit-lab",
+        "fornhere-three-d-comparison"
+      ],
+      "previewChecks": [
+        {
+          "caseId": "norio-kamakura-crossing",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "norio-kamakura-crossing-preview.jpg",
+          "sourceUrl": "https://x.com/norio/status/2132530014067609654",
+          "timestampSeconds": 11.89,
+          "archiveOrdinal": 1,
+          "bytes": 201843,
+          "sha256": "797791b1a714da44278c135cef3da67cf80ffef7401af7d11cd383e16be4fefa",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 885010726,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/norio-kamakura-crossing-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "heavenly-palace-corridor",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "heavenly-palace-corridor-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1gmUPzqEvq/",
+          "timestampSeconds": 5.3,
+          "archiveOrdinal": 1,
+          "bytes": 61637,
+          "sha256": "9b118c1296695c9aa2272a082a7df8f9854f023e5419dcff86f14e48c9b0d0fe",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 885011187,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/heavenly-palace-corridor-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "ashraf-browser-vfx",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "ashraf-browser-vfx-preview.jpg",
+          "sourceUrl": "https://x.com/MohammedAshraf/status/2132580143944319407",
+          "timestampSeconds": 69.6,
+          "archiveOrdinal": 1,
+          "bytes": 281729,
+          "sha256": "158d4f8373ae83bbca803eea4178d0be86966ad124bb74d6c153b9d252ede084",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 885010440,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/ashraf-browser-vfx-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "jinyu-skeleton-watch",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "jinyu-skeleton-watch-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1RBUPzkEM9/",
+          "timestampSeconds": 4.6,
+          "archiveOrdinal": 1,
+          "bytes": 47183,
+          "sha256": "7aa2ad46ddbeff6ee58ac2916c554ad6ea59c15368ef6241594f48e67e36efb4",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 885011519,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/jinyu-skeleton-watch-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "giza-pyramid-descent",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "giza-pyramid-descent-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1TVUKzBE2T/",
+          "timestampSeconds": 35.6,
+          "archiveOrdinal": 1,
+          "bytes": 63764,
+          "sha256": "3dc7732c1f6fa38d0ca8cd61d05c8bfe10dbb844cacd922348bf1b3a37ce9ba4",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 885011031,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/giza-pyramid-descent-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "blender-frog-no-more",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "blender-frog-no-more-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV18YUTzCEnP/",
+          "timestampSeconds": 75.4,
+          "archiveOrdinal": 1,
+          "bytes": 59585,
+          "sha256": "2ee7b40a976b6c360dee1679806720ad0f2de42f9ada342c3ed5fe137fa4cb11",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 885011226,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/blender-frog-no-more-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "shmopix-polar-study",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "shmopix-polar-study-preview.jpg",
+          "sourceUrl": "https://x.com/shmopixbzn/status/2132580779712557136",
+          "timestampSeconds": 5.51,
+          "archiveOrdinal": 1,
+          "bytes": 231523,
+          "sha256": "cdeb56a1f05faa862912e09d0e4a194272d7934a00eeecb7714ba0ab49a87e5f",
+          "dimensions": [
+            1600,
+            1080
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 885010594,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/shmopix-polar-study-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "gis-harbin-ice-city",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "gis-harbin-ice-city-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Q1UKz1Eow/",
+          "timestampSeconds": 25.1,
+          "archiveOrdinal": 1,
+          "bytes": 59006,
+          "sha256": "ef9ccc8f75f887e7469dd49bca056a3f5019a622f271f1a2b5b586285926a7db",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 885011290,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/gis-harbin-ice-city-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "everest-descent",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "everest-descent-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1f4UwzGEGh/",
+          "timestampSeconds": 25.1,
+          "archiveOrdinal": 1,
+          "bytes": 53825,
+          "sha256": "73e3b943ae6d5297d434a7fc3a6cb642b555bcdf45e185702d29e6fe95bf3930",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 885011383,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/everest-descent-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "tang-hanyuan-hall",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "tang-hanyuan-hall-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1e3UczeE6F/",
+          "timestampSeconds": 11.2,
+          "archiveOrdinal": 1,
+          "bytes": 58233,
+          "sha256": "4eb826771356e4c97e21a3a1da794ab4508de77f8a2118c7c813d854f352818c",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 885011398,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/tang-hanyuan-hall-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "creo-parallel-platform",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "creo-parallel-platform-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1X3CRzvEcd/",
+          "timestampSeconds": 156.8,
+          "archiveOrdinal": 1,
+          "bytes": 59172,
+          "sha256": "753d188cd272fccb08de68c1b58f7b9e20e17046694d8d8c8b4343a94526656b",
+          "dimensions": [
+            576,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 885011271,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/creo-parallel-platform-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "floorplan-folding-home",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "floorplan-folding-home-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Q6UwzYEjm/",
+          "timestampSeconds": 42.6,
+          "archiveOrdinal": 1,
+          "bytes": 41279,
+          "sha256": "d13df697689fd9d7b6d63255f1e68045fd765cfa4e867e3bdcf341b8109742a6",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 885011495,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/floorplan-folding-home-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "qishan-campus-sunset",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "qishan-campus-sunset-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1ACUNzFE6Q/",
+          "timestampSeconds": 33.6,
+          "archiveOrdinal": 1,
+          "bytes": 50281,
+          "sha256": "a51b4f9305c2121393e5ea95bfcfb4d29228d587abbea0dd8a84bd8b1276bc85",
+          "dimensions": [
+            640,
+            338
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 885011444,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/qishan-campus-sunset-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "chengdu-university-aerial",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "chengdu-university-aerial-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1CZUPzfEZx/",
+          "timestampSeconds": 44.6,
+          "archiveOrdinal": 1,
+          "bytes": 84854,
+          "sha256": "96eb56bed7419097b306082163316af99d853008e6485a666f7131a5ff4e9bae",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 885010888,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/chengdu-university-aerial-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "shanxi-cyber-city",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "shanxi-cyber-city-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1aaUTz5EwT/",
+          "timestampSeconds": 7.6,
+          "archiveOrdinal": 1,
+          "bytes": 61928,
+          "sha256": "152b85c861988bc2f399656019b540cae57bd349f6882cf1caf314b4a6371ccf",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 885011127,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/shanxi-cyber-city-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "nanjing-ming-palace",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "nanjing-ming-palace-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1U6UFzREUD/",
+          "timestampSeconds": 65.2,
+          "archiveOrdinal": 1,
+          "bytes": 73472,
+          "sha256": "7f7d52834c198f289df33098f2aa2fac1524d2269e719401f8d9eebe5e105ef4",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 885011045,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/nanjing-ming-palace-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "tokyo-edo-castle",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "tokyo-edo-castle-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1wyUNzbEDY/",
+          "timestampSeconds": 63.4,
+          "archiveOrdinal": 1,
+          "bytes": 90387,
+          "sha256": "e573066e4d7c16ab894f61bb663475b79b4c9378fa1b6cc86ab8bde1d2a3ba9c",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 885010874,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/tokyo-edo-castle-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        }
+      ],
+      "sourceChecks": [
+        {
+          "caseId": "norio-kamakura-crossing",
+          "sourceUrl": "https://x.com/norio/status/2132530014067609654",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-15T01:35:50+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2132529468732592128",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "ashraf-browser-vfx",
+          "sourceUrl": "https://x.com/MohammedAshraf/status/2132580143944319407",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-15T04:55:02+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2132579645832970240",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "shmopix-polar-study",
+          "sourceUrl": "https://x.com/shmopixbzn/status/2132580779712557136",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-15T04:57:33+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2132580706601639936",
+          "originalHtmlMediaMatched": true
+        }
+      ],
+      "authorDemos": [],
+      "sourceDownloads": [],
+      "primarySources": [
+        {
+          "caseId": "w1379-asia-one-space-city",
+          "issue": "https://github.com/carpentry-liu/awesome-astra-3d/issues/29",
+          "repositoryUrl": "https://github.com/w1379/Asia-One",
+          "promptUrl": "https://github.com/w1379/Asia-One/blob/main/PROMPTS.md",
+          "promptCount": 2,
+          "buildReproduced": false
+        }
+      ],
+      "scope": "Checked December 15 author videos, Asia One source and prompt links and the existing Claude Code evidence."
     }
   ]
 }
