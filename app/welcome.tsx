@@ -23,7 +23,7 @@ import {
 import { messages, workTitle } from '@/src/i18n';
 
 import { videoTime } from '@/src/video-player';
-import { REPOSITORY_URL as github } from '@/src/site.mjs';
+import { GUIDE_URLS, REPOSITORY_URL as github } from '@/src/site.mjs';
 const spotlights = [
   {
     id: 'fatasia-within-gallery',
@@ -419,7 +419,7 @@ export function Editorial({
               <a
                 className="starter-card"
                 key={anchor}
-                href={`${github}/blob/main/START_HERE${locale === 'en' ? '.en' : ''}.md#${anchor}`}
+                href={`${GUIDE_URLS[locale]}#${anchor}`}
                 target="_blank"
                 rel="noreferrer"
               >

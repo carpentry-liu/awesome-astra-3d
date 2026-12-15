@@ -79,7 +79,9 @@ function previewTable(english) {
   }
   return sections.join('\n\n');
 }
-let text = `# 案例目录\n\n由 \`data/cases.json\` 生成。最近核查：${latest}。[上手路线](START_HERE.md) · [最新收录](UPDATES.md)。作品归属基于公开来源，不代表独立复现。\n\n`;
+const catalogDir = new URL('docs/catalog/', root);
+fs.mkdirSync(catalogDir, { recursive: true });
+let text = `# 案例目录\n\n[文档首页](../README.md) · [上手路线](../guide.md) · [按日期浏览](updates.md)\n\n根据 [案例数据](../../data/cases.json) 生成，最近核查于 ${latest}。作品归属依据公开来源，未逐项独立复现。\n\n`;
 for (const [group, title] of [
   ['astra', 'GPT-6 系列 Astra 案例'],
   ['fable', 'Claude Fable 5.2 案例'],
@@ -106,8 +108,8 @@ for (const [group, title] of [
     text += '\n';
   }
 }
-fs.writeFileSync(new URL('CATALOG.md', root), text.trimEnd() + '\n');
-let updates = `# 最新收录 / Latest additions\n\n按本库收录日期排列，不等同于作品首次发布日期。更新由事实源生成。[浏览网站](${SITE_URL}?order=newest#collection) · [收录规则](CONTRIBUTING.md)\n\n`;
+fs.writeFileSync(new URL('README.md', catalogDir), text.trimEnd() + '\n');
+let updates = `# 最新收录 / Latest additions\n\n[按类别浏览](README.md) · [浏览网站](${SITE_URL}?order=newest#collection) · [收录规则](../../.github/CONTRIBUTING.md)\n\n根据 [案例数据](../../data/cases.json) 按收录日期排列。作品首次发布日期可能更早。\n\n`;
 for (const date of [...new Set(data.map((c) => c.addedAt))].sort((a, b) =>
   b.localeCompare(a),
 )) {
@@ -129,20 +131,25 @@ for (const date of [...new Set(data.map((c) => c.addedAt))].sort((a, b) =>
   }
   updates += '\n';
 }
-fs.writeFileSync(new URL('UPDATES.md', root), updates.trimEnd() + '\n');
-for (const [file, summary] of [
+fs.writeFileSync(new URL('updates.md', catalogDir), updates.trimEnd() + '\n');
+const newest = [...data]
+  .sort((a, b) => b.addedAt.localeCompare(a.addedAt))
+  .slice(0, 8);
+for (const [file, language, summary] of [
   [
     'README.md',
+    'zh',
     `更新于 **${latest}（Asia/Shanghai）** · **${astra.length}** 条 Astra 案例（${sourceCount} 条源码 / 工程、${demoCount} 个演示入口、${videoCount} 个完整视频） · **${fable.length}** 条 Fable 5.2 案例 · **${gif.length}** 件 GIF 动图 · **${references.length}** 条方法参考。`,
   ],
   [
-    'README.en.md',
+    'docs/en/README.md',
+    'en',
     `Updated **${latest} (Asia/Shanghai)** · **${astra.length} Astra examples** (${sourceCount} source / project links, ${demoCount} demo links, ${videoCount} complete clips) · **${fable.length} Fable 5.2 examples** · **${gif.length} GIF animations** · **${references.length} method references**.`,
   ],
 ]) {
   const url = new URL(file, root),
     body = fs.readFileSync(url, 'utf8');
-  const english = file === 'README.en.md';
+  const english = language === 'en';
   const stats = replaceSection(body, file, 'summary', summary);
   const updated = replaceSection(
     stats,
@@ -150,9 +157,6 @@ for (const [file, summary] of [
     'update-previews',
     previewTable(english),
   );
-  const newest = [...data]
-    .sort((a, b) => b.addedAt.localeCompare(a.addedAt))
-    .slice(0, 8);
   let additions = english
     ? '| Example | Creator | Resources |\n| --- | --- | --- |\n'
     : '| 作品 | 原作者 | 直接入口 |\n| --- | --- | --- |\n';
@@ -167,7 +171,7 @@ for (const [file, summary] of [
     ]
       .filter(Boolean)
       .join(' · ');
-    additions += `| [${safe(english ? (c.titleEn ?? c.title) : c.title)}](${SITE_URL}${casePath(c.id, english ? 'en' : 'zh')}) | ${safe(c.author)} | ${links} |\n`;
+    additions += `| [${safe(english ? (c.titleEn ?? c.title) : c.title)}](${SITE_URL}${casePath(c.id, language)}) | ${safe(c.author)} | ${links} |\n`;
   }
   fs.writeFileSync(
     url,
