@@ -200,10 +200,6 @@
   padding-block: 28px;
   border-top: 1px solid var(--border);
 }
-.tags .tool-tag {
-  color: #ffcea7;
-  border-color: #744933;
-}
 @media (prefers-reduced-motion: no-preference) {
   .latest-art img {
     transition: transform 0.4s;
@@ -450,66 +446,6 @@
   font-size: 14px;
   color: #d6dfea;
 }
-.collection-head h2 {
-  font-size: 23px;
-  font-weight: 500;
-}
-.collection-heading {
-  gap: 12px;
-}
-.collection-subtitle {
-  margin: 0 0 1px 8px;
-  font-size: 14px;
-  color: #8e9db3;
-}
-.case-card {
-  border-radius: 8px !important;
-  background: #111720 !important;
-  transition:
-    border-color 0.2s,
-    transform 0.2s;
-}
-.case-card:hover {
-  border-color: #536b91;
-  transform: translateY(-3px);
-}
-.case-card h3 {
-  font-size: 19px;
-}
-.case-summary {
-  color: #aebbd0;
-}
-.case-meta {
-  justify-content: flex-start;
-}
-.case-meta .evidence {
-  margin-left: auto;
-}
-.case-grid {
-  gap: 22px;
-}
-.card-resources {
-  display: flex;
-  gap: 8px;
-  flex-wrap: wrap;
-  margin: 0 0 18px;
-}
-.card-resources a {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  font-size: 14px;
-  padding: 4px 8px;
-  border: 1px solid #33435a;
-  border-radius: 4px;
-  color: #bbd3fa;
-}
-.card-resources a:hover {
-  background: #22314a;
-}
-.card-bottom {
-  font-size: 12px;
-}
 .masthead {
   height: 82px;
 }
@@ -566,9 +502,6 @@
   .resource-paths > a {
     padding: 16px 12px;
     gap: 9px;
-  }
-  .collection-subtitle {
-    display: none;
   }
 }
 @media (max-width: 760px) {
@@ -629,12 +562,6 @@
   }
   .masthead .brand-light {
     font-size: 12px;
-  }
-  .case-card:hover {
-    transform: none;
-  }
-  .collection-head h2 {
-    font-size: 21px;
   }
   .footer-links {
     flex-wrap: wrap;

@@ -1,5 +1,7 @@
 import {
   BROWSE_GROUPS,
+  RESOURCES,
+  SORT_ORDERS,
   filterCases,
   validateSearch,
   type CaseIndex,
@@ -27,14 +29,14 @@ export function registerCatalogTool(cases: CaseIndex[]) {
             type: 'object',
             properties: {
               query: { type: 'string' },
-              group: { type: 'string', enum: [...BROWSE_GROUPS] },
+              group: { type: 'string', enum: BROWSE_GROUPS },
               category: { type: 'string' },
               platform: { type: 'string' },
               resource: {
                 type: 'string',
-                enum: ['all', 'source', 'demo', 'video'],
+                enum: RESOURCES,
               },
-              order: { type: 'string', enum: ['curated', 'newest'] },
+              order: { type: 'string', enum: SORT_ORDERS },
             },
             additionalProperties: false,
           },

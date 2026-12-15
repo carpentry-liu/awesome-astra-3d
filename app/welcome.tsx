@@ -16,12 +16,11 @@ import {
 import {
   caseHref,
   latestAstraWorks,
-  type BrowseGroup,
+  collectionHref,
   type CaseIndex,
   type Locale,
 } from '@/src/catalog';
 import { messages, workTitle } from '@/src/i18n';
-import { collectionHref, navigateToSection } from '@/src/section-navigation';
 
 import { videoTime } from '@/src/video-player';
 import { REPOSITORY_URL as github } from '@/src/site.mjs';
@@ -166,7 +165,7 @@ export function Welcome({
 }: WorkProps & {
   groups: Record<string, CaseIndex[]>;
   search: string;
-  onExplore: (resource: string, order?: string, group?: BrowseGroup) => void;
+  onExplore: (event: MouseEvent<HTMLAnchorElement>) => void;
 }) {
   const t = messages[locale];
   const latest = useMemo(() => latestAstraWorks(groups.astra63), [groups]);
@@ -217,10 +216,7 @@ export function Welcome({
             <a
               key={group}
               href={collectionHref('all', 'newest', search, group)}
-              onClick={(event) => {
-                if (navigateToSection(event, 'collection'))
-                  onExplore('all', 'newest', group);
-              }}
+              onClick={onExplore}
             >
               {group === 'astra63' ? 'GPT-6.3' : t[group]}
               <span>{groups[group].length}</span>
@@ -247,9 +243,7 @@ export function Welcome({
           <a
             key={value}
             href={collectionHref(value, 'curated', search)}
-            onClick={(event) => {
-              if (navigateToSection(event, 'collection')) onExplore(value);
-            }}
+            onClick={onExplore}
           >
             <Icon size={19} />
             <strong>{count}</strong>
