@@ -58,6 +58,8 @@ import { GifPlayer, useGifPlayback } from '@/src/gif-player';
 import { Editorial, Welcome } from './welcome';
 import { navigateToSection, plainActivation } from '@/src/section-navigation';
 import {
+  CONTRIBUTING_URL,
+  GUIDE_URLS,
   PAGE_SIZE as pageSize,
   REPOSITORY_URL as github,
 } from '@/src/site.mjs';
@@ -616,10 +618,7 @@ export default function Home() {
           <a className="picks-link" href="#featured">
             {t.picks}
           </a>
-          <OutLink
-            className="starter-link"
-            href={`${github}/blob/main/START_HERE${locale === 'en' ? '.en' : ''}.md`}
-          >
+          <OutLink className="starter-link" href={GUIDE_URLS[locale]}>
             {t.starter}
           </OutLink>
           <OutLink
@@ -745,7 +744,7 @@ export default function Home() {
         <span>ASTRA / 3D ATLAS</span>
         <p>{t.footerNote}</p>
         <div className="footer-links">
-          <OutLink href={`${github}/blob/main/CONTRIBUTING.md`}>
+          <OutLink href={CONTRIBUTING_URL}>
             {t.contributionGuide}
             <ArrowUpRight size={14} />
           </OutLink>

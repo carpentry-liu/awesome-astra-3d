@@ -1,6 +1,8 @@
 # 最新收录 / Latest additions
 
-按本库收录日期排列，不等同于作品首次发布日期。更新由事实源生成。[浏览网站](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection) · [收录规则](CONTRIBUTING.md)
+[按类别浏览](README.md) · [浏览网站](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection) · [收录规则](../../.github/CONTRIBUTING.md)
+
+根据 [案例数据](../../data/cases.json) 按收录日期排列。作品首次发布日期可能更早。
 
 ## 2026-12-15 · 17 个案例
 

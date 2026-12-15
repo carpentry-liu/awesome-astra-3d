@@ -1,6 +1,6 @@
 # Review the case facts first; these files are rebuilt by npm run catalog.
-/CATALOG.md linguist-generated
-/UPDATES.md linguist-generated
+/docs/catalog/README.md linguist-generated
+/docs/catalog/updates.md linguist-generated
 /data/catalog-index.json linguist-generated
 /public/cases.json linguist-generated
 /public/sitemap.xml linguist-generated

@@ -2,11 +2,11 @@
 
 # Awesome GPT-6.3 Astra & Claude Fable 5.2 3D
 
-Explore 3D projects by model and tool, from Blender to Three.js.
+Explore AI 3D modeling, interactive scenes and games through Blender projects, Three.js source code, creator prompts and videos.
 
-**[Explore the gallery](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en) · [Claude Code](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code&order=newest#collection) · [Fable 5.2 collection](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=fable#collection) · [Three starting paths](START_HERE.en.md) · [Latest additions](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&order=newest#collection) · [Contribute](CONTRIBUTING.md)**
+**[Explore the gallery](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en) · [Claude Code](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code&order=newest#collection) · [Fable 5.2 collection](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=fable#collection) · [Three starting paths](guide.md) · [Latest additions](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&order=newest#collection) · [Contribute](../../.github/CONTRIBUTING.md)**
 
-[简体中文](README.md) · English · [English website](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en) · [OpenAI release notes](https://openai.com/index/introducing-gpt-6-3-astra/)
+[简体中文](../../README.md) · [中文网站](https://carpentry-liu.github.io/awesome-astra-3d/) · [Documentation](../README.md) · [OpenAI release notes](https://openai.com/index/introducing-gpt-6-3-astra/)
 
 </div>
 
@@ -34,7 +34,7 @@ Explore 17 GPT-6.3 Astra additions, including a spaceship over Kamakura, a palac
 | JinYu_emm · [Bilibili](https://www.bilibili.com/video/BV1RBUPzkEM9/) | kk和一群搭子 · [Bilibili](https://www.bilibili.com/video/BV1TVUKzBE2T/) | 绘梨衣SakuraQwQ · [Bilibili](https://www.bilibili.com/video/BV18YUTzCEnP/) |
 <!-- atlas:update-previews:end -->
 
-[2026-12-15 · 17 new works](UPDATES.md#2026-12-15--17-个案例) · Play and download three full X recordings or watch the other 14 videos on Bilibili.
+[2026-12-15 · 17 new works](../catalog/updates.md#2026-12-15--17-个案例) · Play and download three full X recordings or watch the other 14 videos on Bilibili.
 
 Comparisons can appear under multiple models. Works with no stated version stay in All Astra. Claude Code entries distinguish production from same-task comparisons.
 
@@ -42,16 +42,16 @@ Comparisons can appear under multiple models. Works with no stated version stay 
 
 ## Website preview
 
-[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](docs/media/homepage-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
+[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](../media/homepage-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
 
 <details>
 <summary>See model filters on desktop and mobile, plus a case page · 2026-12-15</summary>
 
-[![GPT-6.3 Astra](docs/media/collection-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
+[![GPT-6.3 Astra](../media/collection-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
-[![Astra 3D Atlas · Mobile](docs/media/mobile-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
+[![Astra 3D Atlas · Mobile](../media/mobile-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
-[![Kamakura · norio](docs/media/case-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/norio-kamakura-crossing/)
+[![Kamakura · norio](../media/case-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/norio-kamakura-crossing/)
 
 </details>
 
@@ -72,7 +72,7 @@ Ordered by collection date, separate from each work's original publication and v
 | [Harbin Ice City from an Event Poster](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/gis-harbin-ice-city/) | GIS小呲花 | [Original](https://www.bilibili.com/video/BV1Q1UKz1Eow/) |
 <!-- atlas:latest:end -->
 
-[Full update history →](UPDATES.md) · [Maintenance and verification](docs/maintenance.md)
+[Full update history →](../catalog/updates.md) · [Maintenance and verification](../maintenance.md)
 
 Works and materials belong to their creators. Entries cite public sources and may not have been independently reproduced.
 
@@ -122,11 +122,11 @@ Select a title or image to open the creator's demo directly. Case pages retain s
 
 | Your goal | Start here |
 | --- | --- |
-| Open a `.blend`, change a material or camera | [Blender path](START_HERE.en.md#blender) · [Blender topic](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/blender/) |
-| Connect a GLB to a page and adjust an interaction | [Web path](START_HERE.en.md#web) · [Source / project collection](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&resource=source#collection) |
-| Read a game task, then trace it through the code | [Game path](START_HERE.en.md#game) · [Browser games](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/browser-games/) |
+| Open a `.blend`, change a material or camera | [Blender path](guide.md#blender) · [Blender topic](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/blender/) |
+| Connect a GLB to a page and adjust an interaction | [Web path](guide.md#web) · [Source / project collection](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&resource=source#collection) |
+| Read a game task, then trace it through the code | [Game path](guide.md#game) · [Browser games](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/browser-games/) |
 | Study spaces, assemblies and motion | [Architecture](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/architecture/) · [Exploded assemblies](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/exploded/) · [Complete clips](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&resource=video#collection) |
-| Try, search or cite | [Creator demos](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&resource=demo#collection) · [Catalog](CATALOG.md) · [Public JSON](https://carpentry-liu.github.io/awesome-astra-3d/cases.json) |
+| Try, search or cite | [Creator demos](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&resource=demo#collection) · [Catalog](../catalog/README.md) · [Public JSON](https://carpentry-liu.github.io/awesome-astra-3d/cases.json) |
 
 [Star to save this evolving index of 3D projects and examples](https://github.com/carpentry-liu/awesome-astra-3d). Found your own work or a missing resource? [Submit a case or correction](https://github.com/carpentry-liu/awesome-astra-3d/issues/new?template=case.yml).
 
@@ -141,7 +141,7 @@ Select a title or image to open the creator's demo directly. Case pages retain s
 
 Renders, geometry, editable projects and interactive pages are distinguished. Failed attempts and comparisons retain their limitations. Unknown dates and unpublished prompts remain missing. GPT Image 2 references are never relabeled as Astra geometry.
 
-**Inclusion, attribution and an HTTP response do not establish independent reproduction.** External demos can require desktop hardware, WebGPU, additional assets or sign-in. See the [demo audit](data/demo-audit.json), [catalog link audit](data/link-audit.json) and [research notes](data/research.json).
+**Inclusion, attribution and an HTTP response do not establish independent reproduction.** External demos can require desktop hardware, WebGPU, additional assets or sign-in. See the [demo audit](../../data/demo-audit.json), [catalog link audit](../../data/link-audit.json) and [research notes](../../data/research.json).
 
 ## Run locally
 
@@ -161,27 +161,18 @@ npm run build
 npm start       # Preview dist/client after building, on port 4173 by default
 ```
 
-The build generates independent `/cases/`, topic and browse pages; check them through `npm start` after building. It synchronizes catalogs, bilingual statistics, latest additions, public JSON and the sitemap, then exports to `dist/client/`. On Windows with Node 24+, it uses the official npm-distributed Node 22.22.0 runtime for prerender compatibility. Use `npm run catalog` after editing `data/cases.json`.
+Run `npm run catalog` after editing the data. Build and run `npm start` to preview case pages and topics. See the [maintenance guide](../maintenance.md) for deployment.
 
-**Public demo: [GitHub Pages](https://carpentry-liu.github.io/awesome-astra-3d/).** Pull requests run validation, tests, a build and a generated-file check. After a merge to `main`, the [Pages workflow](.github/workflows/pages.yml) also verifies the complete videos and publishes. See the [maintenance guide](docs/maintenance.md).
-
-## Repository map
-
-- [data/cases.json](data/cases.json) and [data/topics.json](data/topics.json): edit case facts and curated topic lists here. Video manifests and source audits also live in `data/`.
-- `app/`: welcome page, gallery, details and responsive styling.
-- `src/`: filtering, video playback and the read-only WebMCP search tool.
-- [scripts/static-pages/](scripts/static-pages/): bilingual templates, labels and routes.
-- `scripts/` and [tests/](tests/): data generation, export and video checks, and regression tests.
-- [docs/](docs/README.md): current maintenance, requirements, screenshots and review records.
+[Project structure](../README.md#项目结构) · [Case data](../../data/cases.json) · [Curated topics](../../data/topics.json) · [Contribution guide](../../.github/CONTRIBUTING.md)
 
 ## Contribute and attribution
 
-[Submit a case or correction](https://github.com/carpentry-liu/awesome-astra-3d/issues/new?template=case.yml) with the original creator, explicit model statement and verifiable links. See [CONTRIBUTING.md](CONTRIBUTING.md).
+[Submit a case or correction](https://github.com/carpentry-liu/awesome-astra-3d/issues/new?template=case.yml) with the original creator, explicit model statement and verifiable links.
 
 Organization was inspired by [awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) and [GPT-Image2-Skill](https://github.com/wuyoscar/GPT-Image2-Skill). [Tripo's Astra collection](https://github.com/TripoGrowthLab/awesome-astra-prompts) supplied some discovery leads; model attribution is checked against original sources where possible.
 
-Original repository code is [MIT licensed](LICENSE). Third-party works, images, prompts, videos and assets retain their own rights. This license grants no additional redistribution rights. Images remain on creator hosts.
+Original repository code is [MIT licensed](../../LICENSE). Third-party works, images, prompts, videos and assets retain their own rights. This license grants no additional redistribution rights. Images remain on creator hosts.
 
-Previously archived X videos use complete source-provided renditions without clipping or transcoding. Full duration means the entire posted clip, not the whole development process. The [media manifest](data/videos.json) records duration, byte count and SHA-256; files live in [GitHub Releases](https://github.com/carpentry-liu/awesome-astra-3d/releases). Their inclusion does not assert additional creator permission. See [rights and removal information](README.md#权利).
+Previously archived X videos use complete source-provided renditions without clipping or transcoding. Full duration means the entire posted clip, not the whole development process. The [media manifest](../../data/videos.json) records duration, byte count and SHA-256; files live in [GitHub Releases](https://github.com/carpentry-liu/awesome-astra-3d/releases). Their inclusion does not assert additional creator permission. See [rights and removal information](../../README.md#权利).
 
 Independent collection, not an official OpenAI project.

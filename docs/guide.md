@@ -1,6 +1,6 @@
 # 从一个公开工程开始，完成自己的第一个小改动
 
-[浏览作品库](https://carpentry-liu.github.io/awesome-astra-3d/) · [English guide](START_HERE.en.md) · [最新收录](UPDATES.md)
+[项目首页](../README.md) · [浏览作品库](https://carpentry-liu.github.io/awesome-astra-3d/) · [English guide](en/guide.md) · [最新收录](catalog/updates.md)
 
 先选你想拿到的材料，再做一个可观察的小改动。以下入口指向作者公开文件和说明；本库没有逐一复现第三方工程。先核对原项目许可、软件版本、外部资产与运行要求。
 

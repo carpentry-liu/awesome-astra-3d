@@ -2,11 +2,11 @@
 
 # Awesome GPT-6.3 Astra & Claude Fable 5.2 3D
 
-从 Blender 到 Three.js，按模型和工具找三维作品。
+用 AI 做 3D 建模、交互场景和游戏。查找 Blender 工程、Three.js 源码、原始提示词与演示视频。
 
-**[浏览作品库](https://carpentry-liu.github.io/awesome-astra-3d/) · [Claude Code](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code&order=newest#collection) · [Fable 5.2 专区](https://carpentry-liu.github.io/awesome-astra-3d/?group=fable#collection) · [三条上手路线](START_HERE.md) · [最新收录](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection) · [提交案例](CONTRIBUTING.md)**
+**[浏览作品库](https://carpentry-liu.github.io/awesome-astra-3d/) · [Claude Code](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code&order=newest#collection) · [Fable 5.2 专区](https://carpentry-liu.github.io/awesome-astra-3d/?group=fable#collection) · [三条上手路线](docs/guide.md) · [最新收录](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection) · [提交案例](.github/CONTRIBUTING.md)**
 
-简体中文 · [English README](README.en.md) · [English website](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en) · [OpenAI 发布说明](https://openai.com/index/introducing-gpt-6-3-astra/)
+简体中文 · [文档](docs/README.md) · [English](docs/en/README.md) · [English website](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en) · [OpenAI 发布说明](https://openai.com/index/introducing-gpt-6-3-astra/)
 
 </div>
 
@@ -34,7 +34,7 @@
 | JinYu_emm · [Bilibili](https://www.bilibili.com/video/BV1RBUPzkEM9/) | kk和一群搭子 · [Bilibili](https://www.bilibili.com/video/BV1TVUKzBE2T/) | 绘梨衣SakuraQwQ · [Bilibili](https://www.bilibili.com/video/BV18YUTzCEnP/) |
 <!-- atlas:update-previews:end -->
 
-[2026-12-15 · 17 件新作](UPDATES.md#2026-12-15--17-个案例) · 3 段 X 原片可在站内播放和下载，另有 14 件作品链接到 B 站原视频。
+[2026-12-15 · 17 件新作](docs/catalog/updates.md#2026-12-15--17-个案例) · 3 段 X 原片可在站内播放和下载，另有 14 件作品链接到 B 站原视频。
 
 同题对照可出现在多个模型中，未标明版本的 Astra 作品保留在全系列里。Claude Code 按作者披露的使用方式区分「参与制作」与「同题对照」。
 
@@ -72,7 +72,7 @@
 | [从宣传图走进哈尔滨冰雪大世界](https://carpentry-liu.github.io/awesome-astra-3d/cases/gis-harbin-ice-city/) | GIS小呲花 | [原始来源](https://www.bilibili.com/video/BV1Q1UKz1Eow/) |
 <!-- atlas:latest:end -->
 
-[完整更新目录 →](UPDATES.md) · [维护与核查说明](docs/maintenance.md)
+[完整更新目录 →](docs/catalog/updates.md) · [维护与核查说明](docs/maintenance.md)
 
 作品和素材归原作者。收录依据为公开来源，未逐项复现。
 
@@ -122,11 +122,11 @@
 
 | 你想做什么 | 第一站 |
 | --- | --- |
-| 打开 `.blend`，改材质或镜头 | [Blender 上手](START_HERE.md#blender) · [Blender 专题](https://carpentry-liu.github.io/awesome-astra-3d/topics/blender/) |
-| 把 GLB 接入网页，改一项交互 | [网页上手](START_HERE.md#web) · [源码 / 工程集合](https://carpentry-liu.github.io/awesome-astra-3d/?resource=source#collection) |
-| 阅读游戏输入，再找对应代码 | [游戏上手](START_HERE.md#game) · [浏览器游戏专题](https://carpentry-liu.github.io/awesome-astra-3d/topics/browser-games/) |
+| 打开 `.blend`，改材质或镜头 | [Blender 上手](docs/guide.md#blender) · [Blender 专题](https://carpentry-liu.github.io/awesome-astra-3d/topics/blender/) |
+| 把 GLB 接入网页，改一项交互 | [网页上手](docs/guide.md#web) · [源码 / 工程集合](https://carpentry-liu.github.io/awesome-astra-3d/?resource=source#collection) |
+| 阅读游戏输入，再找对应代码 | [游戏上手](docs/guide.md#game) · [浏览器游戏专题](https://carpentry-liu.github.io/awesome-astra-3d/topics/browser-games/) |
 | 研究空间、部件与动态效果 | [建筑与漫游](https://carpentry-liu.github.io/awesome-astra-3d/topics/architecture/) · [机械拆解](https://carpentry-liu.github.io/awesome-astra-3d/topics/exploded/) · [完整视频](https://carpentry-liu.github.io/awesome-astra-3d/?resource=video#collection) |
-| 先体验、检索或引用 | [作者演示](https://carpentry-liu.github.io/awesome-astra-3d/?resource=demo#collection) · [全部目录](CATALOG.md) · [公开 JSON](https://carpentry-liu.github.io/awesome-astra-3d/cases.json) |
+| 先体验、检索或引用 | [作者演示](https://carpentry-liu.github.io/awesome-astra-3d/?resource=demo#collection) · [全部目录](docs/catalog/README.md) · [公开 JSON](https://carpentry-liu.github.io/awesome-astra-3d/cases.json) |
 
 [Star 收藏这份持续更新的 3D 工程与案例索引](https://github.com/carpentry-liu/awesome-astra-3d)。发现自己的作品或遗漏材料，可以[提交案例或纠错](https://github.com/carpentry-liu/awesome-astra-3d/issues/new?template=case.yml)。
 
@@ -161,24 +161,13 @@ npm run build    # 同步目录并输出 dist/client
 npm start        # 构建后预览 dist/client，默认端口 4173
 ```
 
-独立 `/cases/`、专题和目录页面由构建生成，使用 `npm run build` 后的 `npm start` 检查。Windows Node 24+ 构建会自动使用官方 npm 发行的 Node 22.22.0，以兼容预渲染退出流程。更改 `data/cases.json` 后运行 `npm run catalog`，即可同步中英文统计、最新收录、目录、公开 JSON 与 sitemap。
+使用 `npm run catalog` 同步案例目录和双语统计。构建后运行 `npm start` 可预览独立详情和专题页。部署步骤见 [维护说明](docs/maintenance.md)。
 
-**公开演示：[GitHub Pages](https://carpentry-liu.github.io/awesome-astra-3d/)**。提交 PR 会运行数据、测试、构建和目录同步检查。合入 `main` 后，[Pages 工作流](.github/workflows/pages.yml) 还会校验完整录像并发布。维护流程见 [维护说明](docs/maintenance.md)。
-
-## 项目结构
-
-| 目录 | 用途 |
-| --- | --- |
-| [data/cases.json](data/cases.json) · [data/topics.json](data/topics.json) | 改作品资料或专题选集从这里开始；视频清单与来源核查也在 `data/` |
-| `app/` | 欢迎页、案例索引、详情与响应式样式 |
-| `src/` | 检索契约、视频播放器与只读 WebMCP 工具 |
-| [scripts/static-pages/](scripts/static-pages/) | 中英文静态页的模板、文案和路由 |
-| `scripts/` · [tests/](tests/) | 生成数据、校验导出和录像，以及相应的回归测试 |
-| [docs/](docs/README.md) | 当前维护说明、需求、截图与审查记录 |
+[项目结构](docs/README.md#项目结构) · [案例数据](data/cases.json) · [专题选集](data/topics.json) · [贡献指南](.github/CONTRIBUTING.md)
 
 ## 贡献与权利
 
-欢迎提交原作、公开工程、提示词来源或纠错。[提交案例](https://github.com/carpentry-liu/awesome-astra-3d/issues/new?template=case.yml) 时请提供原作者、模型声明和可核查链接。完整要求见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+欢迎提交原作、公开工程、提示词来源或纠错。[提交案例](https://github.com/carpentry-liu/awesome-astra-3d/issues/new?template=case.yml) 时请提供原作者、模型声明和可核查链接。
 
 组织方式参考 [awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) 与 [GPT-Image2-Skill](https://github.com/wuyoscar/GPT-Image2-Skill)，使用 [Tripo Astra 索引](https://github.com/TripoGrowthLab/awesome-astra-prompts) 发现部分线索，再回到作者来源核查。
 

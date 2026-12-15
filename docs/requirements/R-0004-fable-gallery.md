@@ -7,4 +7,4 @@
 - 统计按分组计算。保留现有 Astra 默认入口、原生 GIF 播放、方法参考与已有作品链接。
 - 发布到现有 GitHub 仓库和 GitHub Pages。使用已有的案例和媒体契约。
 
-参见 [调研](../features/F-0002-fable-gallery/01-调研.md) 与 [设计](../features/F-0002-fable-gallery/02-设计.md)。
+参见 [调研](../features/F-0002-fable-gallery.md#调研) 与 [设计](../features/F-0002-fable-gallery.md#设计)。

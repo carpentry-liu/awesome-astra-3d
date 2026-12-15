@@ -1,6 +1,6 @@
 # Start with a public project and make one small change
 
-[English gallery](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en) · [中文指南](START_HERE.md) · [Latest additions](UPDATES.md)
+[Project overview](README.md) · [English gallery](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en) · [中文指南](../guide.md) · [Latest additions](../catalog/updates.md)
 
 Choose the material you want first. These are links to creator-published projects, not a claim that every project has been reproduced by this collection. Check the original license, software version, external assets and current instructions before using them.
 
@@ -48,7 +48,7 @@ Choose the material you want first. These are links to creator-published project
 
 ## Continue with other materials
 
-The [Chinese advanced guide](START_HERE.md#advanced) retains the full collection of previous starting points and source limitations. A few useful directions:
+The [Chinese advanced guide](../guide.md#advanced) retains the full collection of previous starting points and source limitations. A few useful directions:
 
 | Direction | Materials and limits |
 | --- | --- |
