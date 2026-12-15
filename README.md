@@ -19,7 +19,9 @@
 本次新增 17 件 GPT-6.3 Astra 作品。镰仓道口的飞船、天宫长廊和瀑布峡谷特效都能直接打开。
 
 <!-- atlas:update-previews:start -->
-[GPT-6.3 Astra · 68](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection) · [Claude Code · 11](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code&order=newest#collection)
+**生成模型** · [GPT-6.3 Astra · 68](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection) · [GPT-6.2 Astra · 202](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra62&order=newest#collection) · [GPT-6 Astra · 453](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra6&order=newest#collection)
+
+**创作工具** · [Claude Code · 11](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code&order=newest#collection)
 
 | [镰仓道口，海面升起一艘飞船](https://carpentry-liu.github.io/awesome-astra-3d/cases/norio-kamakura-crossing/) | [天宫长廊，云海之上](https://carpentry-liu.github.io/awesome-astra-3d/cases/heavenly-palace-corridor/) | [瀑布峡谷里的实时特效](https://carpentry-liu.github.io/awesome-astra-3d/cases/ashraf-browser-vfx/) |
 | --- | --- | --- |
@@ -34,7 +36,7 @@
 
 [2026-12-15 · 17 件新作](UPDATES.md#2026-12-15--17-个案例) · 3 段 X 原片可在站内播放和下载，另有 14 件作品链接到 B 站原视频。
 
-Claude Code 按作者披露的使用方式区分「参与制作」与「同题对照」。模型和工具筛选可能重叠。
+同题对照可出现在多个模型中，未标明版本的 Astra 作品保留在全系列里。Claude Code 按作者披露的使用方式区分「参与制作」与「同题对照」。
 
 **作者补充** · [亚洲一号 · 圆筒太空城](https://carpentry-liu.github.io/awesome-astra-3d/cases/w1379-asia-one-space-city/) · [Blender 建模源码](https://github.com/w1379/Asia-One) · [两段原始提示词](https://github.com/w1379/Asia-One/blob/main/PROMPTS.md)
 
@@ -43,11 +45,11 @@ Claude Code 按作者披露的使用方式区分「参与制作」与「同题�
 [![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](docs/media/homepage-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
 
 <details>
-<summary>查看分类、手机首页与作品详情 · 2026-12-15</summary>
+<summary>查看桌面、手机端的模型筛选与作品详情 · 2026-12-15</summary>
 
 [![GPT-6.3 Astra](docs/media/collection-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
 
-[![Astra 3D Atlas · Mobile](docs/media/mobile-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
+[![Astra 3D Atlas · Mobile](docs/media/mobile-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
 
 [![Kamakura · norio](docs/media/case-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/norio-kamakura-crossing/)
 

@@ -2,6 +2,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {
+  MODEL_GROUPS,
+  BROWSE_GROUPS,
+  catalogFacets,
   filterCases,
   latestAstraWorks,
   validateSearch,
@@ -26,6 +29,52 @@ test('reference selection has separate counts', () => {
     filterCases(cases, { group: 'reference' }).length,
     cases.filter((c) => c.group === 'reference').length,
   );
+});
+test('model links are separate from tools, reference material and curation notes', () => {
+  assert.deepEqual([...MODEL_GROUPS], ['astra', 'astra63', 'astra62', 'astra6', 'fable', 'gif']);
+  assert.deepEqual(BROWSE_GROUPS.filter(g => !MODEL_GROUPS.includes(g)), ['claude-code', 'reference']);
+  for (const group of [...BROWSE_GROUPS, 'about']) {
+    const target = collectionHref('all', 'curated', '?lang=en&q=old&category=old&platform=X&resource=video&utm_source=readme', group);
+    const url = new URL(target, 'https://example.org/atlas/');
+    assert.equal(url.hash, '#collection');
+    assert.equal(url.searchParams.get('utm_source'), 'readme');
+    assert.equal(readLocale(url.search), 'en');
+    const filters = readCatalogSearch(url.search);
+    assert.deepEqual(filters, {...readCatalogSearch(''), group});
+    if (group === 'about') assert.throws(() => validateSearch(filters));
+    else assert.equal(validateSearch(filters).group, group);
+  }
+});
+test('Astra versions rely on explicit labels, including comparisons and legacy spelling', () => {
+  const work = { ...cases[0], group: 'astra', title: 'GPT-6.2 Astra' };
+  const rows = [
+    'GPT-6.2 Astra · GPT-6.3 Astra', 'GPT-6 Astra Max', 'GPT-6 / Astra',
+    'OpenAI Astra 6', 'GPT Astra-6', 'ChatGPT-6 Astra Max', 'GPT-6-Astra',
+    'Astra', 'GPT-6.1 Sol · Astra', 'Unity 6000.6.2f1 · Astra', 'OpenAI Astra 6.2',
+  ].map((modelLabel, id) => ({ ...work, id, modelLabel }));
+  rows.push({ ...rows[0], group: 'fable', id: 'comparison' });
+  rows.push({ ...rows[0], group: 'reference', id: 'tutorial' });
+  rows.push({ ...rows[0], group: 'gif', id: 'animation' });
+  const ids = group => filterCases(rows, { group }).map(item => item.id);
+  assert.deepEqual(ids('astra63'), [0, 'comparison']);
+  assert.deepEqual(ids('astra62'), [0, 'comparison']);
+  assert.deepEqual(ids('astra6'), [1, 2, 3, 4, 5, 6]);
+  assert(ids('astra').includes(7));
+});
+test('category counts and card positions follow the selected collection before filtering', () => {
+  const index = makeCatalogIndex(cases);
+  for (const group of BROWSE_GROUPS) {
+    const scope = filterCases(index, { group });
+    const {categories, platforms, positions} = catalogFacets(scope);
+    assert.deepEqual(categories[0], ['全部', scope.length]);
+    for (const [category, count] of categories.slice(1)) {
+      assert.equal(count, scope.filter(item => item.category === category).length);
+    }
+    assert.deepEqual(platforms, ['全部', ...new Set(scope.map(item => item.platform))]);
+    const filters = {group, order: 'newest', resource: 'source'};
+    assert.deepEqual(filterCases(scope, filters), filterCases(index, filters));
+    scope.forEach((item, i) => assert.equal(positions.get(item.id), i + 1));
+  }
 });
 test('model discovery uses the version on the record, and the homepage only promotes Astra works', () => {
   const work = { ...cases[0], modelLabel: 'GPT-6.3 Astra', group: 'astra', imageUrl: '/poster.jpg', outcome: 'showcase' };
@@ -56,8 +105,8 @@ test('Claude Code discovery separates production and comparison from display nam
     assert.deepEqual(filterCases(makeCatalogIndex(rows), filters).map(c=>c.id), ['made']);
   }
 });
-test('discovery links retain attribution, language and materials, and the search tool accepts both views', () => {
-  for (const group of ['astra63', 'claude-code']) {
+test('discovery links retain attribution, language and materials across model and tool views', () => {
+  for (const group of ['astra63', 'astra62', 'astra6', 'claude-code']) {
     const url = new URL(collectionHref('video','newest','?q=old&utm_source=test&lang=en',group), 'https://example.org/');
     assert.equal(url.searchParams.get('utm_source'), 'test');
     assert.equal(readLocale(url.search), 'en');

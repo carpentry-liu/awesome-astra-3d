@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import './globals.css';
 import './catalog.css';
 import './video.css';
-import './discovery.css';
 import './welcome.css';
 import './gallery.css';
 import cases from '@/data/catalog-index.json';

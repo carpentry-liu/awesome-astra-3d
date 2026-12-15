@@ -107,16 +107,12 @@ export function collectionHref(
   resource = 'all',
   order = 'curated',
   search = '',
-  group: BrowseGroup = 'astra',
+  group: BrowseGroup | 'about' = 'astra',
 ): string {
   return `./${writeCatalogSearch(search, { group, resource, order })}#collection`;
 }
-export const resourceLabels = {
-  all: '全部材料',
-  source: '有源码',
-  demo: '演示入口',
-  video: '完整视频',
-};
+export const RESOURCES = ['all', 'source', 'demo', 'video'] as const;
+export const SORT_ORDERS = ['curated', 'newest'] as const;
 export type Filters = {
   query?: string;
   group?: string;
@@ -125,27 +121,59 @@ export type Filters = {
   resource?: string;
   order?: string;
 };
-// Discovery views may overlap. CASE_GROUPS remains the partition used for totals.
-const [defaultGroup, ...otherGroups] = CASE_GROUPS;
+// Browser filters overlap. The four source groups in site.mjs remain unchanged.
+export const ASTRA_VERSIONS = {
+  astra63: { label: 'GPT-6.3 Astra', pattern: /\bGPT-6\.3\s+Astra\b/i },
+  astra62: { label: 'GPT-6.2 Astra', pattern: /\bGPT-6\.2\s+Astra\b/i },
+  astra6: {
+    label: 'GPT-6 Astra',
+    pattern:
+      /\b(?:(?:Chat)?GPT-6(?:\s*\/\s*|[- ])Astra|(?:GPT|OpenAI) Astra[- ]6(?!\.\d))\b/i,
+  },
+};
+type AstraVersion = keyof typeof ASTRA_VERSIONS;
+export function isAstraVersion(group: string): group is AstraVersion {
+  return Object.hasOwn(ASTRA_VERSIONS, group);
+}
+
+export const MODEL_GROUPS = [
+  'astra',
+  ...(Object.keys(ASTRA_VERSIONS) as AstraVersion[]),
+  'fable',
+  'gif',
+] as const;
 export const BROWSE_GROUPS = [
-  defaultGroup,
-  'astra63',
+  ...MODEL_GROUPS,
   'claude-code',
-  ...otherGroups,
+  'reference',
 ] as const;
 export type BrowseGroup = (typeof BROWSE_GROUPS)[number];
 
 export function matchesGroup(item: CaseIndex, group: string) {
-  if (group === 'astra63') {
-    return (
-      (item.group === 'astra' || item.group === 'fable') &&
-      /\bGPT-6\.3\s+Astra\b/i.test(item.modelLabel)
-    );
-  }
   if (group === 'claude-code') {
     return item.claudeCode === 'creation' || item.claudeCode === 'comparison';
   }
+  if (isAstraVersion(group)) {
+    return (
+      (item.group === 'astra' || item.group === 'fable') &&
+      ASTRA_VERSIONS[group].pattern.test(item.modelLabel)
+    );
+  }
   return item.group === group;
+}
+
+// Precompute counts and the original position of each card once per scope.
+// Searching, changing languages and opening a detail don't alter these values.
+export function catalogFacets(items: CaseIndex[]) {
+  const categories = new Map<string, number>([['全部', items.length]]);
+  const platforms = new Set(['全部']);
+  const positions = new Map<string, number>();
+  items.forEach((item, index) => {
+    categories.set(item.category, (categories.get(item.category) ?? 0) + 1);
+    platforms.add(item.platform);
+    positions.set(item.id, index + 1);
+  });
+  return { categories: [...categories], platforms: [...platforms], positions };
 }
 
 export function filterCases<T extends CaseIndex>(
@@ -159,6 +187,7 @@ export function filterCases<T extends CaseIndex>(
     order = 'curated',
   }: Filters = {},
 ): T[] {
+  if (!RESOURCES.some((value) => value === resource)) return [];
   const toolQuery = /\bclaude\s+code\b/i;
   const needsClaudeCode = toolQuery.test(query);
   const words = query
@@ -177,7 +206,6 @@ export function filterCases<T extends CaseIndex>(
     if (resource === 'source' && !c.repositoryUrl) return false;
     if (resource === 'demo' && !c.demoUrl) return false;
     if (resource === 'video' && !c.archivedVideos?.length) return false;
-    if (!Object.hasOwn(resourceLabels, resource)) return false;
     if (!words.length) return true;
     const content = [
       c.title,
@@ -215,7 +243,7 @@ const searchFields = {
   resource: 'resource',
   order: 'order',
 } as const;
-const defaults: Required<Filters> = {
+export const DEFAULT_FILTERS: Required<Filters> = {
   query: '',
   group: 'astra',
   category: '全部',
@@ -225,7 +253,7 @@ const defaults: Required<Filters> = {
 };
 export function readCatalogSearch(search: string): Required<Filters> {
   const params = new URLSearchParams(search),
-    result = { ...defaults };
+    result = { ...DEFAULT_FILTERS };
   for (const [field, param] of Object.entries(searchFields)) {
     const value = params.get(param);
     if (value !== null) result[field as keyof Filters] = value.slice(0, 256);
@@ -235,16 +263,19 @@ export function readCatalogSearch(search: string): Required<Filters> {
     !BROWSE_GROUPS.some((group) => group === result.group)
   )
     result.group = 'astra';
-  if (!Object.hasOwn(resourceLabels, result.resource)) result.resource = 'all';
-  if (!['curated', 'newest'].includes(result.order)) result.order = 'curated';
+  if (!RESOURCES.some((value) => value === result.resource))
+    result.resource = 'all';
+  if (!SORT_ORDERS.some((value) => value === result.order))
+    result.order = 'curated';
   return result;
 }
 export function writeCatalogSearch(search: string, filters: Filters): string {
   const params = new URLSearchParams(search);
   for (const [field, param] of Object.entries(searchFields)) {
     const value =
-      filters[field as keyof Filters] ?? defaults[field as keyof Filters];
-    if (value === defaults[field as keyof Filters]) params.delete(param);
+      filters[field as keyof Filters] ??
+      DEFAULT_FILTERS[field as keyof Filters];
+    if (value === DEFAULT_FILTERS[field as keyof Filters]) params.delete(param);
     else params.set(param, value);
   }
   return params.size ? '?' + params.toString() : '';
@@ -259,9 +290,9 @@ export function validateSearch(input: unknown): Filters {
   }
   if (obj.group && !BROWSE_GROUPS.some((group) => group === obj.group))
     throw new Error('Unknown group');
-  if (obj.resource && !Object.hasOwn(resourceLabels, obj.resource as string))
+  if (obj.resource && !RESOURCES.some((value) => value === obj.resource))
     throw new Error('Unknown resource');
-  if (obj.order && !['curated', 'newest'].includes(obj.order as string))
+  if (obj.order && !SORT_ORDERS.some((value) => value === obj.order))
     throw new Error('Unknown order');
   return obj as Filters;
 }

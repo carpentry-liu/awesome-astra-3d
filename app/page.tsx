@@ -26,8 +26,7 @@ import {
   Star,
   Languages,
 } from 'lucide-react';
-import { Input } from '@/components/ui/input';
-import { Tabs, TabsList, TabsTrigger, TabsContent } from '@/components/ui/tabs';
+import { CollectionNav } from './collection-nav';
 import {
   Dialog,
   DialogContent,
@@ -37,6 +36,9 @@ import {
 import {
   filterCases,
   BROWSE_GROUPS,
+  DEFAULT_FILTERS,
+  catalogFacets,
+  type Filters,
   matchesGroup,
   readCatalogSearch,
   writeCatalogSearch,
@@ -54,22 +56,24 @@ import casesData from '@/data/catalog-index.json';
 import { VideoPlayer, videoTime } from '@/src/video-player';
 import { GifPlayer, useGifPlayback } from '@/src/gif-player';
 import { Editorial, Welcome } from './welcome';
-import { navigateToSection } from '@/src/section-navigation';
+import { navigateToSection, plainActivation } from '@/src/section-navigation';
 import {
-  FABLE_RELEASE_URL,
   PAGE_SIZE as pageSize,
   REPOSITORY_URL as github,
 } from '@/src/site.mjs';
 
 const allCases = casesData as CaseIndex[];
+const casesById = new Map(allCases.map((item) => [item.id, item]));
 const groupCases = Object.fromEntries(
-  BROWSE_GROUPS.map((group) => [group, allCases.filter((c) => matchesGroup(c, group))]),
+  BROWSE_GROUPS.map((group) => [
+    group,
+    allCases.filter((c) => matchesGroup(c, group)),
+  ]),
 );
-const latestAdded =
-  allCases
-    .map((c) => c.addedAt)
-    .sort()
-    .at(-1) ?? '';
+const latestAdded = allCases.reduce(
+  (latest, c) => (c.addedAt > latest ? c.addedAt : latest),
+  '',
+);
 const imageKinds: Record<string, [string, string]> = {
   'gif-frame': ['GIF 动图', 'GIF animation'],
   illustration: ['模型示意图', 'Illustration'],
@@ -90,15 +94,6 @@ const imageKinds: Record<string, [string, string]> = {
   'video-poster': ['视频封面', 'Video poster'],
   'editorial-cover': ['分享卡片', 'Editorial cover'],
 };
-function plainActivation(event: MouseEvent<HTMLAnchorElement>): boolean {
-  return (
-    event.button === 0 &&
-    !event.metaKey &&
-    !event.ctrlKey &&
-    !event.shiftKey &&
-    !event.altKey
-  );
-}
 function Preview({
   item,
   locale,
@@ -126,9 +121,7 @@ function Preview({
         onError={() => (animation ? setAnimationFailed(true) : setFailed(true))}
       />
       {animationFailed && (
-        <output className="gif-preview-note">
-          {t.gifPreviewFailed}
-        </output>
+        <output className="gif-preview-note">{t.gifPreviewFailed}</output>
       )}
     </>
   ) : (
@@ -170,12 +163,11 @@ function validDetail(value: unknown, id: string): value is Case {
 
 export default function Home() {
   const [gifPlaying, setGifPlaying] = useGifPlayback();
-  const [query, setQuery] = useState(''),
-    [group, setGroup] = useState('astra'),
-    [category, setCategory] = useState('全部'),
-    [platform, setPlatform] = useState('全部');
-  const [resource, setResource] = useState('all'),
-    [order, setOrder] = useState('curated');
+  const [filters, setFilters] = useState(DEFAULT_FILTERS);
+  const { query, group, category, platform, resource, order } = filters;
+  function updateFilters(changes: Filters) {
+    setFilters((current) => ({ ...current, ...changes }));
+  }
   const [locale, setLocale] = useState<Locale>('zh'),
     [urlReady, setUrlReady] = useState(false);
   const [currentSearch, setCurrentSearch] = useState(''),
@@ -184,24 +176,9 @@ export default function Home() {
     'idle',
   );
   const [sharedFilters, setSharedFilters] = useState('');
-  const filterSignature = JSON.stringify({
-    query,
-    group,
-    category,
-    platform,
-    resource,
-    order,
-  });
-  const shareSignature = `${filterSignature}:${locale}`;
+  const filterSignature = JSON.stringify(filters);
   const activeSearch = writeLocale(
-    writeCatalogSearch(currentSearch, {
-      query,
-      group,
-      category,
-      platform,
-      resource,
-      order,
-    }),
+    writeCatalogSearch(currentSearch, filters),
     locale,
   );
   const [pagination, setPagination] = useState({
@@ -224,32 +201,19 @@ export default function Home() {
     setCopyStatus('idle');
   }, []);
   const t = messages[locale];
-  const selectedIndex = allCases.find((c) => c.id === selectedId);
-  const scoped = groupCases[group] ?? [];
-  const categories = ['全部', ...new Set(scoped.map((c) => c.category))];
-  const platforms = ['全部', ...new Set(scoped.map((c) => c.platform))];
+  const selectedIndex = selectedId ? casesById.get(selectedId) : undefined;
+  const { categories, platforms, positions } = useMemo(
+    () => catalogFacets(groupCases[group] ?? []),
+    [group],
+  );
   const cases = useMemo(
-    () =>
-      filterCases(allCases, {
-        query,
-        group,
-        category,
-        platform,
-        resource,
-        order,
-      }),
-    [query, group, category, platform, resource, order],
+    () => filterCases(groupCases[filters.group] ?? [], filters),
+    [filters],
   );
 
   useEffect(() => {
     const sync = () => {
-      const f = readCatalogSearch(window.location.search);
-      setQuery(f.query);
-      setGroup(f.group);
-      setCategory(f.category);
-      setPlatform(f.platform);
-      setResource(f.resource);
-      setOrder(f.order);
+      setFilters(readCatalogSearch(window.location.search));
       setLocale(readLocale(window.location.search));
       setCurrentSearch(window.location.search);
       setPageHash(window.location.hash);
@@ -271,7 +235,7 @@ export default function Home() {
   useEffect(() => {
     const sync = () => {
       const id = new URLSearchParams(window.location.hash.slice(1)).get('case');
-      selectCase(allCases.some((c) => c.id === id) ? id : null);
+      selectCase(id && casesById.has(id) ? id : null);
       setPageHash(window.location.hash);
     };
     sync();
@@ -343,20 +307,10 @@ export default function Home() {
     }
   }
   async function copyCollection() {
-    setSharedFilters(shareSignature);
+    setSharedFilters(activeSearch);
     try {
       const url = new URL(window.location.href);
-      url.search = writeLocale(
-        writeCatalogSearch(url.search, {
-          query,
-          group,
-          category,
-          platform,
-          resource,
-          order,
-        }),
-        locale,
-      );
+      url.search = activeSearch;
       url.hash = 'collection';
       await navigator.clipboard.writeText(url.href);
       setShareStatus('copied');
@@ -364,16 +318,18 @@ export default function Home() {
       setShareStatus('failed');
     }
   }
-  function resetFilters() {
-    setQuery('');
-    setCategory('全部');
-    setPlatform('全部');
-    setResource('all');
-  }
-  function changeGroup(value: unknown) {
-    setGroup(String(value));
-    resetFilters();
-    setOrder(value === 'astra63' || value === 'claude-code' ? 'newest' : 'curated');
+  // Read the actual destination so clicking and opening in a new tab agree.
+  function openCollection(event: MouseEvent<HTMLAnchorElement>) {
+    if (!plainActivation(event)) return;
+    const target = readCatalogSearch(event.currentTarget.search);
+    if (event.currentTarget.closest('#collection')) {
+      event.preventDefault();
+      window.history.replaceState(history.state, '', event.currentTarget.href);
+    } else {
+      navigateToSection(event, 'collection');
+    }
+    setFilters(target);
+    setPageHash('#collection');
   }
   const resourceOptions = {
     all: t.allMaterials,
@@ -389,19 +345,15 @@ export default function Home() {
           {t.types}
         </h3>
         <div className="filter-row" aria-label={t.types}>
-          {categories.map((c) => (
+          {categories.map(([c, count]) => (
             <button
               key={c}
               className={category === c ? 'filter active' : 'filter'}
-              onClick={() => setCategory(c)}
+              onClick={() => updateFilters({ category: c })}
               aria-pressed={category === c}
             >
               {categoryLabel(c, locale)}
-              <span>
-                {c === '全部'
-                  ? scoped.length
-                  : scoped.filter((item) => item.category === c).length}
-              </span>
+              <span>{count}</span>
             </button>
           ))}
         </div>
@@ -414,7 +366,7 @@ export default function Home() {
             <button
               aria-pressed={platform === p}
               className={platform === p ? 'selected' : ''}
-              onClick={() => setPlatform(p)}
+              onClick={() => updateFilters({ platform: p })}
               key={p}
             >
               {p === '全部' ? t.all : p}
@@ -431,7 +383,7 @@ export default function Home() {
                 key={value}
                 aria-pressed={resource === value}
                 className={resource === value ? 'material active' : 'material'}
-                onClick={() => setResource(value)}
+                onClick={() => updateFilters({ resource: value })}
               >
                 {label}
               </button>
@@ -450,14 +402,16 @@ export default function Home() {
             <button
               aria-pressed={order === 'newest'}
               onClick={() =>
-                setOrder(order === 'newest' ? 'curated' : 'newest')
+                updateFilters({
+                  order: order === 'newest' ? 'curated' : 'newest',
+                })
               }
             >
               {order === 'newest' ? t.newestFirst : t.newest}
             </button>
             <button onClick={copyCollection}>
               <Link2 size={14} />
-              {sharedFilters === shareSignature && shareStatus !== 'idle'
+              {sharedFilters === activeSearch && shareStatus !== 'idle'
                 ? shareStatus === 'copied'
                   ? t.filtersCopied
                   : t.shareFailure
@@ -496,7 +450,7 @@ export default function Home() {
                         animate={gifPlaying && !selectedId}
                       />
                       <span className="image-index">
-                        {String(scoped.indexOf(item) + 1).padStart(2, '0')} /{' '}
+                        {String(positions.get(item.id)).padStart(2, '0')} /{' '}
                         {categoryLabel(item.category, locale)}
                       </span>
                       <span className="image-open">
@@ -548,12 +502,17 @@ export default function Home() {
                       <div className="tags">
                         {item.claudeCode && (
                           <span className="tool-tag">
-                            Claude Code · {item.claudeCode === 'comparison' ? t.comparedWith : t.madeWith}
+                            Claude Code ·{' '}
+                            {item.claudeCode === 'comparison'
+                              ? t.comparedWith
+                              : t.madeWith}
                           </span>
                         )}
-                        {item.outputType.slice(0, item.claudeCode ? 1 : 2).map((tag) => (
-                          <span key={tag}>{tag}</span>
-                        ))}
+                        {item.outputType
+                          .slice(0, item.claudeCode ? 1 : 2)
+                          .map((tag) => (
+                            <span key={tag}>{tag}</span>
+                          ))}
                       </div>
                       <div className="card-resources">
                         {item.repositoryUrl && (
@@ -613,7 +572,9 @@ export default function Home() {
             <Search size={30} />
             <h3>{t.emptyTitle}</h3>
             <p>{t.emptyNote}</p>
-            <button onClick={resetFilters}>
+            <button
+              onClick={() => setFilters({ ...DEFAULT_FILTERS, group, order })}
+            >
               <RotateCcw size={15} />
               {t.clear}
             </button>
@@ -652,7 +613,9 @@ export default function Home() {
           >
             {t.explore}
           </a>
-          <a className="picks-link" href="#featured">{t.picks}</a>
+          <a className="picks-link" href="#featured">
+            {t.picks}
+          </a>
           <OutLink
             className="starter-link"
             href={`${github}/blob/main/START_HERE${locale === 'en' ? '.en' : ''}.md`}
@@ -691,151 +654,91 @@ export default function Home() {
         locale={locale}
         search={activeSearch}
         onOpen={openCase}
-        onExplore={(
-          nextResource,
-          nextOrder = 'curated',
-          nextGroup = 'astra',
-        ) => {
-          setGroup(nextGroup);
-          resetFilters();
-          setResource(nextResource);
-          setOrder(nextOrder);
-          setPageHash('#collection');
-        }}
+        onExplore={openCollection}
       />
       <section id="collection" className="collection" tabIndex={-1}>
-        <div className="collection-head">
-          <div>
-            <Layers3 size={19} />
-            <h2>{t.collectionTitle}</h2>
-            <p className="collection-subtitle">{t.collectionNote}</p>
-          </div>
-          <label className="search" htmlFor="case-search">
-            <Search size={18} />
-            <Input
-              id="case-search"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder={t.searchPlaceholder}
-              aria-label={t.searchLabel}
-              disabled={group === 'about'}
-            />
-          </label>
-        </div>
-        {locale === 'en' && (
-          <p className="source-language-note">{t.sourceLanguage}</p>
+        <CollectionNav
+          locale={locale}
+          group={group}
+          groups={groupCases}
+          search={activeSearch}
+          onExplore={openCollection}
+          query={query}
+          onQuery={(query) => updateFilters({ query })}
+        />
+        {group === 'about' ? (
+          <section className="about">
+            <div>
+              <p className="eyebrow">HOW WE CURATE</p>
+              <h2>{t.aboutTitle}</h2>
+              <p>{t.aboutIntro}</p>
+              <h3>{t.evidenceTitle}</h3>
+              <dl className="evidence-guide">
+                <dt>{evidenceLabel('official', locale)}</dt>
+                <dd>{t.officialNote}</dd>
+                <dt>{evidenceLabel('author', locale)}</dt>
+                <dd>{t.authorNote}</dd>
+                <dt>{evidenceLabel('secondary', locale)}</dt>
+                <dd>{t.secondaryNote}</dd>
+                <dt>{evidenceLabel('reference', locale)}</dt>
+                <dd>{t.referenceNote}</dd>
+              </dl>
+              <h3>{t.mediaTitle}</h3>
+              <p>{t.mediaNote}</p>
+            </div>
+            <div>
+              <h3>
+                {t.coverage} · {latestAdded.replaceAll('-', '.')}
+              </h3>
+              <ul className="coverage">
+                <li>
+                  <b>OpenAI / GitHub</b>
+                  <span>{t.coverageOpenAI}</span>
+                </li>
+                <li>
+                  <b>X / Twitter</b>
+                  <span>{t.coverageX}</span>
+                </li>
+                <li>
+                  <b>Reddit / YouTube / Personal sites</b>
+                  <span>{t.coveragePersonal}</span>
+                </li>
+                <li>
+                  <b>Bilibili / Chinese & Japanese media</b>
+                  <span>{t.coverageRegional}</span>
+                </li>
+              </ul>
+              <h3>{t.referencesContribute}</h3>
+              <OutLink
+                className="reference-link"
+                href="https://github.com/freestylefly/awesome-gpt-image-2"
+              >
+                freestylefly / awesome-gpt-image-2
+                <ArrowUpRight size={16} />
+              </OutLink>
+              <OutLink
+                className="reference-link"
+                href="https://github.com/wuyoscar/GPT-Image2-Skill"
+              >
+                wuyoscar / GPT-Image2-Skill
+                <ArrowUpRight size={16} />
+              </OutLink>
+              <p>{t.contributionNote}</p>
+              <div className="about-actions">
+                <OutLink href={`${github}/issues/new?template=case.yml`}>
+                  {t.submit}
+                  <ArrowUpRight size={16} />
+                </OutLink>
+                <a href="./cases.json" download>
+                  <FileJson size={16} />
+                  {t.downloadJson}
+                </a>
+              </div>
+            </div>
+          </section>
+        ) : (
+          grid
         )}
-        <Tabs
-          value={group}
-          onValueChange={changeGroup}
-          className="catalog-tabs"
-        >
-          <TabsList variant="line" className="group-tabs">
-            {BROWSE_GROUPS.map((value) => (
-              <TabsTrigger key={value} value={value}>
-                {t[value]} <span>{groupCases[value].length}</span>
-              </TabsTrigger>
-            ))}
-            <TabsTrigger value="about">{t.about}</TabsTrigger>
-          </TabsList>
-          {BROWSE_GROUPS.map((value) => (
-            <TabsContent key={value} value={value}>
-              {value === 'claude-code' && (
-                <p className="reference-notice">{t.claudeNotice}</p>
-              )}
-              {value === 'fable' && (
-                <p className="reference-notice">
-                  {t.fableNotice}{' '}
-                  <OutLink href={FABLE_RELEASE_URL}>{t.fableDocs} ↗</OutLink>
-                </p>
-              )}
-              {value === 'gif' && (
-                <p className="reference-notice">
-                  {t.gifNotice}{' '}
-                  <OutLink href="https://developers.openai.com/api/docs/guides/image-generation#generate-animated-gif-output">
-                    {t.gifDocs} ↗
-                  </OutLink>
-                </p>
-              )}
-              {value === 'reference' && (
-                <p className="reference-notice">{t.referenceNotice}</p>
-              )}
-              {/* The outgoing panel can remain mounted during tab changes. */}
-              {group === value && grid}
-            </TabsContent>
-          ))}
-          <TabsContent value="about">
-            <section className="about">
-              <div>
-                <p className="eyebrow">HOW WE CURATE</p>
-                <h2>{t.aboutTitle}</h2>
-                <p>{t.aboutIntro}</p>
-                <h3>{t.evidenceTitle}</h3>
-                <dl className="evidence-guide">
-                  <dt>{evidenceLabel('official', locale)}</dt>
-                  <dd>{t.officialNote}</dd>
-                  <dt>{evidenceLabel('author', locale)}</dt>
-                  <dd>{t.authorNote}</dd>
-                  <dt>{evidenceLabel('secondary', locale)}</dt>
-                  <dd>{t.secondaryNote}</dd>
-                  <dt>{evidenceLabel('reference', locale)}</dt>
-                  <dd>{t.referenceNote}</dd>
-                </dl>
-                <h3>{t.mediaTitle}</h3>
-                <p>{t.mediaNote}</p>
-              </div>
-              <div>
-                <h3>
-                  {t.coverage} · {latestAdded.replaceAll('-', '.')}
-                </h3>
-                <ul className="coverage">
-                  <li>
-                    <b>OpenAI / GitHub</b>
-                    <span>{t.coverageOpenAI}</span>
-                  </li>
-                  <li>
-                    <b>X / Twitter</b>
-                    <span>{t.coverageX}</span>
-                  </li>
-                  <li>
-                    <b>Reddit / YouTube / Personal sites</b>
-                    <span>{t.coveragePersonal}</span>
-                  </li>
-                  <li>
-                    <b>Bilibili / Chinese & Japanese media</b>
-                    <span>{t.coverageRegional}</span>
-                  </li>
-                </ul>
-                <h3>{t.referencesContribute}</h3>
-                <OutLink
-                  className="reference-link"
-                  href="https://github.com/freestylefly/awesome-gpt-image-2"
-                >
-                  freestylefly / awesome-gpt-image-2
-                  <ArrowUpRight size={16} />
-                </OutLink>
-                <OutLink
-                  className="reference-link"
-                  href="https://github.com/wuyoscar/GPT-Image2-Skill"
-                >
-                  wuyoscar / GPT-Image2-Skill
-                  <ArrowUpRight size={16} />
-                </OutLink>
-                <p>{t.contributionNote}</p>
-                <div className="about-actions">
-                  <OutLink href={`${github}/issues/new?template=case.yml`}>
-                    {t.submit}
-                    <ArrowUpRight size={16} />
-                  </OutLink>
-                  <a href="./cases.json" download>
-                    <FileJson size={16} />
-                    {t.downloadJson}
-                  </a>
-                </div>
-              </div>
-            </section>
-          </TabsContent>
-        </Tabs>
       </section>
       <Editorial astra={groupCases.astra} locale={locale} onOpen={openCase} />
       <footer>

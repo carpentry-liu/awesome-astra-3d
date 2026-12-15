@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { latestAstraWorks, matchesGroup } from '../src/catalog.ts';
+import { ASTRA_VERSIONS, collectionHref, latestAstraWorks, matchesGroup } from '../src/catalog.ts';
 import { prepareCatalog } from './catalog-index.mjs';
 import {
   casePath,
@@ -38,12 +38,15 @@ const countView = (group) => data.filter((c) => matchesGroup(c, group)).length;
 
 function previewTable(english) {
   const language = english ? 'en' : 'zh';
-  const collection = `${SITE_URL}?${english ? 'lang=en&' : ''}group=`;
-  const discovery = ['astra63', 'claude-code'].map((group) => {
-    const label = group === 'astra63' ? 'GPT-6.3 Astra' : 'Claude Code';
-    return `[${label} · ${countView(group)}](${collection}${group}&order=newest#collection)`;
-  });
-  const sections = [discovery.join(' · ')];
+  const link = (group, label) => {
+    const path = collectionHref('all', 'newest', english ? '?lang=en' : '', group);
+    return `[${label} · ${countView(group)}](${new URL(path, SITE_URL)})`;
+  };
+  const versions = Object.entries(ASTRA_VERSIONS).map(([key, item]) => link(key, item.label));
+  const sections = [
+    `**${english ? 'Models' : '生成模型'}** · ${versions.join(' · ')}`,
+    `**${english ? 'Tool' : '创作工具'}** · ${link('claude-code', 'Claude Code')}`,
+  ];
   for (let offset = 0; offset < previews.length; offset += 3) {
     const row = previews.slice(offset, offset + 3);
     const title = (c) =>

@@ -19,7 +19,9 @@ Updated **2026-12-15 (Asia/Shanghai)** · **758 Astra examples** (153 source / p
 Explore 17 GPT-6.3 Astra additions, including a spaceship over Kamakura, a palace above the clouds and real-time waterfall effects.
 
 <!-- atlas:update-previews:start -->
-[GPT-6.3 Astra · 68](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection) · [Claude Code · 11](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code&order=newest#collection)
+**Models** · [GPT-6.3 Astra · 68](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection) · [GPT-6.2 Astra · 202](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62&order=newest#collection) · [GPT-6 Astra · 453](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6&order=newest#collection)
+
+**Tool** · [Claude Code · 11](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code&order=newest#collection)
 
 | [A Spaceship Rises off Kamakura](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/norio-kamakura-crossing/) | [A Palace Walk Above the Clouds](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/heavenly-palace-corridor/) | [Real-time Effects in a Waterfall Arena](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ashraf-browser-vfx/) |
 | --- | --- | --- |
@@ -34,7 +36,7 @@ Explore 17 GPT-6.3 Astra additions, including a spaceship over Kamakura, a palac
 
 [2026-12-15 · 17 new works](UPDATES.md#2026-12-15--17-个案例) · Play and download three full X recordings or watch the other 14 videos on Bilibili.
 
-Claude Code entries distinguish production from same-task comparisons. Model and tool views can overlap.
+Comparisons can appear under multiple models. Works with no stated version stay in All Astra. Claude Code entries distinguish production from same-task comparisons.
 
 **From the creator** · [Asia One · A Cylindrical Space City](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/w1379-asia-one-space-city/) · [Blender source](https://github.com/w1379/Asia-One) · [Both original prompts](https://github.com/w1379/Asia-One/blob/main/PROMPTS.md)
 
@@ -43,11 +45,11 @@ Claude Code entries distinguish production from same-task comparisons. Model and
 [![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](docs/media/homepage-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
 
 <details>
-<summary>See the collection, mobile homepage and case page · 2026-12-15</summary>
+<summary>See model filters on desktop and mobile, plus a case page · 2026-12-15</summary>
 
 [![GPT-6.3 Astra](docs/media/collection-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
-[![Astra 3D Atlas · Mobile](docs/media/mobile-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
+[![Astra 3D Atlas · Mobile](docs/media/mobile-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
 [![Kamakura · norio](docs/media/case-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/norio-kamakura-crossing/)
 

@@ -12,6 +12,7 @@
 | [按模型和工具浏览](requirements/R-0005-discovery.md) · [设计](features/F-0003-discovery/02-设计.md) · [验证](features/F-0003-discovery/04-测试.md) | 首页最新作品、GPT-6.3 Astra 与 Claude Code 筛选 |
 | [仓库审查与清理](refactoring/REF-0001-repository-cleanup/01-动机与方案.md) | 清理无消费者的组件、依赖与旧文档 |
 | [生成与发布审查](refactoring/REF-0002-catalog-build/01-动机与方案.md) · [验证](refactoring/REF-0002-catalog-build/03-验证.md) | 专题与模板分离、首次启动、PR 检查和录像下载 |
+| [按模型浏览](refactoring/REF-0003-model-navigation/01-动机与方案.md) · [验证](refactoring/REF-0003-model-navigation/03-验证.md) | 模型版本、工具与资料入口、筛选和导航清理 |
 
 案例事实以 `data/cases.json` 为准，完整视频以 `data/videos.json` 为准。来源研究、链接与媒体检查仍保留在 `data/`；下架案例的原始字段与原因保留于 [审核档案](archive/unlisted-cases-2026-09-25.json)。
 
