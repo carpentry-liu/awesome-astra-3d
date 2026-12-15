@@ -1,7 +1,12 @@
 import fs from 'node:fs';
 import { latestAstraWorks, matchesGroup } from '../src/catalog.ts';
 import { prepareCatalog } from './catalog-index.mjs';
-import { casePath, renderSitemap, SITE_URL } from './static-pages/routes.mjs';
+import {
+  casePath,
+  escapeHtml,
+  renderSitemap,
+  SITE_URL,
+} from './static-pages/routes.mjs';
 const root = new URL('../', import.meta.url),
   data = prepareCatalog(root);
 const labels = {
@@ -51,7 +56,11 @@ function previewTable(english) {
       [
         cells((c) => `[${title(c)}](${page(c)})`),
         cells(() => '---'),
-        cells((c) => `[![${title(c)}](${c.imageUrl})](${page(c)})`),
+        // GitHub sizes table columns using intrinsic image widths unless specified.
+        cells(
+          (c) =>
+            `[<img src="${escapeHtml(c.imageUrl)}" width="310" alt="${escapeHtml(title(c))}">](${page(c)})`,
+        ),
         cells((c) => {
           const clip = c.archivedVideos?.length;
           const label = clip
