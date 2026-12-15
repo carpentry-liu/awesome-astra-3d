@@ -140,6 +140,19 @@ test('Fable 5.2 works link to their collection and keep their model in bilingual
   }
 });
 
+test('Asia One keeps the panorama, source and both original prompts in bilingual details', () => {
+  const work = records.find(c => c.id === 'w1379-asia-one-space-city');
+  assert.equal(work.addedAt, '2026-11-25');
+  for (const lang of ['zh', 'en']) {
+    const html = renderCase(work, lang);
+    assert(html.includes('href="https://github.com/w1379/Asia-One"'));
+    assert(html.includes('href="https://w1379.com/asia-one/"'));
+    const label = lang === 'zh' ? '作者已公开两段原始提示词' : 'The creator has published both original prompts';
+    const prompt = html.split('id="prompt"')[1].split('</section>')[0];
+    assert(prompt.includes('href="https://github.com/w1379/Asia-One/blob/main/PROMPTS.md"'));
+    assert(prompt.includes(label));
+  }
+});
 test('all four topics have stable 8–12 Astra records and actual advertised materials', () => {
   assert.equal(TOPICS.length, 4);
   for (const topic of TOPICS) {

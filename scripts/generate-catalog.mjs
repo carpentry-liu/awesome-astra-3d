@@ -1,6 +1,12 @@
 import fs from 'node:fs';
+import { latestAstraWorks, matchesGroup } from '../src/catalog.ts';
 import { prepareCatalog } from './catalog-index.mjs';
-import { casePath, renderSitemap, SITE_URL } from './static-pages/routes.mjs';
+import {
+  casePath,
+  escapeHtml,
+  renderSitemap,
+  SITE_URL,
+} from './static-pages/routes.mjs';
 const root = new URL('../', import.meta.url),
   data = prepareCatalog(root);
 const labels = {
@@ -27,6 +33,49 @@ const videoCount = astra.reduce(
 );
 const sourceCount = astra.filter((c) => c.repositoryUrl).length;
 const demoCount = astra.filter((c) => c.demoUrl).length;
+const previews = latestAstraWorks(data, 6);
+const countView = (group) => data.filter((c) => matchesGroup(c, group)).length;
+
+function previewTable(english) {
+  const language = english ? 'en' : 'zh';
+  const collection = `${SITE_URL}?${english ? 'lang=en&' : ''}group=`;
+  const discovery = ['astra63', 'claude-code'].map((group) => {
+    const label = group === 'astra63' ? 'GPT-6.3 Astra' : 'Claude Code';
+    return `[${label} · ${countView(group)}](${collection}${group}&order=newest#collection)`;
+  });
+  const sections = [discovery.join(' · ')];
+  for (let offset = 0; offset < previews.length; offset += 3) {
+    const row = previews.slice(offset, offset + 3);
+    const title = (c) =>
+      safe(english ? c.titleEn || c.title : c.title)
+        .replaceAll('[', '\\[')
+        .replaceAll(']', '\\]');
+    const page = (c) => SITE_URL + casePath(c.id, language);
+    const cells = (render) => '| ' + row.map(render).join(' | ') + ' |';
+    sections.push(
+      [
+        cells((c) => `[${title(c)}](${page(c)})`),
+        cells(() => '---'),
+        // GitHub sizes table columns using intrinsic image widths unless specified.
+        cells(
+          (c) =>
+            `[<img src="${escapeHtml(c.imageUrl)}" width="310" alt="${escapeHtml(title(c))}">](${page(c)})`,
+        ),
+        cells((c) => {
+          const clip = c.archivedVideos?.length;
+          const label = clip
+            ? english
+              ? 'Play video'
+              : '播放原片'
+            : c.platform;
+          const url = clip ? page(c) + '#videos' : c.sourceUrl;
+          return `${safe(c.author)} · [${label}](${url})`;
+        }),
+      ].join('\n'),
+    );
+  }
+  return sections.join('\n\n');
+}
 let text = `# 案例目录\n\n由 \`data/cases.json\` 生成。最近核查：${latest}。[上手路线](START_HERE.md) · [最新收录](UPDATES.md)。作品归属基于公开来源，不代表独立复现。\n\n`;
 for (const [group, title] of [
   ['astra', 'GPT-6 系列 Astra 案例'],
@@ -90,8 +139,14 @@ for (const [file, summary] of [
 ]) {
   const url = new URL(file, root),
     body = fs.readFileSync(url, 'utf8');
-  const updated = replaceSection(body, file, 'summary', summary);
   const english = file === 'README.en.md';
+  const stats = replaceSection(body, file, 'summary', summary);
+  const updated = replaceSection(
+    stats,
+    file,
+    'update-previews',
+    previewTable(english),
+  );
   const newest = [...data]
     .sort((a, b) => b.addedAt.localeCompare(a.addedAt))
     .slice(0, 8);

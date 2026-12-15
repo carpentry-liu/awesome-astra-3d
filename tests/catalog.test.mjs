@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {
   filterCases,
+  latestAstraWorks,
   validateSearch,
   readCatalogSearch,
   writeCatalogSearch,
@@ -25,6 +26,48 @@ test('reference selection has separate counts', () => {
     filterCases(cases, { group: 'reference' }).length,
     cases.filter((c) => c.group === 'reference').length,
   );
+});
+test('model discovery uses the version on the record, and the homepage only promotes Astra works', () => {
+  const work = { ...cases[0], modelLabel: 'GPT-6.3 Astra', group: 'astra', imageUrl: '/poster.jpg', outcome: 'showcase' };
+  const rows = [
+    { ...work, id: 'older', addedAt: '2026-10-20' },
+    { ...work, id: 'other', modelLabel: 'GPT-6.30 Astra', summary: 'GPT-6.3 Astra' },
+    { ...work, id: 'dual', group: 'fable', modelLabel: 'Claude Fable 5.2 · GPT-6.3 Astra' },
+    { ...work, id: 'missing', imageUrl: null },
+    { ...work, id: 'failed', outcome: 'failure' },
+    { ...work, id: 'latest', addedAt: '2026-11-21' },
+  ];
+  const index = makeCatalogIndex(rows);
+  assert.deepEqual(filterCases(index, {group: 'astra63'}).map(c => c.id),
+    ['older', 'dual', 'missing', 'failed', 'latest']);
+  assert.deepEqual(latestAstraWorks(index).map(c => c.id), ['latest', 'older']);
+  assert.deepEqual(latestAstraWorks([]), []);
+});
+test('Claude Code discovery separates production and comparison from display names and standalone models', () => {
+  const all = filterCases(cases, {group: 'claude-code'});
+  assert(all.some(c => c.id === 'stefan-metahuman-sailor' && c.claudeCode === 'creation'));
+  assert(all.some(c => c.id === 'fornhere-three-d-comparison' && c.claudeCode === 'comparison'));
+  assert(!all.some(c => c.id === 'lummox-vintage-tram' || c.id.startsWith('havis-')));
+  const rows = [
+    { ...cases[0], id:'nick', author:'Creator | Claude Code', group:'fable', claudeCode:undefined },
+    { ...cases[0], id:'made', author:'Creator', group:'fable', claudeCode:'creation' },
+  ];
+  for (const filters of [{group:'claude-code'}, {group:'fable', query:'CLAUDE code Creator'}]) {
+    assert.deepEqual(filterCases(makeCatalogIndex(rows), filters).map(c=>c.id), ['made']);
+  }
+});
+test('discovery links retain attribution, language and materials, and the search tool accepts both views', () => {
+  for (const group of ['astra63', 'claude-code']) {
+    const url = new URL(collectionHref('video','newest','?q=old&utm_source=test&lang=en',group), 'https://example.org/');
+    assert.equal(url.searchParams.get('utm_source'), 'test');
+    assert.equal(readLocale(url.search), 'en');
+    const filters = validateSearch(readCatalogSearch(url.search));
+    assert.equal(filters.group, group);
+    assert.equal(filters.query, '');
+    const full = filterCases(cases, filters);
+    assert(full.length && full.every(c => c.archivedVideos?.length));
+    assert.deepEqual(filterCases(makeCatalogIndex(cases), filters).map(c=>c.id), full.map(c=>c.id));
+  }
 });
 test('Fable 5.2 links preserve locale and scope keyword and material filters', () => {
   const target = collectionHref('source', 'newest', '?lang=en&group=gif&q=kitten', 'fable');

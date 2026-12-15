@@ -2,6 +2,28 @@
 
 按本库收录日期排列，不等同于作品首次发布日期。更新由事实源生成。[浏览网站](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection) · [收录规则](CONTRIBUTING.md)
 
+## 2026-12-15 · 17 个案例
+
+| 作品 / Example | 作者 | 可用材料 |
+| --- | --- | --- |
+| [镰仓道口，海面升起一艘飞船 / A Spaceship Rises off Kamakura](https://carpentry-liu.github.io/awesome-astra-3d/cases/norio-kamakura-crossing/) | norio / @norio | 完整视频 · 提示词 / 过程 |
+| [天宫长廊，云海之上 / A Palace Walk Above the Clouds](https://carpentry-liu.github.io/awesome-astra-3d/cases/heavenly-palace-corridor/) | 辣椒油chilioils | 作者展示 |
+| [瀑布峡谷里的实时特效 / Real-time Effects in a Waterfall Arena](https://carpentry-liu.github.io/awesome-astra-3d/cases/ashraf-browser-vfx/) | Mohamed Ashraf / @MohammedAshraf | 完整视频 |
+| [JinYu 01 镂空腕表与幕后拆解 / JinYu 01 Watch and Lighting Breakdown](https://carpentry-liu.github.io/awesome-astra-3d/cases/jinyu-skeleton-watch/) | JinYu_emm | 作者展示 |
+| [穿过吉萨工地，走进国王墓室 / Through Giza to the King's Chamber](https://carpentry-liu.github.io/awesome-astra-3d/cases/giza-pyramid-descent/) | kk和一群搭子 | 作者展示 |
+| [当奶蛙决定不再正常 / When Naiwa Breaks the Routine](https://carpentry-liu.github.io/awesome-astra-3d/cases/blender-frog-no-more/) | 绘梨衣SakuraQwQ | 作者展示 |
+| [极地队员的两套建模路线 / A Polar Explorer in Blender and Three.js](https://carpentry-liu.github.io/awesome-astra-3d/cases/shmopix-polar-study/) | shmopix / @shmopixbzn | 完整视频 |
+| [从宣传图走进哈尔滨冰雪大世界 / Harbin Ice City from an Event Poster](https://carpentry-liu.github.io/awesome-astra-3d/cases/gis-harbin-ice-city/) | GIS小呲花 | 作者展示 |
+| [珠峰东南山脊一镜速降 / A Continuous Descent of Everest](https://carpentry-liu.github.io/awesome-astra-3d/cases/everest-descent/) | 椒盐面包蟹 | 作者展示 |
+| [从高台步入大唐含元殿 / Inside the Tang Dynasty Hanyuan Hall](https://carpentry-liu.github.io/awesome-astra-3d/cases/tang-hanyuan-hall/) | _不是小火龙 | 作者展示 |
+| [Creo 里的 289 零件并联平台 / A 289-Part Parallel Platform in Creo](https://carpentry-liu.github.io/awesome-astra-3d/cases/creo-parallel-platform/) | 去飞GoFly | 作者展示 |
+| [纸上有风，从平面图到一间家 / A Home Unfolds from a Floor Plan](https://carpentry-liu.github.io/awesome-astra-3d/cases/floorplan-folding-home/) | 丶复活的炎头队长 | 作者展示 |
+| [旗山向晚，图书馆的最后一道光 / Qishan Campus at Dusk](https://carpentry-liu.github.io/awesome-astra-3d/cases/qishan-campus-sunset/) | 原来想错了 | 作者展示 |
+| [从遥感影像重建成都理工大学东区 / Mapping Chengdu University of Technology](https://carpentry-liu.github.io/awesome-astra-3d/cases/chengdu-university-aerial/) | GIS荟-集思荟 | 作者展示 |
+| [赛博山西，霓虹下的古街 / Cyber Shanxi in Neon](https://carpentry-liu.github.io/awesome-astra-3d/cases/shanxi-cyber-city/) | 厚深AI | 作者展示 |
+| [从平面布局到南京明故宫 / Reconstructing Nanjing's Ming Palace](https://carpentry-liu.github.io/awesome-astra-3d/cases/nanjing-ming-palace/) | 好奇漫步 | 作者展示 |
+| [沿护城河俯瞰江户城 / Edo Castle from Above](https://carpentry-liu.github.io/awesome-astra-3d/cases/tokyo-edo-castle/) | Hakohi | 作者展示 |
+
 ## 2026-12-14 · 24 个案例
 
 | 作品 / Example | 作者 | 可用材料 |
@@ -284,7 +306,7 @@
 | [Slipstream：同一辆概念赛车的两种风洞演示 / Slipstream: Two Code-Only Takes on a Formula Car in a Wind Tunnel](https://carpentry-liu.github.io/awesome-astra-3d/cases/diegocabezas-wind-tunnel/) | Diego \| AI 🚀 - e/acc / @diegocabezas01 | 完整视频 · 提示词 / 过程 |
 | [悬浮深海生态缸：四层海水与发光的海床 / A Floating Deep-Sea Tank in Two Three.js Builds](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-deep-sea-tank/) | Fini.Yang / @FiniYang | 完整视频 |
 | [Saltmere：把潮汐和海岸做成互动界面 / Saltmere: An Interactive Coastal Field Study](https://carpentry-liu.github.io/awesome-astra-3d/cases/meng-saltmere/) | Meng To / @MengTo | 演示入口 · 完整视频 |
-| [亚洲一号：圆筒太空城全景 / Asia One: A Panoramic Space City from The Three-Body Problem](https://carpentry-liu.github.io/awesome-astra-3d/cases/w1379-asia-one-space-city/) | w1379 | 演示入口 |
+| [亚洲一号：圆筒太空城全景 / Asia One: A Panoramic Space City from The Three-Body Problem](https://carpentry-liu.github.io/awesome-astra-3d/cases/w1379-asia-one-space-city/) | w1379 | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
 | [EVA 场景制作：同一机械参考的两版短片 / Two 3D Reinterpretations of an Evangelion-Inspired Scene](https://carpentry-liu.github.io/awesome-astra-3d/cases/photogarrido-eva-recreation/) | David Garrido / @PhotoGarrido | 完整视频 |
 | [严岛潮汐：同题制作日落中的红鸟居 / Itsukushima at Sunset: Two Takes on the Floating Torii](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-itsukushima-tide/) | Teddy / @teddyaisi | 完整视频 |
 | [同题重建游戏房屋：Astra 与 GLM-5.4 / One Game-House Brief, with Astra and GLM-5.4](https://carpentry-liu.github.io/awesome-astra-3d/cases/dagou-glm-astra-building/) | 人工大黑 | 作者展示 |

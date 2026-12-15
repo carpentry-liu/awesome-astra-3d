@@ -1,5 +1,5 @@
 {
-  "observedAt": "2026-12-14",
+  "observedAt": "2026-12-15",
   "officialSources": [
     "https://developers.openai.com/showcase/all",
     "https://developers.openai.com/api/docs/models/gpt-6-astra"
@@ -26457,6 +26457,219 @@
       "newMediaFiles": 26,
       "newMediaBytes": 1093238254,
       "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-14"
+    },
+    {
+      "observedAt": "2026-12-15",
+      "timezone": "Asia/Shanghai",
+      "round": "daily",
+      "baselineCommit": "8c1a5331305bdc1b32041b9292da4404840f424b",
+      "baselineCount": 846,
+      "resultingCount": 863,
+      "addedCaseIds": [
+        "norio-kamakura-crossing",
+        "heavenly-palace-corridor",
+        "ashraf-browser-vfx",
+        "jinyu-skeleton-watch",
+        "giza-pyramid-descent",
+        "blender-frog-no-more",
+        "shmopix-polar-study",
+        "gis-harbin-ice-city",
+        "everest-descent",
+        "tang-hanyuan-hall",
+        "creo-parallel-platform",
+        "floorplan-folding-home",
+        "qishan-campus-sunset",
+        "chengdu-university-aerial",
+        "shanxi-cyber-city",
+        "nanjing-ming-palace",
+        "tokyo-edo-castle"
+      ],
+      "updatedCaseIds": [
+        "stefan-metahuman-sailor",
+        "hu-four-3d-worlds",
+        "w1379-asia-one-space-city",
+        "meng-threejs-turn-based-fable",
+        "duckett-boo-mas-fable",
+        "nanami-davinci-mechanics-fable",
+        "mengto-dark-fantasy-fable",
+        "lummox-alpine-lake-comparison",
+        "agentsky-steampunk-clock-tower",
+        "kongo-charakuru-vrm-workflow",
+        "machikita-orbit-lab",
+        "fornhere-three-d-comparison"
+      ],
+      "removedCaseIds": [],
+      "observations": [
+        {
+          "id": "norio-kamakura-crossing",
+          "sourceUrl": "https://x.com/norio/status/2132530014067609654",
+          "sourceDate": "2026-12-15",
+          "modelLabel": "GPT-6.3 Astra · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "heavenly-palace-corridor",
+          "sourceUrl": "https://www.bilibili.com/video/BV1gmUPzqEvq/",
+          "sourceDate": "2026-12-15",
+          "modelLabel": "GPT-6.3 Astra · Blender · Unreal Engine 5.9",
+          "group": "astra"
+        },
+        {
+          "id": "ashraf-browser-vfx",
+          "sourceUrl": "https://x.com/MohammedAshraf/status/2132580143944319407",
+          "sourceDate": "2026-12-15",
+          "modelLabel": "GPT-6.3 Astra · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "jinyu-skeleton-watch",
+          "sourceUrl": "https://www.bilibili.com/video/BV1RBUPzkEM9/",
+          "sourceDate": "2026-12-15",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "giza-pyramid-descent",
+          "sourceUrl": "https://www.bilibili.com/video/BV1TVUKzBE2T/",
+          "sourceDate": "2026-12-15",
+          "modelLabel": "GPT-6.3 Astra · Blender Python · Cycles",
+          "group": "astra"
+        },
+        {
+          "id": "blender-frog-no-more",
+          "sourceUrl": "https://www.bilibili.com/video/BV18YUTzCEnP/",
+          "sourceDate": "2026-12-15",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "shmopix-polar-study",
+          "sourceUrl": "https://x.com/shmopixbzn/status/2132580779712557136",
+          "sourceDate": "2026-12-15",
+          "modelLabel": "GPT-6.3 Astra · Blender · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "gis-harbin-ice-city",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Q1UKz1Eow/",
+          "sourceDate": "2026-12-15",
+          "modelLabel": "GPT-6.3 Astra · 三维场景",
+          "group": "astra"
+        },
+        {
+          "id": "everest-descent",
+          "sourceUrl": "https://www.bilibili.com/video/BV1f4UwzGEGh/",
+          "sourceDate": "2026-12-15",
+          "modelLabel": "GPT-6.3 Astra · 高程数据",
+          "group": "astra"
+        },
+        {
+          "id": "tang-hanyuan-hall",
+          "sourceUrl": "https://www.bilibili.com/video/BV1e3UczeE6F/",
+          "sourceDate": "2026-12-15",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "creo-parallel-platform",
+          "sourceUrl": "https://www.bilibili.com/video/BV1X3CRzvEcd/",
+          "sourceDate": "2026-12-15",
+          "modelLabel": "GPT-6.3 Astra · Creo 13 · EngiAxis",
+          "group": "astra"
+        },
+        {
+          "id": "floorplan-folding-home",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Q6UwzYEjm/",
+          "sourceDate": "2026-12-15",
+          "modelLabel": "GPT-6.3 Astra · Blender · Codex",
+          "group": "astra"
+        },
+        {
+          "id": "qishan-campus-sunset",
+          "sourceUrl": "https://www.bilibili.com/video/BV1ACUNzFE6Q/",
+          "sourceDate": "2026-12-15",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "chengdu-university-aerial",
+          "sourceUrl": "https://www.bilibili.com/video/BV1CZUPzfEZx/",
+          "sourceDate": "2026-12-15",
+          "modelLabel": "GPT-6.3 Astra · GIS",
+          "group": "astra"
+        },
+        {
+          "id": "shanxi-cyber-city",
+          "sourceUrl": "https://www.bilibili.com/video/BV1aaUTz5EwT/",
+          "sourceDate": "2026-12-15",
+          "modelLabel": "GPT-6.3 Astra · 三维场景",
+          "group": "astra"
+        },
+        {
+          "id": "nanjing-ming-palace",
+          "sourceUrl": "https://www.bilibili.com/video/BV1U6UFzREUD/",
+          "sourceDate": "2026-12-15",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "tokyo-edo-castle",
+          "sourceUrl": "https://www.bilibili.com/video/BV1wyUNzbEDY/",
+          "sourceDate": "2026-12-15",
+          "modelLabel": "GPT-6.3 Astra · 三维场景",
+          "group": "astra"
+        }
+      ],
+      "queries": [
+        "GPT-6.3 Astra in 3D, Blender, Three.js, Unreal Engine and CAD",
+        "Claude Code production and comparisons",
+        "Asia One primary sources from w1379"
+      ],
+      "discoverySources": [
+        "https://lab.finiyang.com/demos.json",
+        "https://madewiththreejs.com/",
+        "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/games.md",
+        "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/3d.md",
+        "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/README.md",
+        "https://raw.githubusercontent.com/coolbat/awesome-gpt-6-3-astra/main/README.md",
+        "https://trymodel.chat/zh-tw/blog/gpt-6-3-astra-3d-threejs-blender",
+        "https://aihot.news/all",
+        "https://xzhishu.com/hot",
+        "https://raw.githubusercontent.com/yihui-dev/awesome-gpt-astra-6-3/main/README.md",
+        "https://raw.githubusercontent.com/dataelement/awesome-gpt-6.3-astra/main/README.md",
+        "https://www.douyin.com/search/GPT-6.3%20Astra",
+        "https://runblob.io/en/models/chatgpt-image-2-6-gif-sunburst",
+        "https://www.xiaohongshu.com/search_result?keyword=GPT-6.3%20Astra%20Blender",
+        "https://www.reddit.com/r/TopologyAI/new/",
+        "https://www.segmind.com/%40shrey/gpt-image-2-6",
+        "https://frameloop.ai/research/gpt-image-2-6-vs-2-5-comprehensive-benchmark",
+        "https://fablelist.000ooo.ooo/",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.3+Astra&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+6.3+Blender&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+%E4%B8%89%E7%BB%B4&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.3+%E7%BA%AF%E4%BB%A3%E7%A0%81&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Fable+5.2+%E4%B8%89%E7%BB%B4&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3astra&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+3D+%E6%B8%B8%E6%88%8F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+Blender%E5%BB%BA%E6%A8%A1&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Claude+Code+3D&order=pubdate&page=1",
+        "https://api.github.com/search/repositories?q=GPT-6.3+Astra+Blender+created%3A2026-12-15&sort=updated&per_page=20",
+        "https://api.github.com/search/repositories?q=Fable+5.2+game+created%3A2026-12-15&sort=updated&per_page=20",
+        "https://api.github.com/search/repositories?q=Astra+Three.js+created%3A2026-12-15&sort=updated&per_page=20",
+        "https://github.com/carpentry-liu/awesome-astra-3d/issues/29",
+        "https://github.com/w1379/Asia-One",
+        "https://github.com/w1379/Asia-One/blob/main/PROMPTS.md"
+      ],
+      "notes": [
+        "Three X author recordings, fourteen Bilibili videos. A repeat of a previously covered subject was deferred.",
+        "Seven Claude Code production workflows and four comparison entries. Excluded nickname-only mentions and unrelated experiments.",
+        "Issue #29 adds the Blender build repository and two original prompts. Existing publication and addition dates retained."
+      ],
+      "completeSourceClips": 3,
+      "newGifWorks": 0,
+      "newMediaFiles": 6,
+      "newMediaBytes": 167529218,
+      "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-15"
     }
   ]
 }

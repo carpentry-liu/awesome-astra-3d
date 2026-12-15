@@ -5,10 +5,13 @@ import './generate-catalog.mjs';
 const needsCompatibleRuntime =
   process.platform === 'win32' &&
   Number(process.versions.node.split('.')[0]) >= 24;
+// npm run build supplies the JS entry point, so Windows needs no command shell.
+const npmCli = process.env.npm_execpath;
 const result = needsCompatibleRuntime
   ? spawnSync(
-      'npm.cmd',
+      npmCli ? process.execPath : 'npm.cmd',
       [
+        ...(npmCli ? [npmCli] : []),
         'exec',
         '--yes',
         '--package=node@22.22.0',
@@ -17,7 +20,7 @@ const result = needsCompatibleRuntime
         'node_modules/vinext/dist/cli.js',
         'build',
       ],
-      { stdio: 'inherit', shell: true },
+      { stdio: 'inherit', shell: !npmCli },
     )
   : spawnSync(process.execPath, ['node_modules/vinext/dist/cli.js', 'build'], {
       stdio: 'inherit',

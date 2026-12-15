@@ -1,5 +1,752 @@
 [
   {
+    "id": "norio-kamakura-crossing",
+    "group": "astra",
+    "title": "镰仓道口，海面升起一艘飞船",
+    "titleEn": "A Spaceship Rises off Kamakura",
+    "category": "程序化场景",
+    "modelLabel": "GPT-6.3 Astra · Three.js",
+    "summary": "夕阳落在江之电的铁轨上。镜头穿过道口望向海面，一艘巨舰突然破浪升空。作者还公开了搭建道口的基础提示词。",
+    "evidenceNote": "作者在本次录像中标明 GPT-6.3 Astra 和 Three.js，引用的上一帖列出照片参考、实时光照和沿海街景要求。原始任务描述的是道口场景。",
+    "outputType": [
+      "Three.js",
+      "实时光照",
+      "完整运行录像"
+    ],
+    "addedAt": "2026-12-15",
+    "observedAt": "2026-12-15",
+    "sourceDate": "2026-12-15",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "promptSummary": "参考照片，在 Three.js 中搭建江之电道口、沿海公路、架空电线和列车。作者公开了基础场景原文，后续飞船镜头的追加指令未列出。",
+    "promptUrl": "https://x.com/norio/status/2132485780388073814",
+    "repositoryUrl": null,
+    "demoUrl": null,
+    "videoUrl": "https://x.com/norio/status/2132530014067609654",
+    "promptAvailability": "full-prompt-on-source",
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "evidenceUrls": [],
+    "licenseNotes": "作品与原始媒体权利归作者。使用作者素材时遵循来源页的权利说明。",
+    "outcome": "showcase",
+    "author": "norio / @norio",
+    "platform": "X",
+    "sourceUrl": "https://x.com/norio/status/2132530014067609654",
+    "sourceAccess": "已核对原帖作者、发布日期及视频附件。完整原版与播放版均通过全长解码。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/norio-kamakura-crossing-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者录像第 11.89 秒。",
+    "archivedVideos": [
+      {
+        "label": "原帖完整录像",
+        "sourceUrl": "https://x.com/norio/status/2132530014067609654",
+        "posterUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/norio-kamakura-crossing-preview.jpg",
+        "playbackUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/norio-kamakura-crossing-1-web.mp4",
+        "downloadUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/norio-kamakura-crossing-1-original.mp4",
+        "durationSeconds": 41.0,
+        "bytes": 28453898,
+        "sha256": "668554ff91cc6aa58fdbe0cf9e9c1ac3bea5bb849767fa1f4013acc8cb2058f7"
+      }
+    ],
+    "platforms": [
+      "X"
+    ]
+  },
+  {
+    "id": "heavenly-palace-corridor",
+    "group": "astra",
+    "title": "天宫长廊，云海之上",
+    "titleEn": "A Palace Walk Above the Clouds",
+    "category": "建筑可视化",
+    "modelLabel": "GPT-6.3 Astra · Blender · Unreal Engine 5.9",
+    "summary": "镜头贴着深色木栏越过一排朱柱，从长廊望出去，层叠的屋檐浮在云海之上。",
+    "evidenceNote": "作者在影片说明中同时列出 GPT-6.3 Astra、Blender 与 Unreal Engine 5.9，并注明场景灵感来源。",
+    "outputType": [
+      "Blender",
+      "Unreal Engine"
+    ],
+    "addedAt": "2026-12-15",
+    "observedAt": "2026-12-15",
+    "sourceDate": "2026-12-15",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "promptSummary": null,
+    "promptUrl": null,
+    "repositoryUrl": null,
+    "demoUrl": null,
+    "videoUrl": "https://www.bilibili.com/video/BV1gmUPzqEvq/",
+    "promptAvailability": "not-found",
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "evidenceUrls": [
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1gmUPzqEvq"
+    ],
+    "licenseNotes": "作品与原始媒体权利归作者。使用作者素材时遵循来源页的权利说明。",
+    "outcome": "showcase",
+    "author": "辣椒油chilioils",
+    "platform": "Bilibili",
+    "sourceUrl": "https://www.bilibili.com/video/BV1gmUPzqEvq/",
+    "sourceAccess": "原作者视频页已在 Chrome 核对，可直接起播。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/heavenly-palace-corridor-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者录像第 5.3 秒。",
+    "platforms": [
+      "Bilibili"
+    ]
+  },
+  {
+    "id": "ashraf-browser-vfx",
+    "group": "astra",
+    "title": "瀑布峡谷里的实时特效",
+    "titleEn": "Real-time Effects in a Waterfall Arena",
+    "category": "3D 游戏",
+    "modelLabel": "GPT-6.3 Astra · Three.js",
+    "summary": "瀑布围成一座露天舞台。角色移动时，彩色拖尾、地表波纹和光柱依次亮起。",
+    "evidenceNote": "作者在原帖明确标注 GPT-6.3 Astra 和 Three.js，测试浏览器游戏特效。角色与场景资产的来源未披露。",
+    "outputType": [
+      "Three.js",
+      "实时特效",
+      "完整运行录像"
+    ],
+    "addedAt": "2026-12-15",
+    "observedAt": "2026-12-15",
+    "sourceDate": "2026-12-15",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "promptSummary": null,
+    "promptUrl": null,
+    "repositoryUrl": null,
+    "demoUrl": null,
+    "videoUrl": "https://x.com/MohammedAshraf/status/2132580143944319407",
+    "promptAvailability": "not-found",
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "evidenceUrls": [],
+    "licenseNotes": "作品与原始媒体权利归作者。使用作者素材时遵循来源页的权利说明。",
+    "outcome": "showcase",
+    "author": "Mohamed Ashraf / @MohammedAshraf",
+    "platform": "X",
+    "sourceUrl": "https://x.com/MohammedAshraf/status/2132580143944319407",
+    "sourceAccess": "已核对原帖作者、发布日期及视频附件。完整原版与播放版均通过全长解码。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/ashraf-browser-vfx-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者录像第 69.6 秒。",
+    "archivedVideos": [
+      {
+        "label": "原帖完整录像",
+        "sourceUrl": "https://x.com/MohammedAshraf/status/2132580143944319407",
+        "posterUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/ashraf-browser-vfx-preview.jpg",
+        "playbackUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/ashraf-browser-vfx-1-web.mp4",
+        "downloadUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/ashraf-browser-vfx-1-original.mp4",
+        "durationSeconds": 87.0,
+        "bytes": 118032456,
+        "sha256": "3355f41b986371d65b25a9f600b5d43e8a706b3f9126a61f7546f69d0e73b77b"
+      }
+    ],
+    "platforms": [
+      "X"
+    ]
+  },
+  {
+    "id": "jinyu-skeleton-watch",
+    "group": "astra",
+    "title": "JinYu 01 镂空腕表与幕后拆解",
+    "titleEn": "JinYu 01 Watch and Lighting Breakdown",
+    "category": "产品与角色",
+    "modelLabel": "GPT-6.3 Astra · Blender",
+    "summary": "一道高光从弧面表镜滑到表冠。第一段展示腕表成片，第二段拆解机芯装配、材质布光、运镜和后期。",
+    "evidenceNote": "作者在标题标明 Blender 和 6.3 Astra。制作过程用最终工程重新录制，分层装配为演示动画。",
+    "outputType": [
+      "Blender",
+      "产品动画"
+    ],
+    "addedAt": "2026-12-15",
+    "observedAt": "2026-12-15",
+    "sourceDate": "2026-12-15",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "promptSummary": null,
+    "promptUrl": null,
+    "repositoryUrl": null,
+    "demoUrl": null,
+    "videoUrl": "https://www.bilibili.com/video/BV1RBUPzkEM9/",
+    "promptAvailability": "not-found",
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "evidenceUrls": [
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1RBUPzkEM9"
+    ],
+    "licenseNotes": "作品与原始媒体权利归作者。使用作者素材时遵循来源页的权利说明。",
+    "outcome": "showcase",
+    "author": "JinYu_emm",
+    "platform": "Bilibili",
+    "sourceUrl": "https://www.bilibili.com/video/BV1RBUPzkEM9/",
+    "sourceAccess": "在 Chrome 验证首段成片可播放。作者在原站分 P 列出第二段 Blender 制作过程。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/jinyu-skeleton-watch-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者录像第 4.6 秒。",
+    "platforms": [
+      "Bilibili"
+    ]
+  },
+  {
+    "id": "giza-pyramid-descent",
+    "group": "astra",
+    "title": "穿过吉萨工地，走进国王墓室",
+    "titleEn": "Through Giza to the King's Chamber",
+    "category": "建筑可视化",
+    "modelLabel": "GPT-6.3 Astra · Blender Python · Cycles",
+    "summary": "从河边的石料转运开始，镜头沿坡道爬上施工中的金字塔，再钻进狭窄通道探访国王墓室。",
+    "evidenceNote": "作者说明使用公开高程数据，交由 Astra 编写 Blender Python 建模程序并用 Cycles 渲染。影片是对古代场景的创作性复原。",
+    "outputType": [
+      "Blender Python",
+      "Cycles"
+    ],
+    "addedAt": "2026-12-15",
+    "observedAt": "2026-12-15",
+    "sourceDate": "2026-12-15",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "promptSummary": null,
+    "promptUrl": null,
+    "repositoryUrl": null,
+    "demoUrl": null,
+    "videoUrl": "https://www.bilibili.com/video/BV1TVUKzBE2T/",
+    "promptAvailability": "not-found",
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "evidenceUrls": [
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1TVUKzBE2T"
+    ],
+    "licenseNotes": "作品与原始媒体权利归作者。使用作者素材时遵循来源页的权利说明。",
+    "outcome": "showcase",
+    "author": "kk和一群搭子",
+    "platform": "Bilibili",
+    "sourceUrl": "https://www.bilibili.com/video/BV1TVUKzBE2T/",
+    "sourceAccess": "原作者视频页已在 Chrome 核对，可直接起播。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/giza-pyramid-descent-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者录像第 35.6 秒。",
+    "platforms": [
+      "Bilibili"
+    ]
+  },
+  {
+    "id": "blender-frog-no-more",
+    "group": "astra",
+    "title": "当奶蛙决定不再正常",
+    "titleEn": "When Naiwa Breaks the Routine",
+    "category": "角色与动画",
+    "modelLabel": "GPT-6.3 Astra · Blender",
+    "summary": "黄色小蛙站在水面上的莲花间，画面随后切到灯笼映红的街道和整齐起舞的角色群。",
+    "evidenceNote": "作者在视频标题注明 GPT-6.3 Astra、代码建模动画与 Blender 工作流，迭代时长为作者自述。",
+    "outputType": [
+      "Blender",
+      "角色动画"
+    ],
+    "addedAt": "2026-12-15",
+    "observedAt": "2026-12-15",
+    "sourceDate": "2026-12-15",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "promptSummary": null,
+    "promptUrl": null,
+    "repositoryUrl": null,
+    "demoUrl": null,
+    "videoUrl": "https://www.bilibili.com/video/BV18YUTzCEnP/",
+    "promptAvailability": "not-found",
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "evidenceUrls": [
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV18YUTzCEnP"
+    ],
+    "licenseNotes": "作品与原始媒体权利归作者。使用作者素材时遵循来源页的权利说明。",
+    "outcome": "showcase",
+    "author": "绘梨衣SakuraQwQ",
+    "platform": "Bilibili",
+    "sourceUrl": "https://www.bilibili.com/video/BV18YUTzCEnP/",
+    "sourceAccess": "原作者视频页已在 Chrome 核对，可直接起播。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/blender-frog-no-more-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者录像第 75.4 秒。",
+    "platforms": [
+      "Bilibili"
+    ]
+  },
+  {
+    "id": "shmopix-polar-study",
+    "group": "astra",
+    "title": "极地队员的两套建模路线",
+    "titleEn": "A Polar Explorer in Blender and Three.js",
+    "category": "产品与角色",
+    "modelLabel": "GPT-6.3 Astra · Blender · Three.js",
+    "summary": "两名极地队员并排转身，从兜帽绒毛、面罩看到裤脚与鞋带，再切到线框观察网格密度。",
+    "evidenceNote": "作者把两侧分别标为 Astra 6.3 的 Blender 和 Three.js 输出。素材来源、用时与面数没有独立核验，画面仅作流程对照。",
+    "outputType": [
+      "Blender",
+      "Three.js",
+      "完整运行录像"
+    ],
+    "addedAt": "2026-12-15",
+    "observedAt": "2026-12-15",
+    "sourceDate": "2026-12-15",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "promptSummary": null,
+    "promptUrl": null,
+    "repositoryUrl": null,
+    "demoUrl": null,
+    "videoUrl": "https://x.com/shmopixbzn/status/2132580779712557136",
+    "promptAvailability": "not-found",
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "evidenceUrls": [],
+    "licenseNotes": "作品与原始媒体权利归作者。使用作者素材时遵循来源页的权利说明。",
+    "outcome": "showcase",
+    "author": "shmopix / @shmopixbzn",
+    "platform": "X",
+    "sourceUrl": "https://x.com/shmopixbzn/status/2132580779712557136",
+    "sourceAccess": "已核对原帖作者、发布日期及视频附件。完整原版与播放版均通过全长解码。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/shmopix-polar-study-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者录像第 5.51 秒。",
+    "archivedVideos": [
+      {
+        "label": "原帖完整录像",
+        "sourceUrl": "https://x.com/shmopixbzn/status/2132580779712557136",
+        "posterUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/shmopix-polar-study-preview.jpg",
+        "playbackUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/shmopix-polar-study-1-web.mp4",
+        "downloadUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/shmopix-polar-study-1-original.mp4",
+        "durationSeconds": 19.0,
+        "bytes": 8807011,
+        "sha256": "a55a23ee9023781191ef8e23caac22caa82e4fbee30b07a84777d399eb6464ad"
+      }
+    ],
+    "platforms": [
+      "X"
+    ]
+  },
+  {
+    "id": "gis-harbin-ice-city",
+    "group": "astra",
+    "title": "从宣传图走进哈尔滨冰雪大世界",
+    "titleEn": "Harbin Ice City from an Event Poster",
+    "category": "建筑可视化",
+    "modelLabel": "GPT-6.3 Astra · 三维场景",
+    "summary": "从一张活动宣传图出发，把冰塔、发光的楼阁和水面倒影放进同一座可切换视角的园区。",
+    "evidenceNote": "作者在标题及简介中注明以宣传图为参考交给 GPT-6.3 Astra 生成三维渲染场景。",
+    "outputType": [
+      "三维园区",
+      "夜景渲染"
+    ],
+    "addedAt": "2026-12-15",
+    "observedAt": "2026-12-15",
+    "sourceDate": "2026-12-15",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "promptSummary": null,
+    "promptUrl": null,
+    "repositoryUrl": null,
+    "demoUrl": null,
+    "videoUrl": "https://www.bilibili.com/video/BV1Q1UKz1Eow/",
+    "promptAvailability": "not-found",
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "evidenceUrls": [
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1Q1UKz1Eow"
+    ],
+    "licenseNotes": "作品与原始媒体权利归作者。使用作者素材时遵循来源页的权利说明。",
+    "outcome": "showcase",
+    "author": "GIS小呲花",
+    "platform": "Bilibili",
+    "sourceUrl": "https://www.bilibili.com/video/BV1Q1UKz1Eow/",
+    "sourceAccess": "原作者视频页已在 Chrome 核对，可直接起播。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/gis-harbin-ice-city-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者录像第 25.1 秒。",
+    "platforms": [
+      "Bilibili"
+    ]
+  },
+  {
+    "id": "everest-descent",
+    "group": "astra",
+    "title": "珠峰东南山脊一镜速降",
+    "titleEn": "A Continuous Descent of Everest",
+    "category": "程序化场景",
+    "modelLabel": "GPT-6.3 Astra · 高程数据",
+    "summary": "第一人称视角贴着积雪和岩壁向下移动。作者把实测高程数据变成数字山体，用虚拟骑行串起整条山脊。",
+    "evidenceNote": "作者标明 GPT-6.3 Astra，并列出改编的 Pléiades 数字高程模型及数据出处。画面为模拟视角。",
+    "outputType": [
+      "DEM",
+      "第一人称动画"
+    ],
+    "addedAt": "2026-12-15",
+    "observedAt": "2026-12-15",
+    "sourceDate": "2026-12-15",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "promptSummary": null,
+    "promptUrl": null,
+    "repositoryUrl": null,
+    "demoUrl": null,
+    "videoUrl": "https://www.bilibili.com/video/BV1f4UwzGEGh/",
+    "promptAvailability": "not-found",
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "evidenceUrls": [
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1f4UwzGEGh"
+    ],
+    "licenseNotes": "作品与原始媒体权利归作者。使用作者素材时遵循来源页的权利说明。",
+    "outcome": "showcase",
+    "author": "椒盐面包蟹",
+    "platform": "Bilibili",
+    "sourceUrl": "https://www.bilibili.com/video/BV1f4UwzGEGh/",
+    "sourceAccess": "原作者视频页已在 Chrome 核对，可直接起播。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/everest-descent-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者录像第 25.1 秒。",
+    "platforms": [
+      "Bilibili"
+    ]
+  },
+  {
+    "id": "tang-hanyuan-hall",
+    "group": "astra",
+    "title": "从高台步入大唐含元殿",
+    "titleEn": "Inside the Tang Dynasty Hanyuan Hall",
+    "category": "建筑可视化",
+    "modelLabel": "GPT-6.3 Astra · Blender",
+    "summary": "镜头降到人眼高度，穿过朱柱间的门洞，绕到七扇山水屏风背后，再回望殿前高台。",
+    "evidenceNote": "作者说明用 GPT-6.3 Astra 编写 Blender 代码，将门板改为可以穿越的门洞。柱网与台基参考遗址资料。",
+    "outputType": [
+      "Blender",
+      "第一人称漫游"
+    ],
+    "addedAt": "2026-12-15",
+    "observedAt": "2026-12-15",
+    "sourceDate": "2026-12-15",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "promptSummary": null,
+    "promptUrl": null,
+    "repositoryUrl": null,
+    "demoUrl": null,
+    "videoUrl": "https://www.bilibili.com/video/BV1e3UczeE6F/",
+    "promptAvailability": "not-found",
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "evidenceUrls": [
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1e3UczeE6F"
+    ],
+    "licenseNotes": "作品与原始媒体权利归作者。使用作者素材时遵循来源页的权利说明。",
+    "outcome": "showcase",
+    "author": "_不是小火龙",
+    "platform": "Bilibili",
+    "sourceUrl": "https://www.bilibili.com/video/BV1e3UczeE6F/",
+    "sourceAccess": "原作者视频页已在 Chrome 核对，可直接起播。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/tang-hanyuan-hall-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者录像第 11.2 秒。",
+    "platforms": [
+      "Bilibili"
+    ]
+  },
+  {
+    "id": "creo-parallel-platform",
+    "group": "astra",
+    "title": "Creo 里的 289 零件并联平台",
+    "titleEn": "A 289-Part Parallel Platform in Creo",
+    "category": "CAD / Blender",
+    "modelLabel": "GPT-6.3 Astra · Creo 13 · EngiAxis",
+    "summary": "看机构从分散的零件变成上下两块平台和多组连杆，再从顶视图检查安装位置。",
+    "evidenceNote": "作者标明使用 EngiAxis Connector 与 Creo MCP 连接 GPT-6.3 Astra 和 Creo 13。零件数来自作者，未核验工程可制造性。",
+    "outputType": [
+      "Creo 13",
+      "机械装配"
+    ],
+    "addedAt": "2026-12-15",
+    "observedAt": "2026-12-15",
+    "sourceDate": "2026-12-15",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "promptSummary": null,
+    "promptUrl": null,
+    "repositoryUrl": null,
+    "demoUrl": null,
+    "videoUrl": "https://www.bilibili.com/video/BV1X3CRzvEcd/",
+    "promptAvailability": "not-found",
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "evidenceUrls": [
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1X3CRzvEcd"
+    ],
+    "licenseNotes": "作品与原始媒体权利归作者。使用作者素材时遵循来源页的权利说明。",
+    "outcome": "showcase",
+    "author": "去飞GoFly",
+    "platform": "Bilibili",
+    "sourceUrl": "https://www.bilibili.com/video/BV1X3CRzvEcd/",
+    "sourceAccess": "原作者视频页已在 Chrome 核对，可直接起播。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/creo-parallel-platform-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者录像第 156.8 秒。",
+    "platforms": [
+      "Bilibili"
+    ]
+  },
+  {
+    "id": "floorplan-folding-home",
+    "group": "astra",
+    "title": "纸上有风，从平面图到一间家",
+    "titleEn": "A Home Unfolds from a Floor Plan",
+    "category": "建筑与室内",
+    "modelLabel": "GPT-6.3 Astra · Blender · Codex",
+    "summary": "房间从平面图里立起来。镜头从空房间移到沙发旁，把毯子的褶皱、书本和窗边的植物留在近景。",
+    "evidenceNote": "视频标题写明 GPT-6.3 Astra。作者将作品标为 Blender 动画，并说明 Codex 参与制作与投稿。",
+    "outputType": [
+      "Blender",
+      "室内动画"
+    ],
+    "addedAt": "2026-12-15",
+    "observedAt": "2026-12-15",
+    "sourceDate": "2026-12-15",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "promptSummary": null,
+    "promptUrl": null,
+    "repositoryUrl": null,
+    "demoUrl": null,
+    "videoUrl": "https://www.bilibili.com/video/BV1Q6UwzYEjm/",
+    "promptAvailability": "not-found",
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "evidenceUrls": [
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1Q6UwzYEjm"
+    ],
+    "licenseNotes": "作品与原始媒体权利归作者。使用作者素材时遵循来源页的权利说明。",
+    "outcome": "showcase",
+    "author": "丶复活的炎头队长",
+    "platform": "Bilibili",
+    "sourceUrl": "https://www.bilibili.com/video/BV1Q6UwzYEjm/",
+    "sourceAccess": "原作者视频页已在 Chrome 核对，可直接起播。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/floorplan-folding-home-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者录像第 42.6 秒。",
+    "platforms": [
+      "Bilibili"
+    ]
+  },
+  {
+    "id": "qishan-campus-sunset",
+    "group": "astra",
+    "title": "旗山向晚，图书馆的最后一道光",
+    "titleEn": "Qishan Campus at Dusk",
+    "category": "建筑可视化",
+    "modelLabel": "GPT-6.3 Astra · Blender",
+    "summary": "又玄图书馆从悬空的楼板开始逐层装配。镜头绕行福建师范大学旗山校区，黄昏再从湖边望向同一座楼。",
+    "evidenceNote": "作者说明使用 Astra 和 Blender 搭建校园地标，开场用红色标明装配中的部件。",
+    "outputType": [
+      "Blender",
+      "校园漫游"
+    ],
+    "addedAt": "2026-12-15",
+    "observedAt": "2026-12-15",
+    "sourceDate": "2026-12-15",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "promptSummary": null,
+    "promptUrl": null,
+    "repositoryUrl": null,
+    "demoUrl": null,
+    "videoUrl": "https://www.bilibili.com/video/BV1ACUNzFE6Q/",
+    "promptAvailability": "not-found",
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "evidenceUrls": [
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1ACUNzFE6Q"
+    ],
+    "licenseNotes": "作品与原始媒体权利归作者。使用作者素材时遵循来源页的权利说明。",
+    "outcome": "showcase",
+    "author": "原来想错了",
+    "platform": "Bilibili",
+    "sourceUrl": "https://www.bilibili.com/video/BV1ACUNzFE6Q/",
+    "sourceAccess": "原作者视频页已在 Chrome 核对，可直接起播。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/qishan-campus-sunset-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者录像第 33.6 秒。",
+    "platforms": [
+      "Bilibili"
+    ]
+  },
+  {
+    "id": "chengdu-university-aerial",
+    "group": "astra",
+    "title": "从遥感影像重建成都理工大学东区",
+    "titleEn": "Mapping Chengdu University of Technology",
+    "category": "建筑可视化",
+    "modelLabel": "GPT-6.3 Astra · GIS",
+    "summary": "卫星底图、路网和建筑轮廓依次展开。镜头从校园白模移到秋色中的图书馆，再降到街道高度。",
+    "evidenceNote": "标题标注 Astra 6.3。作者列出遥感影像与矢量数据输入，并展示屋顶校核、图层分解和多种光照条件。",
+    "outputType": [
+      "GIS",
+      "校园建模"
+    ],
+    "addedAt": "2026-12-15",
+    "observedAt": "2026-12-15",
+    "sourceDate": "2026-12-15",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "promptSummary": null,
+    "promptUrl": null,
+    "repositoryUrl": null,
+    "demoUrl": null,
+    "videoUrl": "https://www.bilibili.com/video/BV1CZUPzfEZx/",
+    "promptAvailability": "not-found",
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "evidenceUrls": [
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1CZUPzfEZx"
+    ],
+    "licenseNotes": "作品与原始媒体权利归作者。使用作者素材时遵循来源页的权利说明。",
+    "outcome": "showcase",
+    "author": "GIS荟-集思荟",
+    "platform": "Bilibili",
+    "sourceUrl": "https://www.bilibili.com/video/BV1CZUPzfEZx/",
+    "sourceAccess": "原作者视频页已在 Chrome 核对，可直接起播。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/chengdu-university-aerial-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者录像第 44.6 秒。",
+    "platforms": [
+      "Bilibili"
+    ]
+  },
+  {
+    "id": "shanxi-cyber-city",
+    "group": "astra",
+    "title": "赛博山西，霓虹下的古街",
+    "titleEn": "Cyber Shanxi in Neon",
+    "category": "程序化场景",
+    "modelLabel": "GPT-6.3 Astra · 三维场景",
+    "summary": "彩色招牌映在潮湿的街面上。画面切回灰色场景，可以对比屋檐、台阶与招牌在上色前的层次。",
+    "evidenceNote": "作者在视频标题注明 GPT-6.3 Astra，录像含彩色场景与灰模。具体制作工具未披露。",
+    "outputType": [
+      "街景",
+      "灰模对照"
+    ],
+    "addedAt": "2026-12-15",
+    "observedAt": "2026-12-15",
+    "sourceDate": "2026-12-15",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "promptSummary": null,
+    "promptUrl": null,
+    "repositoryUrl": null,
+    "demoUrl": null,
+    "videoUrl": "https://www.bilibili.com/video/BV1aaUTz5EwT/",
+    "promptAvailability": "not-found",
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "evidenceUrls": [
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaUTz5EwT"
+    ],
+    "licenseNotes": "作品与原始媒体权利归作者。使用作者素材时遵循来源页的权利说明。",
+    "outcome": "showcase",
+    "author": "厚深AI",
+    "platform": "Bilibili",
+    "sourceUrl": "https://www.bilibili.com/video/BV1aaUTz5EwT/",
+    "sourceAccess": "原作者视频页已在 Chrome 核对，可直接起播。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/shanxi-cyber-city-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者录像第 7.6 秒。",
+    "platforms": [
+      "Bilibili"
+    ]
+  },
+  {
+    "id": "nanjing-ming-palace",
+    "group": "astra",
+    "title": "从平面布局到南京明故宫",
+    "titleEn": "Reconstructing Nanjing's Ming Palace",
+    "category": "建筑可视化",
+    "modelLabel": "GPT-6.3 Astra · Blender",
+    "summary": "先把几张宫城平面图放在一起看，再从群山与城墙之间俯瞰宫门、院落和层层展开的屋脊。",
+    "evidenceNote": "作者在简介中说明 ChatGPT 6.3 Astra 控制 Blender 建模与渲染，并分别披露配音和剪辑流程。",
+    "outputType": [
+      "Blender",
+      "建筑复原"
+    ],
+    "addedAt": "2026-12-15",
+    "observedAt": "2026-12-15",
+    "sourceDate": "2026-12-15",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "promptSummary": null,
+    "promptUrl": null,
+    "repositoryUrl": null,
+    "demoUrl": null,
+    "videoUrl": "https://www.bilibili.com/video/BV1U6UFzREUD/",
+    "promptAvailability": "not-found",
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "evidenceUrls": [
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1U6UFzREUD"
+    ],
+    "licenseNotes": "作品与原始媒体权利归作者。使用作者素材时遵循来源页的权利说明。",
+    "outcome": "showcase",
+    "author": "好奇漫步",
+    "platform": "Bilibili",
+    "sourceUrl": "https://www.bilibili.com/video/BV1U6UFzREUD/",
+    "sourceAccess": "原作者视频页已在 Chrome 核对，可直接起播。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/nanjing-ming-palace-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者录像第 65.2 秒。",
+    "platforms": [
+      "Bilibili"
+    ]
+  },
+  {
+    "id": "tokyo-edo-castle",
+    "group": "astra",
+    "title": "沿护城河俯瞰江户城",
+    "titleEn": "Edo Castle from Above",
+    "category": "建筑可视化",
+    "modelLabel": "GPT-6.3 Astra · 三维场景",
+    "summary": "镜头从上空越过河道、桥梁和成排街坊，观察密集的屋顶怎样围绕大块开敞空间展开。",
+    "evidenceNote": "发布者在标题注明 GPT-6.3 Astra 和江户城，未列出具体工具和史料，场景仅供视觉参考。",
+    "outputType": [
+      "城市建模",
+      "航拍视角"
+    ],
+    "addedAt": "2026-12-15",
+    "observedAt": "2026-12-15",
+    "sourceDate": "2026-12-15",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "promptSummary": null,
+    "promptUrl": null,
+    "repositoryUrl": null,
+    "demoUrl": null,
+    "videoUrl": "https://www.bilibili.com/video/BV1wyUNzbEDY/",
+    "promptAvailability": "not-found",
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "evidenceUrls": [
+      "https://api.bilibili.com/x/web-interface/view?bvid=BV1wyUNzbEDY"
+    ],
+    "licenseNotes": "作品与原始媒体权利归作者。使用作者素材时遵循来源页的权利说明。",
+    "outcome": "showcase",
+    "author": "Hakohi",
+    "platform": "Bilibili",
+    "sourceUrl": "https://www.bilibili.com/video/BV1wyUNzbEDY/",
+    "sourceAccess": "原作者视频页已在 Chrome 核对，可直接起播。",
+    "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/tokyo-edo-castle-preview.jpg",
+    "imageKind": "source-video-still",
+    "imageCaption": "本库截取自作者录像第 63.4 秒。",
+    "platforms": [
+      "Bilibili"
+    ]
+  },
+  {
     "id": "dotey-peach-blossom",
     "group": "astra",
     "title": "《桃花源记》走进四种实时三维画面",
@@ -2280,7 +3027,8 @@
     ],
     "platforms": [
       "X"
-    ]
+    ],
+    "claudeCode": "creation"
   },
   {
     "id": "sugargeddon-fable",
@@ -6636,7 +7384,8 @@
     "sourceAccess": "作者 B 站原片已在 Chrome 启动播放，399.64 秒录像通过全长解码。",
     "platforms": [
       "Bilibili"
-    ]
+    ],
+    "claudeCode": "creation"
   },
   {
     "id": "segmind-carved-dragon-sunburst",
@@ -11375,7 +12124,7 @@
     "category": "建筑可视化",
     "summary": "作者用 Codex 和 Blender 制作《三体》同人场景，沿滨水城市拍出一段漫游，并发布可切换机位的圆筒城全景。",
     "imageCaption": "w1379 录像封面中的渡船、河岸与圆筒结构。",
-    "evidenceNote": "作者在 B 站署名并说明 Codex 使用 GPT-6.2 Astra。项目页提供 360° 全景，视频记录城市群和两岸景观。",
+    "evidenceNote": "作者在 B 站署名并说明 Codex 使用 GPT-6.2 Astra。项目页提供 360° 全景，视频记录城市群和两岸景观。 作者在 GitHub 补充了 Codex 使用的 Blender Python 脚本、素材清单、构建步骤与两段原始提示词。",
     "outputType": [
       "Blender",
       "城市建模",
@@ -11383,7 +12132,7 @@
     ],
     "group": "astra",
     "addedAt": "2026-11-25",
-    "observedAt": "2026-11-25",
+    "observedAt": "2026-12-15",
     "secondaryPublishedAt": null,
     "promptExcerpt": null,
     "evidenceLevel": "author",
@@ -11391,23 +12140,32 @@
     "evidenceStatus": "explicit-astra",
     "sourceDate": "2026-11-24",
     "videoUrl": "https://www.bilibili.com/video/BV1YtyZzLEpY/",
-    "repositoryUrl": null,
+    "repositoryUrl": "https://github.com/w1379/Asia-One",
     "demoUrl": "https://w1379.com/asia-one/",
-    "promptUrl": null,
-    "promptSummary": null,
-    "evidenceUrls": [],
+    "promptUrl": "https://github.com/w1379/Asia-One/blob/main/PROMPTS.md",
+    "promptSummary": "第一段要求从圆筒轴心展现环绕城市。第二段根据初版调整街区密度、人物和城市设施的摆放。",
+    "evidenceUrls": [
+      "https://github.com/carpentry-liu/awesome-astra-3d/issues/29",
+      "https://github.com/w1379/Asia-One",
+      "https://github.com/w1379/Asia-One/blob/main/PROMPTS.md"
+    ],
     "outcome": "showcase",
-    "promptAvailability": "not-found",
+    "promptAvailability": "full-prompt-in-repository",
     "platform": "Bilibili",
     "sourceUrl": "https://www.bilibili.com/video/BV1YtyZzLEpY/",
     "author": "w1379",
     "imageUrl": "https://i0.hdslb.com/bfs/archive/1e365b14b5643cd1eaba18a0d605998b42098437.jpg",
     "imageKind": "video-poster",
-    "sourceAccess": "原作者发布页可播放。验证了 30.02 秒平台录像的完整文件和解码。 Chrome 实际渲染了作者发布的轴心联廊全景。",
+    "sourceAccess": "原作者发布页可播放。验证了 30.02 秒平台录像的完整文件和解码。 Chrome 实际渲染了作者发布的轴心联廊全景。 本次核对了作者公开的仓库说明与两段提示词原文，未重新运行建模脚本。",
     "platforms": [
       "Bilibili",
-      "独立站"
-    ]
+      "独立站",
+      "GitHub"
+    ],
+    "promptLinkLabel": {
+      "zh": "作者已公开两段原始提示词",
+      "en": "The creator has published both original prompts"
+    }
   },
   {
     "id": "photogarrido-eva-recreation",
@@ -15520,7 +16278,8 @@
     ],
     "platforms": [
       "X"
-    ]
+    ],
+    "claudeCode": "creation"
   },
   {
     "id": "omniakey-paper-fox-gif",
@@ -16324,7 +17083,8 @@
     "licenseNotes": "第三方作品与媒体保留各自权利。本库 MIT 许可适用于本库自身代码。",
     "demoUrl": "https://robinduckett.github.io/boo-mas/",
     "evidenceStatus": "explicit-fable",
-    "sourceAccess": "作者原帖、试玩地址与公开仓库相互印证；原帖录像下载后通过全长解码。 已实测进入第一夜、移动角色和触发 BOO。"
+    "sourceAccess": "作者原帖、试玩地址与公开仓库相互印证；原帖录像下载后通过全长解码。 已实测进入第一夜、移动角色和触发 BOO。",
+    "claudeCode": "creation"
   },
   {
     "id": "chris-underwater-stranded-fable",
@@ -17759,7 +18519,8 @@
     "evidenceLevel": "author",
     "evidenceStatus": "explicit-fable",
     "videoUrl": null,
-    "imageUrl": "https://raw.githubusercontent.com/coding-nanami/davinci-mechanics/main/docs/media/orni.jpg"
+    "imageUrl": "https://raw.githubusercontent.com/coding-nanami/davinci-mechanics/main/docs/media/orni.jpg",
+    "claudeCode": "creation"
   },
   {
     "id": "simonw-yonkers-fable",
@@ -17972,7 +18733,8 @@
         "sha256": "7aed024033160b9380383333aca67ef1f0f52e42cb1c219dfd6302cd3f7d3d07",
         "durationSeconds": 99.18
       }
-    ]
+    ],
+    "claudeCode": "creation"
   },
   {
     "id": "havis-racing-drone",
@@ -22367,7 +23129,8 @@
         "label": "Alpine Lake — Four Blender Workflow Comparison",
         "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2115164140381634561/img/xj8qMVIiK2YBa6e0.jpg"
       }
-    ]
+    ],
+    "claudeCode": "comparison"
   },
   {
     "id": "fatasia-within-gallery",
@@ -24757,7 +25520,8 @@
         "label": "The Midnight Meridian — Astra, Fable and DeepSeek Comparison",
         "posterUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2112137744931831808/pu/img/apBGUgWwwhBDvpd9.jpg"
       }
-    ]
+    ],
+    "claudeCode": "comparison"
   },
   {
     "id": "harry-koi-pond-comparison",
@@ -29424,7 +30188,8 @@
       "https://github.com/nanocle/Charakuru"
     ],
     "licenseNotes": "模型和图像保留作者及 Tripo 相关权利；未见本作品 VRM 再分发许可。Charakuru 是所用工具仓库，不是本实验的人物工程。",
-    "outcome": "作者报告 VRM 导出后可播放 14 tracks 动作；部件、骨骼计数与约 2.5 小时为作者记录。本库未取得角色文件、独立导出或复核绑定质量。原文引用的 Nano X 帖为工具更新，不计为本作者影片。"
+    "outcome": "作者报告 VRM 导出后可播放 14 tracks 动作；部件、骨骼计数与约 2.5 小时为作者记录。本库未取得角色文件、独立导出或复核绑定质量。原文引用的 Nano X 帖为工具更新，不计为本作者影片。",
+    "claudeCode": "creation"
   },
   {
     "id": "junya-agent-jp-citygen",
@@ -31492,7 +32257,8 @@
       "https://technewsradio.tokyo/lab/gpt6-vs-opus55/distribution-manifest.json"
     ],
     "licenseNotes": "作者公开网页、任务说明、静态分发文件与截图，未找到明确的复用许可。distribution-manifest 说明仅把 Three.js 本地依赖、Vite CSS 和根路径改为原生静态网页形式，原始提交未修改。图片外链作者站，作品与图片不受本库 MIT 覆盖。",
-    "outcome": "实际浏览器看到 Astra 天体场景，控制台 warn/error 为空；未逐项测试播放控制、移动端或独立复现，时间与费用仍为作者单次自报。"
+    "outcome": "实际浏览器看到 Astra 天体场景，控制台 warn/error 为空；未逐项测试播放控制、移动端或独立复现，时间与费用仍为作者单次自报。",
+    "claudeCode": "comparison"
   },
   {
     "id": "drleeworks-tensile-specimen",
@@ -31767,7 +32533,8 @@
       "https://github.com/fornhere/sonnet-vs-astra-benchmark/blob/main/testler/t6-kapadokya/astra/istem.txt"
     ],
     "licenseNotes": "原创项目采用 MIT；字体、贴图与 vendored Three.js 等第三方资产保留原许可。图片外链原作者仓库，不属于本库 MIT。",
-    "outcome": "两张 Astra 实际三维成品图已目视检查，公开源码与 Blender 工程路径已核对；未独立重跑生成或验证所有十八项结果。"
+    "outcome": "两张 Astra 实际三维成品图已目视检查，公开源码与 Blender 工程路径已核对；未独立重跑生成或验证所有十八项结果。",
+    "claudeCode": "comparison"
   },
   {
     "id": "tkada-jump-run",

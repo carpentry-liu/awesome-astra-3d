@@ -16,6 +16,8 @@
 
 ## 收录与下架
 
+模型记录在 `modelLabel`。仅在作者明确说明 Claude Code 用于制作或同题对照时，填写 `claudeCode` 为 `creation` 或 `comparison`，并在作品说明、署名工具或证据说明中注明出处。补资料保留原始 `addedAt`。若原作者希望用特定文字链接到原始提示词，可连同 `promptUrl` 提供中英文 `promptLinkLabel`。
+
 1. 回到原作者文章、帖子或仓库确认模型归属。跨平台转载、同一作品的多个阶段或合集不重复计数；混合流程逐项记录模型、资产与人工职责。
 2. 分开记录 `sourceDate`、`addedAt`、`observedAt`。首次发布日期无法确认时保持 null，仓库提交日或今天的收录日不能代替首发。
 3. 完整获取并实际查看成果图或录像。检查响应类型和文件内容，不能把 HTML 响应、输入参考图或宣传封面当作成果预览。作者演示有硬件限制时如实注明。
@@ -62,6 +64,12 @@ npm start
 当前只保留 README 使用的四张网站实拍与 `public/share.jpg`。截图更新时同步中英文引用和 [媒体说明](media/README.md)，确认分享封面一致，删除被替换且无当前消费者的旧图。素材不能用生成图替代真实页面；不提交本地迁移 README、缓存或构建产物。
 
 面向 `main` 的 PR 运行检查、lint 和 Pages 构建，并用 `git diff --exit-code --stat` 确认受控的派生文件已随源数据提交。PR 不下载视频、不部署，也没有 Pages 写权限。[Pages 工作流](../.github/workflows/pages.yml) 在推送 `main` 或手动发布时才获取并校验完整播放文件，再部署。部署后核对公开 JSON、双语详情、metadata、截图和媒体地址；必要时全量 GET 新视频并比对 hash。
+
+## 内容验证（2026-12-15）
+
+新增 17 件当日发布的 GPT-6.3 Astra 作品，目录共 863 件。3 段 X 录像分别保留完整原版和播放版，14 条 B 站视频在原站验证起播。核对 [媒体 Release](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-15) 的 23 个文件与 SHA-256。另按 [#29](https://github.com/carpentry-liu/awesome-astra-3d/issues/29) 补充《亚洲一号》建模仓库与两段提示词原文。
+
+新增 [GPT-6.3 Astra](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection) 与 [Claude Code](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code&order=newest#collection) 视图。前者 68 件，后者 7 件参与制作、4 件用于对照。详见 [F-0003 验证](features/F-0003-discovery/04-测试.md) 和 [本轮实拍](media/README.md)。
 
 ## 内容验证（2026-12-14）
 
