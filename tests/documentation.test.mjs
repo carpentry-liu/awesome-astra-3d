@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { existsSync, globSync, readFileSync } from 'node:fs';
 import test from 'node:test';
-import { CONTRIBUTING_URL, GUIDE_URLS, REPOSITORY_URL } from '../src/site.mjs';
+import { CONTRIBUTING_URL, GUIDE_URLS, REPOSITORY_URL } from '../src/lib/site.mjs';
 
 const root = new URL('../', import.meta.url);
 

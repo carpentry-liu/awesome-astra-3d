@@ -1,7 +1,7 @@
 /* oxlint-disable next/no-img-element -- Keep original GIF bytes and attribution. */
 import { useEffect, useState } from 'react';
-import type { AnimatedGif, Locale } from './catalog';
-import { messages } from './i18n';
+import type { AnimatedGif, Locale } from '@/lib/catalog';
+import { messages } from '@/lib/i18n';
 
 export function useGifPlayback() {
   // Keep SSR and hydration identical; start motion once the visitor's preference is known.

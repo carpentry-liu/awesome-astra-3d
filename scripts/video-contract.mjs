@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { REPOSITORY_URL, SITE_URL } from '../src/site.mjs';
+import { REPOSITORY_URL, SITE_URL } from '../src/lib/site.mjs';
 
 // Match the exact playback address to the audited recording and its delivery.
 export function resolveArchivedVideo(caseId, video, manifest) {

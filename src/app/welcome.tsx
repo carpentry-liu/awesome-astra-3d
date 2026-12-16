@@ -19,11 +19,11 @@ import {
   collectionHref,
   type CaseIndex,
   type Locale,
-} from '@/src/catalog';
-import { messages, workTitle } from '@/src/i18n';
+} from '@/lib/catalog';
+import { messages, workTitle } from '@/lib/i18n';
 
-import { videoTime } from '@/src/video-player';
-import { GUIDE_URLS, REPOSITORY_URL as github } from '@/src/site.mjs';
+import { videoTime } from '@/components/video-player';
+import { GUIDE_URLS, REPOSITORY_URL as github } from '@/lib/site.mjs';
 const spotlights = [
   {
     id: 'fatasia-within-gallery',

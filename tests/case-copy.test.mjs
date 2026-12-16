@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { readerStatus } from '../src/case-copy.ts';
+import { readerStatus } from '../src/lib/case-copy.ts';
 
 test('both detail renderers can translate stored statuses without exposing codes', () => {
   assert.equal(

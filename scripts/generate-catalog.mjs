@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { ASTRA_VERSIONS, collectionHref, latestAstraWorks, matchesGroup } from '../src/catalog.ts';
+import { ASTRA_VERSIONS, collectionHref, latestAstraWorks, matchesGroup } from '../src/lib/catalog.ts';
 import { prepareCatalog } from './catalog-index.mjs';
 import {
   casePath,

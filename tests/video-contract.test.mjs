@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
-import { SITE_URL } from '../src/site.mjs';
+import { SITE_URL } from '../src/lib/site.mjs';
 import { resolveArchivedVideo } from '../scripts/video-contract.mjs';
 
 const cases = JSON.parse(

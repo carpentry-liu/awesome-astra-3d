@@ -48,21 +48,21 @@ import {
   type Case,
   type CaseIndex,
   type Locale,
-} from '@/src/catalog';
-import { messages, categoryLabel, evidenceLabel, workTitle } from '@/src/i18n';
-import { readerStatus } from '@/src/case-copy';
-import { registerCatalogTool } from '@/src/webmcp';
-import casesData from '@/data/catalog-index.json';
-import { VideoPlayer, videoTime } from '@/src/video-player';
-import { GifPlayer, useGifPlayback } from '@/src/gif-player';
+} from '@/lib/catalog';
+import { messages, categoryLabel, evidenceLabel, workTitle } from '@/lib/i18n';
+import { readerStatus } from '@/lib/case-copy';
+import { registerCatalogTool } from '@/lib/webmcp';
+import casesData from '../../data/catalog-index.json';
+import { VideoPlayer, videoTime } from '@/components/video-player';
+import { GifPlayer, useGifPlayback } from '@/components/gif-player';
 import { Editorial, Welcome } from './welcome';
-import { navigateToSection, plainActivation } from '@/src/section-navigation';
+import { navigateToSection, plainActivation } from '@/lib/section-navigation';
 import {
   CONTRIBUTING_URL,
   GUIDE_URLS,
   PAGE_SIZE as pageSize,
   REPOSITORY_URL as github,
-} from '@/src/site.mjs';
+} from '@/lib/site.mjs';
 
 const allCases = casesData as CaseIndex[];
 const casesById = new Map(allCases.map((item) => [item.id, item]));

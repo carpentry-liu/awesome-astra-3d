@@ -29,9 +29,11 @@ Astra 3D Atlas 连接 GPT-6 系列 Astra（含 GPT-6.3）与 Claude Fable 5.2 �
 | 模块 | 职责 |
 | --- | --- |
 | `data/cases.json` · `data/videos.json` · `data/topics.json` | 案例事实、完整媒体清单与按案例 ID 排列的专题选集 |
-| `app/` | 交互首页、按需详情与响应式样式 |
-| `src/` | 检索和 URL 契约、双语说明、播放器、只读 WebMCP |
-| `src/site.mjs` | 首页、校验器与导出共用的站点地址、分组键和分页大小 |
+| `src/app/` | 交互首页、按需详情与响应式样式 |
+| `src/components/` | GIF 和视频播放器、输入框与对话框 |
+| `src/lib/` | 检索和 URL 契约、双语说明、只读 WebMCP、共享辅助函数 |
+| `src/lib/site.mjs` | 首页、校验器与导出共用的站点地址、分组键和分页大小 |
+| `vite.config.ts` | Vinext 静态导出、Pages 资源前缀、样式处理与本地预览 |
 | `scripts/catalog-index.mjs` · `scripts/generate-catalog.mjs` | 开发和构建共用的 JSON 生成，以及发布用的双语统计、目录与 sitemap |
 | `scripts/static-pages/` · `scripts/generate-case-pages.mjs` | 路由、双语文案和 HTML 模板；由独立入口写入导出目录 |
 | `scripts/verify-export.mjs` | metadata、语言、资源、子路径、目录覆盖及事实一致性 |

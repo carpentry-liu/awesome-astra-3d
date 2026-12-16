@@ -10,8 +10,8 @@
     "dev": "vinext dev",
     "build": "node scripts/build.mjs",
     "start": "vite preview --outDir dist/client --host 127.0.0.1",
-    "lint": "oxlint app src components lib scripts tests public/static-pages.js vite.config.ts next.config.ts",
-    "format": "oxfmt",
+    "lint": "oxlint -c scripts/config/oxlint.json src scripts tests public/static-pages.js vite.config.ts",
+    "format": "oxfmt -c scripts/config/oxfmt.json",
     "check": "node scripts/validate-data.mjs && node --test tests/*.test.mjs && tsc --noEmit",
     "catalog": "node scripts/generate-catalog.mjs"
   },
