@@ -35610,14 +35610,14 @@
     "sourceUrl": "https://x.com/ailker/status/2100705949468000655",
     "sourceDate": "2026-09-17",
     "secondaryPublishedAt": null,
-    "observedAt": "2026-09-25",
+    "observedAt": "2026-12-17",
     "addedAt": "2026-09-22",
     "modelLabel": "GPT-6 Astra + fal（混合制作）",
     "evidenceLevel": "secondary",
     "evidenceStatus": "原帖镜像已核对，原站待复核",
     "evidenceNote": "按精确原帖 ID 读取 FxTwitter 镜像，核对作者、正文、时间与媒体；仍保留转引级别，不冒充已直接读取 X 页面。",
-    "sourceAccess": "FxTwitter 原帖镜像；未通过登录读取 X 原站。 MP4 直接从对应 X 媒体 ID 下载；播放版本完成全长解码检查。 演示站 HTTP 402，未验证可玩。",
-    "summary": "ilker 使用 GPT-6 Astra 与 fal 制作三维出租车游戏，公开完整项目和浏览器试玩。源码包含街区、车辆与人物 GLB，以及驾驶、接客和任务界面；模型、纹理和声音属于混合制作，不能将全部基础资产归于 Astra。作者录像完整保留。 2026-09-22 检查时演示站返回 HTTP 402；源码与录像仍可查看。",
+    "sourceAccess": "FxTwitter 原帖镜像；未通过登录读取 X 原站。 MP4 直接从对应 X 媒体 ID 下载；播放版本完成全长解码检查。 作者试玩站返回 HTTP 503（DEPLOYMENT_PAUSED）。",
+    "summary": "ilker 使用 GPT-6 Astra 与 fal 制作三维出租车游戏。源码包含街区、车辆与人物 GLB，以及驾驶、接客和任务界面。模型、纹理和声音来自混合制作。试玩站已暂停，仍可观看完整录像或按作者 README 在本地运行。",
     "outputType": [
       "三维驾驶游戏",
       "公开源码与 GLB",
@@ -35630,7 +35630,7 @@
     "imageUrl": "https://pbs.twimg.com/amplify_video_thumb/2100703084661903360/img/5gq9HvHaSTqlyCTx.jpg",
     "imageKind": "video-poster",
     "imageCaption": "作者原帖视频封面。 附完整视频及最高码率下载。",
-    "demoUrl": "https://cabsolutely.vercel.app/",
+    "demoUrl": null,
     "videoUrl": "https://x.com/ailker/status/2100705949468000655",
     "repositoryUrl": "https://github.com/ilkerzg/cabsolutely",
     "evidenceUrls": [
@@ -35639,7 +35639,7 @@
       "https://github.com/ilkerzg/cabsolutely"
     ],
     "licenseNotes": "作品与媒体归原作者；公开可见不等于自由再分发，具体复用按来源许可。 视频版权归原作者，不适用本库 MIT 许可。保存原平台公开的完整 MP4，未裁剪、未转码；不代表作者另行授权重新分发。来源、时长与校验值见媒体清单。",
-    "outcome": "作者展示；未独立复现。",
+    "outcome": "提供完整录像与源代码，暂未独立复现。",
     "archivedVideos": [
       {
         "playbackUrl": "https://carpentry-liu.github.io/awesome-astra-3d/videos/ilker-cabsolutely-1-web.mp4",
@@ -35808,44 +35808,45 @@
   },
   {
     "id": "sldyns-pku-3d",
-    "title": "北大三维校园：建筑搜索与四季光景",
+    "title": "PKU-3D，未名湖畔的燕园四季",
     "titleEn": "PKU-3D — Interactive Campus of Peking University",
     "category": "建筑可视化",
     "platform": "GitHub",
     "platforms": [
       "GitHub"
     ],
-    "author": "sldyns",
+    "author": "Kun Qian / sldyns",
     "sourceUrl": "https://github.com/sldyns/PKU-3D",
     "sourceDate": "2026-09-13",
-    "modelLabel": "GPT-6 Astra（README 明确标注）",
+    "modelLabel": "GPT-6 Astra（初版）· 多模型协作（预览版）",
     "evidenceLevel": "author",
-    "evidenceStatus": "作者 README 明确声明使用 GPT-6 Astra 构建",
-    "evidenceNote": "基于 OpenStreetMap、Esri 影像与公开校园资料构建；数据来源与建模参考均公开可查。",
-    "sourceAccess": "GitHub 仓库 README 与源码完整可读",
-    "summary": "北京大学燕园校区的交互式三维模型：单体建筑、庭院、道路与湖泊。支持建筑搜索、地图叠加、昼夜与天气变化、行人沿校园路径行走。",
+    "evidenceStatus": "作者在 README 列出参与创作的模型",
+    "evidenceNote": "最初收录时标注 GPT-6 Astra。作者在十二月的预览版另列 GPT-6.2 Astra、GPT-6.3 Astra 和 Gemini 4 Neon，未拆分各模型的贡献。",
+    "sourceAccess": "已核查作者公开预览、README、许可说明与仓库文件。当前仓库提供作品介绍和预览材料。",
+    "summary": "从秋日下午的未名湖出发，沿着垂柳看博雅塔的倒影，再切换到校园上空，观察北京大学燕园的建筑、道路与四季变化。",
     "outputType": [
       "交互式三维场景",
       "建筑可视化"
     ],
     "promptAvailability": "未公开完整提示词",
-    "imageUrl": "https://raw.githubusercontent.com/sldyns/PKU-3D/main/docs/media/campus.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/sldyns/PKU-3D/78fac8bfe328c46b8a97f641d765e3bd61e0647a/docs/media/weiming.jpg",
     "imageKind": "scene-screenshot",
-    "imageCaption": "北大燕园三维校园模型截图：建筑、道路与绿地。",
+    "imageCaption": "Kun Qian · PKU-3D。作者预览版中的未名湖与博雅塔，秋日下午四点半。",
     "demoUrl": "https://sldyns.github.io/PKU-3D/",
-    "licenseNotes": "软件与文档 MIT；OSM 地理数据 ODbL 1.0。",
-    "outcome": "开源可运行的浏览器三维校园；模型仍在细化中。",
+    "licenseNotes": "Kun Qian · PKU-3D。作者允许非商业原样分享其有权许可的截图和短片，需保留署名、素材许可标注、项目名及链接。其他用途见预览版许可说明。",
+    "outcome": "可在浏览器中游览。作者说明部分细节为近似还原，当前公开预览版未提供完整工程。",
     "group": "astra",
     "secondaryPublishedAt": null,
     "promptExcerpt": null,
     "promptSummary": null,
     "promptUrl": null,
-    "repositoryUrl": "https://github.com/sldyns/PKU-3D",
+    "repositoryUrl": null,
     "videoUrl": null,
-    "observedAt": "2026-09-25",
+    "observedAt": "2026-12-17",
     "addedAt": "2026-09-21",
     "evidenceUrls": [
-      "https://github.com/sldyns/PKU-3D"
+      "https://github.com/sldyns/PKU-3D/blob/78fac8bfe328c46b8a97f641d765e3bd61e0647a/README.md",
+      "https://github.com/sldyns/PKU-3D/blob/78fac8bfe328c46b8a97f641d765e3bd61e0647a/LICENSE"
     ]
   },
   {

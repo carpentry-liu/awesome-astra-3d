@@ -113840,6 +113840,36 @@
         }
       ],
       "scope": "Five complete X originals and full web variants passed strict decoding and release digest checks. Chrome played all 17 Bilibili sources. Three screenshots from browser sessions and three author-provided previews."
+    },
+    {
+      "checkedAt": "2026-12-17",
+      "round": "topic-links",
+      "addedCaseIds": [],
+      "updatedCaseIds": [
+        "sldyns-pku-3d",
+        "ilker-cabsolutely"
+      ],
+      "previews": [
+        {
+          "caseId": "sldyns-pku-3d",
+          "url": "https://raw.githubusercontent.com/sldyns/PKU-3D/78fac8bfe328c46b8a97f641d765e3bd61e0647a/docs/media/weiming.jpg",
+          "previousUrl": "https://raw.githubusercontent.com/sldyns/PKU-3D/main/docs/media/campus.jpg",
+          "previousStatus": 404,
+          "status": 200,
+          "contentType": "image/jpeg",
+          "bytes": 1753490,
+          "sha256": "23c0710cae024571628de132af2b8f1026b24a14fb9a2e289331ba7ee583a61e",
+          "dimensions": [
+            3200,
+            1440
+          ],
+          "method": "Full GET, SHA-256, Chrome image decode and visual inspection. Pinned to the author preview revision."
+        }
+      ],
+      "newVideos": [],
+      "animatedGifs": [],
+      "sourceMedia": [],
+      "scope": "Replaced one missing PKU-3D cover with the intact author preview. Existing recordings unchanged."
     }
   ]
 }

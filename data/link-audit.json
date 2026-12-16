@@ -43368,6 +43368,62 @@
         }
       ],
       "scope": "Checked 28 December 16 works. Public GET and SHA-256 verification for 25 release previews and five playback assets. Three author previews checked at specific repository revisions."
+    },
+    {
+      "checkedAt": "2026-12-17",
+      "round": "topic-links",
+      "addedCaseIds": [],
+      "updatedCaseIds": [
+        "sldyns-pku-3d",
+        "ilker-cabsolutely"
+      ],
+      "previewChecks": [
+        {
+          "caseId": "sldyns-pku-3d",
+          "url": "https://raw.githubusercontent.com/sldyns/PKU-3D/78fac8bfe328c46b8a97f641d765e3bd61e0647a/docs/media/weiming.jpg",
+          "previousUrl": "https://raw.githubusercontent.com/sldyns/PKU-3D/main/docs/media/campus.jpg",
+          "previousStatus": 404,
+          "status": 200,
+          "contentType": "image/jpeg",
+          "bytes": 1753490,
+          "sha256": "23c0710cae024571628de132af2b8f1026b24a14fb9a2e289331ba7ee583a61e",
+          "dimensions": [
+            3200,
+            1440
+          ],
+          "method": "Full GET, SHA-256, Chrome image decode and visual inspection. Pinned to the author preview revision."
+        }
+      ],
+      "sourceChecks": [
+        {
+          "caseId": "sldyns-pku-3d",
+          "url": "https://github.com/sldyns/PKU-3D/blob/78fac8bfe328c46b8a97f641d765e3bd61e0647a/README.md"
+        },
+        {
+          "caseId": "sldyns-pku-3d",
+          "url": "https://github.com/sldyns/PKU-3D/blob/78fac8bfe328c46b8a97f641d765e3bd61e0647a/LICENSE"
+        },
+        {
+          "caseId": "ilker-cabsolutely",
+          "url": "https://github.com/ilkerzg/cabsolutely"
+        }
+      ],
+      "authorDemos": [
+        {
+          "id": "ilker-cabsolutely",
+          "url": "https://cabsolutely.vercel.app/",
+          "status": 503,
+          "observedAt": "2026-12-16",
+          "result": "disabled",
+          "scope": "Vercel returned DEPLOYMENT_PAUSED. Retain the public repository and complete archived recording."
+        },
+        {
+          "id": "openai-meridian-sound-racing",
+          "url": "https://meridian-futuristic-race.openai.chatgpt.site/",
+          "status": 200
+        }
+      ],
+      "scope": "Links for the eight collections. Removed the paused taxi demo and stopped labeling the PKU-3D preview repository as downloadable source."
     }
   ]
 }

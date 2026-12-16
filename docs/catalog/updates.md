@@ -1020,7 +1020,7 @@
 | 作品 / Example | 作者 | 可用材料 |
 | --- | --- | --- |
 | [Stillwater：可以喂鱼的三维水族箱 / Stillwater Aquarium](https://carpentry-liu.github.io/awesome-astra-3d/cases/kenny-stillwater/) | Kenny Johnson / @KennyJohnsonATX | 演示入口 |
-| [Cabsolutely：在城市街区开出租车 / Cabsolutely](https://carpentry-liu.github.io/awesome-astra-3d/cases/ilker-cabsolutely/) | ilker / @ailker | 源码 / 工程 · 演示入口 · 完整视频 |
+| [Cabsolutely：在城市街区开出租车 / Cabsolutely](https://carpentry-liu.github.io/awesome-astra-3d/cases/ilker-cabsolutely/) | ilker / @ailker | 源码 / 工程 · 完整视频 |
 | [DRONE.IO：无人机竞技场生存原型 / DRONE.IO — Proving Grounds](https://carpentry-liu.github.io/awesome-astra-3d/cases/angello-drone-io/) | Angello🎰 / @OMASMohamad | 演示入口 |
 | [Saint Orison：视线之外移动的天使 / Don’t Look Away — Saint Orison](https://carpentry-liu.github.io/awesome-astra-3d/cases/blendi-saint-orison/) | Blendi / @BlendiByl | 演示入口 · 完整视频 |
 | [The Crownless：在城堡里边玩边迭代 / The Crownless](https://carpentry-liu.github.io/awesome-astra-3d/cases/izkimar-crownless/) | Izkimar / @Izkimar | 演示入口 · 完整视频 |
@@ -1029,7 +1029,7 @@
 
 | 作品 / Example | 作者 | 可用材料 |
 | --- | --- | --- |
-| [北大三维校园：建筑搜索与四季光景 / PKU-3D — Interactive Campus of Peking University](https://carpentry-liu.github.io/awesome-astra-3d/cases/sldyns-pku-3d/) | sldyns | 源码 / 工程 · 演示入口 |
+| [PKU-3D，未名湖畔的燕园四季 / PKU-3D — Interactive Campus of Peking University](https://carpentry-liu.github.io/awesome-astra-3d/cases/sldyns-pku-3d/) | Kun Qian / sldyns | 演示入口 |
 | [PaperRoute：报纸小子风格三维浏览器游戏 / PaperRoute — A Paperboy-style 3D Browser Game](https://carpentry-liu.github.io/awesome-astra-3d/cases/emmtee-paperroute/) | Emm Tee | 源码 / 工程 · 演示入口 |
 | [三个可编辑三维项目：别墅建筑、递归电影与涡轮 CAD / Three Editable GPT-6 Astra 3D Projects](https://carpentry-liu.github.io/awesome-astra-3d/cases/az9713-three-3d-projects/) | az9713 | 源码 / 工程 · 演示入口 |
 | [OpenEngineering：机械原理三维交互讲解 / OpenEngineering — Interactive 3D Engineering Stories](https://carpentry-liu.github.io/awesome-astra-3d/cases/gulnoor-openengineering/) | gulnoorCheema | 源码 / 工程 · 演示入口 |
