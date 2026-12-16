@@ -12,6 +12,7 @@ import {
   writeCatalogSearch,
   collectionHref,
   caseHref,
+  demoHref,
   readLocale,
   writeLocale,
 } from '../src/lib/catalog.ts';
@@ -129,6 +130,27 @@ test('Fable 5.2 links preserve locale and scope keyword and material filters', (
   assert(matches.length > 0);
   assert(matches.every((record) => record.group === 'fable' && record.repositoryUrl));
 });
+test('Ant Games submissions are playable Fable and Claude Code works with localized demos', () => {
+  const index = makeCatalogIndex(cases);
+  const ids = ['antgames-bridge-stress-test', 'antgames-warship-workshop'];
+  for (const group of ['fable', 'claude-code']) {
+    const filters = { group, query: 'Ant Games Three.js', category: '3D 游戏' };
+    const demos = filterCases(index, { ...filters, resource: 'demo' });
+    for (const id of ids) {
+      const item = demos.find(c => c.id === id);
+      assert.equal(item?.claudeCode, 'creation');
+      assert.match(demoHref(item, 'zh'), /^https:\/\/antgames\.ai\/zh\/play\//);
+      assert.equal(demoHref(item, 'en'), item.demoUrl.replace('/zh/', '/'));
+    }
+    for (const resource of ['source', 'video']) {
+      assert(!filterCases(index, { ...filters, resource }).some(c => ids.includes(c.id)));
+    }
+  }
+  const single = { demoUrl: 'https://example.org/play/' };
+  assert.equal(demoHref(single, 'en'), single.demoUrl);
+  assert.equal(demoHref({ demoUrl: null }, 'en'), null);
+});
+
 test('search combines words across author and output fields', () => {
   assert(
     filterCases(cases, { query: 'SIMON blender' }).some(

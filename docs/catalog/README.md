@@ -2,7 +2,7 @@
 
 [文档首页](../README.md) · [上手路线](../guide.md) · [按日期浏览](updates.md)
 
-根据 [案例数据](../../data/cases.json) 生成，最近核查于 2026-12-15。作品归属依据公开来源，未逐项独立复现。
+根据 [案例数据](../../data/cases.json) 生成，最近核查于 2026-12-16。作品归属依据公开来源，未逐项独立复现。
 
 ## GPT-6 系列 Astra 案例（758）
 
@@ -834,7 +834,31 @@
 | [GPS：用三维球面讲清定位的连续故事](https://github.com/Citaborg/how-does-gps-work) | Lars Thomas Bredland / Citaborg · GitHub | 作者自述 | [在线作品](https://www.bredland.no/gps/gpt-6-astra/) · [源码](https://github.com/Citaborg/how-does-gps-work/tree/main/GPT6-Astra-xhigh) · [提示词/过程](https://github.com/Citaborg/how-does-gps-work/blob/main/USER_PROMPTS.md) |
 | [OpenEngineering：机械原理三维交互讲解](https://github.com/gulnoorCheema/OpenEngineering) | gulnoorCheema · GitHub | 作者自述 | [在线作品](https://gulnoorcheema.github.io/OpenEngineering/) · [源码](https://github.com/gulnoorCheema/OpenEngineering) |
 
-## Claude Fable 5.2 案例（61）
+## Claude Fable 5.2 案例（63）
+
+### 3D 游戏
+
+| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
+|---|---|---|---|
+| [战舰工坊](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) | Ant Games · GitHub | 作者自述 | [在线作品](https://antgames.ai/zh/play/warship-workshop/#play) · [视频](https://youtu.be/I0B4CIaQI_Q) |
+| [桥梁压力测试](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) | Ant Games · GitHub | 作者自述 | [在线作品](https://antgames.ai/zh/play/bridge-stress-test/) · [视频](https://youtu.be/zS5S8DIAf80) |
+| [把糖果物理碰撞做成 Unreal 游戏](https://www.reddit.com/r/aigamedev/comments/1yfj71t/my_first_unreal_engine_game_made_mostly_with/) | u/AccordingScallion677 · Reddit | 作者自述 | [视频](https://sugargeddon.com/assets/trailer.mp4) |
+| [海岸赛车换上 Tripo 车模](https://x.com/vib3coded/status/2129178128782127250) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2129178128782127250) |
+| [《Serpent’s Sun》的青铜时代开放世界](https://x.com/Izkimar/status/2127835103841681724) | Izkimar / @Izkimar · X | 作者自述 | [视频](https://x.com/Izkimar/status/2127835103841681724) |
+| [在奥尼尔圆筒内穿过草地、雪地与沙漠](https://x.com/KaladinOG/status/2127480224874889592) | ball-zee / @KaladinOG · X | 作者自述 | [视频](https://x.com/KaladinOG/status/2127480224874889592) |
+| [《8848》从珠峰暴风雪中滑翔下山](https://x.com/AravSrinivas/status/2126731322123227495) | Aravind Srinivas / @AravSrinivas · X | 作者自述 | [视频](https://x.com/AravSrinivas/status/2126731322123227495) |
+| [Shadewick 用手电探索程序生成的夜林](https://play.shadewick.com/diary) | Shadewick / u/Reasonable_Use_8915 · 作者网站 | 作者自述 | [在线作品](https://play.shadewick.com/) · [提示词/过程](https://www.reddit.com/r/aigamedev/comments/1y7k5h7/im_not_a_game_dev_two_weeks_with_meshy_fable_52/) |
+| [The Broken Sky：一个 Unreal 世界的三个 Windows 版本](https://www.reddit.com/r/TopologyAI/comments/1y6w6mj/i_gave_fable_52_10_billion_tokens_to_build_an/) | Stefan 3D AI / u/Certain_Friendship16 · Reddit | 作者自述 | [视频](https://v.redd.it/fqzkdihwc64i1/CMAF_480.mp4?source=fallback) |
+| [Brushwild：走进手绘质感的开放世界](https://x.com/kevin_t_ngo/status/2125321244686029289) | Kevin Ngo / @kevin_t_ngo · X | 作者自述 | [源码](https://github.com/kevintngo/procedural-rpg) · [视频](https://x.com/kevin_t_ngo/status/2125321244686029289) |
+| [体素森林小游戏：用截图和无头试玩验收](https://x.com/That1AiGuy/status/2125308046075449476) | That1AiGuy / @That1AiGuy · X | 作者自述 | [视频](https://x.com/That1AiGuy/status/2125308046075449476) |
+| [Cinderwatch：一份 HTML 的等距塔防](https://x.com/kevin_t_ngo/status/2125119969109418333) | Kevin Ngo / @kevin_t_ngo · X | 作者自述 | [在线作品](https://kevintngo.github.io/cinderwatch/) · [源码](https://github.com/kevintngo/cinderwatch) · [视频](https://x.com/kevin_t_ngo/status/2125119969109418333) |
+| [亚特兰蒂斯：单个 HTML 里飞过一座水下城](https://www.reddit.com/r/ClaudeAI/comments/1y1yve8/i_vibecoded_a_flyable_atlantis_in_one_96_kb_html/) | Noniv / u/Any-Reputation8118 · Reddit | 作者自述 | [在线作品](https://noniv.github.io/atlantis/) · [源码](https://github.com/Noniv/atlantis) · [视频](https://v.redd.it/mvdvmg4w6z2i1/CMAF_720.mp4?source=fallback) · [提示词/过程](https://github.com/Noniv/atlantis/blob/main/prompt.txt) |
+| [Castle Valley：走进一座油画质感的幻想山谷](https://x.com/__morse/status/2122013410309153042) | Tommy D. Rossi / @__morse · X | 作者自述 | [在线作品](https://omw-game.kimaki.dev/) · [源码](https://github.com/remorses/castle-valley) · [视频](https://x.com/__morse/status/2122013410309153042) |
+| [Three.js 回合制原型：四张参考图变成四个角色](https://x.com/MengTo/status/2123355714693521766) | Meng To / @MengTo · X | 作者自述 | [视频](https://x.com/MengTo/status/2123355714693521766) |
+| [Boo-mas：拖着一串灯，点亮整颗下雪的小星球](https://www.reddit.com/r/ClaudeGameDev/comments/1xzmi58/fable_52_oneshot_christmas_game/) | Robin Duckett / u/haxd · GitHub | 作者自述 | [在线作品](https://robinduckett.github.io/boo-mas/) · [源码](https://github.com/robinduckett/boo-mas) · [视频](https://v.redd.it/y2x2jtbuwe2i1/CMAF_1080.mp4?source=fallback) · [提示词/过程](https://www.reddit.com/r/ClaudeGameDev/comments/1xzmi58/fable_52_oneshot_christmas_game/) |
+| [从半截潜艇醒来：Fable 的水下生存游戏](https://x.com/ChrisGPT/status/2122866766590173419) | Chris / @ChrisGPT · X | 作者自述 | [视频](https://x.com/ChrisGPT/status/2122866766590173419) · [提示词/过程](https://x.com/ChrisGPT/status/2122866766590173419) |
+| [VICE ’86：用程序生成城市、车库与驾驶体验](https://x.com/AravSrinivas/status/2122338465648103676) | Aravind Srinivas / @AravSrinivas · X | 作者自述 | [视频](https://x.com/AravSrinivas/status/2122338465648103676) |
+| [暗黑风浏览器游戏：从灰盒到布光与关卡](https://x.com/MengTo/status/2121896633848017145) | Meng To / @MengTo · X | 作者自述 | [视频](https://x.com/MengTo/status/2121896633848017145) · [提示词/过程](https://x.com/MengTo/status/2121896633848017145) |
 
 ### 程序化场景
 
@@ -862,28 +886,6 @@
 | [Cat Garden：用猫的视角穿过微缩花园](https://github.com/BubbleBrainBB/awesome-fable-5.2/tree/cat-garden-v1.0/cat-garden) | BubbleBrainBB · GitHub | 作者自述 | [源码](https://github.com/BubbleBrainBB/awesome-fable-5.2/tree/cat-garden-v1.0/cat-garden/src) · [视频](https://github.com/BubbleBrainBB/awesome-fable-5.2/releases/download/cat-garden-v1.0/cat_garden.mp4) · [提示词/过程](https://github.com/BubbleBrainBB/awesome-fable-5.2/blob/cat-garden-v1.0/cat-garden/README.md) |
 | [Blender 角色动画：表情、衣摆与镜头同时动起来](https://x.com/Yokohara_h/status/2121301810363465749) | Hirokazu Yokohara / @Yokohara_h · X | 作者自述 | [视频](https://x.com/Yokohara_h/status/2121301810363465749) · [提示词/过程](https://x.com/Yokohara_h/status/2121301810363465749) |
 | [三维抓娃娃机：同一短动画的四个版本](https://x.com/mmmarcus_ai/status/2122359273996837281) | Marcus \| AI / @mmmarcus_ai · X | 作者自述 | [在线作品](https://automators.site/battles/claw-machine-grabbing-plush-cartoon-animation) · [视频](https://x.com/mmmarcus_ai/status/2122359273996837281) · [提示词/过程](https://automators.site/battles/claw-machine-grabbing-plush-cartoon-animation) |
-
-### 3D 游戏
-
-| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
-|---|---|---|---|
-| [把糖果物理碰撞做成 Unreal 游戏](https://www.reddit.com/r/aigamedev/comments/1yfj71t/my_first_unreal_engine_game_made_mostly_with/) | u/AccordingScallion677 · Reddit | 作者自述 | [视频](https://sugargeddon.com/assets/trailer.mp4) |
-| [海岸赛车换上 Tripo 车模](https://x.com/vib3coded/status/2129178128782127250) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2129178128782127250) |
-| [《Serpent’s Sun》的青铜时代开放世界](https://x.com/Izkimar/status/2127835103841681724) | Izkimar / @Izkimar · X | 作者自述 | [视频](https://x.com/Izkimar/status/2127835103841681724) |
-| [在奥尼尔圆筒内穿过草地、雪地与沙漠](https://x.com/KaladinOG/status/2127480224874889592) | ball-zee / @KaladinOG · X | 作者自述 | [视频](https://x.com/KaladinOG/status/2127480224874889592) |
-| [《8848》从珠峰暴风雪中滑翔下山](https://x.com/AravSrinivas/status/2126731322123227495) | Aravind Srinivas / @AravSrinivas · X | 作者自述 | [视频](https://x.com/AravSrinivas/status/2126731322123227495) |
-| [Shadewick 用手电探索程序生成的夜林](https://play.shadewick.com/diary) | Shadewick / u/Reasonable_Use_8915 · 作者网站 | 作者自述 | [在线作品](https://play.shadewick.com/) · [提示词/过程](https://www.reddit.com/r/aigamedev/comments/1y7k5h7/im_not_a_game_dev_two_weeks_with_meshy_fable_52/) |
-| [The Broken Sky：一个 Unreal 世界的三个 Windows 版本](https://www.reddit.com/r/TopologyAI/comments/1y6w6mj/i_gave_fable_52_10_billion_tokens_to_build_an/) | Stefan 3D AI / u/Certain_Friendship16 · Reddit | 作者自述 | [视频](https://v.redd.it/fqzkdihwc64i1/CMAF_480.mp4?source=fallback) |
-| [Brushwild：走进手绘质感的开放世界](https://x.com/kevin_t_ngo/status/2125321244686029289) | Kevin Ngo / @kevin_t_ngo · X | 作者自述 | [源码](https://github.com/kevintngo/procedural-rpg) · [视频](https://x.com/kevin_t_ngo/status/2125321244686029289) |
-| [体素森林小游戏：用截图和无头试玩验收](https://x.com/That1AiGuy/status/2125308046075449476) | That1AiGuy / @That1AiGuy · X | 作者自述 | [视频](https://x.com/That1AiGuy/status/2125308046075449476) |
-| [Cinderwatch：一份 HTML 的等距塔防](https://x.com/kevin_t_ngo/status/2125119969109418333) | Kevin Ngo / @kevin_t_ngo · X | 作者自述 | [在线作品](https://kevintngo.github.io/cinderwatch/) · [源码](https://github.com/kevintngo/cinderwatch) · [视频](https://x.com/kevin_t_ngo/status/2125119969109418333) |
-| [亚特兰蒂斯：单个 HTML 里飞过一座水下城](https://www.reddit.com/r/ClaudeAI/comments/1y1yve8/i_vibecoded_a_flyable_atlantis_in_one_96_kb_html/) | Noniv / u/Any-Reputation8118 · Reddit | 作者自述 | [在线作品](https://noniv.github.io/atlantis/) · [源码](https://github.com/Noniv/atlantis) · [视频](https://v.redd.it/mvdvmg4w6z2i1/CMAF_720.mp4?source=fallback) · [提示词/过程](https://github.com/Noniv/atlantis/blob/main/prompt.txt) |
-| [Castle Valley：走进一座油画质感的幻想山谷](https://x.com/__morse/status/2122013410309153042) | Tommy D. Rossi / @__morse · X | 作者自述 | [在线作品](https://omw-game.kimaki.dev/) · [源码](https://github.com/remorses/castle-valley) · [视频](https://x.com/__morse/status/2122013410309153042) |
-| [Three.js 回合制原型：四张参考图变成四个角色](https://x.com/MengTo/status/2123355714693521766) | Meng To / @MengTo · X | 作者自述 | [视频](https://x.com/MengTo/status/2123355714693521766) |
-| [Boo-mas：拖着一串灯，点亮整颗下雪的小星球](https://www.reddit.com/r/ClaudeGameDev/comments/1xzmi58/fable_52_oneshot_christmas_game/) | Robin Duckett / u/haxd · GitHub | 作者自述 | [在线作品](https://robinduckett.github.io/boo-mas/) · [源码](https://github.com/robinduckett/boo-mas) · [视频](https://v.redd.it/y2x2jtbuwe2i1/CMAF_1080.mp4?source=fallback) · [提示词/过程](https://www.reddit.com/r/ClaudeGameDev/comments/1xzmi58/fable_52_oneshot_christmas_game/) |
-| [从半截潜艇醒来：Fable 的水下生存游戏](https://x.com/ChrisGPT/status/2122866766590173419) | Chris / @ChrisGPT · X | 作者自述 | [视频](https://x.com/ChrisGPT/status/2122866766590173419) · [提示词/过程](https://x.com/ChrisGPT/status/2122866766590173419) |
-| [VICE ’86：用程序生成城市、车库与驾驶体验](https://x.com/AravSrinivas/status/2122338465648103676) | Aravind Srinivas / @AravSrinivas · X | 作者自述 | [视频](https://x.com/AravSrinivas/status/2122338465648103676) |
-| [暗黑风浏览器游戏：从灰盒到布光与关卡](https://x.com/MengTo/status/2121896633848017145) | Meng To / @MengTo · X | 作者自述 | [视频](https://x.com/MengTo/status/2121896633848017145) · [提示词/过程](https://x.com/MengTo/status/2121896633848017145) |
 
 ### Blender 建模
 

@@ -140,6 +140,25 @@ test('Fable 5.2 works link to their collection and keep their model in bilingual
   }
 });
 
+test('Ant Games pages link to the matching demo, contributor statement and external clips', () => {
+  for (const [issue, slug] of [[33, 'warship-workshop'], [34, 'bridge-stress-test']]) {
+    const work = records.find(c => c.id === 'antgames-' + slug);
+    assert.equal(work.sourceUrl, 'https://github.com/carpentry-liu/awesome-astra-3d/issues/' + issue);
+    assert.equal(work.repositoryUrl, null);
+    assert.equal(work.promptUrl, null);
+    assert.equal(work.promptExcerpt, null);
+    for (const lang of ['zh', 'en']) {
+      const url = lang === 'zh' ? work.demoUrl : work.demoUrlEn;
+      const html = renderCase(work, lang);
+      assert(html.includes(`href="${url}"`));
+      assert(renderBrowse([work], 1, lang).includes(`href="${url}"`));
+      assert(html.includes(`href="${work.sourceUrl}"`));
+      assert(html.includes(`href="${work.videoUrl}"`));
+      assert(!html.includes('<video '));
+    }
+  }
+});
+
 test('Asia One keeps the panorama, source and both original prompts in bilingual details', () => {
   const work = records.find(c => c.id === 'w1379-asia-one-space-city');
   assert.equal(work.addedAt, '2026-11-25');

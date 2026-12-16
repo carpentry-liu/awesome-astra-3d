@@ -11,17 +11,17 @@
 </div>
 
 <!-- atlas:summary:start -->
-更新于 **2026-12-15（Asia/Shanghai）** · **758** 条 Astra 案例（153 条源码 / 工程、169 个演示入口、487 个完整视频） · **61** 条 Fable 5.2 案例 · **32** 件 GIF 动图 · **12** 条方法参考。
+更新于 **2026-12-16（Asia/Shanghai）** · **758** 条 Astra 案例（153 条源码 / 工程、169 个演示入口、487 个完整视频） · **63** 条 Fable 5.2 案例 · **32** 件 GIF 动图 · **12** 条方法参考。
 <!-- atlas:summary:end -->
 
 ## GPT-6.3 Astra · 最新作品
 
-本次新增 17 件 GPT-6.3 Astra 作品。镰仓道口的飞船、天宫长廊和瀑布峡谷特效都能直接打开。
+12 月 15 日收录了 17 件 GPT-6.3 Astra 作品。镰仓道口的飞船、天宫长廊和瀑布峡谷特效都能直接打开。
 
 <!-- atlas:update-previews:start -->
 **生成模型** · [GPT-6.3 Astra · 68](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection) · [GPT-6.2 Astra · 202](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra62&order=newest#collection) · [GPT-6 Astra · 453](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra6&order=newest#collection)
 
-**创作工具** · [Claude Code · 11](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code&order=newest#collection)
+**创作工具** · [Claude Code · 13](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code&order=newest#collection)
 
 | [镰仓道口，海面升起一艘飞船](https://carpentry-liu.github.io/awesome-astra-3d/cases/norio-kamakura-crossing/) | [天宫长廊，云海之上](https://carpentry-liu.github.io/awesome-astra-3d/cases/heavenly-palace-corridor/) | [瀑布峡谷里的实时特效](https://carpentry-liu.github.io/awesome-astra-3d/cases/ashraf-browser-vfx/) |
 | --- | --- | --- |
@@ -62,14 +62,14 @@
 <!-- atlas:latest:start -->
 | 作品 | 原作者 | 直接入口 |
 | --- | --- | --- |
+| [战舰工坊](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-warship-workshop/) | Ant Games | [演示](https://antgames.ai/zh/play/warship-workshop/#play) · [原始来源](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) |
+| [桥梁压力测试](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-bridge-stress-test/) | Ant Games | [演示](https://antgames.ai/zh/play/bridge-stress-test/) · [原始来源](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) |
 | [镰仓道口，海面升起一艘飞船](https://carpentry-liu.github.io/awesome-astra-3d/cases/norio-kamakura-crossing/) | norio / @norio | [原始来源](https://x.com/norio/status/2132530014067609654) |
 | [天宫长廊，云海之上](https://carpentry-liu.github.io/awesome-astra-3d/cases/heavenly-palace-corridor/) | 辣椒油chilioils | [原始来源](https://www.bilibili.com/video/BV1gmUPzqEvq/) |
 | [瀑布峡谷里的实时特效](https://carpentry-liu.github.io/awesome-astra-3d/cases/ashraf-browser-vfx/) | Mohamed Ashraf / @MohammedAshraf | [原始来源](https://x.com/MohammedAshraf/status/2132580143944319407) |
 | [JinYu 01 镂空腕表与幕后拆解](https://carpentry-liu.github.io/awesome-astra-3d/cases/jinyu-skeleton-watch/) | JinYu_emm | [原始来源](https://www.bilibili.com/video/BV1RBUPzkEM9/) |
 | [穿过吉萨工地，走进国王墓室](https://carpentry-liu.github.io/awesome-astra-3d/cases/giza-pyramid-descent/) | kk和一群搭子 | [原始来源](https://www.bilibili.com/video/BV1TVUKzBE2T/) |
 | [当奶蛙决定不再正常](https://carpentry-liu.github.io/awesome-astra-3d/cases/blender-frog-no-more/) | 绘梨衣SakuraQwQ | [原始来源](https://www.bilibili.com/video/BV18YUTzCEnP/) |
-| [极地队员的两套建模路线](https://carpentry-liu.github.io/awesome-astra-3d/cases/shmopix-polar-study/) | shmopix / @shmopixbzn | [原始来源](https://x.com/shmopixbzn/status/2132580779712557136) |
-| [从宣传图走进哈尔滨冰雪大世界](https://carpentry-liu.github.io/awesome-astra-3d/cases/gis-harbin-ice-city/) | GIS小呲花 | [原始来源](https://www.bilibili.com/video/BV1Q1UKz1Eow/) |
 <!-- atlas:latest:end -->
 
 [完整更新目录 →](docs/catalog/updates.md) · [维护与核查说明](docs/maintenance.md)

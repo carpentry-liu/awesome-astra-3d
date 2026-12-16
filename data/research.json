@@ -1,5 +1,5 @@
 {
-  "observedAt": "2026-12-15",
+  "observedAt": "2026-12-16",
   "officialSources": [
     "https://developers.openai.com/showcase/all",
     "https://developers.openai.com/api/docs/models/gpt-6-astra"
@@ -26670,6 +26670,52 @@
       "newMediaFiles": 6,
       "newMediaBytes": 167529218,
       "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-15"
+    },
+    {
+      "observedAt": "2026-12-16",
+      "timezone": "Asia/Shanghai",
+      "round": "community-submissions",
+      "baselineCommit": "8f501ec05ec456c4413e3b388519194bd189a5a3",
+      "baselineCount": 863,
+      "resultingCount": 865,
+      "addedCaseIds": [
+        "antgames-warship-workshop",
+        "antgames-bridge-stress-test"
+      ],
+      "updatedCaseIds": [],
+      "removedCaseIds": [],
+      "observations": [
+        {
+          "id": "antgames-warship-workshop",
+          "sourceUrl": "https://github.com/carpentry-liu/awesome-astra-3d/issues/33",
+          "sourceDate": "2026-11-16",
+          "modelLabel": "Claude Fable 5.2 · Claude Code · Three.js",
+          "group": "fable"
+        },
+        {
+          "id": "antgames-bridge-stress-test",
+          "sourceUrl": "https://github.com/carpentry-liu/awesome-astra-3d/issues/34",
+          "sourceDate": null,
+          "modelLabel": "Claude Fable 5.2 · Claude Code · Three.js",
+          "group": "fable"
+        }
+      ],
+      "queries": [
+        "Open GitHub submissions #33 and #34. Checked for existing titles, URLs and domain matches."
+      ],
+      "discoverySources": [
+        "https://github.com/carpentry-liu/awesome-astra-3d/issues/33",
+        "https://github.com/carpentry-liu/awesome-astra-3d/issues/34"
+      ],
+      "notes": [
+        "Ant Games team submissions disclose Fable 5.2 planning and review plus Claude Code implementation. No public source or verbatim prompts. Model usage is self-reported.",
+        "Bridge Stress Test has conflicting dates in the submission and publisher metadata. Its current site links to a gameplay clip. All YouTube links remain external."
+      ],
+      "completeSourceClips": 0,
+      "newGifWorks": 0,
+      "newMediaFiles": 0,
+      "newMediaBytes": 0,
+      "mediaRelease": null
     }
   ]
 }

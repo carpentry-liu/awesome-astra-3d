@@ -42542,6 +42542,109 @@
         }
       ],
       "scope": "Checked December 15 author videos, Asia One source and prompt links and the existing Claude Code evidence."
+    },
+    {
+      "checkedAt": "2026-12-16",
+      "round": "community-submissions",
+      "addedCaseIds": [
+        "antgames-warship-workshop",
+        "antgames-bridge-stress-test"
+      ],
+      "updatedCaseIds": [],
+      "previewChecks": [
+        {
+          "caseId": "antgames-warship-workshop",
+          "url": "https://antgames.ai/games/warship-workshop/thumb.jpg",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "format": "JPEG",
+          "dimensions": [
+            640,
+            360
+          ],
+          "bytes": 79651,
+          "sha256": "a8fe4d8b78633d259bf080fc2dbbf0bdbd05d948b5fae5664593311b5174c6de",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "antgames-bridge-stress-test",
+          "url": "https://antgames.ai/games/bridge-stress-test/thumb.jpg",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "format": "JPEG",
+          "dimensions": [
+            640,
+            360
+          ],
+          "bytes": 60073,
+          "sha256": "520ef6fdf4f54fc902184d37241addf251634a81d947a4939da7a18dfedb70d3",
+          "visuallyReviewed": true
+        }
+      ],
+      "sourceChecks": [
+        {
+          "caseId": "antgames-warship-workshop",
+          "issue": "https://github.com/carpentry-liu/awesome-astra-3d/issues/33",
+          "submitter": "newblockorg",
+          "attribution": "Ant Games team submission",
+          "model": "Claude Fable 5.2",
+          "programming": "Claude Code",
+          "reportedLaunch": "2026-11-16",
+          "siteDatePublished": "2026-11-16",
+          "sourceDate": "2026-11-16"
+        },
+        {
+          "caseId": "antgames-bridge-stress-test",
+          "issue": "https://github.com/carpentry-liu/awesome-astra-3d/issues/34",
+          "submitter": "newblockorg",
+          "attribution": "Ant Games team submission",
+          "model": "Claude Fable 5.2",
+          "programming": "Claude Code",
+          "reportedLaunch": "2026-11-18",
+          "siteDatePublished": "2026-11-15",
+          "sourceDate": null
+        }
+      ],
+      "authorDemos": [
+        {
+          "caseId": "antgames-warship-workshop",
+          "url": "https://antgames.ai/zh/play/warship-workshop/#play",
+          "checkedAt": "2026-12-16",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "language": "zh",
+          "result": "进入训练，看到第一场结算"
+        },
+        {
+          "caseId": "antgames-warship-workshop",
+          "url": "https://antgames.ai/play/warship-workshop/#play",
+          "checkedAt": "2026-12-16",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "language": "en",
+          "result": "START TRAINING"
+        },
+        {
+          "caseId": "antgames-bridge-stress-test",
+          "url": "https://antgames.ai/zh/play/bridge-stress-test/",
+          "checkedAt": "2026-12-16",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "language": "zh",
+          "result": "进入花园线第一关「头班车」"
+        },
+        {
+          "caseId": "antgames-bridge-stress-test",
+          "url": "https://antgames.ai/play/bridge-stress-test/",
+          "checkedAt": "2026-12-16",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "language": "en",
+          "result": "Begin THE FIRST LEVEL"
+        }
+      ],
+      "sourceDownloads": [],
+      "scope": "GitHub issues #33 and #34, both publisher locales, launch date metadata, JPEG previews and demos. Third-party pages reported font policy warnings but rendered both games."
     }
   ]
 }

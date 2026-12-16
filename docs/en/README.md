@@ -11,17 +11,17 @@ Explore AI 3D modeling, interactive scenes and games through Blender projects, T
 </div>
 
 <!-- atlas:summary:start -->
-Updated **2026-12-15 (Asia/Shanghai)** · **758 Astra examples** (153 source / project links, 169 demo links, 487 complete clips) · **61 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
+Updated **2026-12-16 (Asia/Shanghai)** · **758 Astra examples** (153 source / project links, 169 demo links, 487 complete clips) · **63 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
 <!-- atlas:summary:end -->
 
 ## GPT-6.3 Astra · Latest 3D projects
 
-Explore 17 GPT-6.3 Astra additions, including a spaceship over Kamakura, a palace above the clouds and real-time waterfall effects.
+Explore 17 GPT-6.3 Astra projects added on December 15, including a spaceship over Kamakura, a palace above the clouds and real-time waterfall effects.
 
 <!-- atlas:update-previews:start -->
 **Models** · [GPT-6.3 Astra · 68](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection) · [GPT-6.2 Astra · 202](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62&order=newest#collection) · [GPT-6 Astra · 453](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6&order=newest#collection)
 
-**Tool** · [Claude Code · 11](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code&order=newest#collection)
+**Tool** · [Claude Code · 13](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code&order=newest#collection)
 
 | [A Spaceship Rises off Kamakura](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/norio-kamakura-crossing/) | [A Palace Walk Above the Clouds](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/heavenly-palace-corridor/) | [Real-time Effects in a Waterfall Arena](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ashraf-browser-vfx/) |
 | --- | --- | --- |
@@ -62,14 +62,14 @@ Ordered by collection date, separate from each work's original publication and v
 <!-- atlas:latest:start -->
 | Example | Creator | Resources |
 | --- | --- | --- |
+| [Warship Workshop](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-warship-workshop/) | Ant Games | [Demo](https://antgames.ai/play/warship-workshop/#play) · [Original](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) |
+| [Bridge Stress Test](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-bridge-stress-test/) | Ant Games | [Demo](https://antgames.ai/play/bridge-stress-test/) · [Original](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) |
 | [A Spaceship Rises off Kamakura](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/norio-kamakura-crossing/) | norio / @norio | [Original](https://x.com/norio/status/2132530014067609654) |
 | [A Palace Walk Above the Clouds](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/heavenly-palace-corridor/) | 辣椒油chilioils | [Original](https://www.bilibili.com/video/BV1gmUPzqEvq/) |
 | [Real-time Effects in a Waterfall Arena](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ashraf-browser-vfx/) | Mohamed Ashraf / @MohammedAshraf | [Original](https://x.com/MohammedAshraf/status/2132580143944319407) |
 | [JinYu 01 Watch and Lighting Breakdown](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/jinyu-skeleton-watch/) | JinYu_emm | [Original](https://www.bilibili.com/video/BV1RBUPzkEM9/) |
 | [Through Giza to the King's Chamber](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/giza-pyramid-descent/) | kk和一群搭子 | [Original](https://www.bilibili.com/video/BV1TVUKzBE2T/) |
 | [When Naiwa Breaks the Routine](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/blender-frog-no-more/) | 绘梨衣SakuraQwQ | [Original](https://www.bilibili.com/video/BV18YUTzCEnP/) |
-| [A Polar Explorer in Blender and Three.js](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/shmopix-polar-study/) | shmopix / @shmopixbzn | [Original](https://x.com/shmopixbzn/status/2132580779712557136) |
-| [Harbin Ice City from an Event Poster](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/gis-harbin-ice-city/) | GIS小呲花 | [Original](https://www.bilibili.com/video/BV1Q1UKz1Eow/) |
 <!-- atlas:latest:end -->
 
 [Full update history →](../catalog/updates.md) · [Maintenance and verification](../maintenance.md)

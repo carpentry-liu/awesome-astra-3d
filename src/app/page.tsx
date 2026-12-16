@@ -45,6 +45,7 @@ import {
   readLocale,
   writeLocale,
   caseHref,
+  demoHref,
   type Case,
   type CaseIndex,
   type Locale,
@@ -204,6 +205,7 @@ export default function Home() {
   }, []);
   const t = messages[locale];
   const selectedIndex = selectedId ? casesById.get(selectedId) : undefined;
+  const selectedDemo = selected && demoHref(selected, locale);
   const { categories, platforms, positions } = useMemo(
     () => catalogFacets(groupCases[group] ?? []),
     [group],
@@ -437,6 +439,7 @@ export default function Home() {
             <div className="case-grid">
               {cases.slice(0, visibleCount).map((item, i) => {
                 const href = caseHref(item.id, locale);
+                const demo = demoHref(item, locale);
                 return (
                   <article className="case-card" key={item.id}>
                     <a
@@ -523,8 +526,8 @@ export default function Home() {
                             {t.source}
                           </OutLink>
                         )}
-                        {item.demoUrl && (
-                          <OutLink href={item.demoUrl}>
+                        {demo && (
+                          <OutLink href={demo}>
                             <ArrowUpRight size={14} />
                             {t.openDemo}
                           </OutLink>
@@ -836,8 +839,8 @@ export default function Home() {
                     <ExternalLink size={16} />
                   </OutLink>
                 )}
-                {selected.demoUrl && (
-                  <OutLink href={selected.demoUrl}>
+                {selectedDemo && (
+                  <OutLink href={selectedDemo}>
                     {t.openWork}
                     <Play size={16} />
                   </OutLink>
