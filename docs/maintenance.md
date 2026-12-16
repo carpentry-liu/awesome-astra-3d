@@ -6,7 +6,7 @@
 | --- | --- |
 | `data/cases.json` | 展示案例、作者、模型证据、材料和缺失字段 |
 | `data/videos.json` | 完整原版 / 播放版、Release 地址、字节与 SHA-256 |
-| `data/topics.json` | 四个专题的中英文说明及案例顺序；slug 用于公开 URL |
+| `data/topics.json` | 中英文专题说明及案例顺序，slug 用于公开 URL |
 | `data/research.json` | 实际检索、访问限制、未采用线索和排除理由 |
 | `data/demo-audit.json` | 作者演示入口的可达性观察，不等于完整试玩 |
 | `data/link-audit.json` · `data/media-audit.json` | 链接、预览、播放与增量检查，保留原核查日期 |

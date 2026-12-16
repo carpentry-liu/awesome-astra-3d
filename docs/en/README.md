@@ -13,7 +13,7 @@ Explore [3D projects made with GPT-6.3 Astra](https://carpentry-liu.github.io/aw
 </div>
 
 <!-- atlas:summary:start -->
-Updated **2026-12-16 (Asia/Shanghai)** · **786 Astra examples** (161 source / project links, 173 demo links, 492 complete clips) · **63 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
+Updated **2026-12-17 (Asia/Shanghai)** · **786 Astra examples** (160 source / project links, 172 demo links, 492 complete clips) · **63 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
 <!-- atlas:summary:end -->
 
 ## GPT-6.3 Astra · Latest 3D projects

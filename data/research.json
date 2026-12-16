@@ -1,5 +1,5 @@
 {
-  "observedAt": "2026-12-16",
+  "observedAt": "2026-12-17",
   "officialSources": [
     "https://developers.openai.com/showcase/all",
     "https://developers.openai.com/api/docs/models/gpt-6-astra"
@@ -27006,6 +27006,31 @@
       "newMediaFiles": 10,
       "newMediaBytes": 362366329,
       "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-16"
+    },
+    {
+      "observedAt": "2026-12-17",
+      "timezone": "Asia/Shanghai",
+      "round": "topic-links",
+      "baselineCommit": "f81ad7d41b1c13fb97cb3321330603afa35815fb",
+      "baselineCount": 893,
+      "resultingCount": 893,
+      "addedCaseIds": [],
+      "removedCaseIds": [],
+      "updatedCaseIds": [
+        "sldyns-pku-3d",
+        "ilker-cabsolutely"
+      ],
+      "discoverySources": [
+        "https://github.com/sldyns/PKU-3D/blob/78fac8bfe328c46b8a97f641d765e3bd61e0647a/README.md",
+        "https://github.com/sldyns/PKU-3D/blob/78fac8bfe328c46b8a97f641d765e3bd61e0647a/LICENSE",
+        "https://github.com/ilkerzg/cabsolutely",
+        "https://cabsolutely.vercel.app/",
+        "https://meridian-futuristic-race.openai.chatgpt.site/"
+      ],
+      "notes": [
+        "专题复核。PKU-3D 原封面返回 404，现存预览版列出多模型协作与新的使用说明。按原始收录保留初版归类，替换作者图并撤下源码标记。",
+        "Cabsolutely 试玩入口返回 503，继续提供原有完整录像和源码。浏览器游戏专题改选有可用试玩入口的 Meridian Sound Racing。"
+      ]
     }
   ]
 }

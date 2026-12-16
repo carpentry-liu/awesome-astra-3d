@@ -1394,6 +1394,14 @@
       "result": "verified-rendered",
       "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
       "browserEvidence": "Chrome 点击 Watch flight 后进入跑道场景。已核对观摩模式，未完成全部飞行任务。"
+    },
+    {
+      "id": "ilker-cabsolutely",
+      "url": "https://cabsolutely.vercel.app/",
+      "status": 503,
+      "observedAt": "2026-12-16",
+      "result": "disabled",
+      "scope": "Vercel returned DEPLOYMENT_PAUSED. Retain the public repository and complete archived recording."
     }
   ]
 }
