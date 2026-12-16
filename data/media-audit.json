@@ -112643,6 +112643,1203 @@
         }
       ],
       "scope": "Both publisher JPEGs decoded and visually reviewed. Four YouTube links started playback in Chrome. Only the bridge clip was observed to the end. A follow-up for the other three encountered a sign-in prompt or player errors. No video archived."
+    },
+    {
+      "checkedAt": "2026-12-16",
+      "round": "daily",
+      "addedCaseIds": [
+        "teddy-inverted-cities",
+        "jiangfeng-night-ferry",
+        "sashasaw-beta-ar",
+        "tokyo-station-blender",
+        "star-cat-skatepark",
+        "bridge-rewind",
+        "pvncher-high-steel",
+        "pig-npr-blender",
+        "vib3-abandoned-aquarium",
+        "rainy-night-convenience",
+        "echo-seven-antarctic",
+        "autumn-mesh-upgrade",
+        "cloud-palace-stone-bridge",
+        "jelajah-antariksa",
+        "vrm-portrait-fit",
+        "aotai-ridge-survival",
+        "post-apocalyptic-station",
+        "ninja-tripo-snowplow",
+        "hard-surface-study",
+        "speedcube-reconstruction",
+        "fallingwater-creek",
+        "santisima-trinidad-walk",
+        "manhattan-2056",
+        "nexus-megacorp",
+        "original-character-idle",
+        "yangsigang-revit",
+        "tang-temple-study",
+        "death-star-comparison"
+      ],
+      "updatedCaseIds": [],
+      "previews": [
+        {
+          "caseId": "teddy-inverted-cities",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "teddy-inverted-cities-preview.jpg",
+          "sourceUrl": "https://x.com/teddyaisi/status/2133053252266611031",
+          "timestampSeconds": 28.08,
+          "archiveOrdinal": 1,
+          "bytes": 290345,
+          "sha256": "b885ed902586a4b48e7044fbd5f45275c20184444c4df35990fa4cdf27db4152",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889152619,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/teddy-inverted-cities-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jeffslowisfast-tech/jiangfeng-night-ferry/8daba09500bc337918dd69a37e9fc92ca1efb9ee/art/preview.jpg",
+          "httpStatus": 200,
+          "bytes": 238877,
+          "sha256": "8d2a41b94b95cf9b477d23b245d9fc6bd2001d1acbdef6014f8c332962f753f7",
+          "dimensions": [
+            900,
+            688
+          ],
+          "caseId": "jiangfeng-night-ferry",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "sashasaw-beta-ar",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "sashasaw-beta-ar-preview.jpg",
+          "sourceUrl": "https://x.com/SashaSawX/status/2132910019368636506",
+          "timestampSeconds": 19.546,
+          "archiveOrdinal": 1,
+          "bytes": 140763,
+          "sha256": "446be94a3163fd310e9b32acf5fdef61f113ae747388b6e9f9f1fbe8f8cfccac",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889152730,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/sashasaw-beta-ar-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "tokyo-station-blender",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "tokyo-station-blender-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1CaUMzPEw4/",
+          "timestampSeconds": 35.9,
+          "archiveOrdinal": 1,
+          "bytes": 80293,
+          "sha256": "349a0e8c1330c264efba472b5fffad7ae748c8415e1a2ae9252d190175f6c5d9",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889152883,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/tokyo-station-blender-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "star-cat-skatepark",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "star-cat-skatepark-preview.jpg",
+          "sourceUrl": "https://fanhhh1103.github.io/star-cat-skatepark-remaster/",
+          "bytes": 246644,
+          "sha256": "1e86f66fde68414b298cae512e240679b8c79379e8a6e0c2476532288feeb5dc",
+          "dimensions": [
+            1280,
+            760
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889157193,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/star-cat-skatepark-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bridge-rewind",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bridge-rewind-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1HGm2zqE9i/",
+          "timestampSeconds": 80.9,
+          "archiveOrdinal": 1,
+          "bytes": 79391,
+          "sha256": "0f72c86602e66850ca3b69b64ac3cabb44d2e7b084670d8b05447503012e58b5",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889152895,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/bridge-rewind-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "pvncher-high-steel",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "pvncher-high-steel-preview.jpg",
+          "sourceUrl": "https://x.com/pvncher/status/2132910079196426255",
+          "timestampSeconds": 1.356,
+          "archiveOrdinal": 1,
+          "bytes": 342478,
+          "sha256": "bcbaec4d03cc1e587342cb1a130abd542a1dd0218f4a4ac547b8ee37419eacba",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889152505,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/pvncher-high-steel-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "pig-npr-blender",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "pig-npr-blender-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Vbm2zdEMy/",
+          "timestampSeconds": 22,
+          "archiveOrdinal": 1,
+          "bytes": 18028,
+          "sha256": "7ac147731ce88b72ad9d9e3f75e9f3eb3c50a159034c565b53b228f8f8ef2b7a",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889153706,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/pig-npr-blender-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "vib3-abandoned-aquarium",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "vib3-abandoned-aquarium-preview.jpg",
+          "sourceUrl": "https://x.com/vib3coded/status/2132950880185983294",
+          "timestampSeconds": 1.92,
+          "archiveOrdinal": 1,
+          "bytes": 306410,
+          "sha256": "dcf4128560deecfea3f61b0f1bd4d285f3e16084301280c38f66b3d26a2d6812",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889152646,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/vib3-abandoned-aquarium-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "rainy-night-convenience",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "rainy-night-convenience-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1dTmmzfEwR/",
+          "timestampSeconds": 19,
+          "archiveOrdinal": 1,
+          "bytes": 103918,
+          "sha256": "e26908157458fc1edf8c6134f60ebfaa1fd632a1b719ceb72a882a8a1077fc48",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889152738,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/rainy-night-convenience-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "echo-seven-antarctic",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "echo-seven-antarctic-preview.jpg",
+          "sourceUrl": "https://echo-seven-seven.vercel.app/Echo-Seven-3D.html",
+          "bytes": 118151,
+          "sha256": "18a241fe061b3dc38fb73ccf1b7f6025d924e6064a11cf5a23344fbd9def1cf8",
+          "dimensions": [
+            1280,
+            760
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889157134,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/echo-seven-antarctic-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "autumn-mesh-upgrade",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "autumn-mesh-upgrade-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1LWm2zFELH/",
+          "timestampSeconds": 29.3,
+          "archiveOrdinal": 1,
+          "bytes": 76560,
+          "sha256": "7f0d6cf970e74081d4cf43c20e9d9532e0ba8b355a35da8efc821a4d519757df",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889153021,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/autumn-mesh-upgrade-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "cloud-palace-stone-bridge",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "cloud-palace-stone-bridge-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1QvU3zZE8a/",
+          "timestampSeconds": 34.8,
+          "archiveOrdinal": 1,
+          "bytes": 73088,
+          "sha256": "8bb5a8950ae3ce5dbbaaebc161bb6915422c774e7dbedbc48fdfa0c2e5caa39c",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889152994,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/cloud-palace-stone-bridge-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "jelajah-antariksa",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "jelajah-antariksa-preview.jpg",
+          "sourceUrl": "https://raw.githubusercontent.com/RafiulM/gpt-6.3-astra-jelajah-antariksa/03f3fdece72f2219b9a342d0dc6ecf6a6c8a2b46/jelajah-antariksa.html",
+          "bytes": 186048,
+          "sha256": "934df19ea4cc911cb6cc2a8a33997273243d3efb35aec5b84c94996df93c54dd",
+          "dimensions": [
+            1280,
+            760
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889157249,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/jelajah-antariksa-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/JasChiang/vrm-portrait-fit/0506e49934e7f86489d32c259dc3c6b97049f7a9/examples/A38/portrait.jpg",
+          "httpStatus": 200,
+          "bytes": 412045,
+          "sha256": "d1e2cee56bbde10540d7b0417cda5510de04a92a4ccee2312ca42aa3c2af3d01",
+          "dimensions": [
+            880,
+            1760
+          ],
+          "caseId": "vrm-portrait-fit",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "aotai-ridge-survival",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "aotai-ridge-survival-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1jsm2zbEAo/",
+          "timestampSeconds": 109.7,
+          "archiveOrdinal": 1,
+          "bytes": 57321,
+          "sha256": "ee79eadf8ddde31cddb20505f0f72b9b79cce7d635c5bb2db662760ca0539b75",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889153662,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/aotai-ridge-survival-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "post-apocalyptic-station",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "post-apocalyptic-station-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1jHm2zhEoK/",
+          "timestampSeconds": 41.2,
+          "archiveOrdinal": 1,
+          "bytes": 87572,
+          "sha256": "d314e64e5bd54983ad07a0d98840259d629a2314d19f4ea725d8f2aa25e878cd",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889152740,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/post-apocalyptic-station-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "ninja-tripo-snowplow",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "ninja-tripo-snowplow-preview.jpg",
+          "sourceUrl": "https://x.com/N1njaCodex/status/2132913851645784268",
+          "timestampSeconds": 1.76,
+          "archiveOrdinal": 1,
+          "bytes": 196156,
+          "sha256": "4d6e7a1c1fb0a7ef928d2eb9b626ea90d82141d530d5bd1344ed8dd0877d2183",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889152625,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/ninja-tripo-snowplow-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "hard-surface-study",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "hard-surface-study-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV19TmmzfEhx/",
+          "timestampSeconds": 38.4,
+          "archiveOrdinal": 1,
+          "bytes": 37906,
+          "sha256": "bb086adbfc4af117115d29c28692127396997139753162f1e7640566ba7e7db9",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889153624,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/hard-surface-study-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "speedcube-reconstruction",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "speedcube-reconstruction-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1oNmmzcEJM/",
+          "timestampSeconds": 72.7,
+          "archiveOrdinal": 1,
+          "bytes": 50976,
+          "sha256": "5d3093cff8587ae708c0230df22256877470dd655ebf46112a0179c9b285becf",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889153439,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/speedcube-reconstruction-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "fallingwater-creek",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "fallingwater-creek-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1BWU3zKE8o/",
+          "timestampSeconds": 16.3,
+          "archiveOrdinal": 1,
+          "bytes": 77190,
+          "sha256": "4eb702726f8cd0b659224a834176f0f5cff7e722ecdf7ec245f572189d1eef0b",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889152891,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/fallingwater-creek-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "santisima-trinidad-walk",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "santisima-trinidad-walk-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1M6m2zEEMJ/",
+          "timestampSeconds": 11.8,
+          "archiveOrdinal": 1,
+          "bytes": 61641,
+          "sha256": "5c1270dda4d92dd2f18b5a23139e11a1d4d62460a04aaa4a5caa7ffd18ea7c85",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889153233,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/santisima-trinidad-walk-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "manhattan-2056",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "manhattan-2056-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1HXm2zgEAY/",
+          "timestampSeconds": 112.2,
+          "archiveOrdinal": 1,
+          "bytes": 64955,
+          "sha256": "3900240fa4609f3f66b863697742fcf0943f16cadf8587089cf13f39348c1be8",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889153034,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/manhattan-2056-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Protocol314/Cyberpunk-Building-Design/445c58aa34b111665698661fe76c250188c3384b/1.%20Nexus%20Megacorp/thumbnail.png",
+          "httpStatus": 200,
+          "bytes": 377885,
+          "sha256": "05cb5aa42d1b05a73ec99ca67e9194c4cf8fa69db498725c5c4a225440d67a1f",
+          "dimensions": [
+            640,
+            400
+          ],
+          "caseId": "nexus-megacorp",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "original-character-idle",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "original-character-idle-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Lsm2zbEjh/",
+          "timestampSeconds": 36.6,
+          "archiveOrdinal": 1,
+          "bytes": 52996,
+          "sha256": "163f6753d8f3864fe20f59ecadae29905de6ab1a783e221c4ed194c657bed3bc",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889153330,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/original-character-idle-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "yangsigang-revit",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "yangsigang-revit-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1yGU3zCEKc/",
+          "timestampSeconds": 269.1,
+          "archiveOrdinal": 1,
+          "bytes": 41489,
+          "sha256": "ad02897a015a71926aa9de7b5a30a1f5daa748791a3ff961148a84018fd5253f",
+          "dimensions": [
+            575,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889153606,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/yangsigang-revit-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "tang-temple-study",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "tang-temple-study-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1sKm2zrE4K/",
+          "timestampSeconds": 37.2,
+          "archiveOrdinal": 1,
+          "bytes": 49329,
+          "sha256": "b1688a2dc3fb475cb1205ee163b0d16bdd23bfeb06d3941d2875b29a8e5a5506",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889153491,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/tang-temple-study-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "death-star-comparison",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "death-star-comparison-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1e8U3zwE9Z/",
+          "timestampSeconds": 3.3,
+          "archiveOrdinal": 1,
+          "bytes": 51978,
+          "sha256": "aac9e802e5495e80a6e157c96dee3012865b8794fd7f32135fe9e4034c9fdf1f",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 889153385,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/death-star-comparison-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        }
+      ],
+      "animatedGifs": [],
+      "newVideos": [
+        {
+          "caseId": "teddy-inverted-cities",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/teddyaisi/status/2133053252266611031",
+          "kind": "original",
+          "filename": "teddy-inverted-cities-1-original.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2133044498397888512/vid/avc1/3840x2160/DbMPSHOb8V42FmJl.mp4?tag=29",
+          "mediaId": "2133044498397888512",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 52,
+          "bitrate": 25128000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2133044498397888512/img/EG388yUVWfGTd_Sb.jpg",
+          "metadataSource": "https://api.fxtwitter.com/teddyaisi/status/2133053252266611031",
+          "label": "原帖完整录像",
+          "durationSeconds": 52.0,
+          "bytes": 160450632,
+          "contentLength": 160450632,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "db73596df7f3bb408498359924e9f033977ed7c2108b5ffe642cc6d6d50fe951",
+          "downloadedAt": "2026-12-16",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "HTTP byte ranges matched to original Content-Length",
+          "originalHtmlMediaMatched": true,
+          "assetId": 889148003,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/teddy-inverted-cities-1-original.mp4"
+        },
+        {
+          "caseId": "teddy-inverted-cities",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/teddyaisi/status/2133053252266611031",
+          "kind": "web",
+          "filename": "teddy-inverted-cities-1-web.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2133044498397888512/vid/avc1/640x360/vsXDw-Y4wt2mySq3.mp4?tag=29",
+          "mediaId": "2133044498397888512",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 52,
+          "bitrate": 832000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2133044498397888512/img/EG388yUVWfGTd_Sb.jpg",
+          "metadataSource": "https://api.fxtwitter.com/teddyaisi/status/2133053252266611031",
+          "label": "原帖完整录像",
+          "durationSeconds": 52.0,
+          "bytes": 4710901,
+          "contentLength": 4710901,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "51db932378c52e5fd05bf18237b39b1c6abe6061af69d9e2f2a833e2cdc42403",
+          "downloadedAt": "2026-12-16",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "originalHtmlMediaMatched": true,
+          "delivery": "release",
+          "assetId": 889151421,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/teddy-inverted-cities-1-web.mp4"
+        },
+        {
+          "caseId": "sashasaw-beta-ar",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/SashaSawX/status/2132910019368636506",
+          "kind": "original",
+          "filename": "sashasaw-beta-ar-1-original.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2132908958616547328/vid/avc1/3456x1942/b_8Tp62OcJl56IR9.mp4?tag=29",
+          "mediaId": "2132908958616547328",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 61.081,
+          "bitrate": 25128000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2132908958616547328/img/aLhFfV-p2teOR2kN.jpg",
+          "metadataSource": "https://api.fxtwitter.com/SashaSawX/status/2132910019368636506",
+          "label": "原帖完整录像",
+          "durationSeconds": 61.07,
+          "bytes": 69767802,
+          "contentLength": 69767802,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "00b183a012058cf33513256a11f66f75738b24c112624ab5693231c8bd4f25a4",
+          "downloadedAt": "2026-12-16",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "originalHtmlMediaMatched": true,
+          "assetId": 889148021,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/sashasaw-beta-ar-1-original.mp4"
+        },
+        {
+          "caseId": "sashasaw-beta-ar",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/SashaSawX/status/2132910019368636506",
+          "kind": "web",
+          "filename": "sashasaw-beta-ar-1-web.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2132908958616547328/vid/avc1/640x360/QjzFPxmjF-pDdEQx.mp4?tag=29",
+          "mediaId": "2132908958616547328",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 61.081,
+          "bitrate": 832000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2132908958616547328/img/aLhFfV-p2teOR2kN.jpg",
+          "metadataSource": "https://api.fxtwitter.com/SashaSawX/status/2132910019368636506",
+          "label": "原帖完整录像",
+          "durationSeconds": 61.08,
+          "bytes": 2118060,
+          "contentLength": 2118060,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "5ae622b4b89f3f30ca1c74f6dd4710a4c576ac04a696027ad27b6dd33ff21f03",
+          "downloadedAt": "2026-12-16",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "originalHtmlMediaMatched": true,
+          "delivery": "release",
+          "assetId": 889152097,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/sashasaw-beta-ar-1-web.mp4"
+        },
+        {
+          "caseId": "pvncher-high-steel",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/pvncher/status/2132910079196426255",
+          "kind": "original",
+          "filename": "pvncher-high-steel-1-original.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2132909646914420736/vid/avc1/3840x2160/KySXJON2UMDTdphG.mp4?tag=29",
+          "mediaId": "2132909646914420736",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 16.95,
+          "bitrate": 25128000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2132909646914420736/img/qCDW1hmDcQCEDvBz.jpg",
+          "metadataSource": "https://api.fxtwitter.com/pvncher/status/2132910079196426255",
+          "label": "原帖完整录像",
+          "durationSeconds": 16.96,
+          "bytes": 52782027,
+          "contentLength": 52782027,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "53c67a8787c9436329bc8489a3a9cb4e8d667d711f2db662c04a5c130921638c",
+          "downloadedAt": "2026-12-16",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "HTTP byte ranges matched to original Content-Length",
+          "originalHtmlMediaMatched": true,
+          "assetId": 889147994,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/pvncher-high-steel-1-original.mp4"
+        },
+        {
+          "caseId": "pvncher-high-steel",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/pvncher/status/2132910079196426255",
+          "kind": "web",
+          "filename": "pvncher-high-steel-1-web.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2132909646914420736/vid/avc1/640x360/nC4UA5gJxCyD2pQL.mp4?tag=29",
+          "mediaId": "2132909646914420736",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 16.95,
+          "bitrate": 832000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2132909646914420736/img/qCDW1hmDcQCEDvBz.jpg",
+          "metadataSource": "https://api.fxtwitter.com/pvncher/status/2132910079196426255",
+          "label": "原帖完整录像",
+          "durationSeconds": 16.96,
+          "bytes": 1594055,
+          "contentLength": 1594055,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "62fb9bf446c62877bbcc9315594ee6867df86f34be332e982fa246ce763bbf0e",
+          "downloadedAt": "2026-12-16",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "originalHtmlMediaMatched": true,
+          "delivery": "release",
+          "assetId": 889152363,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/pvncher-high-steel-1-web.mp4"
+        },
+        {
+          "caseId": "vib3-abandoned-aquarium",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/vib3coded/status/2132950880185983294",
+          "kind": "original",
+          "filename": "vib3-abandoned-aquarium-1-original.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2132950173739307008/vid/avc1/2560x1440/3-d9_iJ8Yh81c51a.mp4?tag=29",
+          "mediaId": "2132950173739307008",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 24,
+          "bitrate": 10368000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2132950173739307008/img/8MChgxP3ZD8MMlu6.jpg",
+          "metadataSource": "https://api.fxtwitter.com/vib3coded/status/2132950880185983294",
+          "label": "原帖完整录像",
+          "durationSeconds": 24.0,
+          "bytes": 34414266,
+          "contentLength": 34414266,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "87553baecc547769dd2e9e252a582540519736f08cd44e9ded57bf4d9b560e2a",
+          "downloadedAt": "2026-12-16",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "HTTP byte ranges matched to original Content-Length",
+          "originalHtmlMediaMatched": true,
+          "assetId": 889148065,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/vib3-abandoned-aquarium-1-original.mp4"
+        },
+        {
+          "caseId": "vib3-abandoned-aquarium",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/vib3coded/status/2132950880185983294",
+          "kind": "web",
+          "filename": "vib3-abandoned-aquarium-1-web.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2132950173739307008/vid/avc1/640x360/mIDdH1zJl8ZcS_lT.mp4?tag=29",
+          "mediaId": "2132950173739307008",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 24,
+          "bitrate": 832000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2132950173739307008/img/8MChgxP3ZD8MMlu6.jpg",
+          "metadataSource": "https://api.fxtwitter.com/vib3coded/status/2132950880185983294",
+          "label": "原帖完整录像",
+          "durationSeconds": 24.0,
+          "bytes": 2300853,
+          "contentLength": 2300853,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "3db7c5d823f67009f204bca998be9eac227f6fdd6f88f05740f232e8a14f828c",
+          "downloadedAt": "2026-12-16",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "originalHtmlMediaMatched": true,
+          "delivery": "release",
+          "assetId": 889151398,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/vib3-abandoned-aquarium-1-web.mp4"
+        },
+        {
+          "caseId": "ninja-tripo-snowplow",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/N1njaCodex/status/2132913851645784268",
+          "kind": "original",
+          "filename": "ninja-tripo-snowplow-1-original.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2132913741259747328/vid/avc1/2560x1440/1pIuKHZiYPp61nNw.mp4?tag=29",
+          "mediaId": "2132913741259747328",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 22,
+          "bitrate": 10368000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2132913741259747328/img/nY9kypaSWWyhE7n5.jpg",
+          "metadataSource": "https://api.fxtwitter.com/N1njaCodex/status/2132913851645784268",
+          "label": "原帖完整录像",
+          "durationSeconds": 22.0,
+          "bytes": 32082975,
+          "contentLength": 32082975,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "26604f0936bb5210ba560d4106fc3170092fa23b6f1cef238b5ec30717a7a1e9",
+          "downloadedAt": "2026-12-16",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "HTTP byte ranges matched to original Content-Length",
+          "originalHtmlMediaMatched": true,
+          "assetId": 889151283,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/ninja-tripo-snowplow-1-original.mp4"
+        },
+        {
+          "caseId": "ninja-tripo-snowplow",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/N1njaCodex/status/2132913851645784268",
+          "kind": "web",
+          "filename": "ninja-tripo-snowplow-1-web.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2132913741259747328/vid/avc1/640x360/5753bBbdILZK0ypb.mp4?tag=29",
+          "mediaId": "2132913741259747328",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 22,
+          "bitrate": 832000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2132913741259747328/img/nY9kypaSWWyhE7n5.jpg",
+          "metadataSource": "https://api.fxtwitter.com/N1njaCodex/status/2132913851645784268",
+          "label": "原帖完整录像",
+          "durationSeconds": 22.0,
+          "bytes": 2144758,
+          "contentLength": 2144758,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "7628053238790d76c3325d7735ab7810f08a052bf6412c4cdaaa69e471eaef87",
+          "downloadedAt": "2026-12-16",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "originalHtmlMediaMatched": true,
+          "delivery": "release",
+          "assetId": 889151911,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/ninja-tripo-snowplow-1-web.mp4"
+        }
+      ],
+      "sourceMedia": [
+        {
+          "caseId": "tokyo-station-blender",
+          "sourceUrl": "https://www.bilibili.com/video/BV1CaUMzPEw4/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CaUMzPEw4",
+          "sourceDate": "2026-12-16",
+          "author": "君莫厌_",
+          "durationSeconds": 46,
+          "parts": [
+            {
+              "title": "我让GPT-6.3 Astra 用代码重建了东京站",
+              "duration": 46
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 46,
+          "observedSeconds": 35.9
+        },
+        {
+          "caseId": "bridge-rewind",
+          "sourceUrl": "https://www.bilibili.com/video/BV1HGm2zqE9i/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HGm2zqE9i",
+          "sourceDate": "2026-12-16",
+          "author": "无业艺术家",
+          "durationSeconds": 91,
+          "parts": [
+            {
+              "title": "《回水》｜当时间倒流，断桥从湖中升起【Blender 4K】",
+              "duration": 91
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 89.89925000000001,
+          "observedSeconds": 80.9
+        },
+        {
+          "caseId": "pig-npr-blender",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Vbm2zdEMy/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Vbm2zdEMy",
+          "sourceDate": "2026-12-16",
+          "author": "A_CONSTANT",
+          "durationSeconds": 36,
+          "parts": [
+            {
+              "title": "【GPT-6.3 Astra/Blender三渲二】？！群猪！？——小猪NPR渲染模型演示",
+              "duration": 36
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 36,
+          "observedSeconds": 22
+        },
+        {
+          "caseId": "rainy-night-convenience",
+          "sourceUrl": "https://www.bilibili.com/video/BV1dTmmzfEwR/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dTmmzfEwR",
+          "sourceDate": "2026-12-16",
+          "author": "EspressoOcean",
+          "durationSeconds": 316,
+          "parts": [
+            {
+              "title": "28分钟一条提示词，GPT-6.3造出一家能走进去的雨夜便利店｜断网0报错实测",
+              "duration": 316
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 316,
+          "observedSeconds": 19
+        },
+        {
+          "caseId": "autumn-mesh-upgrade",
+          "sourceUrl": "https://www.bilibili.com/video/BV1LWm2zFELH/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LWm2zFELH",
+          "sourceDate": "2026-12-16",
+          "author": "秋雾爱睡觉",
+          "durationSeconds": 48,
+          "parts": [
+            {
+              "title": "mmexport1797401136184",
+              "duration": 48
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 48,
+          "observedSeconds": 29.3
+        },
+        {
+          "caseId": "cloud-palace-stone-bridge",
+          "sourceUrl": "https://www.bilibili.com/video/BV1QvU3zZE8a/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QvU3zZE8a",
+          "sourceDate": "2026-12-16",
+          "author": "连接实验室",
+          "durationSeconds": 84,
+          "parts": [
+            {
+              "title": "用 Three.js 搭出《盗墓笔记》里的云顶天宫｜83 秒雪山漫游",
+              "duration": 84
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 82.89993750000001,
+          "observedSeconds": 34.8
+        },
+        {
+          "caseId": "aotai-ridge-survival",
+          "sourceUrl": "https://www.bilibili.com/video/BV1jsm2zbEAo/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jsm2zbEAo",
+          "sourceDate": "2026-12-16",
+          "author": "Why行看门道",
+          "durationSeconds": 181,
+          "parts": [
+            {
+              "title": "鳌太山脊-主脊俯视-1080p-双音轨审片",
+              "duration": 181
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 179.89925,
+          "observedSeconds": 109.7
+        },
+        {
+          "caseId": "post-apocalyptic-station",
+          "sourceUrl": "https://www.bilibili.com/video/BV1jHm2zhEoK/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jHm2zhEoK",
+          "sourceDate": "2026-12-16",
+          "author": "展展狂暴版",
+          "durationSeconds": 98,
+          "parts": [
+            {
+              "title": "Astra6.3: 真正的许愿机 独立构建的写实后末日车站",
+              "duration": 98
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 98,
+          "observedSeconds": 41.2
+        },
+        {
+          "caseId": "hard-surface-study",
+          "sourceUrl": "https://www.bilibili.com/video/BV19TmmzfEhx/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19TmmzfEhx",
+          "sourceDate": "2026-12-16",
+          "author": "狗牙儿er",
+          "durationSeconds": 63,
+          "parts": [
+            {
+              "title": "【3D建模】GPT6.3Astra硬表面建模测试",
+              "duration": 63
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 63,
+          "observedSeconds": 38.4
+        },
+        {
+          "caseId": "speedcube-reconstruction",
+          "sourceUrl": "https://www.bilibili.com/video/BV1oNmmzcEJM/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1oNmmzcEJM",
+          "sourceDate": "2026-12-16",
+          "author": "和和弦",
+          "durationSeconds": 173,
+          "parts": [
+            {
+              "title": "把魔方速拧视频扔给 GPT-6.3 Astra，他把复原流程都建模出来了！？",
+              "duration": 173
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 173,
+          "observedSeconds": 72.7
+        },
+        {
+          "caseId": "fallingwater-creek",
+          "sourceUrl": "https://www.bilibili.com/video/BV1BWU3zKE8o/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BWU3zKE8o",
+          "sourceDate": "2026-12-16",
+          "author": "古典文学部",
+          "durationSeconds": 40,
+          "parts": [
+            {
+              "title": "GPT-6.3 Astra电影级还原流水别墅-悬于溪上",
+              "duration": 40
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 38.899625,
+          "observedSeconds": 16.3
+        },
+        {
+          "caseId": "santisima-trinidad-walk",
+          "sourceUrl": "https://www.bilibili.com/video/BV1M6m2zEEMJ/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1M6m2zEEMJ",
+          "sourceDate": "2026-12-16",
+          "author": "草文木",
+          "durationSeconds": 196,
+          "parts": [
+            {
+              "title": "1797397372955",
+              "duration": 196
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 196,
+          "observedSeconds": 11.8
+        },
+        {
+          "caseId": "manhattan-2056",
+          "sourceUrl": "https://www.bilibili.com/video/BV1HXm2zgEAY/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HXm2zgEAY",
+          "sourceDate": "2026-12-16",
+          "author": "张量透镜",
+          "durationSeconds": 184,
+          "parts": [
+            {
+              "title": "【Astra6.3建模】30年后的纽约有多震撼？2056年曼哈顿天际线，帝国大厦还能排第几？",
+              "duration": 184
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 184,
+          "observedSeconds": 112.2
+        },
+        {
+          "caseId": "original-character-idle",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Lsm2zbEjh/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Lsm2zbEjh",
+          "sourceDate": "2026-12-16",
+          "author": "佩奇的玛玛哈哈",
+          "durationSeconds": 60,
+          "parts": [
+            {
+              "title": "【AI原创角色建模】GPT6.3 Astra角色建模测试，绑定骨骼并且加入了一个待机动画。（中间AI修型有明显缺陷还是用zbrush把明显BUG微调了下）",
+              "duration": 60
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 60,
+          "observedSeconds": 36.6
+        },
+        {
+          "caseId": "yangsigang-revit",
+          "sourceUrl": "https://www.bilibili.com/video/BV1yGU3zCEKc/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yGU3zCEKc",
+          "sourceDate": "2026-12-16",
+          "author": "伽利就省略",
+          "durationSeconds": 299,
+          "parts": [
+            {
+              "title": "6.3Astra Revit MCP建起杨泗港长江大桥",
+              "duration": 299
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 299,
+          "observedSeconds": 269.1
+        },
+        {
+          "caseId": "tang-temple-study",
+          "sourceUrl": "https://www.bilibili.com/video/BV1sKm2zrE4K/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sKm2zrE4K",
+          "sourceDate": "2026-12-16",
+          "author": "Elio_AIGC",
+          "durationSeconds": 61,
+          "parts": [
+            {
+              "title": "GPT-6.3 Astra 降智了？Blender渲了近2小时，就这？",
+              "duration": 61
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 61,
+          "observedSeconds": 37.2
+        },
+        {
+          "caseId": "death-star-comparison",
+          "sourceUrl": "https://www.bilibili.com/video/BV1e8U3zwE9Z/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1e8U3zwE9Z",
+          "sourceDate": "2026-12-16",
+          "author": "管理员爽哥",
+          "durationSeconds": 55,
+          "parts": [
+            {
+              "title": "死星建模⚡GPT 6.3Astra VS Fable5.2",
+              "duration": 55
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 55,
+          "observedSeconds": 3.3
+        }
+      ],
+      "scope": "Five complete X originals and full web variants passed strict decoding and release digest checks. Chrome played all 17 Bilibili sources. Three screenshots from browser sessions and three author-provided previews."
     }
   ]
 }

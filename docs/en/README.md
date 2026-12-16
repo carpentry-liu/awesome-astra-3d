@@ -11,30 +11,30 @@ Explore AI 3D modeling, interactive scenes and games through Blender projects, T
 </div>
 
 <!-- atlas:summary:start -->
-Updated **2026-12-16 (Asia/Shanghai)** · **758 Astra examples** (153 source / project links, 169 demo links, 487 complete clips) · **63 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
+Updated **2026-12-16 (Asia/Shanghai)** · **786 Astra examples** (161 source / project links, 173 demo links, 492 complete clips) · **63 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
 <!-- atlas:summary:end -->
 
 ## GPT-6.3 Astra · Latest 3D projects
 
-Explore 17 GPT-6.3 Astra projects added on December 15, including a spaceship over Kamakura, a palace above the clouds and real-time waterfall effects.
+Explore 28 GPT-6.3 Astra works added on December 16. Follow a train between inverted cities, inspect a jacket stitch by stitch or compare two versions of a skatepark.
 
 <!-- atlas:update-previews:start -->
-**Models** · [GPT-6.3 Astra · 68](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection) · [GPT-6.2 Astra · 202](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62&order=newest#collection) · [GPT-6 Astra · 453](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6&order=newest#collection)
+**Models** · [GPT-6.3 Astra · 96](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection) · [GPT-6.2 Astra · 202](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62&order=newest#collection) · [GPT-6 Astra · 453](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6&order=newest#collection)
 
 **Tool** · [Claude Code · 13](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code&order=newest#collection)
 
-| [A Spaceship Rises off Kamakura](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/norio-kamakura-crossing/) | [A Palace Walk Above the Clouds](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/heavenly-palace-corridor/) | [Real-time Effects in a Waterfall Arena](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ashraf-browser-vfx/) |
+| [A 180° Train Chase Between Inverted Cities](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/teddy-inverted-cities/) | [Night Ferry by the Maples](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/jiangfeng-night-ferry/) | [A Shell Jacket Down to the Stitch](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sashasaw-beta-ar/) |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/norio-kamakura-crossing-preview.jpg" width="310" alt="A Spaceship Rises off Kamakura">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/norio-kamakura-crossing/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/heavenly-palace-corridor-preview.jpg" width="310" alt="A Palace Walk Above the Clouds">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/heavenly-palace-corridor/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/ashraf-browser-vfx-preview.jpg" width="310" alt="Real-time Effects in a Waterfall Arena">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ashraf-browser-vfx/) |
-| norio / @norio · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/norio-kamakura-crossing/#videos) | 辣椒油chilioils · [Bilibili](https://www.bilibili.com/video/BV1gmUPzqEvq/) | Mohamed Ashraf / @MohammedAshraf · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ashraf-browser-vfx/#videos) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/teddy-inverted-cities-preview.jpg" width="310" alt="A 180° Train Chase Between Inverted Cities">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/teddy-inverted-cities/) | [<img src="https://raw.githubusercontent.com/jeffslowisfast-tech/jiangfeng-night-ferry/8daba09500bc337918dd69a37e9fc92ca1efb9ee/art/preview.jpg" width="310" alt="Night Ferry by the Maples">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/jiangfeng-night-ferry/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/sashasaw-beta-ar-preview.jpg" width="310" alt="A Shell Jacket Down to the Stitch">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sashasaw-beta-ar/) |
+| Teddy / @teddyaisi · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/teddy-inverted-cities/#videos) | 胡江枫 / Jeff Hu · [GitHub](https://github.com/jeffslowisfast-tech/jiangfeng-night-ferry/blob/8daba09500bc337918dd69a37e9fc92ca1efb9ee/README.md) | Sasha Saw / @SashaSawX · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sashasaw-beta-ar/#videos) |
 
-| [JinYu 01 Watch and Lighting Breakdown](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/jinyu-skeleton-watch/) | [Through Giza to the King's Chamber](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/giza-pyramid-descent/) | [When Naiwa Breaks the Routine](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/blender-frog-no-more/) |
+| [From Marunouchi Square to Tokyo Station’s Domes](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/tokyo-station-blender/) | [Star-Cat Skatepark Before and After](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/star-cat-skatepark/) | [Rewind the Broken Bridge](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bridge-rewind/) |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/jinyu-skeleton-watch-preview.jpg" width="310" alt="JinYu 01 Watch and Lighting Breakdown">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/jinyu-skeleton-watch/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/giza-pyramid-descent-preview.jpg" width="310" alt="Through Giza to the King&#39;s Chamber">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/giza-pyramid-descent/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-15/blender-frog-no-more-preview.jpg" width="310" alt="When Naiwa Breaks the Routine">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/blender-frog-no-more/) |
-| JinYu_emm · [Bilibili](https://www.bilibili.com/video/BV1RBUPzkEM9/) | kk和一群搭子 · [Bilibili](https://www.bilibili.com/video/BV1TVUKzBE2T/) | 绘梨衣SakuraQwQ · [Bilibili](https://www.bilibili.com/video/BV18YUTzCEnP/) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/tokyo-station-blender-preview.jpg" width="310" alt="From Marunouchi Square to Tokyo Station’s Domes">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/tokyo-station-blender/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/star-cat-skatepark-preview.jpg" width="310" alt="Star-Cat Skatepark Before and After">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/star-cat-skatepark/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/bridge-rewind-preview.jpg" width="310" alt="Rewind the Broken Bridge">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bridge-rewind/) |
+| 君莫厌_ · [Bilibili](https://www.bilibili.com/video/BV1CaUMzPEw4/) | fanhhh1103 · [GitHub](https://github.com/fanhhh1103/star-cat-skatepark-remaster/blob/b1ccc2fcd92128568d095fa3094da95e8d73f149/README.md) | 无业艺术家 · [Bilibili](https://www.bilibili.com/video/BV1HGm2zqE9i/) |
 <!-- atlas:update-previews:end -->
 
-[2026-12-15 · 17 new works](../catalog/updates.md#2026-12-15--17-个案例) · Play and download three full X recordings or watch the other 14 videos on Bilibili.
+[All 30 additions on December 16](../catalog/updates.md#2026-12-16--30-个案例) · The 28 Astra works include 5 full X recordings, 17 Bilibili videos and 6 GitHub projects. Two community submissions feature Fable 5.2.
 
 Comparisons can appear under multiple models. Works with no stated version stay in All Astra. Claude Code entries distinguish production from same-task comparisons.
 
@@ -42,16 +42,16 @@ Comparisons can appear under multiple models. Works with no stated version stay 
 
 ## Website preview
 
-[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](../media/homepage-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
+[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](../media/homepage-2026-12-16.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
 
 <details>
-<summary>See model filters on desktop and mobile, plus a case page · 2026-12-15</summary>
+<summary>See model filters on desktop and mobile, plus a case page · 2026-12-16</summary>
 
-[![GPT-6.3 Astra](../media/collection-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
+[![GPT-6.3 Astra](../media/collection-2026-12-16.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
-[![Astra 3D Atlas · Mobile](../media/mobile-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
+[![Astra 3D Atlas · Mobile](../media/mobile-2026-12-16.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
-[![Kamakura · norio](../media/case-2026-12-15.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/norio-kamakura-crossing/)
+[![Inverted Cities · Teddy](../media/case-2026-12-16.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/teddy-inverted-cities/)
 
 </details>
 
@@ -62,14 +62,14 @@ Ordered by collection date, separate from each work's original publication and v
 <!-- atlas:latest:start -->
 | Example | Creator | Resources |
 | --- | --- | --- |
-| [Warship Workshop](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-warship-workshop/) | Ant Games | [Demo](https://antgames.ai/play/warship-workshop/#play) · [Original](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) |
-| [Bridge Stress Test](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-bridge-stress-test/) | Ant Games | [Demo](https://antgames.ai/play/bridge-stress-test/) · [Original](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) |
-| [A Spaceship Rises off Kamakura](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/norio-kamakura-crossing/) | norio / @norio | [Original](https://x.com/norio/status/2132530014067609654) |
-| [A Palace Walk Above the Clouds](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/heavenly-palace-corridor/) | 辣椒油chilioils | [Original](https://www.bilibili.com/video/BV1gmUPzqEvq/) |
-| [Real-time Effects in a Waterfall Arena](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ashraf-browser-vfx/) | Mohamed Ashraf / @MohammedAshraf | [Original](https://x.com/MohammedAshraf/status/2132580143944319407) |
-| [JinYu 01 Watch and Lighting Breakdown](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/jinyu-skeleton-watch/) | JinYu_emm | [Original](https://www.bilibili.com/video/BV1RBUPzkEM9/) |
-| [Through Giza to the King's Chamber](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/giza-pyramid-descent/) | kk和一群搭子 | [Original](https://www.bilibili.com/video/BV1TVUKzBE2T/) |
-| [When Naiwa Breaks the Routine](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/blender-frog-no-more/) | 绘梨衣SakuraQwQ | [Original](https://www.bilibili.com/video/BV18YUTzCEnP/) |
+| [A 180° Train Chase Between Inverted Cities](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/teddy-inverted-cities/) | Teddy / @teddyaisi | [Original](https://x.com/teddyaisi/status/2133053252266611031) |
+| [Night Ferry by the Maples](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/jiangfeng-night-ferry/) | 胡江枫 / Jeff Hu | [Source](https://github.com/jeffslowisfast-tech/jiangfeng-night-ferry) · [Original](https://github.com/jeffslowisfast-tech/jiangfeng-night-ferry/blob/8daba09500bc337918dd69a37e9fc92ca1efb9ee/README.md) |
+| [A Shell Jacket Down to the Stitch](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sashasaw-beta-ar/) | Sasha Saw / @SashaSawX | [Demo](https://sashasaw.github.io/beta-ar-studio/) · [Source](https://github.com/SashaSaw/beta-ar-studio) · [Original](https://x.com/SashaSawX/status/2132910019368636506) |
+| [From Marunouchi Square to Tokyo Station’s Domes](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/tokyo-station-blender/) | 君莫厌_ | [Original](https://www.bilibili.com/video/BV1CaUMzPEw4/) |
+| [Star-Cat Skatepark Before and After](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/star-cat-skatepark/) | fanhhh1103 | [Demo](https://fanhhh1103.github.io/star-cat-skatepark-remaster/) · [Source](https://github.com/fanhhh1103/star-cat-skatepark-remaster) · [Original](https://github.com/fanhhh1103/star-cat-skatepark-remaster/blob/b1ccc2fcd92128568d095fa3094da95e8d73f149/README.md) |
+| [Rewind the Broken Bridge](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/bridge-rewind/) | 无业艺术家 | [Original](https://www.bilibili.com/video/BV1HGm2zqE9i/) |
+| [High Steel Above 1928 New York](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/pvncher-high-steel/) | eric provencher / @pvncher | [Demo](https://high-steel.openai.chatgpt.site) · [Original](https://x.com/pvncher/status/2132910079196426255) |
+| [Apricot the Piglet in a Cel-Shaded Garden](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/pig-npr-blender/) | A_CONSTANT | [Source](https://github.com/A-C0NSTANT/Apricot-Piglet) · [Original](https://www.bilibili.com/video/BV1Vbm2zdEMy/) |
 <!-- atlas:latest:end -->
 
 [Full update history →](../catalog/updates.md) · [Maintenance and verification](../maintenance.md)

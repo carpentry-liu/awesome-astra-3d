@@ -26716,6 +26716,296 @@
       "newMediaFiles": 0,
       "newMediaBytes": 0,
       "mediaRelease": null
+    },
+    {
+      "observedAt": "2026-12-16",
+      "timezone": "Asia/Shanghai",
+      "round": "daily",
+      "baselineCommit": "e0d6aa406cb6489fd16fe86193d39c651065b894",
+      "baselineCount": 865,
+      "resultingCount": 893,
+      "addedCaseIds": [
+        "teddy-inverted-cities",
+        "jiangfeng-night-ferry",
+        "sashasaw-beta-ar",
+        "tokyo-station-blender",
+        "star-cat-skatepark",
+        "bridge-rewind",
+        "pvncher-high-steel",
+        "pig-npr-blender",
+        "vib3-abandoned-aquarium",
+        "rainy-night-convenience",
+        "echo-seven-antarctic",
+        "autumn-mesh-upgrade",
+        "cloud-palace-stone-bridge",
+        "jelajah-antariksa",
+        "vrm-portrait-fit",
+        "aotai-ridge-survival",
+        "post-apocalyptic-station",
+        "ninja-tripo-snowplow",
+        "hard-surface-study",
+        "speedcube-reconstruction",
+        "fallingwater-creek",
+        "santisima-trinidad-walk",
+        "manhattan-2056",
+        "nexus-megacorp",
+        "original-character-idle",
+        "yangsigang-revit",
+        "tang-temple-study",
+        "death-star-comparison"
+      ],
+      "updatedCaseIds": [],
+      "removedCaseIds": [],
+      "observations": [
+        {
+          "id": "teddy-inverted-cities",
+          "sourceUrl": "https://x.com/teddyaisi/status/2133053252266611031",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · Three.js · WebGPU",
+          "group": "astra"
+        },
+        {
+          "id": "jiangfeng-night-ferry",
+          "sourceUrl": "https://github.com/jeffslowisfast-tech/jiangfeng-night-ferry/blob/8daba09500bc337918dd69a37e9fc92ca1efb9ee/README.md",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · Codex · Blender · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "sashasaw-beta-ar",
+          "sourceUrl": "https://x.com/SashaSawX/status/2132910019368636506",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · Blender · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "tokyo-station-blender",
+          "sourceUrl": "https://www.bilibili.com/video/BV1CaUMzPEw4/",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · Blender · Python",
+          "group": "astra"
+        },
+        {
+          "id": "star-cat-skatepark",
+          "sourceUrl": "https://github.com/fanhhh1103/star-cat-skatepark-remaster/blob/b1ccc2fcd92128568d095fa3094da95e8d73f149/README.md",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · Gemini 4 Neon",
+          "group": "astra"
+        },
+        {
+          "id": "bridge-rewind",
+          "sourceUrl": "https://www.bilibili.com/video/BV1HGm2zqE9i/",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "pvncher-high-steel",
+          "sourceUrl": "https://x.com/pvncher/status/2132910079196426255",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · WebGPU",
+          "group": "astra"
+        },
+        {
+          "id": "pig-npr-blender",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Vbm2zdEMy/",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "vib3-abandoned-aquarium",
+          "sourceUrl": "https://x.com/vib3coded/status/2132950880185983294",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · Tripo",
+          "group": "astra"
+        },
+        {
+          "id": "rainy-night-convenience",
+          "sourceUrl": "https://www.bilibili.com/video/BV1dTmmzfEwR/",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · Codex Desktop",
+          "group": "astra"
+        },
+        {
+          "id": "echo-seven-antarctic",
+          "sourceUrl": "https://github.com/thatsavant/echo-seven/blob/7a12c372119d982e5ea61eac1f25fab46dec1173/README.md",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "autumn-mesh-upgrade",
+          "sourceUrl": "https://www.bilibili.com/video/BV1LWm2zFELH/",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "cloud-palace-stone-bridge",
+          "sourceUrl": "https://www.bilibili.com/video/BV1QvU3zZE8a/",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · Three.js · WebGL",
+          "group": "astra"
+        },
+        {
+          "id": "jelajah-antariksa",
+          "sourceUrl": "https://github.com/RafiulM/gpt-6.3-astra-jelajah-antariksa/blob/03f3fdece72f2219b9a342d0dc6ecf6a6c8a2b46/README.md",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · Codex · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "vrm-portrait-fit",
+          "sourceUrl": "https://github.com/JasChiang/vrm-portrait-fit/blob/0506e49934e7f86489d32c259dc3c6b97049f7a9/README.md",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · Codex · agy",
+          "group": "astra"
+        },
+        {
+          "id": "aotai-ridge-survival",
+          "sourceUrl": "https://www.bilibili.com/video/BV1jsm2zbEAo/",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "post-apocalyptic-station",
+          "sourceUrl": "https://www.bilibili.com/video/BV1jHm2zhEoK/",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "ninja-tripo-snowplow",
+          "sourceUrl": "https://x.com/N1njaCodex/status/2132913851645784268",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · Tripo",
+          "group": "astra"
+        },
+        {
+          "id": "hard-surface-study",
+          "sourceUrl": "https://www.bilibili.com/video/BV19TmmzfEhx/",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "speedcube-reconstruction",
+          "sourceUrl": "https://www.bilibili.com/video/BV1oNmmzcEJM/",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "fallingwater-creek",
+          "sourceUrl": "https://www.bilibili.com/video/BV1BWU3zKE8o/",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "santisima-trinidad-walk",
+          "sourceUrl": "https://www.bilibili.com/video/BV1M6m2zEEMJ/",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "manhattan-2056",
+          "sourceUrl": "https://www.bilibili.com/video/BV1HXm2zgEAY/",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "nexus-megacorp",
+          "sourceUrl": "https://github.com/Protocol314/Cyberpunk-Building-Design/blob/445c58aa34b111665698661fe76c250188c3384b/README.md",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "original-character-idle",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Lsm2zbEjh/",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · ZBrush",
+          "group": "astra"
+        },
+        {
+          "id": "yangsigang-revit",
+          "sourceUrl": "https://www.bilibili.com/video/BV1yGU3zCEKc/",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · Revit MCP",
+          "group": "astra"
+        },
+        {
+          "id": "tang-temple-study",
+          "sourceUrl": "https://www.bilibili.com/video/BV1sKm2zrE4K/",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "death-star-comparison",
+          "sourceUrl": "https://www.bilibili.com/video/BV1e8U3zwE9Z/",
+          "sourceDate": "2026-12-16",
+          "modelLabel": "GPT-6.3 Astra · Claude Fable 5.2",
+          "group": "astra"
+        }
+      ],
+      "queries": [
+        "GPT-6.3 Astra 3D Blender Three.js WebGPU Revit",
+        "GPT-6.3 created:>=2026-12-15",
+        "Astra Three.js",
+        "Fable 5.2 3D",
+        "Claude Code 3D",
+        "GPT-Image-2.6 GIF"
+      ],
+      "discoverySources": [
+        "https://lab.finiyang.com/demos.json",
+        "https://madewiththreejs.com/",
+        "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/games.md",
+        "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/3d.md",
+        "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/README.md",
+        "https://raw.githubusercontent.com/coolbat/awesome-gpt-6-3-astra/main/README.md",
+        "https://trymodel.chat/zh-tw/blog/gpt-6-3-astra-3d-threejs-blender",
+        "https://raw.githubusercontent.com/yihui-dev/awesome-gpt-astra-6-3/main/README.md",
+        "https://raw.githubusercontent.com/dataelement/awesome-gpt-6.3-astra/main/README.md",
+        "https://www.douyin.com/search/GPT-6.3%20Astra",
+        "https://runblob.io/en/models/chatgpt-image-2-6-gif-sunburst",
+        "https://www.xiaohongshu.com/search_result?keyword=GPT-6.3%20Astra%20Blender",
+        "https://www.segmind.com/%40shrey/gpt-image-2-6",
+        "https://frameloop.ai/research/gpt-image-2-6-vs-2-5-comprehensive-benchmark",
+        "https://fablelist.000ooo.ooo/",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.3+Astra&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Fable+5.2+%E4%B8%89%E7%BB%B4&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3astra&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+Blender%E5%BB%BA%E6%A8%A1&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Claude+Code+3D&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.3+Three.js&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=gpt-6.3+%E6%B8%B8%E6%88%8F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=gpt+6.3+3d&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=fable5.2+%E6%B8%B8%E6%88%8F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=gpt-image-2.6+GIF&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=astra+%E5%BB%BA%E6%A8%A1&order=pubdate&page=1",
+        "https://github.com/jeffslowisfast-tech/jiangfeng-night-ferry",
+        "https://github.com/fanhhh1103/star-cat-skatepark-remaster",
+        "https://github.com/thatsavant/echo-seven",
+        "https://github.com/RafiulM/gpt-6.3-astra-jelajah-antariksa",
+        "https://github.com/JasChiang/vrm-portrait-fit",
+        "https://github.com/Protocol314/Cyberpunk-Building-Design"
+      ],
+      "notes": [
+        "Five X author posts, seventeen Bilibili submissions and six new GitHub projects. Publication dates use Asia/Shanghai. For GitHub projects the date is the public repository creation date. The two earlier community submissions remain separate.",
+        "Excluded repeats, commentary and model claims with no verifiable work. No new original GIF passed this review. The death-star comparison is one record, with both model names.",
+        "The new Sasha Saw post explicitly names Astra 6.3 and links the implementation. The working viewer now shows Alpha SV. Two other live viewers (Night Ferry and Nexus Megacorp) were unreliable. Use the verified repository previews only."
+      ],
+      "completeSourceClips": 5,
+      "newGifWorks": 0,
+      "newMediaFiles": 10,
+      "newMediaBytes": 362366329,
+      "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-16"
     }
   ]
 }
