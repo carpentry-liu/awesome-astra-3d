@@ -42,4 +42,4 @@
 
 型号入口分别命中 GPT-6.3 Astra 68 件、GPT-6.2 Astra 202 件、GPT-6 Astra 453 件。工具视图中 Claude Code 参与制作 7 件，同题对照 4 件。另验左右键与回车、Ctrl 点击打开新标签、复制筛选链接、刷新、继续加载、旧详情地址、完整录像及 GIF 自动播放、停止和减少动态效果。
 
-[桌面首页](../media/homepage-2026-12-15.jpg) · [桌面模型筛选](../media/collection-2026-12-15.jpg) · [手机模型筛选](../media/mobile-2026-12-15.jpg)
+[桌面首页](https://github.com/carpentry-liu/awesome-astra-3d/blob/e0d6aa406cb6489fd16fe86193d39c651065b894/docs/media/homepage-2026-12-15.jpg) · [桌面模型筛选](https://github.com/carpentry-liu/awesome-astra-3d/blob/e0d6aa406cb6489fd16fe86193d39c651065b894/docs/media/collection-2026-12-15.jpg) · [手机模型筛选](https://github.com/carpentry-liu/awesome-astra-3d/blob/e0d6aa406cb6489fd16fe86193d39c651065b894/docs/media/mobile-2026-12-15.jpg)

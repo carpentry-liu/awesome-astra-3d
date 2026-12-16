@@ -1358,6 +1358,42 @@
       "result": "verified-rendered",
       "scope": "Chrome. Checked both language menus and started the Chinese game. No independent build.",
       "browserEvidence": "进入花园线第一关「头班车」"
+    },
+    {
+      "id": "sashasaw-beta-ar",
+      "url": "https://sashasaw.github.io/beta-ar-studio/",
+      "status": 200,
+      "observedAt": "2026-12-16",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "Chrome 已显示可旋转的 Alpha SV 外套与面料、缝线、天气选项。原帖记录的是较早的 Beta AR 版本。"
+    },
+    {
+      "id": "star-cat-skatepark",
+      "url": "https://fanhhh1103.github.io/star-cat-skatepark-remaster/",
+      "status": 200,
+      "observedAt": "2026-12-16",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "Chrome 加载完成后切换到 AFTER，已看到滑板猫与场地。首次进入会下载模型和贴图，请等进度条走完。"
+    },
+    {
+      "id": "pvncher-high-steel",
+      "url": "https://high-steel.openai.chatgpt.site",
+      "status": 200,
+      "observedAt": "2026-12-16",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "Chrome 点击 Play 并完成加载后，已进入吊车场景。需要浏览器与设备支持 WebGPU。"
+    },
+    {
+      "id": "echo-seven-antarctic",
+      "url": "https://echo-seven-seven.vercel.app/Echo-Seven-3D.html",
+      "status": 200,
+      "observedAt": "2026-12-16",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "Chrome 点击 Watch flight 后进入跑道场景。已核对观摩模式，未完成全部飞行任务。"
     }
   ]
 }

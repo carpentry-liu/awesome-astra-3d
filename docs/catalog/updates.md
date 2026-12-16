@@ -4,10 +4,38 @@
 
 根据 [案例数据](../../data/cases.json) 按收录日期排列。作品首次发布日期可能更早。
 
-## 2026-12-16 · 2 个案例
+## 2026-12-16 · 30 个案例
 
 | 作品 / Example | 作者 | 可用材料 |
 | --- | --- | --- |
+| [倒悬双城，跟着红色列车翻转 180° / A 180° Train Chase Between Inverted Cities](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-inverted-cities/) | Teddy / @teddyaisi | 完整视频 |
+| [江枫夜渡，乘船赴一场茶叙 / Night Ferry by the Maples](https://carpentry-liu.github.io/awesome-astra-3d/cases/jiangfeng-night-ferry/) | 胡江枫 / Jeff Hu | 源码 / 工程 |
+| [把冲锋衣拆到一根缝线 / A Shell Jacket Down to the Stitch](https://carpentry-liu.github.io/awesome-astra-3d/cases/sashasaw-beta-ar/) | Sasha Saw / @SashaSawX | 源码 / 工程 · 演示入口 · 完整视频 · 提示词 / 过程 |
+| [从丸之内广场走进东京站穹顶 / From Marunouchi Square to Tokyo Station’s Domes](https://carpentry-liu.github.io/awesome-astra-3d/cases/tokyo-station-blender/) | 君莫厌_ | 作者展示 |
+| [星猫滑板公园，同一片晴空下的改造 / Star-Cat Skatepark Before and After](https://carpentry-liu.github.io/awesome-astra-3d/cases/star-cat-skatepark/) | fanhhh1103 | 源码 / 工程 · 演示入口 |
+| [《回水》让断桥从湖里重新升起 / Rewind the Broken Bridge](https://carpentry-liu.github.io/awesome-astra-3d/cases/bridge-rewind/) | 无业艺术家 | 作者展示 |
+| [High Steel，1928 年纽约的高空工地 / High Steel Above 1928 New York](https://carpentry-liu.github.io/awesome-astra-3d/cases/pvncher-high-steel/) | eric provencher / @pvncher | 演示入口 · 完整视频 |
+| [杏桃小猪，草地上的三渲二动画 / Apricot the Piglet in a Cel-Shaded Garden](https://carpentry-liu.github.io/awesome-astra-3d/cases/pig-npr-blender/) | A_CONSTANT | 源码 / 工程 |
+| [废弃水族馆，玻璃后面的动静 / Inside an Abandoned Japanese Aquarium](https://carpentry-liu.github.io/awesome-astra-3d/cases/vib3-abandoned-aquarium/) | Vib3Coded / @vib3coded | 完整视频 |
+| [雨夜便利店，推门前先绕街角一圈 / Around the Corner of a Rainy Convenience Store](https://carpentry-liu.github.io/awesome-astra-3d/cases/rainy-night-convenience/) | EspressoOcean | 作者展示 |
+| [Echo Seven，循着无线电飞入南极 / Echo Seven over Antarctica](https://carpentry-liu.github.io/awesome-astra-3d/cases/echo-seven-antarctic/) | thatsavant | 源码 / 工程 · 演示入口 |
+| [从游戏低模到角色面部线框 / From Game Mesh to Facial Wireframe](https://carpentry-liu.github.io/awesome-astra-3d/cases/autumn-mesh-upgrade/) | 秋雾爱睡觉 | 作者展示 |
+| [雪山石桥尽头的云顶天宫 / Across the Stone Bridge to a Palace in the Clouds](https://carpentry-liu.github.io/awesome-astra-3d/cases/cloud-palace-stone-bridge/) | 连接实验室 | 作者展示 |
+| [从需求文档到一艘星际飞船 / Jelajah Antariksa, a Space Explorer from a PRD](https://carpentry-liu.github.io/awesome-astra-3d/cases/jelajah-antariksa/) | RafiulM | 源码 / 工程 · 提示词 / 过程 |
+| [多转几个角度，检查角色脸型 / VRM Portrait Fit Across Four Angles](https://carpentry-liu.github.io/awesome-astra-3d/cases/vrm-portrait-fit/) | JasChiang | 源码 / 工程 |
+| [沿鳌太线的积雪山脊前行 / On the Snowy Aotai Ridgeline](https://carpentry-liu.github.io/awesome-astra-3d/cases/aotai-ridge-survival/) | Why行看门道 | 作者展示 |
+| [绿皮列车停在长满草的站台 / The Last Train at an Overgrown Station](https://carpentry-liu.github.io/awesome-astra-3d/cases/post-apocalyptic-station/) | 展展狂暴版 | 作者展示 |
+| [雪夜驾驶室，跟着除雪车开工 / A Night Shift in a Snowplow](https://carpentry-liu.github.io/awesome-astra-3d/cases/ninja-tripo-snowplow/) | NinjaCodex / @N1njaCodex | 完整视频 |
+| [初代随身听的孔位、按键和边角 / A Walkman in Hard-Surface Close-Up](https://carpentry-liu.github.io/awesome-astra-3d/cases/hard-surface-study/) | 狗牙儿er | 作者展示 |
+| [把速拧录像变成能逐步回看的魔方 / Replaying a Speedsolve in 3D](https://carpentry-liu.github.io/awesome-astra-3d/cases/speedcube-reconstruction/) | 和和弦 | 作者展示 |
+| [从溪床仰看流水别墅 / Fallingwater from the Creek Bed](https://carpentry-liu.github.io/awesome-astra-3d/cases/fallingwater-creek/) | 古典文学部 | 作者展示 |
+| [从船尾灯窗走上帆船甲板 / A Walk Aboard Santísima Trinidad](https://carpentry-liu.github.io/awesome-astra-3d/cases/santisima-trinidad-walk/) | 草文木 | 作者展示 |
+| [2056 曼哈顿，哪些楼已落成 / Manhattan 2056, Built and Imagined](https://carpentry-liu.github.io/awesome-astra-3d/cases/manhattan-2056/) | 张量透镜 | 作者展示 |
+| [九座塔楼拼成的霓虹总部 / Nexus Megacorp, Nine Towers in One Skyline](https://carpentry-liu.github.io/awesome-astra-3d/cases/nexus-megacorp/) | Protocol314 | 源码 / 工程 |
+| [角色绑好骨骼后，先试一段待机动画 / An Original Character’s First Idle Animation](https://carpentry-liu.github.io/awesome-astra-3d/cases/original-character-idle/) | 佩奇的玛玛哈哈 | 作者展示 |
+| [杨泗港长江大桥，从构件到桥面 / Building Yangsigang Bridge in Revit](https://carpentry-liu.github.io/awesome-astra-3d/cases/yangsigang-revit/) | 伽利就省略 | 作者展示 |
+| [从寺院全景切到佛像特写 / A Tang Temple from Courtyard to Close-Up](https://carpentry-liu.github.io/awesome-astra-3d/cases/tang-temple-study/) | Elio_AIGC | 作者展示 |
+| [同一颗死星，左右分屏看两种建模 / Death Star Split Screen, Astra and Fable](https://carpentry-liu.github.io/awesome-astra-3d/cases/death-star-comparison/) | 管理员爽哥 | 作者展示 |
 | [战舰工坊 / Warship Workshop](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-warship-workshop/) | Ant Games | 演示入口 · Fable 5.2 |
 | [桥梁压力测试 / Bridge Stress Test](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-bridge-stress-test/) | Ant Games | 演示入口 · Fable 5.2 |
 
