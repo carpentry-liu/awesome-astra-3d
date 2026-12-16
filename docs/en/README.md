@@ -2,7 +2,9 @@
 
 # Awesome GPT-6.3 Astra & Claude Fable 5.2 3D
 
-Explore AI 3D modeling, interactive scenes and games through Blender projects, Three.js source code, creator prompts and videos.
+Explore [3D projects made with GPT-6.3 Astra](https://carpentry-liu.github.io/awesome-astra-3d/en/). Compare the same task across models, run a scene in your browser or start from a creator’s project files.
+
+[Astra vs Claude Fable 5.2](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/model-comparison/) · [Blender projects](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/blender/) · [Three.js source code](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/threejs/) · [Original prompts](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/prompts/)
 
 **[Explore the gallery](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en) · [Claude Code](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code&order=newest#collection) · [Fable 5.2 collection](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=fable#collection) · [Three starting paths](guide.md) · [Latest additions](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&order=newest#collection) · [Contribute](../../.github/CONTRIBUTING.md)**
 

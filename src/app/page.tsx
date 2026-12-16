@@ -60,6 +60,9 @@ import { Editorial, Welcome } from './welcome';
 import { navigateToSection, plainActivation } from '@/lib/section-navigation';
 import {
   CONTRIBUTING_URL,
+  ENGLISH_HOME,
+  METRICS_NOTICE,
+  METRICS_NOTICE_URL,
   GUIDE_URLS,
   PAGE_SIZE as pageSize,
   REPOSITORY_URL as github,
@@ -146,7 +149,13 @@ function OutLink({
   className?: string;
 }) {
   return (
-    <a className={className} href={href} target="_blank" rel="noreferrer">
+    <a
+      className={className}
+      href={href}
+      target="_blank"
+      rel="noreferrer"
+      data-atlas-star={href === github || undefined}
+    >
       {children}
     </a>
   );
@@ -745,8 +754,14 @@ export default function Home() {
       <Editorial astra={groupCases.astra} locale={locale} onOpen={openCase} />
       <footer>
         <span>ASTRA / 3D ATLAS</span>
-        <p>{t.footerNote}</p>
+        <p>
+          {t.footerNote}{' '}
+          <OutLink href={METRICS_NOTICE_URL}>{METRICS_NOTICE[locale]}</OutLink>
+        </p>
         <div className="footer-links">
+          <a href={`./${ENGLISH_HOME}`} lang="en">
+            English 3D projects
+          </a>
           <OutLink href={CONTRIBUTING_URL}>
             {t.contributionGuide}
             <ArrowUpRight size={14} />

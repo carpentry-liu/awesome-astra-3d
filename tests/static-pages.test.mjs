@@ -14,7 +14,7 @@ import {
   selectTopicRecords,
   sitemapEntries,
 } from '../scripts/generate-case-pages.mjs';
-import { renderBrowse } from '../scripts/static-pages/render.mjs';
+import { renderBrowse, renderEnglishHome, renderTopic } from '../scripts/static-pages/render.mjs';
 
 const records = JSON.parse(
   fs.readFileSync(new URL('../data/cases.json', import.meta.url), 'utf8'),
@@ -172,8 +172,8 @@ test('Asia One keeps the panorama, source and both original prompts in bilingual
     assert(prompt.includes(label));
   }
 });
-test('all four topics have stable 8–12 Astra records and actual advertised materials', () => {
-  assert.equal(TOPICS.length, 4);
+test('curated topics have 8–12 distinct works and the advertised materials', () => {
+  assert.equal(TOPICS.length, 8);
   for (const topic of TOPICS) {
     const selected = selectTopicRecords(topic, records);
     assert(selected.length >= 8 && selected.length <= 12);
@@ -181,7 +181,19 @@ test('all four topics have stable 8–12 Astra records and actual advertised mat
       new Set(selected.map((record) => record.id)).size,
       selected.length,
     );
-    assert(selected.every((record) => record.group === 'astra'));
+    assert(selected.every((record) => record.titleEn && record.imageUrl));
+    if (topic.slug === 'model-comparison') {
+      assert(selected.some((record) => record.group === 'fable'));
+      assert(selected.every((record) => /GPT-6\.[23] Astra/.test(record.modelLabel) && /Fable 5\.2/.test(record.modelLabel)));
+    } else {
+      assert(selected.every((record) => record.group === 'astra'));
+    }
+    if (topic.slug === 'threejs')
+      assert(selected.every((r) => r.repositoryUrl && r.demoUrl && /Three\.js/i.test([r.modelLabel, ...r.outputType].join(' '))));
+    if (topic.slug === 'prompts')
+      assert(selected.every((r) => r.promptUrl && r.promptAvailability.startsWith('full-prompt-')));
+    if (topic.slug === 'astra-projects')
+      assert(selected.every((r) => r.repositoryUrl && /GPT-6\.3 Astra/.test(r.modelLabel)));
     if (topic.slug === 'blender')
       assert(
         selected.every(
@@ -199,10 +211,35 @@ test('all four topics have stable 8–12 Astra records and actual advertised mat
   }
 });
 
+test('English project guide links directly to every collection and the localized interactive gallery', () => {
+  const page = renderEnglishHome(records);
+  assert(page.includes(`rel="canonical" href="${SITE_URL}en/"`));
+  assert(page.includes(`hreflang="zh-CN" href="${SITE_URL}"`));
+  assert(page.includes('href="../?lang=en&amp;order=newest#collection"'));
+  const comparison = TOPICS.find((topic) => topic.slug === 'model-comparison');
+  const [feature] = selectTopicRecords(comparison, records);
+  assert(page.includes(`src="${feature.imageUrl}"`));
+  assert(page.includes('class="guide-preview" href="topics/model-comparison/"'));
+  for (const topic of TOPICS) assert(page.includes(`href="topics/${topic.slug}/"`));
+});
+
+test('comparison pages keep the older Astra generation separate and reject unrelated records', () => {
+  const topic = TOPICS.find((item) => item.slug === 'model-comparison');
+  for (const lang of ['en', 'zh']) {
+    const page = renderTopic(topic, records, lang);
+    const [recent, earlier] = page.split('<h2>GPT-6.2 Astra');
+    assert(recent.includes('i10x-threejs-lighthouse'));
+    assert(earlier.includes('mizugame-kyoto-alleys'));
+    assert(!earlier.includes('death-star-comparison'));
+    assert(!recent.includes('mizugame-kyoto-alleys'));
+  }
+  assert.throws(() => selectTopicRecords({ ...topic, ids: ['pig-npr-blender'] }, records));
+});
+
 test('sitemap lists every bilingual case and all discoverable directory routes', () => {
   const entries = sitemapEntries(records),
     expected =
-      1 +
+      2 +
       records.length * 2 +
       TOPICS.length * 2 +
       Math.ceil(records.length / PAGE_SIZE) * 2;

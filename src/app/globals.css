@@ -166,6 +166,10 @@ footer > span {
   font-family: Consolas, monospace;
   white-space: nowrap;
 }
+footer p a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 footer p {
   margin: 0;
 }

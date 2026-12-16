@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { ENGLISH_HOME } from '../src/lib/site.mjs';
 import {
   PAGE_SIZE,
   TOPICS,
@@ -13,6 +14,7 @@ import {
 import {
   renderBrowse,
   renderCase,
+  renderEnglishHome,
   renderTopic,
 } from './static-pages/render.mjs';
 
@@ -77,6 +79,7 @@ export function generateStaticPages({
     fs.mkdirSync(directory, { recursive: true });
     fs.writeFileSync(path.join(directory, 'index.html'), html);
   };
+  writePage(ENGLISH_HOME, renderEnglishHome(records));
   for (const language of ['zh', 'en']) {
     for (const record of records)
       writePage(casePath(record.id, language), renderCase(record, language));
@@ -91,7 +94,7 @@ export function generateStaticPages({
         renderBrowse(records, page, language),
       );
   }
-  for (const asset of ['static-pages.css', 'static-pages.js']) {
+  for (const asset of ['static-pages.css', 'static-pages.js', 'atlas-metrics.js']) {
     fs.copyFileSync(
       path.join(projectRoot, 'public', asset),
       path.join(outputRoot, asset),

@@ -4,9 +4,11 @@
 
 用 AI 做 3D 建模、交互场景和游戏。查找 Blender 工程、Three.js 源码、原始提示词与演示视频。
 
+[Astra 与 Fable 同题对比](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/) · [Blender 工程](https://carpentry-liu.github.io/awesome-astra-3d/topics/blender/) · [Three.js 源码](https://carpentry-liu.github.io/awesome-astra-3d/topics/threejs/) · [原始提示词](https://carpentry-liu.github.io/awesome-astra-3d/topics/prompts/)
+
 **[浏览作品库](https://carpentry-liu.github.io/awesome-astra-3d/) · [Claude Code](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code&order=newest#collection) · [Fable 5.2 专区](https://carpentry-liu.github.io/awesome-astra-3d/?group=fable#collection) · [三条上手路线](docs/guide.md) · [最新收录](https://carpentry-liu.github.io/awesome-astra-3d/?order=newest#collection) · [提交案例](.github/CONTRIBUTING.md)**
 
-简体中文 · [文档](docs/README.md) · [English](docs/en/README.md) · [English website](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en) · [OpenAI 发布说明](https://openai.com/index/introducing-gpt-6-3-astra/)
+简体中文 · [文档](docs/README.md) · [English](docs/en/README.md) · [English website](https://carpentry-liu.github.io/awesome-astra-3d/en/) · [OpenAI 发布说明](https://openai.com/index/introducing-gpt-6-3-astra/)
 
 </div>
 

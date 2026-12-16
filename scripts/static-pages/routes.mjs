@@ -1,6 +1,6 @@
 import path from 'node:path';
 import topics from '../../data/topics.json' with { type: 'json' };
-import { assertCaseId, PAGE_SIZE, SITE_URL } from '../../src/lib/site.mjs';
+import { assertCaseId, ENGLISH_HOME, PAGE_SIZE, SITE_URL } from '../../src/lib/site.mjs';
 
 export { topics as TOPICS };
 export { PAGE_SIZE, SITE_URL };
@@ -68,7 +68,7 @@ export function sitemapEntries(records) {
     .map((record) => record.observedAt)
     .sort((a, b) => a.localeCompare(b))
     .at(-1);
-  const entries = [{ pathname: '', modified: latest }];
+  const entries = ['', ENGLISH_HOME].map((pathname) => ({ pathname, modified: latest }));
   for (const language of ['zh', 'en']) {
     for (const record of records)
       entries.push({

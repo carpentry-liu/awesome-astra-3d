@@ -39,6 +39,7 @@
 | 原生 GIF 动图 | [R-0003](requirements/R-0003-gif-gallery.md) | [F-0001](features/F-0001-gif-gallery.md) |
 | Claude Fable 5.2 | [R-0004](requirements/R-0004-fable-gallery.md) | [F-0002](features/F-0002-fable-gallery.md) |
 | 按模型和工具浏览 | [R-0005](requirements/R-0005-discovery.md) | [F-0003](features/F-0003-discovery.md) |
+| 搜索入口与访问统计 | [R-0002](requirements/R-0002-catalog-growth.md) | [F-0004](features/F-0004-discovery-metrics.md) |
 
 ## 工程维护记录
 

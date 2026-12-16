@@ -686,8 +686,11 @@
   align-items: center;
   gap: 12px;
 }
-.topic-grid > a + a {
+.topic-grid > a:not(:nth-child(4n + 1)) {
   border-left: 1px solid var(--border);
+}
+.topic-grid > a:nth-child(n + 5) {
+  border-top: 1px solid var(--border);
 }
 .topic-grid > a:hover {
   background: #172339;
@@ -707,6 +710,7 @@
   display: block;
 }
 .topic-grid strong {
+  overflow-wrap: anywhere;
   font-size: 14px;
   font-weight: 500;
 }
@@ -758,7 +762,7 @@
   .topic-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .topic-grid > a:nth-child(3) {
+  .topic-grid > a:nth-child(odd) {
     border-left: 0;
   }
   .topic-grid > a:nth-child(n + 3) {

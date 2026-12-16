@@ -1,21 +1,93 @@
 [
   {
+    "slug": "model-comparison",
+    "title": "Astra 与 Fable 同题对照",
+    "titleEn": "GPT-6.3 Astra vs Claude Fable 5.2",
+    "description": "看水母的微丝、灯塔的光照与球面的几何细节。先比较 GPT-6.3 Astra 和 Claude Fable 5.2，再查看早期版本的同题录像。",
+    "descriptionEn": "Compare GPT-6.3 Astra and Claude Fable 5.2 on three 3D tasks. Inspect jellyfish filaments, lighthouse lighting and surface geometry, then explore earlier GPT-6.2 tests.",
+    "ids": [
+      "fini-jellyfish-layers",
+      "i10x-threejs-lighthouse",
+      "death-star-comparison",
+      "mizugame-kyoto-alleys",
+      "mizugame-dotonbori",
+      "happycapy-sagrada-nave",
+      "envol-crystal-line",
+      "happycapy-alhambra-courtyard",
+      "mizugame-fushimi-torii"
+    ]
+  },
+  {
+    "slug": "astra-projects",
+    "title": "GPT-6.3 Astra 工程",
+    "titleEn": "GPT-6.3 Astra 3D projects",
+    "description": "从角色、3D 网页和游戏入手。每件作品都能打开工程或源码，先读作者说明，再挑一处材质、镜头或交互动手改。",
+    "descriptionEn": "Study GPT-6.3 Astra 3D projects with public source code or project files. Start with a material, camera move or interaction in a character study, game or 3D website.",
+    "ids": [
+      "jiangfeng-night-ferry",
+      "star-cat-skatepark",
+      "pig-npr-blender",
+      "echo-seven-antarctic",
+      "sashasaw-beta-ar",
+      "jelajah-antariksa",
+      "vrm-portrait-fit",
+      "dotey-peach-blossom",
+      "fini-space-elevator"
+    ]
+  },
+  {
+    "slug": "threejs",
+    "title": "Three.js 实例与源码",
+    "titleEn": "Three.js demos and source code",
+    "description": "先打开演示，找到一个想复现的操作，再对照源码研究相机、材质、拾取与动画。每件作品都同时提供演示和工程入口。",
+    "descriptionEn": "Run interactive Three.js examples in your browser, then inspect their source code. Explore camera controls, materials, picking and animation in projects made with GPT Astra.",
+    "ids": [
+      "sashasaw-beta-ar",
+      "echo-seven-antarctic",
+      "fini-fusang-suns",
+      "fatasia-within-gallery",
+      "satsuki-amusement-park",
+      "fini-forbidden-city-corner-tower",
+      "meng-cloud-pass",
+      "pratikgx-embryo-explorer",
+      "fini-space-elevator"
+    ]
+  },
+  {
+    "slug": "prompts",
+    "title": "3D 原始提示词",
+    "titleEn": "Original 3D prompts",
+    "description": "把作者的提示词和成品放在一起看。从太空城的两轮反馈，到海浪、玻璃与光照，逐项检查文字里的约束怎样落实到三维场景。",
+    "descriptionEn": "Read original GPT Astra 3D prompts alongside their results. Trace two rounds of feedback on a space city and see how creators specify motion, lighting and glass materials.",
+    "ids": [
+      "w1379-asia-one-space-city",
+      "norio-kamakura-crossing",
+      "fini-forbidden-city-corner-tower",
+      "diego-storm-at-sea",
+      "makerjackie-vibeville-remake",
+      "diego-whiskey-glass",
+      "mweman-ortho-character",
+      "diego-chocolate-strawberries",
+      "liushang-transparent-pc"
+    ]
+  },
+  {
     "slug": "blender",
     "title": "Blender 工程与建模",
-    "titleEn": "Blender projects & modeling",
-    "description": "从公开 Blender 相关工程与作者过程继续研究建模、绑定、材质和镜头。",
-    "descriptionEn": "Explore public Blender-related projects and author processes for modeling, rigging, materials and cameras.",
+    "titleEn": "Blender projects and modeling",
+    "description": "从小猪的骨骼绑定、冲锋衣的织纹与太空城的建模脚本出发。每个作品都有作者提供的 Blender 工程、相关代码或资产。",
+    "descriptionEn": "Explore Blender projects made with GPT Astra. Open a rigged piglet, inspect a jacket material or read Python scripts for a space city. Each example links to project files or code.",
     "ids": [
+      "pig-npr-blender",
+      "w1379-asia-one-space-city",
+      "sashasaw-beta-ar",
       "simonw-pelican-bicycle",
-      "qwen-blenderworld-astra",
-      "realsee-editable-space",
-      "magicyan-room-studio",
-      "cwc-komorebi-shrine",
-      "mizchi-traveler-walk",
+      "dotey-peach-blossom",
       "ruofeng-orbital-core",
+      "qwen-blenderworld-astra",
       "kingy-fieldnote-rover",
-      "simonw-pluribus-egg",
-      "cwc-sugarfall",
+      "cwc-komorebi-shrine",
+      "realsee-editable-space",
       "teshnizi-mechanical-iris",
       "xinz-xianlin-campus"
     ]

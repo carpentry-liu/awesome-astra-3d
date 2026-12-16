@@ -1,6 +1,12 @@
 import { readerStatus } from '../../src/lib/case-copy.ts';
-import { demoHref } from '../../src/lib/catalog.ts';
-import { CASE_GROUPS, REPOSITORY_URL } from '../../src/lib/site.mjs';
+import { demoHref, latestAstraWorks } from '../../src/lib/catalog.ts';
+import {
+  CASE_GROUPS,
+  ENGLISH_HOME,
+  METRICS_NOTICE,
+  METRICS_NOTICE_URL,
+  REPOSITORY_URL,
+} from '../../src/lib/site.mjs';
 import { labels } from './labels.mjs';
 import {
   PAGE_SIZE,
@@ -41,7 +47,8 @@ function evidenceLabel(level, lang) {
   );
 }
 function link(url, text, className = '') {
-  return `<a${className ? ` class="${escapeHtml(className)}"` : ''} href="${external(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(text)}<span class="sr-only"> ↗</span></a>`;
+  const star = url === REPOSITORY_URL && (text === labels.zh.star || text === labels.en.star);
+  return `<a${star ? ' data-atlas-star' : ''}${className ? ` class="${escapeHtml(className)}"` : ''} href="${external(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(text)}<span class="sr-only"> ↗</span></a>`;
 }
 
 function sourceLanguageAttribute(text, lang) {
@@ -121,11 +128,12 @@ function pageTemplate({
 <meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="${escapeHtml(title)}"/><meta name="twitter:description" content="${escapeHtml(description)}"/><meta name="twitter:image" content="${escapeHtml(cover)}"/>
 ${type === 'article' && modified ? `<meta property="article:modified_time" content="${escapeHtml(modified)}"/>` : ''}
 <link rel="icon" href="${relativeHref(currentPath, 'favicon.svg')}" type="image/svg+xml"/><link rel="stylesheet" href="${relativeHref(currentPath, 'static-pages.css')}"/>
-<script src="${relativeHref(currentPath, 'static-pages.js')}" defer></script></head>
+<script src="${relativeHref(currentPath, 'static-pages.js')}" defer></script>
+<script src="${relativeHref(currentPath, 'atlas-metrics.js')}" defer></script></head>
 <body><a class="skip-link" href="#main">${t.skip}</a>
-<header class="site-header"><a class="brand" href="${home}">ASTRA<span>3D ATLAS</span></a><nav aria-label="${language === 'en' ? 'Main navigation' : '主导航'}"><a href="${home}#collection">${t.home}</a><a href="${relativeHref(currentPath, browsePath(1, language))}">${t.browse}</a><a href="${relativeHref(currentPath, topicPath('blender', language))}">${t.topics}</a><a href="${relativeHref(currentPath, language === 'en' ? chinese : english)}" lang="${language === 'en' ? 'zh-CN' : 'en'}">${language === 'en' ? '中文' : 'English'}</a>${link(REPOSITORY_URL, t.star, 'star-link')}</nav></header>
+<header class="site-header"><a class="brand" href="${home}">ASTRA<span>3D ATLAS</span></a><nav aria-label="${language === 'en' ? 'Main navigation' : '主导航'}"><a href="${home}#collection">${t.home}</a><a href="${relativeHref(currentPath, browsePath(1, language))}">${t.browse}</a><a href="${relativeHref(currentPath, language === 'en' ? 'en/#topics' : '#topics-title')}">${t.topics}</a><a href="${relativeHref(currentPath, language === 'en' ? chinese : english)}" lang="${language === 'en' ? 'zh-CN' : 'en'}">${language === 'en' ? '中文' : 'English'}</a>${link(REPOSITORY_URL, t.star, 'star-link')}</nav></header>
 <main id="main" tabindex="-1">${body}</main>
-<footer><a class="brand" href="${home}">ASTRA<span>3D ATLAS</span></a><p>${t.credits}</p>${link(REPOSITORY_URL, t.star)}</footer>
+<footer><a class="brand" href="${home}">ASTRA<span>3D ATLAS</span></a><p>${t.credits} ${link(METRICS_NOTICE_URL, METRICS_NOTICE[language])}</p>${link(REPOSITORY_URL, t.star)}</footer>
 </body></html>\n`;
 }
 
@@ -144,7 +152,10 @@ function card(record, currentPath, lang) {
 }
 
 function topicLinks(currentPath, lang) {
-  return `<div class="topic-links">${TOPICS.map((topic) => `<a href="${relativeHref(currentPath, topicPath(topic.slug, lang))}">${escapeHtml(lang === 'en' ? topic.titleEn : topic.title)}</a>`).join('')}</div>`;
+  return `<div class="topic-links">${TOPICS.map((topic) => {
+    const target = topicPath(topic.slug, lang);
+    return `<a href="${relativeHref(currentPath, target)}"${currentPath === target ? ' aria-current="page"' : ''}>${escapeHtml(lang === 'en' ? topic.titleEn : topic.title)}</a>`;
+  }).join('')}</div>`;
 }
 
 export function renderCase(record, language = 'zh') {
@@ -195,13 +206,62 @@ ${videos ? `<section aria-labelledby="videos"><h2 id="videos">${t.video}</h2><di
 
 export function selectTopicRecords(topic, records) {
   return topic.ids.map((id) => {
-    const record = records.find(
-      (item) => item.id === id && item.group === 'astra',
-    );
-    if (!record)
-      throw new Error(`Missing Astra topic record: ${topic.slug}/${id}`);
+    const record = records.find((item) => item.id === id);
+    const comparison = topic.slug === 'model-comparison';
+    if (!record || (record.group !== 'astra' && !(comparison && record.group === 'fable')))
+      throw new Error(`Invalid topic record: ${topic.slug}/${id}`);
+    if (comparison && (!/GPT-6\.[23] Astra\b/i.test(record.modelLabel) || !/Fable 5\.2\b/i.test(record.modelLabel)))
+      throw new Error(`Missing comparison evidence: ${id}`);
     return record;
   });
+}
+
+function workGrid(records, currentPath, language) {
+  return `<div class="work-grid">${records.map((record) => card(record, currentPath, language)).join('')}</div>`;
+}
+
+function comparisonGroups(records, currentPath, language) {
+  const en = language === 'en';
+  const groups = [
+    ['6.3', en
+      ? 'Compare the fine strands of the jellyfish and the surface of the sphere. For the lighthouse, the author raised the output limit for Fable after its first attempt. The runs used different budgets.'
+      : '对照水母的细丝和球面的分块。灯塔测试里，作者在 Fable 首次未交付 HTML 后放宽了输出上限，两轮预算不同。'],
+    ['6.2', en
+      ? 'Earlier comparisons cover rain, moving subjects and architecture. The original recordings identify the models. Some include additional systems or third-party assets.'
+      : '早期对照收录了雨夜、运动和建筑。原片标有模型位置，部分场景还用了其他模型或外部素材。'],
+  ];
+  return groups.map(([version, note]) => {
+    const selected = records.filter((item) => item.modelLabel.includes(`GPT-${version} Astra`));
+    if (!selected.length) return '';
+    const heading = version === '6.3'
+      ? (en ? 'GPT-6.3 Astra · Three shared tasks' : 'GPT-6.3 Astra · 三组同题对照')
+      : `GPT-${version} Astra vs Claude Fable 5.2`;
+    return `<section class="directory-group"><h2>${heading}</h2><p class="comparison-note">${note}</p>${workGrid(selected, currentPath, language)}</section>`;
+  }).join('');
+}
+
+export function renderEnglishHome(records) {
+  const currentPath = ENGLISH_HOME;
+  const title = 'GPT-6.3 Astra & Claude Fable 5.2 3D Examples';
+  const description = 'Browse AI 3D projects with Blender files, Three.js source code, original prompts and playable demos. Compare GPT-6.3 Astra and Claude Fable 5.2 on shared tasks.';
+  const comparison = TOPICS.find((topic) => topic.slug === 'model-comparison');
+  const [feature] = selectTopicRecords(comparison, records);
+  const links = TOPICS.map((topic) =>
+    `<a href="${relativeHref(currentPath, topicPath(topic.slug, 'en'))}"><span>${escapeHtml(topic.titleEn)}</span><small>${topic.ids.length} projects ↗</small></a>`
+  ).join('');
+  const body = `<section class="directory-heading">
+    <div class="guide-intro"><div><p class="eyebrow">ASTRA 3D ATLAS / PROJECT GUIDE</p>
+    <h1>${escapeHtml(title)}</h1><p class="lede">${description}</p>
+    <div class="resource-links"><a class="button primary" href="../?lang=en&amp;order=newest#collection">Search the gallery</a><a class="button" href="browse/">All ${records.length} records</a></div></div>
+    <a class="guide-preview" href="${relativeHref(currentPath, topicPath(comparison.slug, 'en'))}">
+      ${imageMarkup(feature.imageUrl, languageTitle(feature, 'en'), currentPath, 'en', '', true)}
+      <span>${escapeHtml(feature.author)} · Compare the models ↗</span>
+    </a></div>
+    <nav id="topics" class="project-guides" aria-label="3D project collections">${links}</nav></section>
+    <section class="directory-group"><h2>Recently added GPT-6.3 Astra projects</h2>
+    <p class="comparison-note">Open a project to see who made it, which tools they used and what you can download. Model credits come from the original sources.</p>
+    ${workGrid(latestAstraWorks(records, 6), currentPath, 'en')}</section>`;
+  return pageTemplate({currentPath, language: 'en', title, description, image: feature.imageUrl, body});
 }
 
 export function renderTopic(topic, records, language) {
@@ -210,7 +270,10 @@ export function renderTopic(topic, records, language) {
     selected = selectTopicRecords(topic, records);
   const title = language === 'en' ? topic.titleEn : topic.title,
     description = language === 'en' ? topic.descriptionEn : topic.description;
-  const body = `<section class="directory-heading"><p class="eyebrow">ASTRA 3D ATLAS / ${t.topics}</p><h1>${escapeHtml(title)}</h1><p class="lede">${escapeHtml(description)}</p><p>${t.topicIntro}</p><p class="media-note">${t.topicNote}</p>${topicLinks(currentPath, language)}</section><section aria-label="${escapeHtml(title)}"><div class="work-grid">${selected.map((record) => card(record, currentPath, language)).join('')}</div></section><section class="related"><h2>${t.related}</h2><a class="button" href="${relativeHref(currentPath, browsePath(1, language))}">${t.browse}</a>${link(REPOSITORY_URL, t.star, 'button primary')}</section>`;
+  const gallery = topic.slug === 'model-comparison'
+    ? comparisonGroups(selected, currentPath, language)
+    : `<section aria-label="${escapeHtml(title)}">${workGrid(selected, currentPath, language)}</section>`;
+  const body = `<section class="directory-heading"><p class="eyebrow">ASTRA 3D ATLAS / ${t.topics}</p><h1>${escapeHtml(title)}</h1><p class="lede">${escapeHtml(description)}</p></section>${gallery}<section class="related"><h2>${t.related}</h2>${topicLinks(currentPath, language)}<p class="media-note">${t.topicIntro}</p><a class="button" href="${relativeHref(currentPath, browsePath(1, language))}">${t.browse}</a>${link(REPOSITORY_URL, t.star, 'button primary')}</section>`;
   return pageTemplate({
     currentPath,
     language,
