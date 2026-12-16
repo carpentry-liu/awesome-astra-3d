@@ -9,6 +9,10 @@ import {
   Layers3,
   Star,
   Box,
+  Columns2,
+  FileText,
+  FolderOpen,
+  Globe,
   Gamepad2,
   Building2,
   Workflow,
@@ -25,6 +29,19 @@ import { messages, workTitle } from '@/lib/i18n';
 
 import { videoTime } from '@/components/video-player';
 import { GUIDE_URLS, REPOSITORY_URL as github } from '@/lib/site.mjs';
+import topicData from '../../data/topics.json';
+
+const topicIcons: Record<string, typeof Box> = {
+  'model-comparison': Columns2,
+  'astra-projects': FolderOpen,
+  threejs: Globe,
+  prompts: FileText,
+  blender: Box,
+  'browser-games': Gamepad2,
+  architecture: Building2,
+  exploded: Workflow,
+};
+
 const spotlights = [
   {
     id: 'fatasia-within-gallery',
@@ -288,32 +305,6 @@ export function Editorial({
       step: t.gameStep,
     },
   ];
-  const topics = [
-    {
-      slug: 'blender',
-      icon: Box,
-      title: t.topicBlender,
-      note: t.topicBlenderNote,
-    },
-    {
-      slug: 'browser-games',
-      icon: Gamepad2,
-      title: t.topicGames,
-      note: t.topicGamesNote,
-    },
-    {
-      slug: 'architecture',
-      icon: Building2,
-      title: t.topicArchitecture,
-      note: t.topicArchitectureNote,
-    },
-    {
-      slug: 'exploded',
-      icon: Workflow,
-      title: t.topicExploded,
-      note: t.topicExplodedNote,
-    },
-  ];
   return (
     <>
       <section
@@ -448,19 +439,23 @@ export function Editorial({
           <p>{t.topicsNote}</p>
         </div>
         <div className="topic-grid">
-          {topics.map(({ slug, icon: Icon, title, note }) => (
-            <a
-              key={slug}
-              href={`./${locale === 'en' ? 'en/' : ''}topics/${slug}/`}
-            >
-              <Icon size={22} />
-              <span>
-                <strong>{title}</strong>
-                <small>{note}</small>
-              </span>
-              <ArrowUpRight size={18} />
-            </a>
-          ))}
+          {topicData.map((topic) => {
+            const Icon = topicIcons[topic.slug] ?? Layers3;
+            const { slug } = topic;
+            return (
+              <a
+                key={slug}
+                href={`./${locale === 'en' ? 'en/' : ''}topics/${slug}/`}
+              >
+                <Icon size={22} />
+                <span>
+                  <strong>{locale === 'en' ? topic.titleEn : topic.title}</strong>
+                  <small>{topic.ids.length} {locale === 'en' ? 'projects' : '件作品'}</small>
+                </span>
+                <ArrowUpRight size={18} />
+              </a>
+            );
+          })}
         </div>
       </section>
       <aside className="star-invitation">
@@ -468,7 +463,7 @@ export function Editorial({
           <strong>{t.starTitle}</strong>
           <p>{t.starNote}</p>
         </div>
-        <a href={github} target="_blank" rel="noreferrer">
+        <a href={github} target="_blank" rel="noreferrer" data-atlas-star>
           <Star size={18} />
           {t.star}
           <ArrowUpRight size={16} />

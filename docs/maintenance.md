@@ -71,7 +71,15 @@ npm start
 
 ## 对外引用
 
-分享时使用当前统计与真实截图，保留作品名、原作者和来源链接；自己的练习建议不能当成原作者提示词或已经执行的实验。公开可看和署名不等于取得再发布许可。现阶段无网站点击分析系统，不虚构访问量或转化率；GitHub 流量与 Star 比较须使用相同观察窗口，不据累计数字归因于某篇帖子。
+分享时使用当前统计与真实截图，保留作品名、原作者和来源链接；自己的练习建议不能当成原作者提示词或已经执行的实验。公开可看和署名不等于取得再发布许可。比较 GitHub 流量与 Star 时使用相同观察窗口，不据累计数字归因于某篇帖子。
+
+## Analytics
+
+正式站点通过 [CountAPI](https://countapi.mileshilliard.com/) 分别累计可见页面打开次数和 GitHub Star 按钮点击次数。每份页面文档只计一次打开，刷新会重新计入，筛选与弹窗不另计。启用浏览器的 Do Not Track 或 Global Privacy Control 可关闭这两项请求。计数请求不附带 Cookie、来源页、网址参数或访客标识。服务方会收到 IP 地址、浏览器类型等常规网络信息。
+
+The published site uses CountAPI for two public totals, visible page loads and clicks on GitHub Star links. Enable Do Not Track or Global Privacy Control to opt out. Requests omit cookies, referrers, search terms and user IDs. The service receives standard network information such as your IP address and browser type.
+
+公开计数可能被拦截、重复触发或人为修改，只用来观察趋势。Star 点击不能证明访客已收藏。仓库实际 Star 总数及访问来源以 GitHub 数据为准。流量接口返回滚动窗口，相邻快照不可相加。每日快照仅在本机保存，不提交访问明细或密钥。
 
 ## 原生 GIF 核查
 

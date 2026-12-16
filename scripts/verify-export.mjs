@@ -24,6 +24,12 @@ const media = JSON.parse(
 );
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 assert(html.includes('ASTRA'), 'Missing rendered homepage');
+function verifyMetrics(markup, page) {
+  assert.equal((markup.match(/<script [^>]*src="[^"]*atlas-metrics\.js"/g) || []).length, 1, `Metrics script: ${page}`);
+  assert(markup.includes('data-atlas-star'), `Missing Star action: ${page}`);
+  assert(markup.includes('docs/maintenance.md#analytics'), `Missing traffic notice: ${page}`);
+}
+verifyMetrics(html, '/');
 const base =
   process.env.GITHUB_PAGES === 'true' ? SITE_URL : 'https://local.invalid/';
 const assets = [...html.matchAll(/(?:src|href)="([^"<>]+\.(?:js|css))"/g)].map(
@@ -92,6 +98,7 @@ let checkedReferences = 0;
 function verifyPage(pagePath, { type = 'website', language = 'zh' } = {}) {
   const file = localFile(`${pagePath}index.html`, pagePath);
   const pageHtml = fs.readFileSync(file, 'utf8');
+  verifyMetrics(pageHtml, pagePath);
   const expectedCanonical = new URL(pagePath, SITE_URL).href;
   assert(
     pageHtml.includes(`<html lang="${language === 'en' ? 'en' : 'zh-CN'}">`),
@@ -177,7 +184,11 @@ function verifyPage(pagePath, { type = 'website', language = 'zh' } = {}) {
   return pageHtml;
 }
 
-let pageCount = 0;
+const englishHome = verifyPage('en/', { language: 'en' });
+assert(englishHome.includes(`hreflang="zh-CN" href="${SITE_URL}"`));
+assert(html.includes(`hreflang="en" href="${SITE_URL}en/"`) ||
+  html.includes(`hrefLang="en" href="${SITE_URL}en/"`), 'Missing English homepage alternate');
+let pageCount = 1;
 for (const language of ['zh', 'en']) {
   for (const record of records) {
     const page = verifyPage(casePath(record.id, language), {

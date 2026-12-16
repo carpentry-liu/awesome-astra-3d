@@ -295,6 +295,74 @@ blockquote {
 .directory-heading {
   margin: 20px 0 38px;
 }
+.guide-intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(28px, 5vw, 72px);
+}
+.guide-intro h1 {
+  font-size: clamp(2.1rem, 3.7vw, 3.4rem);
+  text-wrap: balance;
+}
+.guide-preview {
+  min-width: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+.guide-preview .image-container {
+  aspect-ratio: 16/9;
+  margin-bottom: 8px;
+  overflow: hidden;
+  border-radius: 7px;
+}
+.guide-preview img {
+  height: 100%;
+  object-fit: cover;
+}
+.related .media-note {
+  margin-bottom: 18px;
+}
+@media (max-width: 850px) {
+  .guide-intro {
+    grid-template-columns: 1fr;
+  }
+}
+.project-guides {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 265px), 1fr));
+  align-items: stretch;
+  gap: 1px;
+  margin-top: 30px;
+  border: 1px solid var(--line);
+  background: var(--line);
+}
+.project-guides a {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 16px 20px;
+  font-weight: 600;
+  background: var(--panel);
+}
+.project-guides small {
+  color: var(--blue);
+  font-weight: 400;
+}
+.project-guides a:hover,
+.project-guides a:focus-visible {
+  background: #17263b;
+}
+.topic-links a[aria-current] {
+  color: var(--text);
+  border-color: var(--blue);
+}
+.comparison-note {
+  max-width: 78ch;
+  color: var(--muted);
+  margin: 8px 0 23px;
+}
 .directory-heading p:not(.eyebrow) {
   max-width: 850px;
 }
@@ -406,6 +474,10 @@ footer {
   gap: 30px;
   justify-content: space-between;
 }
+footer p a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 footer p {
   font-size: 12px;
   color: var(--muted);
@@ -463,8 +535,20 @@ footer > a:last-child {
   }
 }
 @media (max-width: 650px) {
+  .guide-intro h1 {
+    font-size: clamp(1.65rem, 7.6vw, 2rem);
+  }
+  .project-guides {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .project-guides a {
+    padding: 12px;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+  }
   .site-header {
     display: block;
+    position: relative;
     padding: 18px 19px;
   }
   .site-header nav {
@@ -473,7 +557,10 @@ footer > a:last-child {
     gap: 11px 16px;
     font-size: 12px;
   }
-  .star-link {
+  .site-header .star-link {
+    position: absolute;
+    top: 25px;
+    right: 19px;
     padding: 5px 10px;
   }
   main {

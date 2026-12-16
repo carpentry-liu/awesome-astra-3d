@@ -56,7 +56,6 @@ export const labels = {
     intro: '从作品找到工程、作者演示、完整录像与来源记录。',
     topicIntro:
       '材料以作者公开入口为准；具体环境、资产权利和已知限制见作品档案。',
-    topicNote: '演示可达不等于独立复现。没有公开工程的作品仅供效果与过程参考。',
     methods: '参考作品单独标记，不纳入 Astra 案例数量。',
     skip: '跳到正文',
     credits: '第三方作品及媒体保留原有权利，不适用本库 MIT 许可证。',
@@ -128,8 +127,6 @@ export const labels = {
       'Find public projects, author demos, full recordings and source records through real work.',
     topicIntro:
       'Materials refer to publicly shared author links. Open each record for environments, asset rights and limitations.',
-    topicNote:
-      'A reachable demo is not independent reproduction. Works without public projects are visual or process references.',
     methods:
       'Method references are labeled separately and excluded from the Astra count.',
     skip: 'Skip to main content',

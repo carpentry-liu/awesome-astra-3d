@@ -5,6 +5,19 @@ import { CONTRIBUTING_URL, GUIDE_URLS, REPOSITORY_URL } from '../src/lib/site.mj
 
 const root = new URL('../', import.meta.url);
 
+test('popular legacy GitHub document URLs retain links to their maintained copies', () => {
+  for (const [stub, target] of Object.entries({
+    'UPDATES.md': 'docs/catalog/updates.md',
+    'CATALOG.md': 'docs/catalog/README.md',
+    'README.en.md': 'docs/en/README.md',
+    'START_HERE.md': 'docs/guide.md',
+  })) {
+    const body = readFileSync(new URL(stub, root), 'utf8');
+    assert(body.includes(`](${target}`), stub);
+    assert(body.length < 700, `${stub} should contain only navigation`);
+  }
+});
+
 test('project documentation links and section anchors resolve locally', () => {
   const files = globSync(['*.md', 'docs/**/*.md', '.github/**/*.md'], {
     cwd: root,

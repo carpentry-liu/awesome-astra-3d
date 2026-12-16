@@ -1248,7 +1248,7 @@
 | --- | --- | --- |
 | [Solace：从建筑概念到 Blender 与 UE5 漫游 / Solace Garden House](https://carpentry-liu.github.io/awesome-astra-3d/cases/openai-solace-garden-house/) | Thomas Ricouard | 提示词 / 过程 |
 | [Sunwake：波浪中的航海旅程 / Sunwake](https://carpentry-liu.github.io/awesome-astra-3d/cases/openai-sunwake/) | Thomas Ricouard, OpenAI | 演示入口 · 提示词 / 过程 |
-| [海滨鹈鹕骑自行车：三轮 Blender 建模与渲染](https://carpentry-liu.github.io/awesome-astra-3d/cases/simonw-pelican-bicycle/) | Simon Willison | 源码 / 工程 · 提示词 / 过程 |
+| [海滨鹈鹕骑自行车：三轮 Blender 建模与渲染 / A Pelican on a Bicycle in Three Blender Iterations](https://carpentry-liu.github.io/awesome-astra-3d/cases/simonw-pelican-bicycle/) | Simon Willison | 源码 / 工程 · 提示词 / 过程 |
 | [旧金山联合广场：可漫游的 Three.js 城市场景](https://carpentry-liu.github.io/awesome-astra-3d/cases/astra-union-square-philolabs/) | PhiloLabs / VerizonCao | 源码 / 工程 · 提示词 / 过程 |
 | [Living Cell：可检查的细胞剖面 / Living Cell](https://carpentry-liu.github.io/awesome-astra-3d/cases/openai-living-cell/) | VB Srivastav, OpenAI | 演示入口 · 提示词 / 过程 |
 | [Orbital Logistics：截图转可拖动 3D 地球仪](https://carpentry-liu.github.io/awesome-astra-3d/cases/astra-orbital-dashboard-ai-kai/) | Kai Wang (AI Kai) / @hqmank | 演示入口 · 完整视频 · 提示词 / 过程 |
@@ -1262,7 +1262,7 @@
 | [Gogh Strike：梵高小镇里的画家对战游戏](https://carpentry-liu.github.io/awesome-astra-3d/cases/peter-gogh-strike/) | Peter Gostev (@petergostev) | 源码 / 工程 · 演示入口 · 完整视频 |
 | [老式蒸汽机车：3295 个可编辑对象](https://carpentry-liu.github.io/awesome-astra-3d/cases/tom-steam-train/) | Tom Krcha (@tomkrcha) | 完整视频 · 提示词 / 过程 |
 | [瓶中船：17 世纪体素帆船与海浪](https://carpentry-liu.github.io/awesome-astra-3d/cases/derya-ship-bottle/) | Derya Unutmaz (@DeryaTR_) | 完整视频 |
-| [交互涡轮增压器：旋转、拆分与隔离部件](https://carpentry-liu.github.io/awesome-astra-3d/cases/feraser-turbocharger/) | Feraser (@Feraser8) | 完整视频 · 提示词 / 过程 |
+| [交互涡轮增压器：旋转、拆分与隔离部件 / An Interactive Exploded View of a Turbocharger](https://carpentry-liu.github.io/awesome-astra-3d/cases/feraser-turbocharger/) | Feraser (@Feraser8) | 完整视频 · 提示词 / 过程 |
 | [房源照片转三维住宅与宣传视频](https://carpentry-liu.github.io/awesome-astra-3d/cases/yunfan-zillow-house/) | Yunfan Ye (@realYunfanYe) | 完整视频 |
 | [从 Blender 船模到 4K 海上场景](https://carpentry-liu.github.io/awesome-astra-3d/cases/ben-ship-render/) | Ben Davis (@davis7) | 完整视频 |
 | [概念图引导 3D 游戏：截图迭代工作流](https://carpentry-liu.github.io/awesome-astra-3d/cases/anshu-concept-to-game/) | Anshu (@anshuc)；Reddit 转引者 stealthispost | 完整视频 · 提示词 / 过程 |

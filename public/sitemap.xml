@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://carpentry-liu.github.io/awesome-astra-3d/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://carpentry-liu.github.io/awesome-astra-3d/en/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-inverted-cities/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://carpentry-liu.github.io/awesome-astra-3d/cases/jiangfeng-night-ferry/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://carpentry-liu.github.io/awesome-astra-3d/cases/sashasaw-beta-ar/</loc><lastmod>2026-12-16</lastmod></url>
@@ -894,6 +895,10 @@
 <url><loc>https://carpentry-liu.github.io/awesome-astra-3d/cases/xindomusic-pulsebreak/</loc><lastmod>2026-09-25</lastmod></url>
 <url><loc>https://carpentry-liu.github.io/awesome-astra-3d/cases/az9713-robo-open/</loc><lastmod>2026-09-25</lastmod></url>
 <url><loc>https://carpentry-liu.github.io/awesome-astra-3d/cases/yo-tractor-animation/</loc><lastmod>2026-10-12</lastmod></url>
+<url><loc>https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://carpentry-liu.github.io/awesome-astra-3d/topics/astra-projects/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://carpentry-liu.github.io/awesome-astra-3d/topics/threejs/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://carpentry-liu.github.io/awesome-astra-3d/topics/prompts/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://carpentry-liu.github.io/awesome-astra-3d/topics/blender/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://carpentry-liu.github.io/awesome-astra-3d/topics/browser-games/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://carpentry-liu.github.io/awesome-astra-3d/topics/architecture/</loc><lastmod>2026-12-16</lastmod></url>
@@ -1816,6 +1821,10 @@
 <url><loc>https://carpentry-liu.github.io/awesome-astra-3d/en/cases/xindomusic-pulsebreak/</loc><lastmod>2026-09-25</lastmod></url>
 <url><loc>https://carpentry-liu.github.io/awesome-astra-3d/en/cases/az9713-robo-open/</loc><lastmod>2026-09-25</lastmod></url>
 <url><loc>https://carpentry-liu.github.io/awesome-astra-3d/en/cases/yo-tractor-animation/</loc><lastmod>2026-10-12</lastmod></url>
+<url><loc>https://carpentry-liu.github.io/awesome-astra-3d/en/topics/model-comparison/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://carpentry-liu.github.io/awesome-astra-3d/en/topics/astra-projects/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://carpentry-liu.github.io/awesome-astra-3d/en/topics/threejs/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://carpentry-liu.github.io/awesome-astra-3d/en/topics/prompts/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://carpentry-liu.github.io/awesome-astra-3d/en/topics/blender/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://carpentry-liu.github.io/awesome-astra-3d/en/topics/browser-games/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://carpentry-liu.github.io/awesome-astra-3d/en/topics/architecture/</loc><lastmod>2026-12-16</lastmod></url>

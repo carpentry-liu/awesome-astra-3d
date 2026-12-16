@@ -5,7 +5,7 @@ import './video.css';
 import './welcome.css';
 import './gallery.css';
 import cases from '../../data/catalog-index.json';
-import { SITE_URL } from '@/lib/site.mjs';
+import { ENGLISH_HOME, SITE_URL } from '@/lib/site.mjs';
 const shareImage = new URL('share.jpg', SITE_URL).href;
 const title = 'GPT-6.3 Astra & Claude Fable 5.2 3D Examples | Astra 3D Atlas';
 const astraCount = cases.filter((c) => c.group === 'astra').length;
@@ -16,6 +16,11 @@ export const metadata: Metadata = {
   description: `浏览 ${astraCount} 个 GPT-6 系列 Astra 三维案例（含 GPT-6.3）与 ${fableCount} 个 Claude Fable 5.2 案例。查看 Blender 工程、Three.js 演示、完整录像、原作者过程与 GPT-Image-2.6 GIF 动图。`,
   alternates: {
     canonical: SITE_URL,
+    languages: {
+      'zh-CN': SITE_URL,
+      en: new URL(ENGLISH_HOME, SITE_URL).href,
+      'x-default': SITE_URL,
+    },
   },
   robots: { index: true, follow: true },
   openGraph: {
@@ -39,7 +44,10 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="zh-CN" className="dark">
-      <body>{children}</body>
+      <body>
+        {children}
+        <script defer src="./atlas-metrics.js" />
+      </body>
     </html>
   );
 }

@@ -39,7 +39,7 @@ Astra 3D Atlas 连接 GPT-6 系列 Astra（含 GPT-6.3）与 Claude Fable 5.2 �
 | `scripts/verify-export.mjs` | metadata、语言、资源、子路径、目录覆盖及事实一致性 |
 | `scripts/fetch-videos.mjs` | 从 Release 获取随 Pages 发布的完整播放文件并核对 SHA-256 |
 
-构建顺序为目录同步 → Vinext 静态首页 → 独立静态页 → 导出校验。所有案例均有中英 `/cases/<id>/` 页面、真实标题、canonical、分享封面、来源与权利说明。专题和每批最多 36 条的目录提供可抓取链接，首页不承担唯一的发现入口。
+构建顺序为目录同步 → Vinext 静态首页 → 独立静态页 → 导出校验。所有案例均有中英 `/cases/<id>/` 页面、真实标题、canonical、分享封面、来源与权利说明。静态英文首页 `/en/`、双语专题和每批最多 36 条的目录提供可抓取链接，`?lang=en` 继续提供交互筛选。模型对照专题按版本拆分，跨组引用不影响原始归类与统计。站点计数和仓库指标的边界见 [访问统计](docs/maintenance.md#analytics)。
 
 事实文本和 HTML 属性必须转义；来源与媒体限定 HTTP(S) 地址。同站资源按页面深度使用相对地址，保留 GitHub Pages 的 `/awesome-astra-3d/` 前缀。缺失字段显示未公开 / 未核实，不用推断值补齐。首页与静态模板共用事实契约，改变字段或状态时必须共同验证。
 
