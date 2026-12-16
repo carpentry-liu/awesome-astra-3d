@@ -4,6 +4,13 @@
 
 根据 [案例数据](../../data/cases.json) 按收录日期排列。作品首次发布日期可能更早。
 
+## 2026-12-16 · 2 个案例
+
+| 作品 / Example | 作者 | 可用材料 |
+| --- | --- | --- |
+| [战舰工坊 / Warship Workshop](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-warship-workshop/) | Ant Games | 演示入口 · Fable 5.2 |
+| [桥梁压力测试 / Bridge Stress Test](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-bridge-stress-test/) | Ant Games | 演示入口 · Fable 5.2 |
+
 ## 2026-12-15 · 17 个案例
 
 | 作品 / Example | 作者 | 可用材料 |

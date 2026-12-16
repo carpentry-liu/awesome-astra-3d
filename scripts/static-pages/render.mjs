@@ -1,4 +1,5 @@
 import { readerStatus } from '../../src/lib/case-copy.ts';
+import { demoHref } from '../../src/lib/catalog.ts';
 import { CASE_GROUPS, REPOSITORY_URL } from '../../src/lib/site.mjs';
 import { labels } from './labels.mjs';
 import {
@@ -61,11 +62,12 @@ function metaRow(name, value, lang, sourceLanguage = false) {
 }
 function resources(record, lang) {
   const t = labels[lang];
+  const demo = demoHref(record, lang);
   return `<div class="resource-links">${[
     record.repositoryUrl
       ? link(record.repositoryUrl, t.source, 'button primary')
       : null,
-    record.demoUrl ? link(record.demoUrl, t.demo, 'button') : null,
+    demo ? link(demo, t.demo, 'button') : null,
     record.animatedGif ? link(record.animatedGif.url, t.gifOriginal, 'button') : null,
     link(record.sourceUrl, t.original, 'button'),
     record.promptUrl ? link(record.promptUrl, t.process, 'button') : null,

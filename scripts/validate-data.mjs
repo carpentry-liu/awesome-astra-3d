@@ -68,15 +68,18 @@ for (const c of cases) {
     'sourceUrl',
     'imageUrl',
     'demoUrl',
+    'demoUrlEn',
     'videoUrl',
     'repositoryUrl',
     'promptUrl',
   ])
     if (c[key]) validUrl(c[key]);
   for (const u of c.evidenceUrls) validUrl(u);
-  if (c.demoUrl)
+  if (c.demoUrlEn !== undefined)
+    assert(c.demoUrl && c.demoUrlEn, `${c.id}: English demo needs both URLs`);
+  for (const demo of [c.demoUrl, c.demoUrlEn].filter(Boolean))
     assert(
-      !/youtube\.com|youtu\.be|\.(mp4|webm)(\?|$)/i.test(c.demoUrl),
+      !/youtube\.com|youtu\.be|\.(mp4|webm)(\?|$)/i.test(demo),
       `${c.id}: video is not a live demo`,
     );
   assert(c.outputType.length > 0);

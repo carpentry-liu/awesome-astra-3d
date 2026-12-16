@@ -52,6 +52,7 @@ export type Case = {
   imageKind: string;
   imageCaption: string;
   demoUrl: string | null;
+  demoUrlEn?: string;
   videoUrl: string | null;
   repositoryUrl: string | null;
   evidenceUrls: string[];
@@ -84,6 +85,7 @@ export type CaseIndex = Pick<
   | 'imageKind'
   | 'imageCaption'
   | 'demoUrl'
+  | 'demoUrlEn'
   | 'repositoryUrl'
   | 'outcome'
 > & {
@@ -102,6 +104,12 @@ export function writeLocale(search: string, locale: Locale): string {
 }
 export function caseHref(id: string, locale: Locale = 'zh'): string {
   return `./${locale === 'en' ? 'en/' : ''}cases/${encodeURIComponent(id)}/`;
+}
+export function demoHref(
+  item: Pick<Case, 'demoUrl' | 'demoUrlEn'>,
+  locale: Locale,
+): string | null {
+  return locale === 'en' && item.demoUrlEn ? item.demoUrlEn : item.demoUrl;
 }
 export function collectionHref(
   resource = 'all',

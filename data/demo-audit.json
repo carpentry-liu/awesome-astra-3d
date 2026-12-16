@@ -1340,6 +1340,24 @@
       "result": "verified-rendered",
       "scope": "Rendered the isometric board in Chrome and observed the first wave.",
       "browserEvidence": "Cinderwatch"
+    },
+    {
+      "id": "antgames-warship-workshop",
+      "url": "https://antgames.ai/zh/play/warship-workshop/#play",
+      "status": 200,
+      "observedAt": "2026-12-16",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked both language menus and started the Chinese game. No independent build.",
+      "browserEvidence": "进入训练，看到第一场结算"
+    },
+    {
+      "id": "antgames-bridge-stress-test",
+      "url": "https://antgames.ai/zh/play/bridge-stress-test/",
+      "status": 200,
+      "observedAt": "2026-12-16",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked both language menus and started the Chinese game. No independent build.",
+      "browserEvidence": "进入花园线第一关「头班车」"
     }
   ]
 }

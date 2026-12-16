@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import {
   caseHref,
+  demoHref,
   latestAstraWorks,
   collectionHref,
   type CaseIndex,
@@ -329,8 +330,9 @@ export function Editorial({
             const item = astra.find((c) => c.id === entry.id);
             if (!item) return null;
             const href = caseHref(item.id, locale);
-            const primaryHref = item.demoUrl ?? href;
-            const demoLink = Boolean(item.demoUrl);
+            const demo = demoHref(item, locale);
+            const primaryHref = demo ?? href;
+            const demoLink = Boolean(demo);
             return (
               <article className="featured-work" key={entry.id}>
                 <a
@@ -383,9 +385,9 @@ export function Editorial({
                       {item.author} · {t.preview}
                     </span>
                     <div className="featured-links">
-                      {item.demoUrl && (
+                      {demo && (
                         <a
-                          href={item.demoUrl}
+                          href={demo}
                           target="_blank"
                           rel="noreferrer"
                           aria-label={`${t.openDemo}: ${workTitle(item, locale)}`}

@@ -112559,6 +112559,90 @@
         }
       ],
       "scope": "3 full X originals and playback copies. Browser playback and frame capture for 14 Bilibili videos."
+    },
+    {
+      "checkedAt": "2026-12-16",
+      "round": "community-submissions",
+      "addedCaseIds": [
+        "antgames-warship-workshop",
+        "antgames-bridge-stress-test"
+      ],
+      "updatedCaseIds": [],
+      "previews": [
+        {
+          "caseId": "antgames-warship-workshop",
+          "url": "https://antgames.ai/games/warship-workshop/thumb.jpg",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "format": "JPEG",
+          "dimensions": [
+            640,
+            360
+          ],
+          "bytes": 79651,
+          "sha256": "a8fe4d8b78633d259bf080fc2dbbf0bdbd05d948b5fae5664593311b5174c6de",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "antgames-bridge-stress-test",
+          "url": "https://antgames.ai/games/bridge-stress-test/thumb.jpg",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "format": "JPEG",
+          "dimensions": [
+            640,
+            360
+          ],
+          "bytes": 60073,
+          "sha256": "520ef6fdf4f54fc902184d37241addf251634a81d947a4939da7a18dfedb70d3",
+          "visuallyReviewed": true
+        }
+      ],
+      "animatedGifs": [],
+      "newVideos": [],
+      "sourceMedia": [
+        {
+          "caseId": "antgames-warship-workshop",
+          "url": "https://youtu.be/I0B4CIaQI_Q",
+          "author": "Ant Games",
+          "title": "WARSHIP WORKSHOP – free warship design auto battler, Bronze to Apex (Gameplay)",
+          "durationSeconds": 95.301,
+          "playbackStarted": true,
+          "observedEnd": false,
+          "delivery": "external"
+        },
+        {
+          "caseId": "antgames-warship-workshop",
+          "url": "https://youtu.be/s6Ui-rDWQog",
+          "author": "Ant Games",
+          "title": "战舰工坊：设计战舰，看它自己开打 | 免费浏览器游戏预告片",
+          "durationSeconds": 89.241,
+          "playbackStarted": true,
+          "observedEnd": false,
+          "delivery": "external"
+        },
+        {
+          "caseId": "antgames-warship-workshop",
+          "url": "https://youtu.be/tVZazpR6cUA",
+          "author": "Ant Games",
+          "title": "WARSHIP WORKSHOP – free battleship building game in your browser (Trailer)",
+          "durationSeconds": 89.241,
+          "playbackStarted": true,
+          "observedEnd": false,
+          "delivery": "external"
+        },
+        {
+          "caseId": "antgames-bridge-stress-test",
+          "url": "https://youtu.be/zS5S8DIAf80",
+          "author": "Ant Games",
+          "title": "BRIDGE STRESS TEST – bridge simulation game, free in your browser (Gameplay)",
+          "durationSeconds": 44.341,
+          "playbackStarted": true,
+          "observedEnd": true,
+          "delivery": "external"
+        }
+      ],
+      "scope": "Both publisher JPEGs decoded and visually reviewed. Four YouTube links started playback in Chrome. Only the bridge clip was observed to the end. A follow-up for the other three encountered a sign-in prompt or player errors. No video archived."
     }
   ]
 }

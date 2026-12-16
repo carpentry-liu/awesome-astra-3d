@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { ASTRA_VERSIONS, collectionHref, latestAstraWorks, matchesGroup } from '../src/lib/catalog.ts';
+import { ASTRA_VERSIONS, collectionHref, demoHref, latestAstraWorks, matchesGroup } from '../src/lib/catalog.ts';
 import { prepareCatalog } from './catalog-index.mjs';
 import {
   casePath,
@@ -161,8 +161,9 @@ for (const [file, language, summary] of [
     ? '| Example | Creator | Resources |\n| --- | --- | --- |\n'
     : '| 作品 | 原作者 | 直接入口 |\n| --- | --- | --- |\n';
   for (const c of newest) {
+    const demo = demoHref(c, language);
     const links = [
-      c.demoUrl ? `[${english ? 'Demo' : '演示'}](${c.demoUrl})` : null,
+      demo ? `[${english ? 'Demo' : '演示'}](${demo})` : null,
       c.repositoryUrl
         ? `[${english ? 'Source' : '源码'}](${c.repositoryUrl})`
         : null,
