@@ -14,10 +14,12 @@
 | 目录 | 内容与修改入口 |
 | --- | --- |
 | [data](../data/) | 编辑 [案例](../data/cases.json)、[专题](../data/topics.json) 或 [录像清单](../data/videos.json)。收录证据及媒体检查随数据保存。 |
-| [app](../app/) | 交互首页、模型导航、案例详情和响应式样式 |
-| [src](../src/) | 筛选逻辑、站点链接、双语文案、播放器和 WebMCP |
-| [components](../components/) · [lib](../lib/) | 通用界面组件与辅助函数 |
+| [src/app](../src/app/) | 交互首页、模型导航、案例详情和响应式样式 |
+| [src/components](../src/components/) | GIF 和视频播放器、输入框与对话框 |
+| [src/lib](../src/lib/) | 筛选逻辑、站点链接、双语文案和 WebMCP |
+| [public](../public/) | 公开的案例 JSON、站点地图、分享图和静态详情页资源 |
 | [scripts](../scripts/) · [tests](../tests/) | 生成目录、构建[静态页](../scripts/static-pages/)、校验导出与回归测试 |
+| [构建配置](../vite.config.ts) · [代码检查与格式化](../scripts/config/) | 开发服务器、静态导出、预览和代码风格 |
 | [.github](../.github/) | 贡献指南、投稿表单和 [Pages 工作流](../.github/workflows/pages.yml) |
 
 修改作品后在仓库根目录运行 `npm run catalog`。该命令会更新 [catalog](catalog/) 下的两份目录以及中英文首页的统计、预览和最新收录。请从案例数据入手修改这些内容。
@@ -40,6 +42,6 @@
 
 ## 工程维护记录
 
-[仓库清理](refactoring/REF-0001-repository-cleanup.md) · [生成与发布](refactoring/REF-0002-catalog-build.md) · [模型导航](refactoring/REF-0003-model-navigation.md) · [文档整理](refactoring/REF-0004-documentation.md)
+[仓库清理](refactoring/REF-0001-repository-cleanup.md) · [生成与发布](refactoring/REF-0002-catalog-build.md) · [模型导航](refactoring/REF-0003-model-navigation.md) · [文档整理](refactoring/REF-0004-documentation.md) · [源码与配置](refactoring/REF-0005-source-layout.md)
 
 新增需求归入 `requirements/`。功能和重构在 `features/`、`refactoring/` 下分阶段评审，结项后按编号合并，长期约束归入设计和维护说明。[整理前的文件与旧版核查记录](https://github.com/carpentry-liu/awesome-astra-3d/tree/0b8fd4b630ebdc291297f1bcc40691a018e506fd) 可按原路径查阅。

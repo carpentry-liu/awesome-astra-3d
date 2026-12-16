@@ -1,6 +1,6 @@
 import path from 'node:path';
 import topics from '../../data/topics.json' with { type: 'json' };
-import { assertCaseId, PAGE_SIZE, SITE_URL } from '../../src/site.mjs';
+import { assertCaseId, PAGE_SIZE, SITE_URL } from '../../src/lib/site.mjs';
 
 export { topics as TOPICS };
 export { PAGE_SIZE, SITE_URL };

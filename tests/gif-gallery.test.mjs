@@ -9,7 +9,7 @@ import {
   collectionHref,
   validateSearch,
   writeLocale,
-} from '../src/catalog.ts';
+} from '../src/lib/catalog.ts';
 import { makeCatalogIndex } from '../scripts/catalog-index.mjs';
 import { validateAnimatedGif } from '../scripts/gif-contract.mjs';
 import { renderCase, renderBrowse } from '../scripts/static-pages/render.mjs';

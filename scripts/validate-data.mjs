@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import { resolveArchivedVideo } from './video-contract.mjs';
 import { validateAnimatedGif } from './gif-contract.mjs';
-import { assertCaseId, CASE_GROUPS } from '../src/site.mjs';
+import { assertCaseId, CASE_GROUPS } from '../src/lib/site.mjs';
 const cases = JSON.parse(
   fs.readFileSync(new URL('../data/cases.json', import.meta.url), 'utf8'),
 );

@@ -14,7 +14,7 @@ import {
   caseHref,
   readLocale,
   writeLocale,
-} from '../src/catalog.ts';
+} from '../src/lib/catalog.ts';
 import {makeCatalogIndex} from '../scripts/catalog-index.mjs';
 const cases = JSON.parse(
   fs.readFileSync(new URL('../data/cases.json', import.meta.url), 'utf8'),

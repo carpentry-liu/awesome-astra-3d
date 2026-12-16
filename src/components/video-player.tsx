@@ -3,7 +3,7 @@
 /* oxlint-disable next/no-img-element -- Attributed source posters stay on their original hosts; static Pages has no image proxy. */
 import {useState} from 'react';
 import {Download, ExternalLink} from 'lucide-react';
-import type {ArchivedVideo, Locale} from './catalog';
+import type {ArchivedVideo, Locale} from '@/lib/catalog';
 
 export function videoTime(seconds:number){const rounded=Math.round(seconds);return `${Math.floor(rounded/60)}:${String(rounded%60).padStart(2,'0')}`;}
 export function VideoPlayer({video,title,poster,locale='zh'}:{video:ArchivedVideo;title:string;poster?:string|null;locale?:Locale}){

@@ -1,5 +1,5 @@
-import { readerStatus } from '../../src/case-copy.ts';
-import { CASE_GROUPS, REPOSITORY_URL } from '../../src/site.mjs';
+import { readerStatus } from '../../src/lib/case-copy.ts';
+import { CASE_GROUPS, REPOSITORY_URL } from '../../src/lib/site.mjs';
 import { labels } from './labels.mjs';
 import {
   PAGE_SIZE,

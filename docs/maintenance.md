@@ -55,6 +55,8 @@ npm start
 
 运行 `npm run catalog` 更新 [中文首页](../README.md)、[英文首页](en/README.md)、[案例目录](catalog/README.md)、[收录记录](catalog/updates.md)、轻量索引、公开 JSON 和 sitemap。改案例从 `data/cases.json` 入手，自动生成区块外的介绍与截图按需修改。
 
+`npm run lint` 和 `npm run format` 会加载 [Oxlint](../scripts/config/oxlint.json) 和 [Oxfmt](../scripts/config/oxfmt.json) 规则。直接调用工具或配置编辑器时，请显式指定对应配置文件。要只检查某个文件的格式，可运行 `npm run format -- --check vite.config.ts`。
+
 `check` 验证数据、行为和 TypeScript；`build` 校验导出页面与本地资源，`start` 在默认 4173 端口预览 `dist/client`。`npm run dev` 供 React 首页开发；独立详情、专题和分页目录需要构建后预览。Windows Node 24+ 的兼容构建使用官方 npm 发行的 Node 22.22.0。
 
 `npm run dev` 启动前自动准备轻量索引与单条 JSON，因此刚克隆也能打开首页弹窗。专题的作品与顺序改 `data/topics.json`，页面样式改 `public/static-pages.css`，模板与文案在 `scripts/static-pages/`。

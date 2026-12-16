@@ -11,9 +11,9 @@ import {
   type BrowseGroup,
   type CaseIndex,
   type Locale,
-} from '@/src/catalog';
-import { messages } from '@/src/i18n';
-import { FABLE_RELEASE_URL } from '@/src/site.mjs';
+} from '@/lib/catalog';
+import { messages } from '@/lib/i18n';
+import { FABLE_RELEASE_URL } from '@/lib/site.mjs';
 
 type Props = {
   locale: Locale;
