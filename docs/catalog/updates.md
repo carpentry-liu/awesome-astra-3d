@@ -4,6 +4,38 @@
 
 根据 [案例数据](../../data/cases.json) 按收录日期排列。作品首次发布日期可能更早。
 
+## 2026-12-17 · 27 个案例
+
+| 作品 / Example | 作者 | 可用材料 |
+| --- | --- | --- |
+| [Ashen Bell III，骑龙飞过中世纪市集 / Ashen Bell III, a Dragon Ride over a Medieval Market](https://carpentry-liu.github.io/awesome-astra-3d/cases/gremlin-dragon-flight/) | Token Gremlin / @TokenGremlin | 演示入口 · 完整视频 |
+| [洛杉矶在日落前一座座拼起来 / Los Angeles in Code, One Landmark at a Time](https://carpentry-liu.github.io/awesome-astra-3d/cases/los-angeles-in-code/) | Tom Meredith | 源码 / 工程 |
+| [走过沈阳建筑大学的四季 / Four Seasons on the Shenyang Jianzhu University Campus](https://carpentry-liu.github.io/awesome-astra-3d/cases/sjzu-campus/) | 盛京之魂 | 源码 / 工程 · 演示入口 |
+| [平潭长江澳，潮水把脚印抹平 / Pingtan Beach, Footprints Washed Away by the Tide](https://carpentry-liu.github.io/awesome-astra-3d/cases/pingtan-blue-tears/) | 牛魔程序员 | 作者展示 |
+| [《紫袍之下》安西唐卫的盔甲与衣褶 / Under the Purple Robe, Armor and Cloth of an Anxi Guard](https://carpentry-liu.github.io/awesome-astra-3d/cases/anxi-cloth/) | Joel0608 | 作者展示 |
+| [大雪里的温泉小镇，沿灯火走过红桥 / A Snowy Hot Spring Town at Dusk](https://carpentry-liu.github.io/awesome-astra-3d/cases/snowy-onsen/) | 像素好奇心 | 作者展示 |
+| [Helio Atlas，在四百二十公里上空看日出 / Helio Atlas, Sunrise from 420 Kilometers Up](https://carpentry-liu.github.io/awesome-astra-3d/cases/helio-atlas/) | munsy0227 | 源码 / 工程 |
+| [《鹈鹕飞车》把自行车测试做成跑酷 / Pelican Run, a Cycling Test Turned into a Game](https://carpentry-liu.github.io/awesome-astra-3d/cases/pelican-run/) | 夏日必备z | 演示入口 · 提示词 / 过程 |
+| [同一条果冻锦鲤，Astra 6.2 和 6.3 怎么游 / Jelly Koi, Astra 6.2 and 6.3 Compared](https://carpentry-liu.github.io/awesome-astra-3d/cases/vib3-jelly-koi-versions/) | Vib3Coded / @vib3coded | 完整视频 · 提示词 / 过程 |
+| [从俯瞰地图走进雾里的库多瓦 / Kudowa-Zdrój, from an Aerial Map into the Fog](https://carpentry-liu.github.io/awesome-astra-3d/cases/kudowa-night-map/) | bkotrys | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [大肥鱼 3D v2，把蓝发角色带到海岛上 / DeepFish 3D v2, an Interactive Island Stage](https://carpentry-liu.github.io/awesome-astra-3d/cases/bigfish-model/) | 不想待在银河系 | 源码 / 工程 · 演示入口 |
+| [在鳄鱼出没的沼泽里开风扇艇 / Airboating through an Alligator Swamp](https://carpentry-liu.github.io/awesome-astra-3d/cases/ninja-swamp-airboat/) | NinjaCodex / @N1njaCodex | 完整视频 |
+| [膝盖弯得一样，G1 为什么落地不同 / Why Two Similar G1 Poses Land Differently](https://carpentry-liu.github.io/awesome-astra-3d/cases/g1-landing/) | 陨石少校 | 作者展示 |
+| [禾木吉克普林，从云霄峰滑进雪林 / A Downhill Run through Hemu’s Snowy Forest](https://carpentry-liu.github.io/awesome-astra-3d/cases/hemu-ski/) | 胖蟹的小号 | 演示入口 |
+| [从 18 秒动画拆出《禁罪囚笼》的 60 个零件 / From 18 Seconds of Animation to a 60-Part Mechanism](https://carpentry-liu.github.io/awesome-astra-3d/cases/sound-engine-study/) | MakerMark | 作者展示 |
+| [从水下光影切到版画的音乐短片 / The Other Side of Paradise, from Underwater Light to Engraving](https://carpentry-liu.github.io/awesome-astra-3d/cases/other-side-cycles/) | donkyi | 作者展示 |
+| [转动白质纤维束，在三张切片上找位置 / Exploring White Matter Tracts across Three Slice Views](https://carpentry-liu.github.io/awesome-astra-3d/cases/tractography-viewer/) | matthewcso | 源码 / 工程 · 演示入口 |
+| [《递归黎明》从看夜景到驾驶飞行器 / Recursive Dawn, Flying through a Night Skyline](https://carpentry-liu.github.io/awesome-astra-3d/cases/recursive-dawn-flight/) | 幻之小草 | 作者展示 |
+| [用八边形和旋转三角形搭一座城堡 / Building a Castle with Octagons and Rotated Triangles](https://carpentry-liu.github.io/awesome-astra-3d/cases/geometry-castle/) | Commemt | 作者展示 |
+| [同题做方块世界，走进两片不同的树林 / One Voxel World Brief, Two Different Forests](https://carpentry-liu.github.io/awesome-astra-3d/cases/aimorebou-voxel-pair/) | Aimore / @aimorebou | 完整视频 |
+| [莱诺排字机，按下一颗键之后 / Inside a Linotype Machine after a Keystroke](https://carpentry-liu.github.io/awesome-astra-3d/cases/godot-mech-motion/) | HYZ包子 | 作者展示 |
+| [《裂境》在城市街区里切换形态对战 / Liejing, a Browser Duel over the City](https://carpentry-liu.github.io/awesome-astra-3d/cases/liejing-city-duel/) | Kevin11Kaikai | 源码 / 工程 · 演示入口 |
+| [《决胜一拍》从底线回球到落点复盘 / Match Point, from a Baseline Rally to Shot Placement](https://carpentry-liu.github.io/awesome-astra-3d/cases/match-point/) | 蓄Frank | 作者展示 |
+| [Fortsembly，穿过松林里的木桥 / Fortsembly, Crossing the Bridge at Pine Crossing](https://carpentry-liu.github.io/awesome-astra-3d/cases/fortsembly-update/) | ibanka2023 | 演示入口 |
+| [白车甩尾，弯道留下一串胎烟 / A White Car Drifts through a Trail of Tire Smoke](https://carpentry-liu.github.io/awesome-astra-3d/cases/blender-drift/) | TechFusion | 作者展示 |
+| [在 Godot 里并排看两位骑手的视角 / Two Riders, Two Views in Godot](https://carpentry-liu.github.io/awesome-astra-3d/cases/godot-riders/) | Dreamtowards | 作者展示 |
+| [草地上的大耳朵三战角色 / A Big-Eared Character on a Patch of Grass](https://carpentry-liu.github.io/awesome-astra-3d/cases/three-kingdoms-model/) | 友谊满溢 | 作者展示 |
+
 ## 2026-12-16 · 30 个案例
 
 | 作品 / Example | 作者 | 可用材料 |
@@ -291,7 +323,7 @@
 | [VIBEVILLE 海边小镇：开源复刻与昼夜切换 / VIBEVILLE: An Open-Source Recreation of Two Seaside Villages](https://carpentry-liu.github.io/awesome-astra-3d/cases/makerjackie-vibeville-remake/) | MakerJackie | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
 | [Exponential：第一人称走进暖光飞船 / Exponential: A First-Person Walk inside a Warmly Lit Spaceship](https://carpentry-liu.github.io/awesome-astra-3d/cases/scott-exponential/) | Scott / @scottstts | 演示入口 · 完整视频 · Fable 5.2 |
 | [重庆 8D 山城：切开三层雨夜沙盘 / Chongqing 8D: Exploding Three Layers of a Rainy City Diorama](https://carpentry-liu.github.io/awesome-astra-3d/cases/zhiwei-chongqing-webgl/) | 知微-见著 | Fable 5.2 |
-| [The Broken Sky：一个 Unreal 世界的三个 Windows 版本 / The Broken Sky: Three Iterations of an Unreal Engine MMORPG Prototype](https://carpentry-liu.github.io/awesome-astra-3d/cases/stefan-broken-sky/) | Stefan 3D AI / u/Certain_Friendship16 | Fable 5.2 |
+| [The Broken Sky，从村庄原型到多人世界 / The Broken Sky, from a Village Prototype to a Multiplayer World](https://carpentry-liu.github.io/awesome-astra-3d/cases/stefan-broken-sky/) | Stefan 3D AI / u/Certain_Friendship16 | 源码 / 工程 · Fable 5.2 |
 | [紫色机器人挥手：九帧 GPT-Image-2.6 循环 / A Violet Robot Waves: Nine Frames from GPT-Image-2.6](https://carpentry-liu.github.io/awesome-astra-3d/cases/oraclip-violet-robot-gif/) | Oraclip Team | GIF 动图（独立分组） · 提示词 / 过程 |
 
 ## 2026-11-27 · 17 个案例

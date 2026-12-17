@@ -113870,6 +113870,1169 @@
       "animatedGifs": [],
       "sourceMedia": [],
       "scope": "Replaced one missing PKU-3D cover with the intact author preview. Existing recordings unchanged."
+    },
+    {
+      "checkedAt": "2026-12-17",
+      "round": "daily",
+      "addedCaseIds": [
+        "gremlin-dragon-flight",
+        "los-angeles-in-code",
+        "sjzu-campus",
+        "pingtan-blue-tears",
+        "anxi-cloth",
+        "snowy-onsen",
+        "helio-atlas",
+        "pelican-run",
+        "vib3-jelly-koi-versions",
+        "kudowa-night-map",
+        "bigfish-model",
+        "ninja-swamp-airboat",
+        "g1-landing",
+        "hemu-ski",
+        "sound-engine-study",
+        "other-side-cycles",
+        "tractography-viewer",
+        "recursive-dawn-flight",
+        "geometry-castle",
+        "aimorebou-voxel-pair",
+        "godot-mech-motion",
+        "liejing-city-duel",
+        "match-point",
+        "fortsembly-update",
+        "blender-drift",
+        "godot-riders",
+        "three-kingdoms-model"
+      ],
+      "updatedCaseIds": [
+        "stefan-broken-sky",
+        "fallingwater-creek"
+      ],
+      "previews": [
+        {
+          "caseId": "gremlin-dragon-flight",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "gremlin-dragon-flight-preview.jpg",
+          "sourceUrl": "https://x.com/TokenGremlin/status/2133285790893633568",
+          "timestampSeconds": 39.001,
+          "archiveOrdinal": 1,
+          "bytes": 160602,
+          "sha256": "2386578c3faa0dbbb5a14353390492edca807aede52c7999fb3257cffd652055",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893331871,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/gremlin-dragon-flight-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/tomdmeredith/los-angeles-in-code/c8c32b19d2302f7caa111e4bc6433df6b356727a/media/wheel.jpg",
+          "bytes": 408047,
+          "sha256": "7072531b6d4eeea6f24de5ad651a4681a634777564093c9eaf85e2554e328bb5",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "format": "JPEG",
+          "caseId": "los-angeles-in-code",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mutianwei521/SJZU-Modeling/f26a7f08b189d2417b9e755f46c21cb99aae7d99/library.jpg",
+          "bytes": 187290,
+          "sha256": "403ef1adec2c527aa6a523c89a8083b989c714c10787a9e34691cf9c405cc9c5",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            800
+          ],
+          "format": "JPEG",
+          "caseId": "sjzu-campus",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "pingtan-blue-tears",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "pingtan-blue-tears-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1FMm9zWEPT/",
+          "timestampSeconds": 73.1,
+          "archiveOrdinal": 1,
+          "bytes": 51360,
+          "sha256": "803be89b5d504e9b15b75f4d9ca58d67f39f9ff7f53083bd320fde3cf47de19e",
+          "dimensions": [
+            640,
+            320
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332096,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/pingtan-blue-tears-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "anxi-cloth",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "anxi-cloth-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1dTmSzqEQA/",
+          "timestampSeconds": 38.4,
+          "archiveOrdinal": 1,
+          "bytes": 43191,
+          "sha256": "e6b4be78b74f7cf7f4ae53560be8810395b2f8db5f8a0ddd0afd77bc4f64849a",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332254,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/anxi-cloth-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "snowy-onsen",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "snowy-onsen-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1PZmDzpEcs/",
+          "timestampSeconds": 3,
+          "archiveOrdinal": 1,
+          "bytes": 67345,
+          "sha256": "ca0f9710202840db6c3aaaee49d82886a4c824aa8051beba3653ad8a3be5d684",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893331975,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/snowy-onsen-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/munsy0227/Helio-Atlas/a48b1307f688febf8aa6ca3ca287f37bf55264c6/Tools/Guide/Dawn.png",
+          "bytes": 1361208,
+          "sha256": "f3855c5f0428a23de99c818c21b2a8841cd6d05cfd4e2376e7b5ebe30550dcde",
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "PNG",
+          "caseId": "helio-atlas",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "pelican-run",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "pelican-run-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1rzmSz1EBc/",
+          "timestampSeconds": 68.4,
+          "archiveOrdinal": 1,
+          "bytes": 55449,
+          "sha256": "9ebc31aefb5d8d6e1c1063c0b8d07989507224872c667ff87db8568b6044a775",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332058,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/pelican-run-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "vib3-jelly-koi-versions",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "vib3-jelly-koi-versions-preview.jpg",
+          "sourceUrl": "https://x.com/vib3coded/status/2133288173530964159",
+          "timestampSeconds": 1.601,
+          "archiveOrdinal": 1,
+          "bytes": 139265,
+          "sha256": "5bbcf35185f30ec6db2bff2bb1e9f8a155b509deafef6a83677d7fa8b3359562",
+          "dimensions": [
+            1600,
+            1800
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893331802,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/vib3-jelly-koi-versions-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "kudowa-night-map",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "kudowa-night-map-preview.jpg",
+          "sourceUrl": "https://bkotrys.github.io/advent-of-slop-16-interactive-map/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 402362,
+          "sha256": "3dc12b6f3235ef6c91a9e193486aa33ffc42dd6004a44176f12341b798f569fd",
+          "dimensions": [
+            1280,
+            760
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893331662,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/kudowa-night-map-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Tianhang-Cheng/DeepFish3D/5dd8e5ed45e4f04ff10e04b7dbd48c36ef29d5d8/docs/preview.jpg",
+          "bytes": 242168,
+          "sha256": "6fda2888a7ca896bded7a07ba6449a5247130a1f51470b8b26bca3427711b372",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1440,
+            900
+          ],
+          "format": "JPEG",
+          "caseId": "bigfish-model",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "ninja-swamp-airboat",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "ninja-swamp-airboat-preview.jpg",
+          "sourceUrl": "https://x.com/N1njaCodex/status/2133246066917347497",
+          "timestampSeconds": 15.4,
+          "archiveOrdinal": 1,
+          "bytes": 216336,
+          "sha256": "2a6f0e7b04ea5bdab7df1ba87adba8dfc67a0244446fce4e03fcf15dfd7fb81f",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893331786,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/ninja-swamp-airboat-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "g1-landing",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "g1-landing-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1NZmXzcEL1/",
+          "timestampSeconds": 1332.2,
+          "archiveOrdinal": 1,
+          "bytes": 38399,
+          "sha256": "c2aa7792827d38fa342c5167beff458414a3d933df6f047d1d8acd1be9f4be39",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332301,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/g1-landing-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "hemu-ski",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "hemu-ski-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1tMmXzeED6/",
+          "timestampSeconds": 42.8,
+          "archiveOrdinal": 1,
+          "bytes": 52397,
+          "sha256": "25797ab5d28c7292e03cc72716830217dd68a3cb805e2a49a47619afeb0d2418",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332090,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/hemu-ski-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "sound-engine-study",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "sound-engine-study-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Shm9zqEni/",
+          "timestampSeconds": 424.9,
+          "archiveOrdinal": 1,
+          "bytes": 48377,
+          "sha256": "a5780244c5e9fc74a932d3ebbd68003968fd2ccbe887771011675aac024a9be0",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332158,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/sound-engine-study-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "other-side-cycles",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "other-side-cycles-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1C6mQzXEbD/",
+          "timestampSeconds": 25.7,
+          "archiveOrdinal": 1,
+          "bytes": 27707,
+          "sha256": "812a5b9b208295102a9cb23d9c45163f6a166877f8246320b9704c8d0342b768",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332397,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/other-side-cycles-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/matthewcso/diffusion-tractography-viewer/e0ae2fee8946d0fd3a264253dcc507749b43ecba/docs/preview.png",
+          "bytes": 665540,
+          "sha256": "f9c15475c1a76a1db4f3b0b18fa6feab3fd4b53026fd764b3973464a8aee4187",
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "dimensions": [
+            1440,
+            950
+          ],
+          "format": "PNG",
+          "caseId": "tractography-viewer",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "recursive-dawn-flight",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "recursive-dawn-flight-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1fKmSzMETh/",
+          "timestampSeconds": 85.1,
+          "archiveOrdinal": 1,
+          "bytes": 47379,
+          "sha256": "4aeaa24500dd7d890ecf05671d43778e70fa0f3e96bd53f1a8b698bc56be93a0",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332195,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/recursive-dawn-flight-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "geometry-castle",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "geometry-castle-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1awmXzBEhE/",
+          "timestampSeconds": 90.3,
+          "archiveOrdinal": 1,
+          "bytes": 40073,
+          "sha256": "0e7459e737d2bb9565adf78adb7a42e895b532318cbcd2e6678c252cd309521b",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332273,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/geometry-castle-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "aimorebou-voxel-pair",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "aimorebou-voxel-pair-preview.jpg",
+          "sourceUrl": "https://x.com/aimorebou/status/2133283224964988930",
+          "timestampSeconds": 6.48,
+          "archiveOrdinal": 1,
+          "bytes": 104257,
+          "sha256": "85aaa0490956b675179493b43337b0ac199784702caacf0d1ca6838395c557cb",
+          "dimensions": [
+            1600,
+            534
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893331884,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/aimorebou-voxel-pair-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "godot-mech-motion",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "godot-mech-motion-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1fUmQz7Ew6/",
+          "timestampSeconds": 33.1,
+          "archiveOrdinal": 1,
+          "bytes": 38303,
+          "sha256": "b68396edba7caa3586ccf4d726e065d85b825762a2ec7d00ee35c1aa856aff27",
+          "dimensions": [
+            640,
+            320
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332366,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/godot-mech-motion-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "liejing-city-duel",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "liejing-city-duel-preview.jpg",
+          "sourceUrl": "https://kevin11kaikai.github.io/liejing-tiga/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 325204,
+          "sha256": "14778cb8150cfcb414a73662b589a01d2e3985aa3f750f1daaf9c684f0d56f3d",
+          "dimensions": [
+            1280,
+            760
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893331679,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/liejing-city-duel-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "match-point",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "match-point-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1aPmXzTEcA/",
+          "timestampSeconds": 49,
+          "archiveOrdinal": 1,
+          "bytes": 73668,
+          "sha256": "5f8980b653722dc8962dd6cd3e4024912967f6a1a907c98a8c8d2d46686dedea",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893331988,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/match-point-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "fortsembly-update",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "fortsembly-update-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1oGm9zSEZt/",
+          "timestampSeconds": 12.4,
+          "archiveOrdinal": 1,
+          "bytes": 63283,
+          "sha256": "50cb9f89677d12580cd7c7b6e73a30449cc6a790b706dd85d61d78ff573dab65",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332017,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/fortsembly-update-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "blender-drift",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "blender-drift-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV19GmSzPE2f/",
+          "timestampSeconds": 41.5,
+          "archiveOrdinal": 1,
+          "bytes": 32896,
+          "sha256": "d1fa240c3a74d6f0bd542a5cd0fc2a866eee30830ae82e6986a54421e9d8b63b",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332376,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/blender-drift-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "godot-riders",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "godot-riders-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1hPmXzTEig/",
+          "timestampSeconds": 189,
+          "archiveOrdinal": 1,
+          "bytes": 83640,
+          "sha256": "ac3bf7f0b616d84e2f366c0c9f46acc9ea520b49fd33b707a803b7c9e7ef43c6",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893331887,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/godot-riders-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "three-kingdoms-model",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "three-kingdoms-model-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV15GmSzNEyn/",
+          "timestampSeconds": 113.1,
+          "archiveOrdinal": 1,
+          "bytes": 47913,
+          "sha256": "2525aeba3695a8823b7987ad80153f6581a09ca3fd5826557352650a18001a44",
+          "dimensions": [
+            576,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332213,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/three-kingdoms-model-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        }
+      ],
+      "animatedGifs": [],
+      "newVideos": [
+        {
+          "caseId": "gremlin-dragon-flight",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/TokenGremlin/status/2133285790893633568",
+          "kind": "original",
+          "filename": "gremlin-dragon-flight-1-original.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2133284509659377665/vid/avc1/2560x1440/Xrh7emlIUzD6wOdr.mp4?tag=29",
+          "mediaId": "2133284509659377665",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 50.651,
+          "bitrate": 10368000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2133284509659377665/img/5D0QQG96-oaC5HsD.jpg",
+          "metadataSource": "https://api.fxtwitter.com/TokenGremlin/status/2133285790893633568",
+          "label": "原帖完整录像",
+          "durationSeconds": 50.65,
+          "bytes": 73091005,
+          "contentLength": 73091005,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "1c1f20f11f286a2d58e6edb02887489457e48f0114659f2618ddf75dfab939fc",
+          "downloadedAt": "2026-12-17",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "originalHtmlMediaMatched": true,
+          "assetId": 893330952,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/gremlin-dragon-flight-1-original.mp4"
+        },
+        {
+          "caseId": "gremlin-dragon-flight",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/TokenGremlin/status/2133285790893633568",
+          "kind": "web",
+          "filename": "gremlin-dragon-flight-1-web.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2133284509659377665/vid/avc1/640x360/yMNWtaAw27DzhhXD.mp4?tag=29",
+          "mediaId": "2133284509659377665",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 50.651,
+          "bitrate": 832000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2133284509659377665/img/5D0QQG96-oaC5HsD.jpg",
+          "metadataSource": "https://api.fxtwitter.com/TokenGremlin/status/2133285790893633568",
+          "label": "原帖完整录像",
+          "durationSeconds": 50.65,
+          "bytes": 5525750,
+          "contentLength": 5525750,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "3923fd82caa37938a2efa0b3d5f9a53616b64874641324b4b62cd587e6c87c87",
+          "downloadedAt": "2026-12-17",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "originalHtmlMediaMatched": true,
+          "delivery": "release",
+          "assetId": 893330954,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/gremlin-dragon-flight-1-web.mp4"
+        },
+        {
+          "caseId": "vib3-jelly-koi-versions",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/vib3coded/status/2133288173530964159",
+          "kind": "original",
+          "filename": "vib3-jelly-koi-versions-1-original.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2133288078223544320/vid/avc1/1280x1440/nTGnawpn83Fggqx_.mp4?tag=29",
+          "mediaId": "2133288078223544320",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 20.01,
+          "bitrate": 10368000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2133288078223544320/img/Q9h4rGIGhQcxVoBU.jpg",
+          "metadataSource": "https://api.fxtwitter.com/vib3coded/status/2133288173530964159",
+          "label": "原帖完整录像",
+          "durationSeconds": 20.01,
+          "bytes": 7672943,
+          "contentLength": 7672943,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "c41fb2bfc533a025b48fc9521dd061ee9f9b9b480be5939107f843f99306dc03",
+          "downloadedAt": "2026-12-17",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "originalHtmlMediaMatched": true,
+          "assetId": 893330961,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/vib3-jelly-koi-versions-1-original.mp4"
+        },
+        {
+          "caseId": "vib3-jelly-koi-versions",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/vib3coded/status/2133288173530964159",
+          "kind": "web",
+          "filename": "vib3-jelly-koi-versions-1-web.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2133288078223544320/vid/avc1/480x540/hutaNlZ9ZteFw86T.mp4?tag=29",
+          "mediaId": "2133288078223544320",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 20.01,
+          "bitrate": 950000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2133288078223544320/img/Q9h4rGIGhQcxVoBU.jpg",
+          "metadataSource": "https://api.fxtwitter.com/vib3coded/status/2133288173530964159",
+          "label": "原帖完整录像",
+          "durationSeconds": 20.01,
+          "bytes": 909658,
+          "contentLength": 909658,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "3412bba581e75143ad226a495dcda2f650ce375ea4d865409f918db469570a59",
+          "downloadedAt": "2026-12-17",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "originalHtmlMediaMatched": true,
+          "delivery": "release",
+          "assetId": 893331648,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/vib3-jelly-koi-versions-1-web.mp4"
+        },
+        {
+          "caseId": "ninja-swamp-airboat",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/N1njaCodex/status/2133246066917347497",
+          "kind": "original",
+          "filename": "ninja-swamp-airboat-1-original.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2133245910532452352/vid/avc1/2560x1440/SMj6IAl51QA4bJjI.mp4?tag=29",
+          "mediaId": "2133245910532452352",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 20,
+          "bitrate": 10368000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2133245910532452352/img/8z_Xf36HBek3pMEN.jpg",
+          "metadataSource": "https://api.fxtwitter.com/N1njaCodex/status/2133246066917347497",
+          "label": "原帖完整录像",
+          "durationSeconds": 20.0,
+          "bytes": 29127392,
+          "contentLength": 29127392,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "d8ea6a84eaa63fc85cadb49281a4daa60f76f650b2b0e5bdb1a3c5cccd958726",
+          "downloadedAt": "2026-12-17",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "originalHtmlMediaMatched": true,
+          "assetId": 893330955,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/ninja-swamp-airboat-1-original.mp4"
+        },
+        {
+          "caseId": "ninja-swamp-airboat",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/N1njaCodex/status/2133246066917347497",
+          "kind": "web",
+          "filename": "ninja-swamp-airboat-1-web.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2133245910532452352/vid/avc1/640x360/jW7ukP3zr1XikNJo.mp4?tag=29",
+          "mediaId": "2133245910532452352",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 20,
+          "bitrate": 832000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2133245910532452352/img/8z_Xf36HBek3pMEN.jpg",
+          "metadataSource": "https://api.fxtwitter.com/N1njaCodex/status/2133246066917347497",
+          "label": "原帖完整录像",
+          "durationSeconds": 20.0,
+          "bytes": 2104640,
+          "contentLength": 2104640,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "2f2fff73bf680fe82c3c1c83560cd87663bcf711bab8694a647ac97b5d5dd75d",
+          "downloadedAt": "2026-12-17",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "originalHtmlMediaMatched": true,
+          "delivery": "release",
+          "assetId": 893331477,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/ninja-swamp-airboat-1-web.mp4"
+        },
+        {
+          "caseId": "aimorebou-voxel-pair",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/aimorebou/status/2133283224964988930",
+          "kind": "original",
+          "filename": "aimorebou-voxel-pair-1-original.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2133283095973376000/vid/avc1/2160x720/tK0-8IPQGfv4lSdT.mp4?tag=29",
+          "mediaId": "2133283095973376000",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 12,
+          "bitrate": 2176000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2133283095973376000/img/XXY27roV5mm0NO-V.jpg",
+          "metadataSource": "https://api.fxtwitter.com/aimorebou/status/2133283224964988930",
+          "label": "原帖完整录像",
+          "durationSeconds": 12.0,
+          "bytes": 2607775,
+          "contentLength": 2607775,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "52bdab1a226457979c2cab08da17a8efc7db737ee7540bb4f442680eb36aab44",
+          "downloadedAt": "2026-12-17",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "originalHtmlMediaMatched": true,
+          "assetId": 893331149,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/aimorebou-voxel-pair-1-original.mp4"
+        },
+        {
+          "caseId": "aimorebou-voxel-pair",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/aimorebou/status/2133283224964988930",
+          "kind": "web",
+          "filename": "aimorebou-voxel-pair-1-web.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2133283095973376000/vid/avc1/1080x360/ikxSydi9l4bBM6io.mp4?tag=29",
+          "mediaId": "2133283095973376000",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 12,
+          "bitrate": 832000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2133283095973376000/img/XXY27roV5mm0NO-V.jpg",
+          "metadataSource": "https://api.fxtwitter.com/aimorebou/status/2133283224964988930",
+          "label": "原帖完整录像",
+          "durationSeconds": 12.0,
+          "bytes": 1015658,
+          "contentLength": 1015658,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "2ff9f734992e0933441e0d824b50c03c5f67e80990c7790a1dd7b1730586df51",
+          "downloadedAt": "2026-12-17",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "originalHtmlMediaMatched": true,
+          "delivery": "release",
+          "assetId": 893331525,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/aimorebou-voxel-pair-1-web.mp4"
+        }
+      ],
+      "sourceMedia": [
+        {
+          "caseId": "sjzu-campus",
+          "sourceUrl": "https://www.bilibili.com/video/BV1gUmXzTE5y/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gUmXzTE5y",
+          "sourceDate": "2026-12-17",
+          "author": "盛京之魂",
+          "durationSeconds": 54,
+          "parts": [
+            {
+              "title": "我让GPT-6.3 Astra重建了我的大学，没想到，这次真的可以在浏览器里回母校了。",
+              "duration": 54
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 54,
+          "observedSeconds": 33.5
+        },
+        {
+          "caseId": "pingtan-blue-tears",
+          "sourceUrl": "https://www.bilibili.com/video/BV1FMm9zWEPT/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1FMm9zWEPT",
+          "sourceDate": "2026-12-17",
+          "author": "牛魔程序员",
+          "durationSeconds": 87,
+          "parts": [
+            {
+              "title": "GPT-6.3 Astra 如何做出如此逼真的海边场景？",
+              "duration": 87
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 87,
+          "observedSeconds": 73.1
+        },
+        {
+          "caseId": "anxi-cloth",
+          "sourceUrl": "https://www.bilibili.com/video/BV1dTmSzqEQA/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dTmSzqEQA",
+          "sourceDate": "2026-12-17",
+          "author": "Joel0608",
+          "durationSeconds": 120,
+          "parts": [
+            {
+              "title": "《紫袍之下 · 安西唐卫》Astra6.3角色制作进度二",
+              "duration": 120
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 120,
+          "observedSeconds": 38.4
+        },
+        {
+          "caseId": "snowy-onsen",
+          "sourceUrl": "https://www.bilibili.com/video/BV1PZmDzpEcs/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PZmDzpEcs",
+          "sourceDate": "2026-12-17",
+          "author": "像素好奇心",
+          "durationSeconds": 67,
+          "parts": [
+            {
+              "title": "1797448101757",
+              "duration": 67
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 67,
+          "observedSeconds": 3
+        },
+        {
+          "caseId": "pelican-run",
+          "sourceUrl": "https://www.bilibili.com/video/BV1rzmSz1EBc/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rzmSz1EBc",
+          "sourceDate": "2026-12-17",
+          "author": "夏日必备z",
+          "durationSeconds": 120,
+          "parts": [
+            {
+              "title": "6.3 Astra 大人 + 鹈鹕 + 一句话 = 天天酷跑？",
+              "duration": 120
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 120,
+          "observedSeconds": 68.4
+        },
+        {
+          "caseId": "bigfish-model",
+          "sourceUrl": "https://www.bilibili.com/video/BV1LYmDzzEsy/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LYmDzzEsy",
+          "sourceDate": "2026-12-17",
+          "author": "不想待在银河系",
+          "durationSeconds": 122,
+          "parts": [
+            {
+              "title": "GPT6.3 Astra 开源大肥鱼3D模型v2",
+              "duration": 122
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 122,
+          "observedSeconds": 75.6
+        },
+        {
+          "caseId": "g1-landing",
+          "sourceUrl": "https://www.bilibili.com/video/BV1NZmXzcEL1/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NZmXzcEL1",
+          "sourceDate": "2026-12-17",
+          "author": "陨石少校",
+          "durationSeconds": 1586,
+          "parts": [
+            {
+              "title": "【具身科普】从模仿动作到自主越障，详解人形机器人的全身控制",
+              "duration": 1586
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 1586,
+          "observedSeconds": 1332.2
+        },
+        {
+          "caseId": "hemu-ski",
+          "sourceUrl": "https://www.bilibili.com/video/BV1tMmXzeED6/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tMmXzeED6",
+          "sourceDate": "2026-12-17",
+          "author": "胖蟹的小号",
+          "durationSeconds": 69,
+          "parts": [
+            {
+              "title": "我用 GPT6.3 Astra做了个超真实的滑雪模拟器！畅滑亚洲最大滑雪场禾木吉克普林滑雪场！支持好友联机一起滑！【B站AI创造公开赛】",
+              "duration": 69
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 69,
+          "observedSeconds": 42.8
+        },
+        {
+          "caseId": "sound-engine-study",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Shm9zqEni/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Shm9zqEni",
+          "sourceDate": "2026-12-17",
+          "author": "MakerMark",
+          "durationSeconds": 452,
+          "parts": [
+            {
+              "title": "只给一段动画，就把《绝区零》赛维里安-禁罪囚笼音擎变形机构都建出来了！",
+              "duration": 452
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 452,
+          "observedSeconds": 424.9
+        },
+        {
+          "caseId": "other-side-cycles",
+          "sourceUrl": "https://www.bilibili.com/video/BV1C6mQzXEbD/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1C6mQzXEbD",
+          "sourceDate": "2026-12-17",
+          "author": "donkyi",
+          "durationSeconds": 321,
+          "parts": [
+            {
+              "title": "【6.3Astra】The Other Side Of Paradise——天堂彼岸",
+              "duration": 321
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 321,
+          "observedSeconds": 25.7
+        },
+        {
+          "caseId": "recursive-dawn-flight",
+          "sourceUrl": "https://www.bilibili.com/video/BV1fKmSzMETh/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fKmSzMETh",
+          "sourceDate": "2026-12-17",
+          "author": "幻之小草",
+          "durationSeconds": 99,
+          "parts": [
+            {
+              "title": "GPT-6.3 Astra 用纯代码创造的宇宙，能做成游戏吗？",
+              "duration": 99
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 99,
+          "observedSeconds": 85.1
+        },
+        {
+          "caseId": "geometry-castle",
+          "sourceUrl": "https://www.bilibili.com/video/BV1awmXzBEhE/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1awmXzBEhE",
+          "sourceDate": "2026-12-17",
+          "author": "Commemt",
+          "durationSeconds": 95,
+          "parts": [
+            {
+              "title": "Astra 6.3 × Blender｜用课本里的立体几何，能搭出上海迪士尼城堡吗？",
+              "duration": 95
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 95,
+          "observedSeconds": 90.3
+        },
+        {
+          "caseId": "godot-mech-motion",
+          "sourceUrl": "https://www.bilibili.com/video/BV1fUmQz7Ew6/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fUmQz7Ew6",
+          "sourceDate": "2026-12-17",
+          "author": "HYZ包子",
+          "durationSeconds": 77,
+          "parts": [
+            {
+              "title": "【Godot实机】手搓莱诺机建模+GPT-6.3Astra的程序化机械动画（音效还没做）（做一半限额了所以也有一部分动画用的是Gemini Neon）",
+              "duration": 77
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 77,
+          "observedSeconds": 33.1
+        },
+        {
+          "caseId": "match-point",
+          "sourceUrl": "https://www.bilibili.com/video/BV1aPmXzTEcA/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aPmXzTEcA",
+          "sourceDate": "2026-12-17",
+          "author": "蓄Frank",
+          "durationSeconds": 98,
+          "parts": [
+            {
+              "title": "GPT-6.3 Astra 《决胜一拍》",
+              "duration": 98
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 98,
+          "observedSeconds": 49
+        },
+        {
+          "caseId": "fortsembly-update",
+          "sourceUrl": "https://www.bilibili.com/video/BV1oGm9zSEZt/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1oGm9zSEZt",
+          "sourceDate": "2026-12-17",
+          "author": "ibanka2023",
+          "durationSeconds": 20,
+          "parts": [
+            {
+              "title": "GPT-6.3 Astra 开发的游戏新更新",
+              "duration": 20
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 20,
+          "observedSeconds": 12.4
+        },
+        {
+          "caseId": "blender-drift",
+          "sourceUrl": "https://www.bilibili.com/video/BV19GmSzPE2f/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19GmSzPE2f",
+          "sourceDate": "2026-12-17",
+          "author": "TechFusion",
+          "durationSeconds": 67,
+          "parts": [
+            {
+              "title": "海岸漂移-开发快剪与双车对决",
+              "duration": 67
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 67,
+          "observedSeconds": 41.5
+        },
+        {
+          "caseId": "godot-riders",
+          "sourceUrl": "https://www.bilibili.com/video/BV1hPmXzTEig/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hPmXzTEig",
+          "sourceDate": "2026-12-17",
+          "author": "Dreamtowards",
+          "durationSeconds": 398,
+          "parts": [
+            {
+              "title": "GPT-6.3 Astra+Neon+Godot 做的Steam多人联机、多人骑乘、语音",
+              "duration": 398
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 398,
+          "observedSeconds": 189
+        },
+        {
+          "caseId": "three-kingdoms-model",
+          "sourceUrl": "https://www.bilibili.com/video/BV15GmSzNEyn/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15GmSzNEyn",
+          "sourceDate": "2026-12-17",
+          "author": "友谊满溢",
+          "durationSeconds": 263,
+          "parts": [
+            {
+              "title": "6.3Astra三战人物建模",
+              "duration": 263
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 263,
+          "observedSeconds": 113.1
+        },
+        {
+          "sourceUrl": "https://www.bilibili.com/video/BV1UbmQzcEPB/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UbmQzcEPB",
+          "sourceDate": "2026-12-17",
+          "author": "stefan_3d_ai",
+          "durationSeconds": 42,
+          "parts": [
+            {
+              "title": "消耗超过 21,000 美元的 Claude Fable 和 GPT-6.3 Astra Token，在三周内能做出什么样的游戏？",
+              "duration": 42
+            }
+          ],
+          "caseId": "stefan-broken-sky",
+          "browserPlaybackStarted": true,
+          "browserDuration": 42,
+          "observedSeconds": 26
+        },
+        {
+          "sourceUrl": "https://www.bilibili.com/video/BV1womUzLEgC/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1womUzLEgC",
+          "sourceDate": "2026-12-17",
+          "author": "古典文学部",
+          "durationSeconds": 16,
+          "parts": [
+            {
+              "title": "GPT-6.3 Astra3A级还原流水别墅-飞湍瀑流",
+              "duration": 16
+            }
+          ],
+          "caseId": "fallingwater-creek",
+          "browserPlaybackStarted": true,
+          "browserDuration": 14.933333,
+          "observedSeconds": 9.3
+        }
+      ],
+      "scope": "Four full X originals and four complete playback files passed strict decoding and public digest checks. Chrome played 18 new Bilibili sources and two follow-ups. Two browser screenshots, twenty source frames and five author previews."
     }
   ]
 }

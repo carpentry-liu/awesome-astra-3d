@@ -24,6 +24,9 @@
     "description": "从角色、3D 网页和游戏入手。每件作品都能打开工程或源码，先读作者说明，再挑一处材质、镜头或交互动手改。",
     "descriptionEn": "Study GPT-6.3 Astra 3D projects with public source code or project files. Start with a material, camera move or interaction in a character study, game or 3D website.",
     "ids": [
+      "los-angeles-in-code",
+      "helio-atlas",
+      "sjzu-campus",
       "jiangfeng-night-ferry",
       "star-cat-skatepark",
       "pig-npr-blender",
@@ -42,6 +45,8 @@
     "description": "先打开演示，找到一个想复现的操作，再对照源码研究相机、材质、拾取与动画。每件作品都同时提供演示和工程入口。",
     "descriptionEn": "Run interactive Three.js examples in your browser, then inspect their source code. Explore camera controls, materials, picking and animation in projects made with GPT Astra.",
     "ids": [
+      "sjzu-campus",
+      "bigfish-model",
       "sashasaw-beta-ar",
       "echo-seven-antarctic",
       "fini-fusang-suns",
@@ -120,6 +125,7 @@
     "description": "从平面图、照片和场景参考探索建筑重建、空间漫游与可编辑工程。",
     "descriptionEn": "Explore building reconstruction, spatial walkthroughs and author projects based on floor plans, photographs and scene references.",
     "ids": [
+      "sjzu-campus",
       "bambssquad-jetis-digital-twin",
       "openai-solace-garden-house",
       "realsee-editable-space",
