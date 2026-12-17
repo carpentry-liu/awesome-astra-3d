@@ -4,12 +4,13 @@
 
 根据 [案例数据](../../data/cases.json) 生成，最近核查于 2026-12-17。作品归属依据公开来源，未逐项独立复现。
 
-## GPT-6 系列 Astra 案例（813）
+## GPT-6 系列 Astra 案例（814）
 
 ### 3D 游戏
 
 | 作品 | 作者 / 来源 | 证据 | 产物与过程 |
 |---|---|---|---|
+| [云上活字局，跟小墨狸印一封信](https://github.com/cnedwin/PortedGamesEgret/blob/3ca05a741918763b334c50891147ed10ba3b1a39/SkyboundPress/docs/ART.md#L3) | Edwin Chen / @cnedwin · GitHub | 作者自述 | [在线作品](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) · [源码](https://github.com/cnedwin/PortedGamesEgret/tree/main/SkyboundPress) |
 | [Ashen Bell III，骑龙飞过中世纪市集](https://x.com/TokenGremlin/status/2133285790893633568) | Token Gremlin / @TokenGremlin · X | 作者自述 | [在线作品](https://ashen-bell-iii.tokengremlin.chatgpt.site/) · [视频](https://x.com/TokenGremlin/status/2133285790893633568) |
 | [《鹈鹕飞车》把自行车测试做成跑酷](https://www.bilibili.com/video/BV1rzmSz1EBc/) | 夏日必备z · Bilibili | 作者自述 | [在线作品](https://www.bilibili.com/toy/O5Ak8RVY8rh2R6JE/index.html) · [视频](https://www.bilibili.com/video/BV1rzmSz1EBc/) · [提示词/过程](https://www.bilibili.com/video/BV1rzmSz1EBc/) |
 | [在鳄鱼出没的沼泽里开风扇艇](https://x.com/N1njaCodex/status/2133246066917347497) | NinjaCodex / @N1njaCodex · X | 作者自述 | [视频](https://x.com/N1njaCodex/status/2133246066917347497) |
@@ -178,6 +179,7 @@
 
 | 作品 | 作者 / 来源 | 证据 | 产物与过程 |
 |---|---|---|---|
+| [亚洲一号：圆筒太空城全景](https://www.bilibili.com/video/BV1YtyZzLEpY/) | w1379 · Bilibili | 作者自述 | [在线作品](https://w1379.com/asia-one/) · [源码](https://github.com/w1379/Asia-One) · [视频](https://www.bilibili.com/video/BV1YtyZzLEpY/) · [提示词/过程](https://github.com/w1379/Asia-One/blob/main/PROMPTS.md) |
 | [走过沈阳建筑大学的四季](https://www.bilibili.com/video/BV1gUmXzTE5y/) | 盛京之魂 · Bilibili | 作者自述 | [在线作品](https://mutianwei521.github.io/SJZU-Modeling/) · [源码](https://github.com/mutianwei521/SJZU-Modeling) · [视频](https://www.bilibili.com/video/BV1gUmXzTE5y/) |
 | [从丸之内广场走进东京站穹顶](https://www.bilibili.com/video/BV1CaUMzPEw4/) | 君莫厌_ · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1CaUMzPEw4/) |
 | [从溪床仰看流水别墅](https://www.bilibili.com/video/BV1BWU3zKE8o/) | 古典文学部 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1BWU3zKE8o/) |
@@ -219,7 +221,6 @@
 | [Saffron Reach：彩色河湾城镇的美术方向](https://x.com/dannypostma/status/2125521082711244920) | Danny Postma / @dannypostma · X | 作者自述 | [视频](https://x.com/dannypostma/status/2125521082711244920) |
 | [伊斯坦布尔地下水宫：两次二十秒穿行](https://x.com/teddyaisi/status/2125260781176709333) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2125260781176709333) · [提示词/过程](https://x.com/teddyaisi/status/2125260781176709333) |
 | [圣米歇尔山风格岛镇：在 Unreal 里移动一条路](https://x.com/rewind02/status/2125243173651771643) | rewind / @rewind02 · X | 作者自述 | [视频](https://x.com/rewind02/status/2125243173651771643) · [提示词/过程](https://x.com/rewind02/status/2125243173651771643) |
-| [亚洲一号：圆筒太空城全景](https://www.bilibili.com/video/BV1YtyZzLEpY/) | w1379 · Bilibili | 作者自述 | [在线作品](https://w1379.com/asia-one/) · [源码](https://github.com/w1379/Asia-One) · [视频](https://www.bilibili.com/video/BV1YtyZzLEpY/) · [提示词/过程](https://github.com/w1379/Asia-One/blob/main/PROMPTS.md) |
 | [严岛潮汐：同题制作日落中的红鸟居](https://x.com/teddyaisi/status/2125167548702294506) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2125167548702294506) |
 | [同题重建游戏房屋：Astra 与 GLM-5.4](https://www.bilibili.com/video/BV1eQ1czxE7z/) | 人工大黑 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1eQ1czxE7z/?t=208) |
 | [1915 年旧金山世博会：用 Blender 重建历史影像](https://x.com/OpenAIDevs/status/2124944225955639430) | OpenAI Developers / @OpenAIDevs · X | 官方展示 | [视频](https://x.com/OpenAIDevs/status/2124944225955639430) |
@@ -895,8 +896,8 @@
 
 | 作品 | 作者 / 来源 | 证据 | 产物与过程 |
 |---|---|---|---|
-| [战舰工坊](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) | Ant Games · GitHub | 作者自述 | [在线作品](https://antgames.ai/zh/play/warship-workshop/#play) · [视频](https://youtu.be/I0B4CIaQI_Q) |
 | [桥梁压力测试](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) | Ant Games · GitHub | 作者自述 | [在线作品](https://antgames.ai/zh/play/bridge-stress-test/) · [视频](https://youtu.be/zS5S8DIAf80) |
+| [战舰工坊](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) | Ant Games · GitHub | 作者自述 | [在线作品](https://antgames.ai/zh/play/warship-workshop/#play) · [视频](https://youtu.be/I0B4CIaQI_Q) |
 | [把糖果物理碰撞做成 Unreal 游戏](https://www.reddit.com/r/aigamedev/comments/1yfj71t/my_first_unreal_engine_game_made_mostly_with/) | u/AccordingScallion677 · Reddit | 作者自述 | [视频](https://sugargeddon.com/assets/trailer.mp4) |
 | [海岸赛车换上 Tripo 车模](https://x.com/vib3coded/status/2129178128782127250) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2129178128782127250) |
 | [《Serpent’s Sun》的青铜时代开放世界](https://x.com/Izkimar/status/2127835103841681724) | Izkimar / @Izkimar · X | 作者自述 | [视频](https://x.com/Izkimar/status/2127835103841681724) |

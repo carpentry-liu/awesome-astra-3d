@@ -124,6 +124,7 @@
   text-shadow: 0 1px 8px #000a;
 }
 .latest-caption h2 {
+  text-wrap: balance;
   margin: 4px 0 0;
   font-size: clamp(17px, 1.45vw, 23px);
   font-weight: 600;

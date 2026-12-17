@@ -5,6 +5,7 @@ import {
   MODEL_GROUPS,
   BROWSE_GROUPS,
   catalogFacets,
+  communityIssue,
   filterCases,
   latestAstraWorks,
   validateSearch,
@@ -201,6 +202,55 @@ test('full video filter requires an archive rather than an external video link',
   assert(result.some((c) => c.id === 'peter-van-gogh-town'));
   assert(!result.some((c) => c.id === 'claire-fashion-game'));
 });
+test('only issues on this repository count, on the source or supporting evidence', () => {
+  const root = 'https://github.com/carpentry-liu/awesome-astra-3d';
+  const entry = { ...cases[0], sourceUrl: 'https://example.org/', evidenceUrls: [] };
+  for (const url of [
+    'https://github.com/someone/another-repo/issues/90',
+    root + '/pull/91',
+    root + '/issues/92/files',
+    root + '/issues/new',
+    root + '/issues/0',
+    'https://example.org/?ref=' + root + '/issues/93',
+  ]) {
+    assert.equal(communityIssue({ ...entry, sourceUrl: url }), 0);
+  }
+  const input = [
+    { ...entry, sourceUrl: root + '/issues/33' },
+    { ...entry, evidenceUrls: [root + '/issues/29', root + '/issues/49#issuecomment-1'] },
+    entry,
+  ];
+  for (const records of [input, makeCatalogIndex(input)]) {
+    assert.deepEqual(records.map(communityIssue), [33, 49, 0]);
+  }
+  assert(!('evidenceUrls' in makeCatalogIndex(input)[1]));
+});
+
+test('prioritize contributions without changing explicit date order, filters or source data', () => {
+  const issue = 'https://github.com/carpentry-liu/awesome-astra-3d/issues/';
+  const base = { ...cases[0], modelLabel: 'GPT-6.3 Astra', group: 'astra', addedAt: '2026-12-17',
+    demoUrl: null, sourceUrl: 'https://example.org/', evidenceUrls: [], outcome: 'showcase' };
+  const input = [
+    { ...base, id: 'a' },
+    { ...base, id: 'b' },
+    { ...base, id: 'older', addedAt: '2026-11-01', evidenceUrls: [issue + 29] },
+    { ...base, id: 'today', sourceUrl: issue + 49, demoUrl: 'https://example.org/play' },
+    { ...base, id: 'elsewhere', group: 'fable', sourceUrl: issue + 50, modelLabel: 'Claude Fable 5.2' },
+  ];
+  for (const records of [input, makeCatalogIndex(input)]) {
+    const ids = (filters) => filterCases(records, filters).map(c => c.id);
+    assert.deepEqual(ids({}), ['today', 'older', 'a', 'b']);
+    assert.deepEqual(ids({group: 'astra63', order: 'newest'}), ['today', 'a', 'b', 'older']);
+    assert.deepEqual(ids({resource: 'demo'}), ['today']);
+    assert.deepEqual(ids({group: 'fable'}), ['elsewhere']);
+    assert.deepEqual(latestAstraWorks(records).map(c => c.id), ['today', 'a', 'b']);
+    const later = [0, 1, 2].map(id => ({ ...base, id, addedAt: '2026-12-18' }));
+    const nextDay = latestAstraWorks([...later, ...records]);
+    assert.deepEqual(nextDay.map(c => c.id), [0, 'today', 1]);
+    assert.deepEqual(records.map(c => c.id), ['a', 'b', 'older', 'today', 'elsewhere']);
+  }
+});
+
 test('newest means collection date, without mutating curated order', () => {
   const before = cases.map((c) => c.id);
   const result = filterCases(cases, { order: 'newest' });

@@ -44161,6 +44161,56 @@
         }
       ],
       "scope": "Checked 27 new works and two follow-ups. Public GET and SHA-256 verification for 22 release previews and eight video assets. Five author images checked at specific revisions. Five new GitHub projects and three supporting repositories."
+    },
+    {
+      "checkedAt": "2026-12-17",
+      "round": "community-submissions",
+      "addedCaseIds": [
+        "cnedwin-skybound-press"
+      ],
+      "updatedCaseIds": [],
+      "previewChecks": [
+        {
+          "caseId": "cnedwin-skybound-press",
+          "url": "https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp",
+          "httpStatus": 200,
+          "contentType": "image/webp",
+          "format": "WEBP",
+          "dimensions": [
+            1440,
+            810
+          ],
+          "bytes": 246566,
+          "sha256": "9f3b407877ef2f75a8d4e89cc62765df8815c9a72bcd3242aec5691121bb2bc6",
+          "visuallyReviewed": true
+        }
+      ],
+      "sourceChecks": [
+        {
+          "caseId": "cnedwin-skybound-press",
+          "issue": "https://github.com/carpentry-liu/awesome-astra-3d/issues/49",
+          "submitter": "cnedwin",
+          "attribution": "Maintainer submission",
+          "model": "GPT-6.3 Astra Ultra",
+          "commit": "3ca05a741918763b334c50891147ed10ba3b1a39",
+          "mergedAt": "2026-12-15T18:11:44Z",
+          "sourceDate": "2026-12-15",
+          "art": "https://github.com/cnedwin/PortedGamesEgret/blob/3ca05a741918763b334c50891147ed10ba3b1a39/SkyboundPress/docs/ART.md#L3",
+          "readme": "https://github.com/cnedwin/PortedGamesEgret/blob/3ca05a741918763b334c50891147ed10ba3b1a39/SkyboundPress/README.md"
+        }
+      ],
+      "authorDemos": [
+        {
+          "caseId": "cnedwin-skybound-press",
+          "url": "https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/",
+          "checkedAt": "2026-12-17",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "Chrome 进入“雨霁开版”，方向键跑动并按空格跳跃，确认角色、活字平台、远景和计时显示。"
+        }
+      ],
+      "sourceDownloads": [],
+      "scope": "Issue #49, the public merge and pinned art and project guides, the English showcase page and playable game. The showcase link is separate from the demo."
     }
   ]
 }

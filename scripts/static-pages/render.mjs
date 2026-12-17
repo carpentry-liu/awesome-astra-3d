@@ -1,5 +1,5 @@
 import { readerStatus } from '../../src/lib/case-copy.ts';
-import { demoHref, latestAstraWorks } from '../../src/lib/catalog.ts';
+import { communityIssue, demoHref, latestAstraWorks } from '../../src/lib/catalog.ts';
 import {
   CASE_GROUPS,
   ENGLISH_HOME,
@@ -140,7 +140,9 @@ ${type === 'article' && modified ? `<meta property="article:modified_time" conte
 function card(record, currentPath, lang) {
   const t = labels[lang],
     title = languageTitle(record, lang);
+  const issue = communityIssue(record);
   const badges = [
+    issue ? `Issue #${issue}` : null,
     record.animatedGif ? 'GIF' : null,
     record.repositoryUrl ? t.source : null,
     record.demoUrl ? t.demo : null,
@@ -252,13 +254,13 @@ export function renderEnglishHome(records) {
   const body = `<section class="directory-heading">
     <div class="guide-intro"><div><p class="eyebrow">ASTRA 3D ATLAS / PROJECT GUIDE</p>
     <h1>${escapeHtml(title)}</h1><p class="lede">${description}</p>
-    <div class="resource-links"><a class="button primary" href="../?lang=en&amp;order=newest#collection">Search the gallery</a><a class="button" href="browse/">All ${records.length} records</a></div></div>
+    <div class="resource-links"><a class="button primary" href="../?lang=en#collection">Search the gallery</a><a class="button" href="browse/">All ${records.length} records</a></div></div>
     <a class="guide-preview" href="${relativeHref(currentPath, topicPath(comparison.slug, 'en'))}">
       ${imageMarkup(feature.imageUrl, languageTitle(feature, 'en'), currentPath, 'en', '', true)}
       <span>${escapeHtml(feature.author)} · Compare the models ↗</span>
     </a></div>
     <nav id="topics" class="project-guides" aria-label="3D project collections">${links}</nav></section>
-    <section class="directory-group"><h2>Recently added GPT-6.3 Astra projects</h2>
+    <section class="directory-group"><h2>New and community-submitted GPT-6.3 Astra projects</h2>
     <p class="comparison-note">Open a project to see who made it, which tools they used and what you can download. Model credits come from the original sources.</p>
     ${workGrid(latestAstraWorks(records, 6), currentPath, 'en')}</section>`;
   return pageTemplate({currentPath, language: 'en', title, description, image: feature.imageUrl, body});

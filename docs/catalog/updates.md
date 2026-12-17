@@ -4,10 +4,11 @@
 
 根据 [案例数据](../../data/cases.json) 按收录日期排列。作品首次发布日期可能更早。
 
-## 2026-12-17 · 27 个案例
+## 2026-12-17 · 28 个案例
 
 | 作品 / Example | 作者 | 可用材料 |
 | --- | --- | --- |
+| [云上活字局，跟小墨狸印一封信 / Skybound Press](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | Edwin Chen / @cnedwin | 源码 / 工程 · 演示入口 |
 | [Ashen Bell III，骑龙飞过中世纪市集 / Ashen Bell III, a Dragon Ride over a Medieval Market](https://carpentry-liu.github.io/awesome-astra-3d/cases/gremlin-dragon-flight/) | Token Gremlin / @TokenGremlin | 演示入口 · 完整视频 |
 | [洛杉矶在日落前一座座拼起来 / Los Angeles in Code, One Landmark at a Time](https://carpentry-liu.github.io/awesome-astra-3d/cases/los-angeles-in-code/) | Tom Meredith | 源码 / 工程 |
 | [走过沈阳建筑大学的四季 / Four Seasons on the Shenyang Jianzhu University Campus](https://carpentry-liu.github.io/awesome-astra-3d/cases/sjzu-campus/) | 盛京之魂 | 源码 / 工程 · 演示入口 |
@@ -40,6 +41,8 @@
 
 | 作品 / Example | 作者 | 可用材料 |
 | --- | --- | --- |
+| [桥梁压力测试 / Bridge Stress Test](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-bridge-stress-test/) | Ant Games | 演示入口 · Fable 5.2 |
+| [战舰工坊 / Warship Workshop](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-warship-workshop/) | Ant Games | 演示入口 · Fable 5.2 |
 | [倒悬双城，跟着红色列车翻转 180° / A 180° Train Chase Between Inverted Cities](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-inverted-cities/) | Teddy / @teddyaisi | 完整视频 |
 | [江枫夜渡，乘船赴一场茶叙 / Night Ferry by the Maples](https://carpentry-liu.github.io/awesome-astra-3d/cases/jiangfeng-night-ferry/) | 胡江枫 / Jeff Hu | 源码 / 工程 |
 | [把冲锋衣拆到一根缝线 / A Shell Jacket Down to the Stitch](https://carpentry-liu.github.io/awesome-astra-3d/cases/sashasaw-beta-ar/) | Sasha Saw / @SashaSawX | 源码 / 工程 · 演示入口 · 完整视频 · 提示词 / 过程 |
@@ -68,8 +71,6 @@
 | [杨泗港长江大桥，从构件到桥面 / Building Yangsigang Bridge in Revit](https://carpentry-liu.github.io/awesome-astra-3d/cases/yangsigang-revit/) | 伽利就省略 | 作者展示 |
 | [从寺院全景切到佛像特写 / A Tang Temple from Courtyard to Close-Up](https://carpentry-liu.github.io/awesome-astra-3d/cases/tang-temple-study/) | Elio_AIGC | 作者展示 |
 | [同一颗死星，左右分屏看两种建模 / Death Star Split Screen, Astra and Fable](https://carpentry-liu.github.io/awesome-astra-3d/cases/death-star-comparison/) | 管理员爽哥 | 作者展示 |
-| [战舰工坊 / Warship Workshop](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-warship-workshop/) | Ant Games | 演示入口 · Fable 5.2 |
-| [桥梁压力测试 / Bridge Stress Test](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-bridge-stress-test/) | Ant Games | 演示入口 · Fable 5.2 |
 
 ## 2026-12-15 · 17 个案例
 
@@ -368,6 +369,7 @@
 
 | 作品 / Example | 作者 | 可用材料 |
 | --- | --- | --- |
+| [亚洲一号：圆筒太空城全景 / Asia One: A Panoramic Space City from The Three-Body Problem](https://carpentry-liu.github.io/awesome-astra-3d/cases/w1379-asia-one-space-city/) | w1379 | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
 | [伊斯坦布尔地下水宫：两次二十秒穿行 / Istanbul’s Basilica Cistern: Two Unbroken Three.js Walkthroughs](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-istanbul-cistern/) | Teddy / @teddyaisi | 完整视频 · 提示词 / 过程 |
 | [Saffron Canopy：三次从海岛上空下降 / Saffron Canopy: Three Descents over a Tropical Coast](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-saffron-canopy/) | Tony / @EnvolDev | 完整视频 |
 | [Blender 正交参考面：从角色设定图到绑定动画 / From Orthographic Reference Planes to a Rigged Blender Character](https://carpentry-liu.github.io/awesome-astra-3d/cases/mweman-ortho-character/) | u/mweman | 提示词 / 过程 |
@@ -375,7 +377,6 @@
 | [Slipstream：同一辆概念赛车的两种风洞演示 / Slipstream: Two Code-Only Takes on a Formula Car in a Wind Tunnel](https://carpentry-liu.github.io/awesome-astra-3d/cases/diegocabezas-wind-tunnel/) | Diego \| AI 🚀 - e/acc / @diegocabezas01 | 完整视频 · 提示词 / 过程 |
 | [悬浮深海生态缸：四层海水与发光的海床 / A Floating Deep-Sea Tank in Two Three.js Builds](https://carpentry-liu.github.io/awesome-astra-3d/cases/fini-deep-sea-tank/) | Fini.Yang / @FiniYang | 完整视频 |
 | [Saltmere：把潮汐和海岸做成互动界面 / Saltmere: An Interactive Coastal Field Study](https://carpentry-liu.github.io/awesome-astra-3d/cases/meng-saltmere/) | Meng To / @MengTo | 演示入口 · 完整视频 |
-| [亚洲一号：圆筒太空城全景 / Asia One: A Panoramic Space City from The Three-Body Problem](https://carpentry-liu.github.io/awesome-astra-3d/cases/w1379-asia-one-space-city/) | w1379 | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
 | [EVA 场景制作：同一机械参考的两版短片 / Two 3D Reinterpretations of an Evangelion-Inspired Scene](https://carpentry-liu.github.io/awesome-astra-3d/cases/photogarrido-eva-recreation/) | David Garrido / @PhotoGarrido | 完整视频 |
 | [严岛潮汐：同题制作日落中的红鸟居 / Itsukushima at Sunset: Two Takes on the Floating Torii](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-itsukushima-tide/) | Teddy / @teddyaisi | 完整视频 |
 | [同题重建游戏房屋：Astra 与 GLM-5.4 / One Game-House Brief, with Astra and GLM-5.4](https://carpentry-liu.github.io/awesome-astra-3d/cases/dagou-glm-astra-building/) | 人工大黑 | 作者展示 |

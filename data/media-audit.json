@@ -115033,6 +115033,34 @@
         }
       ],
       "scope": "Four full X originals and four complete playback files passed strict decoding and public digest checks. Chrome played 18 new Bilibili sources and two follow-ups. Two browser screenshots, twenty source frames and five author previews."
+    },
+    {
+      "checkedAt": "2026-12-17",
+      "round": "community-submissions",
+      "addedCaseIds": [
+        "cnedwin-skybound-press"
+      ],
+      "updatedCaseIds": [],
+      "previews": [
+        {
+          "caseId": "cnedwin-skybound-press",
+          "url": "https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp",
+          "httpStatus": 200,
+          "contentType": "image/webp",
+          "format": "WEBP",
+          "dimensions": [
+            1440,
+            810
+          ],
+          "bytes": 246566,
+          "sha256": "9f3b407877ef2f75a8d4e89cc62765df8815c9a72bcd3242aec5691121bb2bc6",
+          "visuallyReviewed": true
+        }
+      ],
+      "animatedGifs": [],
+      "newVideos": [],
+      "sourceMedia": [],
+      "scope": "Full GET, WebP dimensions, digest and visual inspection of the author’s in-game screenshot and original showcase. Confirmed the corresponding level in Chrome."
     }
   ]
 }

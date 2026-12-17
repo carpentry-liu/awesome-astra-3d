@@ -1,5 +1,15 @@
 import fs from 'node:fs';
-import { ASTRA_VERSIONS, collectionHref, demoHref, latestAstraWorks, matchesGroup } from '../src/lib/catalog.ts';
+import {
+  ASTRA_VERSIONS,
+  collectionHref,
+  communityFirst,
+  communityIssue,
+  demoHref,
+  latestAstraWorks,
+  matchesGroup,
+  newestFirst,
+} from '../src/lib/catalog.ts';
+import { REPOSITORY_URL } from '../src/lib/site.mjs';
 import { prepareCatalog } from './catalog-index.mjs';
 import {
   casePath,
@@ -39,7 +49,7 @@ const countView = (group) => data.filter((c) => matchesGroup(c, group)).length;
 function previewTable(english) {
   const language = english ? 'en' : 'zh';
   const link = (group, label) => {
-    const path = collectionHref('all', 'newest', english ? '?lang=en' : '', group);
+    const path = collectionHref('all', 'curated', english ? '?lang=en' : '', group);
     return `[${label} · ${countView(group)}](${new URL(path, SITE_URL)})`;
   };
   const versions = Object.entries(ASTRA_VERSIONS).map(([key, item]) => link(key, item.label));
@@ -65,6 +75,11 @@ function previewTable(english) {
             `[<img src="${escapeHtml(c.imageUrl)}" width="310" alt="${escapeHtml(title(c))}">](${page(c)})`,
         ),
         cells((c) => {
+          const issue = communityIssue(c);
+          if (issue && c.demoUrl) {
+            const demo = demoHref(c, language);
+            return `${safe(c.author)} · [${english ? 'Demo' : '演示'}](${demo})`;
+          }
           const clip = c.archivedVideos?.length;
           const label = clip
             ? english
@@ -92,7 +107,7 @@ for (const [group, title] of [
   text += `## ${title}（${rows.length}）\n\n`;
   for (const category of new Set(rows.map((c) => c.category))) {
     text += `### ${category}\n\n| 作品 | 作者 / 来源 | 证据 | 产物与过程 |\n|---|---|---|---|\n`;
-    for (const c of rows.filter((c) => c.category === category)) {
+    for (const c of rows.filter((c) => c.category === category).sort(communityFirst)) {
       const links =
         [
           c.demoUrl ? `[在线作品](${c.demoUrl})` : null,
@@ -113,7 +128,7 @@ let updates = `# 最新收录 / Latest additions\n\n[按类别浏览](README.md)
 for (const date of [...new Set(data.map((c) => c.addedAt))].sort((a, b) =>
   b.localeCompare(a),
 )) {
-  const rows = data.filter((c) => c.addedAt === date);
+  const rows = data.filter((c) => c.addedAt === date).sort(communityFirst);
   updates += `## ${date} · ${rows.length} 个案例\n\n| 作品 / Example | 作者 | 可用材料 |\n| --- | --- | --- |\n`;
   for (const c of rows) {
     const materials =
@@ -132,8 +147,8 @@ for (const date of [...new Set(data.map((c) => c.addedAt))].sort((a, b) =>
   updates += '\n';
 }
 fs.writeFileSync(new URL('updates.md', catalogDir), updates.trimEnd() + '\n');
-const newest = [...data]
-  .sort((a, b) => b.addedAt.localeCompare(a.addedAt))
+const highlights = data
+  .toSorted((a, b) => communityFirst(a, b) || newestFirst(a, b))
   .slice(0, 8);
 for (const [file, language, summary] of [
   [
@@ -160,7 +175,9 @@ for (const [file, language, summary] of [
   let additions = english
     ? '| Example | Creator | Resources |\n| --- | --- | --- |\n'
     : '| 作品 | 原作者 | 直接入口 |\n| --- | --- | --- |\n';
-  for (const c of newest) {
+  for (const c of highlights) {
+    const issue = communityIssue(c);
+    const issueUrl = issue ? `${REPOSITORY_URL}/issues/${issue}` : null;
     const demo = demoHref(c, language);
     const links = [
       demo ? `[${english ? 'Demo' : '演示'}](${demo})` : null,
@@ -168,7 +185,8 @@ for (const [file, language, summary] of [
         ? `[${english ? 'Source' : '源码'}](${c.repositoryUrl})`
         : null,
       c.animatedGif ? `[GIF](${c.animatedGif.url})` : null,
-      `[${english ? 'Original' : '原始来源'}](${c.sourceUrl})`,
+      issue ? `[Issue #${issue}](${issueUrl})` : null,
+      c.sourceUrl !== issueUrl ? `[${english ? 'Original' : '原始来源'}](${c.sourceUrl})` : null,
     ]
       .filter(Boolean)
       .join(' · ');

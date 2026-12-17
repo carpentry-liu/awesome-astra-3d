@@ -39,7 +39,6 @@ import {
   DEFAULT_FILTERS,
   catalogFacets,
   type Filters,
-  matchesGroup,
   readCatalogSearch,
   writeCatalogSearch,
   readLocale,
@@ -73,7 +72,7 @@ const casesById = new Map(allCases.map((item) => [item.id, item]));
 const groupCases = Object.fromEntries(
   BROWSE_GROUPS.map((group) => [
     group,
-    allCases.filter((c) => matchesGroup(c, group)),
+    filterCases(allCases, { group }),
   ]),
 );
 const latestAdded = allCases.reduce(
@@ -494,6 +493,14 @@ export default function Home() {
                     <div className="card-content">
                       <p className="case-meta">
                         <span>{item.platform}</span>
+                        {item.issueNumber && (
+                          <OutLink
+                            className="issue-link"
+                            href={`${github}/issues/${item.issueNumber}`}
+                          >
+                            Issue #{item.issueNumber}
+                          </OutLink>
+                        )}
                         <span className={`evidence ${item.evidenceLevel}`}>
                           {evidenceLabel(item.evidenceLevel, locale)}
                         </span>
