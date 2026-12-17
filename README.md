@@ -13,30 +13,30 @@
 </div>
 
 <!-- atlas:summary:start -->
-更新于 **2026-12-17（Asia/Shanghai）** · **786** 条 Astra 案例（160 条源码 / 工程、172 个演示入口、492 个完整视频） · **63** 条 Fable 5.2 案例 · **32** 件 GIF 动图 · **12** 条方法参考。
+更新于 **2026-12-17（Asia/Shanghai）** · **813** 条 Astra 案例（167 条源码 / 工程、181 个演示入口、496 个完整视频） · **63** 条 Fable 5.2 案例 · **32** 件 GIF 动图 · **12** 条方法参考。
 <!-- atlas:summary:end -->
 
 ## GPT-6.3 Astra · 最新作品
 
-12 月 16 日新增 28 件 GPT-6.3 Astra 作品。追一趟倒悬双城的列车，拆开冲锋衣的缝线，或在同一座滑板场里对比改造前后。
+12 月 17 日新增 27 件 GPT-6.3 Astra 作品。骑龙飞过中世纪市集，看洛杉矶在日落前一座座拼起来，或沿平潭海岸走一段，看潮水抹平脚印。
 
 <!-- atlas:update-previews:start -->
-**生成模型** · [GPT-6.3 Astra · 96](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection) · [GPT-6.2 Astra · 202](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra62&order=newest#collection) · [GPT-6 Astra · 453](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra6&order=newest#collection)
+**生成模型** · [GPT-6.3 Astra · 124](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection) · [GPT-6.2 Astra · 203](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra62&order=newest#collection) · [GPT-6 Astra · 453](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra6&order=newest#collection)
 
 **创作工具** · [Claude Code · 13](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code&order=newest#collection)
 
-| [倒悬双城，跟着红色列车翻转 180°](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-inverted-cities/) | [江枫夜渡，乘船赴一场茶叙](https://carpentry-liu.github.io/awesome-astra-3d/cases/jiangfeng-night-ferry/) | [把冲锋衣拆到一根缝线](https://carpentry-liu.github.io/awesome-astra-3d/cases/sashasaw-beta-ar/) |
+| [Ashen Bell III，骑龙飞过中世纪市集](https://carpentry-liu.github.io/awesome-astra-3d/cases/gremlin-dragon-flight/) | [洛杉矶在日落前一座座拼起来](https://carpentry-liu.github.io/awesome-astra-3d/cases/los-angeles-in-code/) | [走过沈阳建筑大学的四季](https://carpentry-liu.github.io/awesome-astra-3d/cases/sjzu-campus/) |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/teddy-inverted-cities-preview.jpg" width="310" alt="倒悬双城，跟着红色列车翻转 180°">](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-inverted-cities/) | [<img src="https://raw.githubusercontent.com/jeffslowisfast-tech/jiangfeng-night-ferry/8daba09500bc337918dd69a37e9fc92ca1efb9ee/art/preview.jpg" width="310" alt="江枫夜渡，乘船赴一场茶叙">](https://carpentry-liu.github.io/awesome-astra-3d/cases/jiangfeng-night-ferry/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/sashasaw-beta-ar-preview.jpg" width="310" alt="把冲锋衣拆到一根缝线">](https://carpentry-liu.github.io/awesome-astra-3d/cases/sashasaw-beta-ar/) |
-| Teddy / @teddyaisi · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-inverted-cities/#videos) | 胡江枫 / Jeff Hu · [GitHub](https://github.com/jeffslowisfast-tech/jiangfeng-night-ferry/blob/8daba09500bc337918dd69a37e9fc92ca1efb9ee/README.md) | Sasha Saw / @SashaSawX · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/sashasaw-beta-ar/#videos) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/gremlin-dragon-flight-preview.jpg" width="310" alt="Ashen Bell III，骑龙飞过中世纪市集">](https://carpentry-liu.github.io/awesome-astra-3d/cases/gremlin-dragon-flight/) | [<img src="https://raw.githubusercontent.com/tomdmeredith/los-angeles-in-code/c8c32b19d2302f7caa111e4bc6433df6b356727a/media/wheel.jpg" width="310" alt="洛杉矶在日落前一座座拼起来">](https://carpentry-liu.github.io/awesome-astra-3d/cases/los-angeles-in-code/) | [<img src="https://raw.githubusercontent.com/mutianwei521/SJZU-Modeling/f26a7f08b189d2417b9e755f46c21cb99aae7d99/library.jpg" width="310" alt="走过沈阳建筑大学的四季">](https://carpentry-liu.github.io/awesome-astra-3d/cases/sjzu-campus/) |
+| Token Gremlin / @TokenGremlin · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/gremlin-dragon-flight/#videos) | Tom Meredith · [GitHub](https://github.com/tomdmeredith/los-angeles-in-code/blob/c8c32b19d2302f7caa111e4bc6433df6b356727a/README.md) | 盛京之魂 · [Bilibili](https://www.bilibili.com/video/BV1gUmXzTE5y/) |
 
-| [从丸之内广场走进东京站穹顶](https://carpentry-liu.github.io/awesome-astra-3d/cases/tokyo-station-blender/) | [星猫滑板公园，同一片晴空下的改造](https://carpentry-liu.github.io/awesome-astra-3d/cases/star-cat-skatepark/) | [《回水》让断桥从湖里重新升起](https://carpentry-liu.github.io/awesome-astra-3d/cases/bridge-rewind/) |
+| [平潭长江澳，潮水把脚印抹平](https://carpentry-liu.github.io/awesome-astra-3d/cases/pingtan-blue-tears/) | [《紫袍之下》安西唐卫的盔甲与衣褶](https://carpentry-liu.github.io/awesome-astra-3d/cases/anxi-cloth/) | [大雪里的温泉小镇，沿灯火走过红桥](https://carpentry-liu.github.io/awesome-astra-3d/cases/snowy-onsen/) |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/tokyo-station-blender-preview.jpg" width="310" alt="从丸之内广场走进东京站穹顶">](https://carpentry-liu.github.io/awesome-astra-3d/cases/tokyo-station-blender/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/star-cat-skatepark-preview.jpg" width="310" alt="星猫滑板公园，同一片晴空下的改造">](https://carpentry-liu.github.io/awesome-astra-3d/cases/star-cat-skatepark/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-16/bridge-rewind-preview.jpg" width="310" alt="《回水》让断桥从湖里重新升起">](https://carpentry-liu.github.io/awesome-astra-3d/cases/bridge-rewind/) |
-| 君莫厌_ · [Bilibili](https://www.bilibili.com/video/BV1CaUMzPEw4/) | fanhhh1103 · [GitHub](https://github.com/fanhhh1103/star-cat-skatepark-remaster/blob/b1ccc2fcd92128568d095fa3094da95e8d73f149/README.md) | 无业艺术家 · [Bilibili](https://www.bilibili.com/video/BV1HGm2zqE9i/) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/pingtan-blue-tears-preview.jpg" width="310" alt="平潭长江澳，潮水把脚印抹平">](https://carpentry-liu.github.io/awesome-astra-3d/cases/pingtan-blue-tears/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/anxi-cloth-preview.jpg" width="310" alt="《紫袍之下》安西唐卫的盔甲与衣褶">](https://carpentry-liu.github.io/awesome-astra-3d/cases/anxi-cloth/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/snowy-onsen-preview.jpg" width="310" alt="大雪里的温泉小镇，沿灯火走过红桥">](https://carpentry-liu.github.io/awesome-astra-3d/cases/snowy-onsen/) |
+| 牛魔程序员 · [Bilibili](https://www.bilibili.com/video/BV1FMm9zWEPT/) | Joel0608 · [Bilibili](https://www.bilibili.com/video/BV1dTmSzqEQA/) | 像素好奇心 · [Bilibili](https://www.bilibili.com/video/BV1PZmDzpEcs/) |
 <!-- atlas:update-previews:end -->
 
-[12 月 16 日全部 30 件收录](docs/catalog/updates.md#2026-12-16--30-个案例) · 28 件 Astra 作品中有 5 段完整 X 录像、17 条 B 站原片和 6 个 GitHub 项目。另有 2 件 Fable 5.2 社区投稿。
+[12 月 17 日全部 27 件新作](docs/catalog/updates.md#2026-12-17--27-个案例) · 4 段完整 X 录像、18 条 B 站原片和 5 个 GitHub 项目。另补 [The Broken Sky 的工程与新片](https://carpentry-liu.github.io/awesome-astra-3d/cases/stefan-broken-sky/)和[流水别墅的瀑布镜头](https://carpentry-liu.github.io/awesome-astra-3d/cases/fallingwater-creek/)。
 
 同题对照可出现在多个模型中，未标明版本的 Astra 作品保留在全系列里。Claude Code 按作者披露的使用方式区分「参与制作」与「同题对照」。
 
@@ -44,16 +44,16 @@
 
 ## 网站实拍
 
-[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](docs/media/homepage-2026-12-16.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
+[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](docs/media/homepage-2026-12-17.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
 
 <details>
-<summary>查看桌面、手机端的模型筛选与作品详情 · 2026-12-16</summary>
+<summary>查看桌面、手机端的模型筛选与作品详情 · 2026-12-17</summary>
 
-[![GPT-6.3 Astra](docs/media/collection-2026-12-16.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
+[![GPT-6.3 Astra](docs/media/collection-2026-12-17.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
 
-[![Astra 3D Atlas · Mobile](docs/media/mobile-2026-12-16.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
+[![Astra 3D Atlas · Mobile](docs/media/mobile-2026-12-17.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
 
-[![Inverted Cities · Teddy](docs/media/case-2026-12-16.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-inverted-cities/)
+[![Ashen Bell III · Token Gremlin](docs/media/case-2026-12-17.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/gremlin-dragon-flight/)
 
 </details>
 
@@ -64,14 +64,14 @@
 <!-- atlas:latest:start -->
 | 作品 | 原作者 | 直接入口 |
 | --- | --- | --- |
-| [倒悬双城，跟着红色列车翻转 180°](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-inverted-cities/) | Teddy / @teddyaisi | [原始来源](https://x.com/teddyaisi/status/2133053252266611031) |
-| [江枫夜渡，乘船赴一场茶叙](https://carpentry-liu.github.io/awesome-astra-3d/cases/jiangfeng-night-ferry/) | 胡江枫 / Jeff Hu | [源码](https://github.com/jeffslowisfast-tech/jiangfeng-night-ferry) · [原始来源](https://github.com/jeffslowisfast-tech/jiangfeng-night-ferry/blob/8daba09500bc337918dd69a37e9fc92ca1efb9ee/README.md) |
-| [把冲锋衣拆到一根缝线](https://carpentry-liu.github.io/awesome-astra-3d/cases/sashasaw-beta-ar/) | Sasha Saw / @SashaSawX | [演示](https://sashasaw.github.io/beta-ar-studio/) · [源码](https://github.com/SashaSaw/beta-ar-studio) · [原始来源](https://x.com/SashaSawX/status/2132910019368636506) |
-| [从丸之内广场走进东京站穹顶](https://carpentry-liu.github.io/awesome-astra-3d/cases/tokyo-station-blender/) | 君莫厌_ | [原始来源](https://www.bilibili.com/video/BV1CaUMzPEw4/) |
-| [星猫滑板公园，同一片晴空下的改造](https://carpentry-liu.github.io/awesome-astra-3d/cases/star-cat-skatepark/) | fanhhh1103 | [演示](https://fanhhh1103.github.io/star-cat-skatepark-remaster/) · [源码](https://github.com/fanhhh1103/star-cat-skatepark-remaster) · [原始来源](https://github.com/fanhhh1103/star-cat-skatepark-remaster/blob/b1ccc2fcd92128568d095fa3094da95e8d73f149/README.md) |
-| [《回水》让断桥从湖里重新升起](https://carpentry-liu.github.io/awesome-astra-3d/cases/bridge-rewind/) | 无业艺术家 | [原始来源](https://www.bilibili.com/video/BV1HGm2zqE9i/) |
-| [High Steel，1928 年纽约的高空工地](https://carpentry-liu.github.io/awesome-astra-3d/cases/pvncher-high-steel/) | eric provencher / @pvncher | [演示](https://high-steel.openai.chatgpt.site) · [原始来源](https://x.com/pvncher/status/2132910079196426255) |
-| [杏桃小猪，草地上的三渲二动画](https://carpentry-liu.github.io/awesome-astra-3d/cases/pig-npr-blender/) | A_CONSTANT | [源码](https://github.com/A-C0NSTANT/Apricot-Piglet) · [原始来源](https://www.bilibili.com/video/BV1Vbm2zdEMy/) |
+| [Ashen Bell III，骑龙飞过中世纪市集](https://carpentry-liu.github.io/awesome-astra-3d/cases/gremlin-dragon-flight/) | Token Gremlin / @TokenGremlin | [演示](https://ashen-bell-iii.tokengremlin.chatgpt.site/) · [原始来源](https://x.com/TokenGremlin/status/2133285790893633568) |
+| [洛杉矶在日落前一座座拼起来](https://carpentry-liu.github.io/awesome-astra-3d/cases/los-angeles-in-code/) | Tom Meredith | [源码](https://github.com/tomdmeredith/los-angeles-in-code) · [原始来源](https://github.com/tomdmeredith/los-angeles-in-code/blob/c8c32b19d2302f7caa111e4bc6433df6b356727a/README.md) |
+| [走过沈阳建筑大学的四季](https://carpentry-liu.github.io/awesome-astra-3d/cases/sjzu-campus/) | 盛京之魂 | [演示](https://mutianwei521.github.io/SJZU-Modeling/) · [源码](https://github.com/mutianwei521/SJZU-Modeling) · [原始来源](https://www.bilibili.com/video/BV1gUmXzTE5y/) |
+| [平潭长江澳，潮水把脚印抹平](https://carpentry-liu.github.io/awesome-astra-3d/cases/pingtan-blue-tears/) | 牛魔程序员 | [原始来源](https://www.bilibili.com/video/BV1FMm9zWEPT/) |
+| [《紫袍之下》安西唐卫的盔甲与衣褶](https://carpentry-liu.github.io/awesome-astra-3d/cases/anxi-cloth/) | Joel0608 | [原始来源](https://www.bilibili.com/video/BV1dTmSzqEQA/) |
+| [大雪里的温泉小镇，沿灯火走过红桥](https://carpentry-liu.github.io/awesome-astra-3d/cases/snowy-onsen/) | 像素好奇心 | [原始来源](https://www.bilibili.com/video/BV1PZmDzpEcs/) |
+| [Helio Atlas，在四百二十公里上空看日出](https://carpentry-liu.github.io/awesome-astra-3d/cases/helio-atlas/) | munsy0227 | [源码](https://github.com/munsy0227/Helio-Atlas) · [原始来源](https://github.com/munsy0227/Helio-Atlas/blob/a48b1307f688febf8aa6ca3ca287f37bf55264c6/README.md) |
+| [《鹈鹕飞车》把自行车测试做成跑酷](https://carpentry-liu.github.io/awesome-astra-3d/cases/pelican-run/) | 夏日必备z | [演示](https://www.bilibili.com/toy/O5Ak8RVY8rh2R6JE/index.html) · [原始来源](https://www.bilibili.com/video/BV1rzmSz1EBc/) |
 <!-- atlas:latest:end -->
 
 [完整更新目录 →](docs/catalog/updates.md) · [维护与核查说明](docs/maintenance.md)

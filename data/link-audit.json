@@ -43424,6 +43424,743 @@
         }
       ],
       "scope": "Links for the eight collections. Removed the paused taxi demo and stopped labeling the PKU-3D preview repository as downloadable source."
+    },
+    {
+      "checkedAt": "2026-12-17",
+      "round": "daily",
+      "addedCaseIds": [
+        "gremlin-dragon-flight",
+        "los-angeles-in-code",
+        "sjzu-campus",
+        "pingtan-blue-tears",
+        "anxi-cloth",
+        "snowy-onsen",
+        "helio-atlas",
+        "pelican-run",
+        "vib3-jelly-koi-versions",
+        "kudowa-night-map",
+        "bigfish-model",
+        "ninja-swamp-airboat",
+        "g1-landing",
+        "hemu-ski",
+        "sound-engine-study",
+        "other-side-cycles",
+        "tractography-viewer",
+        "recursive-dawn-flight",
+        "geometry-castle",
+        "aimorebou-voxel-pair",
+        "godot-mech-motion",
+        "liejing-city-duel",
+        "match-point",
+        "fortsembly-update",
+        "blender-drift",
+        "godot-riders",
+        "three-kingdoms-model"
+      ],
+      "updatedCaseIds": [
+        "stefan-broken-sky",
+        "fallingwater-creek"
+      ],
+      "previewChecks": [
+        {
+          "caseId": "gremlin-dragon-flight",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "gremlin-dragon-flight-preview.jpg",
+          "sourceUrl": "https://x.com/TokenGremlin/status/2133285790893633568",
+          "timestampSeconds": 39.001,
+          "archiveOrdinal": 1,
+          "bytes": 160602,
+          "sha256": "2386578c3faa0dbbb5a14353390492edca807aede52c7999fb3257cffd652055",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893331871,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/gremlin-dragon-flight-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/tomdmeredith/los-angeles-in-code/c8c32b19d2302f7caa111e4bc6433df6b356727a/media/wheel.jpg",
+          "bytes": 408047,
+          "sha256": "7072531b6d4eeea6f24de5ad651a4681a634777564093c9eaf85e2554e328bb5",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "format": "JPEG",
+          "caseId": "los-angeles-in-code",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mutianwei521/SJZU-Modeling/f26a7f08b189d2417b9e755f46c21cb99aae7d99/library.jpg",
+          "bytes": 187290,
+          "sha256": "403ef1adec2c527aa6a523c89a8083b989c714c10787a9e34691cf9c405cc9c5",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            800
+          ],
+          "format": "JPEG",
+          "caseId": "sjzu-campus",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "pingtan-blue-tears",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "pingtan-blue-tears-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1FMm9zWEPT/",
+          "timestampSeconds": 73.1,
+          "archiveOrdinal": 1,
+          "bytes": 51360,
+          "sha256": "803be89b5d504e9b15b75f4d9ca58d67f39f9ff7f53083bd320fde3cf47de19e",
+          "dimensions": [
+            640,
+            320
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332096,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/pingtan-blue-tears-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "anxi-cloth",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "anxi-cloth-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1dTmSzqEQA/",
+          "timestampSeconds": 38.4,
+          "archiveOrdinal": 1,
+          "bytes": 43191,
+          "sha256": "e6b4be78b74f7cf7f4ae53560be8810395b2f8db5f8a0ddd0afd77bc4f64849a",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332254,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/anxi-cloth-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "snowy-onsen",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "snowy-onsen-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1PZmDzpEcs/",
+          "timestampSeconds": 3,
+          "archiveOrdinal": 1,
+          "bytes": 67345,
+          "sha256": "ca0f9710202840db6c3aaaee49d82886a4c824aa8051beba3653ad8a3be5d684",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893331975,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/snowy-onsen-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/munsy0227/Helio-Atlas/a48b1307f688febf8aa6ca3ca287f37bf55264c6/Tools/Guide/Dawn.png",
+          "bytes": 1361208,
+          "sha256": "f3855c5f0428a23de99c818c21b2a8841cd6d05cfd4e2376e7b5ebe30550dcde",
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "PNG",
+          "caseId": "helio-atlas",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "pelican-run",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "pelican-run-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1rzmSz1EBc/",
+          "timestampSeconds": 68.4,
+          "archiveOrdinal": 1,
+          "bytes": 55449,
+          "sha256": "9ebc31aefb5d8d6e1c1063c0b8d07989507224872c667ff87db8568b6044a775",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332058,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/pelican-run-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "vib3-jelly-koi-versions",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "vib3-jelly-koi-versions-preview.jpg",
+          "sourceUrl": "https://x.com/vib3coded/status/2133288173530964159",
+          "timestampSeconds": 1.601,
+          "archiveOrdinal": 1,
+          "bytes": 139265,
+          "sha256": "5bbcf35185f30ec6db2bff2bb1e9f8a155b509deafef6a83677d7fa8b3359562",
+          "dimensions": [
+            1600,
+            1800
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893331802,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/vib3-jelly-koi-versions-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "kudowa-night-map",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "kudowa-night-map-preview.jpg",
+          "sourceUrl": "https://bkotrys.github.io/advent-of-slop-16-interactive-map/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 402362,
+          "sha256": "3dc12b6f3235ef6c91a9e193486aa33ffc42dd6004a44176f12341b798f569fd",
+          "dimensions": [
+            1280,
+            760
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893331662,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/kudowa-night-map-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Tianhang-Cheng/DeepFish3D/5dd8e5ed45e4f04ff10e04b7dbd48c36ef29d5d8/docs/preview.jpg",
+          "bytes": 242168,
+          "sha256": "6fda2888a7ca896bded7a07ba6449a5247130a1f51470b8b26bca3427711b372",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1440,
+            900
+          ],
+          "format": "JPEG",
+          "caseId": "bigfish-model",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "ninja-swamp-airboat",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "ninja-swamp-airboat-preview.jpg",
+          "sourceUrl": "https://x.com/N1njaCodex/status/2133246066917347497",
+          "timestampSeconds": 15.4,
+          "archiveOrdinal": 1,
+          "bytes": 216336,
+          "sha256": "2a6f0e7b04ea5bdab7df1ba87adba8dfc67a0244446fce4e03fcf15dfd7fb81f",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893331786,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/ninja-swamp-airboat-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "g1-landing",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "g1-landing-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1NZmXzcEL1/",
+          "timestampSeconds": 1332.2,
+          "archiveOrdinal": 1,
+          "bytes": 38399,
+          "sha256": "c2aa7792827d38fa342c5167beff458414a3d933df6f047d1d8acd1be9f4be39",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332301,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/g1-landing-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "hemu-ski",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "hemu-ski-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1tMmXzeED6/",
+          "timestampSeconds": 42.8,
+          "archiveOrdinal": 1,
+          "bytes": 52397,
+          "sha256": "25797ab5d28c7292e03cc72716830217dd68a3cb805e2a49a47619afeb0d2418",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332090,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/hemu-ski-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "sound-engine-study",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "sound-engine-study-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Shm9zqEni/",
+          "timestampSeconds": 424.9,
+          "archiveOrdinal": 1,
+          "bytes": 48377,
+          "sha256": "a5780244c5e9fc74a932d3ebbd68003968fd2ccbe887771011675aac024a9be0",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332158,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/sound-engine-study-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "other-side-cycles",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "other-side-cycles-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1C6mQzXEbD/",
+          "timestampSeconds": 25.7,
+          "archiveOrdinal": 1,
+          "bytes": 27707,
+          "sha256": "812a5b9b208295102a9cb23d9c45163f6a166877f8246320b9704c8d0342b768",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332397,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/other-side-cycles-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/matthewcso/diffusion-tractography-viewer/e0ae2fee8946d0fd3a264253dcc507749b43ecba/docs/preview.png",
+          "bytes": 665540,
+          "sha256": "f9c15475c1a76a1db4f3b0b18fa6feab3fd4b53026fd764b3973464a8aee4187",
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "dimensions": [
+            1440,
+            950
+          ],
+          "format": "PNG",
+          "caseId": "tractography-viewer",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "recursive-dawn-flight",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "recursive-dawn-flight-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1fKmSzMETh/",
+          "timestampSeconds": 85.1,
+          "archiveOrdinal": 1,
+          "bytes": 47379,
+          "sha256": "4aeaa24500dd7d890ecf05671d43778e70fa0f3e96bd53f1a8b698bc56be93a0",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332195,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/recursive-dawn-flight-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "geometry-castle",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "geometry-castle-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1awmXzBEhE/",
+          "timestampSeconds": 90.3,
+          "archiveOrdinal": 1,
+          "bytes": 40073,
+          "sha256": "0e7459e737d2bb9565adf78adb7a42e895b532318cbcd2e6678c252cd309521b",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332273,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/geometry-castle-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "aimorebou-voxel-pair",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "aimorebou-voxel-pair-preview.jpg",
+          "sourceUrl": "https://x.com/aimorebou/status/2133283224964988930",
+          "timestampSeconds": 6.48,
+          "archiveOrdinal": 1,
+          "bytes": 104257,
+          "sha256": "85aaa0490956b675179493b43337b0ac199784702caacf0d1ca6838395c557cb",
+          "dimensions": [
+            1600,
+            534
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893331884,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/aimorebou-voxel-pair-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "godot-mech-motion",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "godot-mech-motion-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1fUmQz7Ew6/",
+          "timestampSeconds": 33.1,
+          "archiveOrdinal": 1,
+          "bytes": 38303,
+          "sha256": "b68396edba7caa3586ccf4d726e065d85b825762a2ec7d00ee35c1aa856aff27",
+          "dimensions": [
+            640,
+            320
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332366,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/godot-mech-motion-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "liejing-city-duel",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "liejing-city-duel-preview.jpg",
+          "sourceUrl": "https://kevin11kaikai.github.io/liejing-tiga/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 325204,
+          "sha256": "14778cb8150cfcb414a73662b589a01d2e3985aa3f750f1daaf9c684f0d56f3d",
+          "dimensions": [
+            1280,
+            760
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893331679,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/liejing-city-duel-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "match-point",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "match-point-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1aPmXzTEcA/",
+          "timestampSeconds": 49,
+          "archiveOrdinal": 1,
+          "bytes": 73668,
+          "sha256": "5f8980b653722dc8962dd6cd3e4024912967f6a1a907c98a8c8d2d46686dedea",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893331988,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/match-point-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "fortsembly-update",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "fortsembly-update-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1oGm9zSEZt/",
+          "timestampSeconds": 12.4,
+          "archiveOrdinal": 1,
+          "bytes": 63283,
+          "sha256": "50cb9f89677d12580cd7c7b6e73a30449cc6a790b706dd85d61d78ff573dab65",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332017,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/fortsembly-update-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "blender-drift",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "blender-drift-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV19GmSzPE2f/",
+          "timestampSeconds": 41.5,
+          "archiveOrdinal": 1,
+          "bytes": 32896,
+          "sha256": "d1fa240c3a74d6f0bd542a5cd0fc2a866eee30830ae82e6986a54421e9d8b63b",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332376,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/blender-drift-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "godot-riders",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "godot-riders-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1hPmXzTEig/",
+          "timestampSeconds": 189,
+          "archiveOrdinal": 1,
+          "bytes": 83640,
+          "sha256": "ac3bf7f0b616d84e2f366c0c9f46acc9ea520b49fd33b707a803b7c9e7ef43c6",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893331887,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/godot-riders-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "three-kingdoms-model",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "three-kingdoms-model-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV15GmSzNEyn/",
+          "timestampSeconds": 113.1,
+          "archiveOrdinal": 1,
+          "bytes": 47913,
+          "sha256": "2525aeba3695a8823b7987ad80153f6581a09ca3fd5826557352650a18001a44",
+          "dimensions": [
+            576,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 893332213,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/three-kingdoms-model-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        }
+      ],
+      "sourceChecks": [
+        {
+          "caseId": "gremlin-dragon-flight",
+          "sourceUrl": "https://x.com/TokenGremlin/status/2133285790893633568",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-17T03:39:01+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2133284509659377665",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "vib3-jelly-koi-versions",
+          "sourceUrl": "https://x.com/vib3coded/status/2133288173530964159",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-17T03:48:29+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2133288078223544320",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "ninja-swamp-airboat",
+          "sourceUrl": "https://x.com/N1njaCodex/status/2133246066917347497",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-17T01:01:10+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2133245910532452352",
+          "originalHtmlMediaMatched": true
+        },
+        {
+          "caseId": "aimorebou-voxel-pair",
+          "sourceUrl": "https://x.com/aimorebou/status/2133283224964988930",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-17T03:28:49+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2133283095973376000",
+          "originalHtmlMediaMatched": true
+        }
+      ],
+      "authorDemos": [
+        {
+          "caseId": "gremlin-dragon-flight",
+          "url": "https://ashen-bell-iii.tokengremlin.chatgpt.site/",
+          "checkedAt": "2026-12-17",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "从作者回复打开试玩页，点击 Enter the Valley 后进入市集，按 W 可移动并看到任务提示。"
+        },
+        {
+          "caseId": "sjzu-campus",
+          "url": "https://mutianwei521.github.io/SJZU-Modeling/",
+          "checkedAt": "2026-12-17",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已在 Chrome 中看到校园全景与建筑名称标记。"
+        },
+        {
+          "caseId": "pelican-run",
+          "url": "https://www.bilibili.com/toy/O5Ak8RVY8rh2R6JE/index.html",
+          "checkedAt": "2026-12-17",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "点击“开始骑行”后，已看到行进里程与得分变化。"
+        },
+        {
+          "caseId": "kudowa-night-map",
+          "url": "https://bkotrys.github.io/advent-of-slop-16-interactive-map/",
+          "checkedAt": "2026-12-17",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已从俯瞰地图进入雾中街道。"
+        },
+        {
+          "caseId": "bigfish-model",
+          "url": "https://tianhang-cheng.github.io/DeepFish3D/",
+          "checkedAt": "2026-12-17",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已在 Chrome 中等到三维角色与控制面板加载完成。"
+        },
+        {
+          "caseId": "hemu-ski",
+          "url": "https://www.bilibili.com/toy/hemu-ski",
+          "checkedAt": "2026-12-17",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "点击“开始滑行”后，已看到云霄峰道、滑雪者和速度表。"
+        },
+        {
+          "caseId": "tractography-viewer",
+          "url": "https://matthewcso.github.io/diffusion-tractography-viewer/",
+          "checkedAt": "2026-12-17",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已在 Chrome 中看到三个切片视图和三维纤维束。"
+        },
+        {
+          "caseId": "liejing-city-duel",
+          "url": "https://kevin11kaikai.github.io/liejing-tiga/",
+          "checkedAt": "2026-12-17",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "点击“开始对战”后，两名角色和倒计时均可见。"
+        },
+        {
+          "caseId": "fortsembly-update",
+          "url": "https://fortsembly.com/",
+          "checkedAt": "2026-12-17",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已从首页进入 Pine Crossing，确认角色和地图可见。"
+        }
+      ],
+      "sourceDownloads": [],
+      "primarySources": [
+        {
+          "caseId": "los-angeles-in-code",
+          "repositoryUrl": "https://github.com/tomdmeredith/los-angeles-in-code",
+          "readme": "https://github.com/tomdmeredith/los-angeles-in-code/blob/c8c32b19d2302f7caa111e4bc6433df6b356727a/README.md",
+          "createdAt": "2026-12-16T22:48:16Z",
+          "commit": "c8c32b19d2302f7caa111e4bc6433df6b356727a"
+        },
+        {
+          "caseId": "sjzu-campus",
+          "repositoryUrl": "https://github.com/mutianwei521/SJZU-Modeling",
+          "readme": "https://github.com/mutianwei521/SJZU-Modeling/blob/f26a7f08b189d2417b9e755f46c21cb99aae7d99/README.md",
+          "createdAt": "2026-12-16T15:25:37Z",
+          "commit": "f26a7f08b189d2417b9e755f46c21cb99aae7d99"
+        },
+        {
+          "caseId": "helio-atlas",
+          "repositoryUrl": "https://github.com/munsy0227/Helio-Atlas",
+          "readme": "https://github.com/munsy0227/Helio-Atlas/blob/a48b1307f688febf8aa6ca3ca287f37bf55264c6/README.md",
+          "createdAt": "2026-12-16T16:04:57Z",
+          "commit": "a48b1307f688febf8aa6ca3ca287f37bf55264c6"
+        },
+        {
+          "caseId": "kudowa-night-map",
+          "repositoryUrl": "https://github.com/bkotrys/advent-of-slop-16-interactive-map",
+          "readme": "https://github.com/bkotrys/advent-of-slop-16-interactive-map/blob/8e2908e3be7f5aeffeb246fcb6265be07ca65d18/README.md",
+          "createdAt": "2026-12-16T18:56:51Z",
+          "commit": "8e2908e3be7f5aeffeb246fcb6265be07ca65d18"
+        },
+        {
+          "caseId": "bigfish-model",
+          "repositoryUrl": "https://github.com/Tianhang-Cheng/DeepFish3D",
+          "readme": "https://github.com/Tianhang-Cheng/DeepFish3D/blob/5dd8e5ed45e4f04ff10e04b7dbd48c36ef29d5d8/README.md",
+          "createdAt": "2026-12-16T07:01:10Z",
+          "commit": "5dd8e5ed45e4f04ff10e04b7dbd48c36ef29d5d8"
+        },
+        {
+          "caseId": "tractography-viewer",
+          "repositoryUrl": "https://github.com/matthewcso/diffusion-tractography-viewer",
+          "readme": "https://github.com/matthewcso/diffusion-tractography-viewer/blob/e0ae2fee8946d0fd3a264253dcc507749b43ecba/README.md",
+          "createdAt": "2026-12-16T19:41:02Z",
+          "commit": "e0ae2fee8946d0fd3a264253dcc507749b43ecba"
+        },
+        {
+          "caseId": "liejing-city-duel",
+          "repositoryUrl": "https://github.com/Kevin11Kaikai/liejing-tiga",
+          "readme": "https://github.com/Kevin11Kaikai/liejing-tiga/blob/3d4fa0b5a6cd0a57dc4f3b9c679b574df6224077/README.md",
+          "createdAt": "2026-12-16T16:12:54Z",
+          "commit": "3d4fa0b5a6cd0a57dc4f3b9c679b574df6224077"
+        },
+        {
+          "caseId": "stefan-broken-sky",
+          "repositoryUrl": "https://github.com/witnesstodark/broken-sky",
+          "readme": "https://github.com/witnesstodark/broken-sky/blob/6d76844bbeaf478773c5150b855a810da20c7813/README.md",
+          "createdAt": "2026-12-16T10:57:10Z",
+          "commit": "6d76844bbeaf478773c5150b855a810da20c7813"
+        }
+      ],
+      "scope": "Checked 27 new works and two follow-ups. Public GET and SHA-256 verification for 22 release previews and eight video assets. Five author images checked at specific revisions. Five new GitHub projects and three supporting repositories."
     }
   ]
 }

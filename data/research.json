@@ -27031,6 +27031,298 @@
         "专题复核。PKU-3D 原封面返回 404，现存预览版列出多模型协作与新的使用说明。按原始收录保留初版归类，替换作者图并撤下源码标记。",
         "Cabsolutely 试玩入口返回 503，继续提供原有完整录像和源码。浏览器游戏专题改选有可用试玩入口的 Meridian Sound Racing。"
       ]
+    },
+    {
+      "observedAt": "2026-12-17",
+      "timezone": "Asia/Shanghai",
+      "round": "daily",
+      "baselineCommit": "9a3534ed6255d5cff924dafd8bc271c6637f10e7",
+      "baselineCount": 893,
+      "resultingCount": 920,
+      "addedCaseIds": [
+        "gremlin-dragon-flight",
+        "los-angeles-in-code",
+        "sjzu-campus",
+        "pingtan-blue-tears",
+        "anxi-cloth",
+        "snowy-onsen",
+        "helio-atlas",
+        "pelican-run",
+        "vib3-jelly-koi-versions",
+        "kudowa-night-map",
+        "bigfish-model",
+        "ninja-swamp-airboat",
+        "g1-landing",
+        "hemu-ski",
+        "sound-engine-study",
+        "other-side-cycles",
+        "tractography-viewer",
+        "recursive-dawn-flight",
+        "geometry-castle",
+        "aimorebou-voxel-pair",
+        "godot-mech-motion",
+        "liejing-city-duel",
+        "match-point",
+        "fortsembly-update",
+        "blender-drift",
+        "godot-riders",
+        "three-kingdoms-model"
+      ],
+      "updatedCaseIds": [
+        "stefan-broken-sky",
+        "fallingwater-creek"
+      ],
+      "removedCaseIds": [],
+      "observations": [
+        {
+          "id": "gremlin-dragon-flight",
+          "sourceUrl": "https://x.com/TokenGremlin/status/2133285790893633568",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra · Python · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "los-angeles-in-code",
+          "sourceUrl": "https://github.com/tomdmeredith/los-angeles-in-code/blob/c8c32b19d2302f7caa111e4bc6433df6b356727a/README.md",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra · Codex · Metal",
+          "group": "astra"
+        },
+        {
+          "id": "sjzu-campus",
+          "sourceUrl": "https://www.bilibili.com/video/BV1gUmXzTE5y/",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "pingtan-blue-tears",
+          "sourceUrl": "https://www.bilibili.com/video/BV1FMm9zWEPT/",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "anxi-cloth",
+          "sourceUrl": "https://www.bilibili.com/video/BV1dTmSzqEQA/",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra · Blender · Houdini · Unreal Engine 5.8",
+          "group": "astra"
+        },
+        {
+          "id": "snowy-onsen",
+          "sourceUrl": "https://www.bilibili.com/video/BV1PZmDzpEcs/",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "helio-atlas",
+          "sourceUrl": "https://github.com/munsy0227/Helio-Atlas/blob/a48b1307f688febf8aa6ca3ca287f37bf55264c6/README.md",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra · Unity",
+          "group": "astra"
+        },
+        {
+          "id": "pelican-run",
+          "sourceUrl": "https://www.bilibili.com/video/BV1rzmSz1EBc/",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "vib3-jelly-koi-versions",
+          "sourceUrl": "https://x.com/vib3coded/status/2133288173530964159",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra · GPT-6.2 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "kudowa-night-map",
+          "sourceUrl": "https://github.com/bkotrys/advent-of-slop-16-interactive-map/blob/8e2908e3be7f5aeffeb246fcb6265be07ca65d18/README.md",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra · Codex · WebGL 2",
+          "group": "astra"
+        },
+        {
+          "id": "bigfish-model",
+          "sourceUrl": "https://www.bilibili.com/video/BV1LYmDzzEsy/",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra · Blender · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "ninja-swamp-airboat",
+          "sourceUrl": "https://x.com/N1njaCodex/status/2133246066917347497",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "g1-landing",
+          "sourceUrl": "https://www.bilibili.com/video/BV1NZmXzcEL1/",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "hemu-ski",
+          "sourceUrl": "https://www.bilibili.com/video/BV1tMmXzeED6/",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "sound-engine-study",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Shm9zqEni/",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "other-side-cycles",
+          "sourceUrl": "https://www.bilibili.com/video/BV1C6mQzXEbD/",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra · Codex · Blender · GLSL",
+          "group": "astra"
+        },
+        {
+          "id": "tractography-viewer",
+          "sourceUrl": "https://github.com/matthewcso/diffusion-tractography-viewer/blob/e0ae2fee8946d0fd3a264253dcc507749b43ecba/README.md",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "recursive-dawn-flight",
+          "sourceUrl": "https://www.bilibili.com/video/BV1fKmSzMETh/",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "geometry-castle",
+          "sourceUrl": "https://www.bilibili.com/video/BV1awmXzBEhE/",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "aimorebou-voxel-pair",
+          "sourceUrl": "https://x.com/aimorebou/status/2133283224964988930",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra · DeepSeek V4.1 Flash",
+          "group": "astra"
+        },
+        {
+          "id": "godot-mech-motion",
+          "sourceUrl": "https://www.bilibili.com/video/BV1fUmQz7Ew6/",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra · Gemini Neon · Godot",
+          "group": "astra"
+        },
+        {
+          "id": "liejing-city-duel",
+          "sourceUrl": "https://github.com/Kevin11Kaikai/liejing-tiga/blob/3d4fa0b5a6cd0a57dc4f3b9c679b574df6224077/README.md",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "match-point",
+          "sourceUrl": "https://www.bilibili.com/video/BV1aPmXzTEcA/",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "fortsembly-update",
+          "sourceUrl": "https://www.bilibili.com/video/BV1oGm9zSEZt/",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "blender-drift",
+          "sourceUrl": "https://www.bilibili.com/video/BV19GmSzPE2f/",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra · GPT-6.2 Sol · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "godot-riders",
+          "sourceUrl": "https://www.bilibili.com/video/BV1hPmXzTEig/",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra · Neon · Godot",
+          "group": "astra"
+        },
+        {
+          "id": "three-kingdoms-model",
+          "sourceUrl": "https://www.bilibili.com/video/BV15GmSzNEyn/",
+          "sourceDate": "2026-12-17",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        }
+      ],
+      "queries": [
+        "GPT-6.3 Astra 3D Blender Three.js Godot Unreal Engine",
+        "GPT-6.3 created:>=2026-12-16",
+        "Astra Three.js",
+        "Fable 5.2 3D",
+        "Claude Code 3D",
+        "GPT-Image-2.6 GIF"
+      ],
+      "discoverySources": [
+        "https://lab.finiyang.com/demos.json",
+        "https://madewiththreejs.com/",
+        "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/games.md",
+        "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/3d.md",
+        "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/README.md",
+        "https://raw.githubusercontent.com/coolbat/awesome-gpt-6-3-astra/main/README.md",
+        "https://trymodel.chat/zh-tw/blog/gpt-6-3-astra-3d-threejs-blender",
+        "https://raw.githubusercontent.com/yihui-dev/awesome-gpt-astra-6-3/main/README.md",
+        "https://raw.githubusercontent.com/dataelement/awesome-gpt-6.3-astra/main/README.md",
+        "https://www.douyin.com/search/GPT-6.3%20Astra",
+        "https://runblob.io/en/models/chatgpt-image-2-6-gif-sunburst",
+        "https://www.xiaohongshu.com/search_result?keyword=GPT-6.3%20Astra%20Blender",
+        "https://www.segmind.com/%40shrey/gpt-image-2-6",
+        "https://frameloop.ai/research/gpt-image-2-6-vs-2-5-comprehensive-benchmark",
+        "https://fablelist.000ooo.ooo/",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+6.3+Blender&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+%E4%B8%89%E7%BB%B4&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.3+%E7%BA%AF%E4%BB%A3%E7%A0%81&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+3D+%E6%B8%B8%E6%88%8F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+Blender%E5%BB%BA%E6%A8%A1&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.3&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=gpt-6.3+%E6%B8%B8%E6%88%8F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=gpt+6.3+3d&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.3+3D%E5%8A%A8%E7%94%BB&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=fable5.2+%E6%B8%B8%E6%88%8F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=astra+%E5%BB%BA%E6%A8%A1&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=gpt+6.3&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=gpt+6.3+3d+%E6%B8%B8%E6%88%8F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.3+Blender&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.3+Codex&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.3+%E8%A7%86%E9%A2%91&order=pubdate&page=1",
+        "https://github.com/tomdmeredith/los-angeles-in-code",
+        "https://github.com/mutianwei521/SJZU-Modeling",
+        "https://github.com/munsy0227/Helio-Atlas",
+        "https://github.com/bkotrys/advent-of-slop-16-interactive-map",
+        "https://github.com/Tianhang-Cheng/DeepFish3D",
+        "https://github.com/matthewcso/diffusion-tractography-viewer",
+        "https://github.com/Kevin11Kaikai/liejing-tiga",
+        "https://github.com/witnesstodark/broken-sky"
+      ],
+      "notes": [
+        "Four X author posts, eighteen Bilibili videos and five GitHub projects. Dates use Asia/Shanghai and reflect the primary post or public repository creation, not the date the underlying work began. SJZU and DeepFish have earlier supporting repositories.",
+        "New footage and the public Unreal project for The Broken Sky extend the existing record. An additional creek sequence stays with Fallingwater. Both retain their original dates.",
+        "Nine demos rendered in Chrome. Excluded duplicates, unconfirmed works and commentary. No new original GIF passed this review."
+      ],
+      "completeSourceClips": 4,
+      "newGifWorks": 0,
+      "newMediaFiles": 8,
+      "newMediaBytes": 122054821,
+      "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-17"
     }
   ]
 }

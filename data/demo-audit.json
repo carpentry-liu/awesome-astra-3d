@@ -1402,6 +1402,87 @@
       "observedAt": "2026-12-16",
       "result": "disabled",
       "scope": "Vercel returned DEPLOYMENT_PAUSED. Retain the public repository and complete archived recording."
+    },
+    {
+      "id": "gremlin-dragon-flight",
+      "url": "https://ashen-bell-iii.tokengremlin.chatgpt.site/",
+      "status": 200,
+      "observedAt": "2026-12-17",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "从作者回复打开试玩页，点击 Enter the Valley 后进入市集，按 W 可移动并看到任务提示。"
+    },
+    {
+      "id": "sjzu-campus",
+      "url": "https://mutianwei521.github.io/SJZU-Modeling/",
+      "status": 200,
+      "observedAt": "2026-12-17",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "已在 Chrome 中看到校园全景与建筑名称标记。"
+    },
+    {
+      "id": "pelican-run",
+      "url": "https://www.bilibili.com/toy/O5Ak8RVY8rh2R6JE/index.html",
+      "status": 200,
+      "observedAt": "2026-12-17",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击“开始骑行”后，已看到行进里程与得分变化。"
+    },
+    {
+      "id": "kudowa-night-map",
+      "url": "https://bkotrys.github.io/advent-of-slop-16-interactive-map/",
+      "status": 200,
+      "observedAt": "2026-12-17",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "已从俯瞰地图进入雾中街道。"
+    },
+    {
+      "id": "bigfish-model",
+      "url": "https://tianhang-cheng.github.io/DeepFish3D/",
+      "status": 200,
+      "observedAt": "2026-12-17",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "已在 Chrome 中等到三维角色与控制面板加载完成。"
+    },
+    {
+      "id": "hemu-ski",
+      "url": "https://www.bilibili.com/toy/hemu-ski",
+      "status": 200,
+      "observedAt": "2026-12-17",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击“开始滑行”后，已看到云霄峰道、滑雪者和速度表。"
+    },
+    {
+      "id": "tractography-viewer",
+      "url": "https://matthewcso.github.io/diffusion-tractography-viewer/",
+      "status": 200,
+      "observedAt": "2026-12-17",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "已在 Chrome 中看到三个切片视图和三维纤维束。"
+    },
+    {
+      "id": "liejing-city-duel",
+      "url": "https://kevin11kaikai.github.io/liejing-tiga/",
+      "status": 200,
+      "observedAt": "2026-12-17",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击“开始对战”后，两名角色和倒计时均可见。"
+    },
+    {
+      "id": "fortsembly-update",
+      "url": "https://fortsembly.com/",
+      "status": 200,
+      "observedAt": "2026-12-17",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "已从首页进入 Pine Crossing，确认角色和地图可见。"
     }
   ]
 }
