@@ -13,30 +13,30 @@ Explore [3D projects made with GPT-6.3 Astra](https://carpentry-liu.github.io/aw
 </div>
 
 <!-- atlas:summary:start -->
-Updated **2026-12-17 (Asia/Shanghai)** · **813 Astra examples** (167 source / project links, 181 demo links, 496 complete clips) · **63 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
+Updated **2026-12-17 (Asia/Shanghai)** · **814 Astra examples** (168 source / project links, 182 demo links, 496 complete clips) · **63 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
 <!-- atlas:summary:end -->
 
 ## GPT-6.3 Astra · Latest 3D projects
 
-Explore 27 GPT-6.3 Astra works added on December 17. Fly over a medieval market on a dragon, watch Los Angeles take shape at sunset or follow the tide as it washes away footprints on Pingtan Beach.
+Explore 28 GPT-6.3 Astra works added on December 17. Start with Skybound Press, submitted by its creator. Jump across floating type with an ink fox, ride a dragon over a medieval market or watch Los Angeles take shape at sunset.
 
 <!-- atlas:update-previews:start -->
-**Models** · [GPT-6.3 Astra · 124](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection) · [GPT-6.2 Astra · 203](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62&order=newest#collection) · [GPT-6 Astra · 453](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6&order=newest#collection)
+**Models** · [GPT-6.3 Astra · 125](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63#collection) · [GPT-6.2 Astra · 203](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62#collection) · [GPT-6 Astra · 453](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6#collection)
 
-**Tool** · [Claude Code · 13](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code&order=newest#collection)
+**Tool** · [Claude Code · 13](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code#collection)
 
-| [Ashen Bell III, a Dragon Ride over a Medieval Market](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/gremlin-dragon-flight/) | [Los Angeles in Code, One Landmark at a Time](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/los-angeles-in-code/) | [Four Seasons on the Shenyang Jianzhu University Campus](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sjzu-campus/) |
+| [Skybound Press](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [Ashen Bell III, a Dragon Ride over a Medieval Market](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/gremlin-dragon-flight/) | [Los Angeles in Code, One Landmark at a Time](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/los-angeles-in-code/) |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/gremlin-dragon-flight-preview.jpg" width="310" alt="Ashen Bell III, a Dragon Ride over a Medieval Market">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/gremlin-dragon-flight/) | [<img src="https://raw.githubusercontent.com/tomdmeredith/los-angeles-in-code/c8c32b19d2302f7caa111e4bc6433df6b356727a/media/wheel.jpg" width="310" alt="Los Angeles in Code, One Landmark at a Time">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/los-angeles-in-code/) | [<img src="https://raw.githubusercontent.com/mutianwei521/SJZU-Modeling/f26a7f08b189d2417b9e755f46c21cb99aae7d99/library.jpg" width="310" alt="Four Seasons on the Shenyang Jianzhu University Campus">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sjzu-campus/) |
-| Token Gremlin / @TokenGremlin · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/gremlin-dragon-flight/#videos) | Tom Meredith · [GitHub](https://github.com/tomdmeredith/los-angeles-in-code/blob/c8c32b19d2302f7caa111e4bc6433df6b356727a/README.md) | 盛京之魂 · [Bilibili](https://www.bilibili.com/video/BV1gUmXzTE5y/) |
+| [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="Skybound Press">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/gremlin-dragon-flight-preview.jpg" width="310" alt="Ashen Bell III, a Dragon Ride over a Medieval Market">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/gremlin-dragon-flight/) | [<img src="https://raw.githubusercontent.com/tomdmeredith/los-angeles-in-code/c8c32b19d2302f7caa111e4bc6433df6b356727a/media/wheel.jpg" width="310" alt="Los Angeles in Code, One Landmark at a Time">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/los-angeles-in-code/) |
+| Edwin Chen / @cnedwin · [Demo](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | Token Gremlin / @TokenGremlin · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/gremlin-dragon-flight/#videos) | Tom Meredith · [GitHub](https://github.com/tomdmeredith/los-angeles-in-code/blob/c8c32b19d2302f7caa111e4bc6433df6b356727a/README.md) |
 
-| [Pingtan Beach, Footprints Washed Away by the Tide](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/pingtan-blue-tears/) | [Under the Purple Robe, Armor and Cloth of an Anxi Guard](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/anxi-cloth/) | [A Snowy Hot Spring Town at Dusk](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/snowy-onsen/) |
+| [Four Seasons on the Shenyang Jianzhu University Campus](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sjzu-campus/) | [Pingtan Beach, Footprints Washed Away by the Tide](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/pingtan-blue-tears/) | [Under the Purple Robe, Armor and Cloth of an Anxi Guard](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/anxi-cloth/) |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/pingtan-blue-tears-preview.jpg" width="310" alt="Pingtan Beach, Footprints Washed Away by the Tide">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/pingtan-blue-tears/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/anxi-cloth-preview.jpg" width="310" alt="Under the Purple Robe, Armor and Cloth of an Anxi Guard">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/anxi-cloth/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/snowy-onsen-preview.jpg" width="310" alt="A Snowy Hot Spring Town at Dusk">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/snowy-onsen/) |
-| 牛魔程序员 · [Bilibili](https://www.bilibili.com/video/BV1FMm9zWEPT/) | Joel0608 · [Bilibili](https://www.bilibili.com/video/BV1dTmSzqEQA/) | 像素好奇心 · [Bilibili](https://www.bilibili.com/video/BV1PZmDzpEcs/) |
+| [<img src="https://raw.githubusercontent.com/mutianwei521/SJZU-Modeling/f26a7f08b189d2417b9e755f46c21cb99aae7d99/library.jpg" width="310" alt="Four Seasons on the Shenyang Jianzhu University Campus">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sjzu-campus/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/pingtan-blue-tears-preview.jpg" width="310" alt="Pingtan Beach, Footprints Washed Away by the Tide">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/pingtan-blue-tears/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/anxi-cloth-preview.jpg" width="310" alt="Under the Purple Robe, Armor and Cloth of an Anxi Guard">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/anxi-cloth/) |
+| 盛京之魂 · [Bilibili](https://www.bilibili.com/video/BV1gUmXzTE5y/) | 牛魔程序员 · [Bilibili](https://www.bilibili.com/video/BV1FMm9zWEPT/) | Joel0608 · [Bilibili](https://www.bilibili.com/video/BV1dTmSzqEQA/) |
 <!-- atlas:update-previews:end -->
 
-[All 27 additions on December 17](../catalog/updates.md#2026-12-17--27-个案例) · 4 full X recordings, 18 Bilibili videos and 5 GitHub projects. Also updated [The Broken Sky with source code and footage](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/stefan-broken-sky/) and [Fallingwater with a closer view of the cascade](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fallingwater-creek/).
+[All 28 additions on December 17](../catalog/updates.md#2026-12-17--28-个案例) · 4 full X recordings, 18 Bilibili videos and 6 GitHub projects. Also updated [The Broken Sky with source code and footage](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/stefan-broken-sky/) and [Fallingwater with a closer view of the cascade](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fallingwater-creek/).
 
 Comparisons can appear under multiple models. Works with no stated version stay in All Astra. Claude Code entries distinguish production from same-task comparisons.
 
@@ -53,25 +53,25 @@ Comparisons can appear under multiple models. Works with no stated version stay 
 
 [![Astra 3D Atlas · Mobile](../media/mobile-2026-12-17.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
-[![Ashen Bell III · Token Gremlin](../media/case-2026-12-17.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/gremlin-dragon-flight/)
+[![Skybound Press · Edwin Chen](../media/case-2026-12-17.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/)
 
 </details>
 
-## Latest additions
+## Community contributions and recent additions
 
-Ordered by collection date, separate from each work's original publication and verification dates. Featured works stay independent of daily additions.
+Works submitted or updated through this repository’s issues appear first. Open an issue to see the discussion, or [browse by date](../catalog/updates.md).
 
 <!-- atlas:latest:start -->
 | Example | Creator | Resources |
 | --- | --- | --- |
+| [Skybound Press](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | Edwin Chen / @cnedwin | [Demo](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) · [Source](https://github.com/cnedwin/PortedGamesEgret/tree/main/SkyboundPress) · [Issue #49](https://github.com/carpentry-liu/awesome-astra-3d/issues/49) · [Original](https://github.com/cnedwin/PortedGamesEgret/blob/3ca05a741918763b334c50891147ed10ba3b1a39/SkyboundPress/docs/ART.md#L3) |
+| [Bridge Stress Test](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-bridge-stress-test/) | Ant Games | [Demo](https://antgames.ai/play/bridge-stress-test/) · [Issue #34](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) |
+| [Warship Workshop](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-warship-workshop/) | Ant Games | [Demo](https://antgames.ai/play/warship-workshop/#play) · [Issue #33](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) |
+| [Asia One: A Panoramic Space City from The Three-Body Problem](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/w1379-asia-one-space-city/) | w1379 | [Demo](https://w1379.com/asia-one/) · [Source](https://github.com/w1379/Asia-One) · [Issue #29](https://github.com/carpentry-liu/awesome-astra-3d/issues/29) · [Original](https://www.bilibili.com/video/BV1YtyZzLEpY/) |
 | [Ashen Bell III, a Dragon Ride over a Medieval Market](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/gremlin-dragon-flight/) | Token Gremlin / @TokenGremlin | [Demo](https://ashen-bell-iii.tokengremlin.chatgpt.site/) · [Original](https://x.com/TokenGremlin/status/2133285790893633568) |
 | [Los Angeles in Code, One Landmark at a Time](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/los-angeles-in-code/) | Tom Meredith | [Source](https://github.com/tomdmeredith/los-angeles-in-code) · [Original](https://github.com/tomdmeredith/los-angeles-in-code/blob/c8c32b19d2302f7caa111e4bc6433df6b356727a/README.md) |
 | [Four Seasons on the Shenyang Jianzhu University Campus](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sjzu-campus/) | 盛京之魂 | [Demo](https://mutianwei521.github.io/SJZU-Modeling/) · [Source](https://github.com/mutianwei521/SJZU-Modeling) · [Original](https://www.bilibili.com/video/BV1gUmXzTE5y/) |
 | [Pingtan Beach, Footprints Washed Away by the Tide](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/pingtan-blue-tears/) | 牛魔程序员 | [Original](https://www.bilibili.com/video/BV1FMm9zWEPT/) |
-| [Under the Purple Robe, Armor and Cloth of an Anxi Guard](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/anxi-cloth/) | Joel0608 | [Original](https://www.bilibili.com/video/BV1dTmSzqEQA/) |
-| [A Snowy Hot Spring Town at Dusk](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/snowy-onsen/) | 像素好奇心 | [Original](https://www.bilibili.com/video/BV1PZmDzpEcs/) |
-| [Helio Atlas, Sunrise from 420 Kilometers Up](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/helio-atlas/) | munsy0227 | [Source](https://github.com/munsy0227/Helio-Atlas) · [Original](https://github.com/munsy0227/Helio-Atlas/blob/a48b1307f688febf8aa6ca3ca287f37bf55264c6/README.md) |
-| [Pelican Run, a Cycling Test Turned into a Game](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/pelican-run/) | 夏日必备z | [Demo](https://www.bilibili.com/toy/O5Ak8RVY8rh2R6JE/index.html) · [Original](https://www.bilibili.com/video/BV1rzmSz1EBc/) |
 <!-- atlas:latest:end -->
 
 [Full update history →](../catalog/updates.md) · [Maintenance and verification](../maintenance.md)

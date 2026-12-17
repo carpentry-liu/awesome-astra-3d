@@ -96,6 +96,11 @@
   font-size: 12px;
   color: #a6b4ca;
 }
+.case-meta .issue-link {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .new-case {
   color: #b5d0ff;
 }

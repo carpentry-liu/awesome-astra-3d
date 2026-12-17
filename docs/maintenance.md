@@ -14,6 +14,12 @@
 
 `data/catalog-index.json`、公开 JSON、目录与 sitemap 由事实源生成，不能独立编辑。这五个受控产物在 GitHub PR 中默认折叠，仍可展开查看；请优先审查 `data/cases.json` 和作者证据。收录规则见 [CONTRIBUTING.md](../.github/CONTRIBUTING.md)，检索与页面契约见 [DESIGN.md](../DESIGN.md)。
 
+## Issue 投稿与补充
+
+1. 优先处理仓库 Issue。核实原作者、模型说明、预览和实际入口，查重后再收录。作者补充资料时更新原条目，保留原收录日期。
+2. 把对应的本仓库 Issue 链接放入 `sourceUrl` 或 `evidenceUrls`。目录自动识别并优先展示，保留原始作品和制作记录的链接。
+3. 发布后确认线上案例与相关材料可打开。在原 Issue 简短致谢，写明已处理的内容并附实际案例页，再以已完成关闭。仍待核查的内容说明缺口并保留开启状态。已经回复过同一结果的无需重复留言。
+
 ## 收录与下架
 
 模型记录在 `modelLabel`。仅在作者明确说明 Claude Code 用于制作或同题对照时，填写 `claudeCode` 为 `creation` 或 `comparison`，并在作品说明、署名工具或证据说明中注明出处。补资料保留原始 `addedAt`。若原作者希望用特定文字链接到原始提示词，可连同 `promptUrl` 提供中英文 `promptLinkLabel`。

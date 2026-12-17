@@ -1226,6 +1226,54 @@
     ]
   },
   {
+    "id": "cnedwin-skybound-press",
+    "group": "astra",
+    "title": "云上活字局，跟小墨狸印一封信",
+    "titleEn": "Skybound Press",
+    "category": "3D 游戏",
+    "modelLabel": "GPT-6.3 Astra Ultra · Egret Rebuild · World3D",
+    "summary": "小墨狸踩下梨木活字，脚下的纸桥一段段展开。跳过砚台，收集金字，在“山”和“风”之间选路。跑到卷末，用沿途捡到的字印印出一封短笺。",
+    "evidenceNote": "作者 Edwin Chen 在美术记录中注明，GPT-6.3 Astra 的 Ultra 档参与了角色与场景模型、骨架、程序纹理、着色器、字标和界面制作。游戏由 Egret Rebuild 的 World3D 渲染。原始对话未公开。",
+    "outputType": [
+      "Egret Rebuild",
+      "World3D",
+      "WebGL 2",
+      "三维平台跳跃"
+    ],
+    "addedAt": "2026-12-17",
+    "observedAt": "2026-12-17",
+    "sourceDate": "2026-12-15",
+    "secondaryPublishedAt": null,
+    "promptExcerpt": null,
+    "promptSummary": null,
+    "promptUrl": null,
+    "repositoryUrl": "https://github.com/cnedwin/PortedGamesEgret/tree/main/SkyboundPress",
+    "demoUrl": "https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/",
+    "videoUrl": null,
+    "promptAvailability": "not-found",
+    "evidenceLevel": "author",
+    "evidenceStatus": "explicit-astra",
+    "evidenceUrls": [
+      "https://github.com/carpentry-liu/awesome-astra-3d/issues/49",
+      "https://github.com/cnedwin/PortedGamesEgret/blob/3ca05a741918763b334c50891147ed10ba3b1a39/SkyboundPress/README.md",
+      "https://github.com/cnedwin/PortedGamesEgret/commit/3ca05a741918763b334c50891147ed10ba3b1a39",
+      "https://cnedwin.github.io/PortedGamesEgret/?lang=en#/skybound"
+    ],
+    "licenseNotes": "作品和预览图归原作者。按作者投稿说明直接引用原项目链接，素材与代码的使用范围请查阅原项目。",
+    "outcome": "showcase",
+    "author": "Edwin Chen / @cnedwin",
+    "platform": "GitHub",
+    "sourceUrl": "https://github.com/cnedwin/PortedGamesEgret/blob/3ca05a741918763b334c50891147ed10ba3b1a39/SkyboundPress/docs/ART.md#L3",
+    "sourceAccess": "作者在本库 Issue #49 投稿。公开日期沿用作者标注的 12 月 15 日（UTC，换算北京时间为 16 日）。已在 Chrome 进入第一关“雨霁开版”，用键盘跑动和跳跃，未通关或独立构建。首次进入需要等待资源加载。",
+    "imageUrl": "https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp",
+    "imageKind": "gameplay-screenshot",
+    "imageCaption": "作者展示页的实机图。小墨狸在“雨霁开版”关卡中展开墨翼，跳过云海上的梨木活字。",
+    "platforms": [
+      "GitHub",
+      "作者网站"
+    ]
+  },
+  {
     "id": "teddy-inverted-cities",
     "group": "astra",
     "title": "倒悬双城，跟着红色列车翻转 180°",

@@ -1483,6 +1483,15 @@
       "result": "verified-rendered",
       "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
       "browserEvidence": "已从首页进入 Pine Crossing，确认角色和地图可见。"
+    },
+    {
+      "id": "cnedwin-skybound-press",
+      "url": "https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/",
+      "status": 200,
+      "observedAt": "2026-12-17",
+      "result": "verified-rendered",
+      "scope": "Desktop Chrome, first level only. No independent build.",
+      "browserEvidence": "Chrome 进入“雨霁开版”，方向键跑动并按空格跳跃，确认角色、活字平台、远景和计时显示。"
     }
   ]
 }

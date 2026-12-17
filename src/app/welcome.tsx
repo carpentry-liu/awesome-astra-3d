@@ -140,7 +140,10 @@ function LatestWork({
           </span>
         )}
         <div className="latest-caption">
-          <span>{item.author ?? t.unknownAuthor}</span>
+          <span>
+            {item.issueNumber && `${t.community} · `}
+            {item.author ?? t.unknownAuthor}
+          </span>
           <h2>{title}</h2>
         </div>
         <span className="latest-open">
@@ -233,7 +236,7 @@ export function Welcome({
           {shortcuts.map((group) => (
             <a
               key={group}
-              href={collectionHref('all', 'newest', search, group)}
+              href={collectionHref('all', 'curated', search, group)}
               onClick={onExplore}
             >
               {group === 'astra63' ? 'GPT-6.3' : t[group]}

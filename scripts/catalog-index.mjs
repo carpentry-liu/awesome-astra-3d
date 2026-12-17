@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { communityIssue } from '../src/lib/catalog.ts';
 import { assertCaseId } from '../src/lib/site.mjs';
 
 export const indexFields = [
@@ -28,19 +29,27 @@ export const indexFields = [
 ];
 
 export function makeCatalogIndex(records) {
-  return records.map((record) => ({
-    ...Object.fromEntries(indexFields.map((key) => [key, record[key]])),
-    ...(record.demoUrlEn ? { demoUrlEn: record.demoUrlEn } : {}),
-    ...(record.claudeCode ? { claudeCode: record.claudeCode } : {}),
-    ...(record.animatedGif ? { animatedGif: { url: record.animatedGif.url } } : {}),
-    ...(record.archivedVideos?.length
-      ? {
-          archivedVideos: record.archivedVideos.map(({ durationSeconds }) => ({
-            durationSeconds,
-          })),
-        }
-      : {}),
-  }));
+  return records.map((record) => {
+    const issueNumber = communityIssue(record);
+    return {
+      ...(issueNumber ? { issueNumber } : {}),
+      ...Object.fromEntries(indexFields.map((key) => [key, record[key]])),
+      ...(record.demoUrlEn ? { demoUrlEn: record.demoUrlEn } : {}),
+      ...(record.claudeCode ? { claudeCode: record.claudeCode } : {}),
+      ...(record.animatedGif
+        ? { animatedGif: { url: record.animatedGif.url } }
+        : {}),
+      ...(record.archivedVideos?.length
+        ? {
+            archivedVideos: record.archivedVideos.map(
+              ({ durationSeconds }) => ({
+                durationSeconds,
+              }),
+            ),
+          }
+        : {}),
+    };
+  });
 }
 
 // Vite watches these files. Updating one case should not reload every other one.

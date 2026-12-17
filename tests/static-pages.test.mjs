@@ -159,6 +159,22 @@ test('Ant Games pages link to the matching demo, contributor statement and exter
   }
 });
 
+test('Skybound Press credits the original art record and links directly to the game', () => {
+  const work = records.find(c => c.id === 'cnedwin-skybound-press');
+  assert.equal(work.addedAt, '2026-12-17');
+  assert.equal(work.demoUrl, 'https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/');
+  assert.match(work.imageUrl, /^https:\/\/cnedwin\.github\.io\/PortedGamesEgret\/showcase\/media\/skybound\//);
+  assert.equal(work.promptUrl, null);
+  for (const lang of ['zh', 'en']) {
+    const page = renderCase(work, lang);
+    const issue = 'https://github.com/carpentry-liu/awesome-astra-3d/issues/49';
+    for (const url of [work.demoUrl, work.sourceUrl, work.repositoryUrl, issue]) {
+      assert(page.includes(`href="${url}"`), url);
+    }
+    assert(renderBrowse([work], 1, lang).includes('Issue #49'));
+  }
+});
+
 test('Asia One keeps the panorama, source and both original prompts in bilingual details', () => {
   const work = records.find(c => c.id === 'w1379-asia-one-space-city');
   assert.equal(work.addedAt, '2026-11-25');
@@ -215,7 +231,7 @@ test('English project guide links directly to every collection and the localized
   const page = renderEnglishHome(records);
   assert(page.includes(`rel="canonical" href="${SITE_URL}en/"`));
   assert(page.includes(`hreflang="zh-CN" href="${SITE_URL}"`));
-  assert(page.includes('href="../?lang=en&amp;order=newest#collection"'));
+  assert(page.includes('href="../?lang=en#collection"'));
   const comparison = TOPICS.find((topic) => topic.slug === 'model-comparison');
   const [feature] = selectTopicRecords(comparison, records);
   assert(page.includes(`src="${feature.imageUrl}"`));

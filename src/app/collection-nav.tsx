@@ -54,16 +54,10 @@ export function CollectionNav({
     gif: 'GPT-Image-2.6',
   };
   function navLink(view: BrowseGroup | 'about', label: ReactNode) {
-    const newest = view === 'claude-code' || isAstraVersion(view);
     return (
       <a
         key={view}
-        href={collectionHref(
-          'all',
-          newest ? 'newest' : 'curated',
-          search,
-          view,
-        )}
+        href={collectionHref('all', 'curated', search, view)}
         aria-current={group === view ? 'page' : undefined}
         onClick={onExplore}
         onKeyDown={focusLink}

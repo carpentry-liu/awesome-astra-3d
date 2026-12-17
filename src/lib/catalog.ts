@@ -1,4 +1,4 @@
-import { CASE_GROUPS } from './site.mjs';
+import { CASE_GROUPS, REPOSITORY_URL } from './site.mjs';
 
 export type EvidenceLevel = 'official' | 'author' | 'secondary' | 'reference';
 export type ArchivedVideo = {
@@ -89,6 +89,7 @@ export type CaseIndex = Pick<
   | 'repositoryUrl'
   | 'outcome'
 > & {
+  issueNumber?: number;
   archivedVideos?: Pick<ArchivedVideo, 'durationSeconds'>[];
   animatedGif?: Pick<AnimatedGif, 'url'>;
 };
@@ -170,6 +171,34 @@ export function matchesGroup(item: CaseIndex, group: string) {
   return item.group === group;
 }
 
+// An accepted submission or follow-up can be the source itself or a supporting
+// link. Only keep its number on cards, not the entire list of source URLs.
+const issuePrefix = REPOSITORY_URL + '/issues/';
+
+export function communityIssue(item: CaseIndex & { evidenceUrls?: string[] }) {
+  if (!item.evidenceUrls) return item.issueNumber ?? 0;
+  let latest = 0;
+  for (const url of [item.sourceUrl, ...item.evidenceUrls]) {
+    if (!url.startsWith(issuePrefix)) continue;
+    const match = /^([1-9]\d*)\/?(?:[?#].*)?$/.exec(
+      url.slice(issuePrefix.length),
+    );
+    if (match && Number.isSafeInteger(Number(match[1])))
+      latest = Math.max(latest, Number(match[1]));
+  }
+  return latest;
+}
+
+// Stable ties retain the editor's order. Only the explicit date view lets a
+// newer discovery precede a contribution from a previous day.
+export function communityFirst(a: CaseIndex, b: CaseIndex) {
+  return communityIssue(b) - communityIssue(a);
+}
+
+export function newestFirst(a: CaseIndex, b: CaseIndex) {
+  return b.addedAt.localeCompare(a.addedAt) || communityFirst(a, b);
+}
+
 // Precompute counts and the original position of each card once per scope.
 // Searching, changing languages and opening a detail don't alter these values.
 export function catalogFacets(items: CaseIndex[]) {
@@ -230,18 +259,25 @@ export function filterCases<T extends CaseIndex>(
       .toLowerCase();
     return words.every((w) => content.includes(w));
   });
-  return order === 'newest'
-    ? result.sort((a, b) => b.addedAt.localeCompare(a.addedAt))
-    : result;
+  return result.sort(order === 'newest' ? newestFirst : communityFirst);
 }
 
 export function latestAstraWorks(cases: CaseIndex[], limit = 3) {
-  return filterCases(cases, { group: 'astra63', order: 'newest' })
-    .filter(
-      (item) =>
-        item.group === 'astra' && item.imageUrl && item.outcome !== 'failure',
-    )
-    .slice(0, limit);
+  const works = filterCases(cases, {
+    group: 'astra63',
+    order: 'newest',
+  }).filter(
+    (item) =>
+      item.group === 'astra' && item.imageUrl && item.outcome !== 'failure',
+  );
+  // Keep the lead and its date current. Reserve one supporting slot when
+  // the most recently added community work would otherwise fall behind.
+  const firstIssue = works.findIndex((item) => communityIssue(item) > 0);
+  if (firstIssue > 1) {
+    const [submission] = works.splice(firstIssue, 1);
+    works.splice(1, 0, submission);
+  }
+  return works.slice(0, limit);
 }
 const searchFields = {
   query: 'q',

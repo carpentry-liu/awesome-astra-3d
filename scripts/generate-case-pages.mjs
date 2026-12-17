@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { communityFirst } from '../src/lib/catalog.ts';
 import { ENGLISH_HOME } from '../src/lib/site.mjs';
 import {
   PAGE_SIZE,
@@ -79,6 +80,7 @@ export function generateStaticPages({
     fs.mkdirSync(directory, { recursive: true });
     fs.writeFileSync(path.join(directory, 'index.html'), html);
   };
+  const directory = records.toSorted(communityFirst);
   writePage(ENGLISH_HOME, renderEnglishHome(records));
   for (const language of ['zh', 'en']) {
     for (const record of records)
@@ -91,7 +93,7 @@ export function generateStaticPages({
     for (let page = 1; page <= Math.ceil(records.length / PAGE_SIZE); page++)
       writePage(
         browsePath(page, language),
-        renderBrowse(records, page, language),
+        renderBrowse(directory, page, language),
       );
   }
   for (const asset of ['static-pages.css', 'static-pages.js', 'atlas-metrics.js']) {

@@ -27323,6 +27323,49 @@
       "newMediaFiles": 8,
       "newMediaBytes": 122054821,
       "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-17"
+    },
+    {
+      "observedAt": "2026-12-17",
+      "timezone": "Asia/Shanghai",
+      "round": "community-submissions",
+      "baselineCommit": "d6f550f8e732797b4d4c6259e164f49941b1635d",
+      "baselineCount": 920,
+      "resultingCount": 921,
+      "addedCaseIds": [
+        "cnedwin-skybound-press"
+      ],
+      "updatedCaseIds": [],
+      "removedCaseIds": [],
+      "observations": [
+        {
+          "id": "cnedwin-skybound-press",
+          "sourceUrl": "https://github.com/cnedwin/PortedGamesEgret/blob/3ca05a741918763b334c50891147ed10ba3b1a39/SkyboundPress/docs/ART.md#L3",
+          "sourceDate": "2026-12-15",
+          "modelLabel": "GPT-6.3 Astra Ultra · Egret Rebuild · World3D",
+          "group": "astra"
+        }
+      ],
+      "queries": [
+        "repo:carpentry-liu/awesome-astra-3d is:issue"
+      ],
+      "discoverySources": [
+        "https://github.com/carpentry-liu/awesome-astra-3d/issues/49",
+        "https://github.com/cnedwin/PortedGamesEgret/tree/main/SkyboundPress",
+        "https://github.com/cnedwin/PortedGamesEgret/blob/3ca05a741918763b334c50891147ed10ba3b1a39/SkyboundPress/docs/ART.md#L3",
+        "https://github.com/cnedwin/PortedGamesEgret/blob/3ca05a741918763b334c50891147ed10ba3b1a39/SkyboundPress/README.md",
+        "https://github.com/cnedwin/PortedGamesEgret/commit/3ca05a741918763b334c50891147ed10ba3b1a39",
+        "https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/",
+        "https://cnedwin.github.io/PortedGamesEgret/?lang=en#/skybound"
+      ],
+      "notes": [
+        "Project maintainer cnedwin submitted Skybound Press. The author cites December 15, matching the UTC day of the public merge (December 16 in Beijing). The atlas added the work on December 17.",
+        "Checked the art credits, the World3D guide and the playable first level. The author’s 1440 × 810 in-game WebP is linked from their showcase. The repository baseline PNG timed out once when tested on a mobile viewport. No rehosting or model reproduction."
+      ],
+      "completeSourceClips": 0,
+      "newGifWorks": 0,
+      "newMediaFiles": 0,
+      "newMediaBytes": 0,
+      "mediaRelease": null
     }
   ]
 }
