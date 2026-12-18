@@ -13,30 +13,30 @@
 </div>
 
 <!-- atlas:summary:start -->
-更新于 **2026-12-17（Asia/Shanghai）** · **814** 条 Astra 案例（168 条源码 / 工程、182 个演示入口、496 个完整视频） · **63** 条 Fable 5.2 案例 · **32** 件 GIF 动图 · **12** 条方法参考。
+更新于 **2026-12-18（Asia/Shanghai）** · **841** 条 Astra 案例（177 条源码 / 工程、188 个演示入口、501 个完整视频） · **64** 条 Fable 5.2 案例 · **32** 件 GIF 动图 · **12** 条方法参考。
 <!-- atlas:summary:end -->
 
 ## GPT-6.3 Astra · 最新作品
 
-12 月 17 日新增 28 件 GPT-6.3 Astra 作品。先玩作者投稿的《云上活字局》，跟小墨狸在云海上跳过梨木活字，再骑龙飞越中世纪市集，或看洛杉矶在日落前一座座拼起来。
+把鼠标移到[这块机械表](https://cranefomo.github.io/watch/)上，齿轮会一颗颗弹出来。[作者的完整提示词](https://github.com/Cranefomo/watch/blob/fb920bcd61a0e88b434e67e4a00d8792b3168912/README.md#prompt)里，还写了零件该怎么归位。12 月 18 日新增 28 件作品，其中 26 件标注了 GPT-6.3 Astra。
 
 <!-- atlas:update-previews:start -->
-**生成模型** · [GPT-6.3 Astra · 125](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63#collection) · [GPT-6.2 Astra · 203](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra62#collection) · [GPT-6 Astra · 453](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra6#collection)
+**生成模型** · [GPT-6.3 Astra · 151](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63#collection) · [GPT-6.2 Astra · 203](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra6#collection)
 
 **创作工具** · [Claude Code · 13](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code#collection)
 
-| [云上活字局，跟小墨狸印一封信](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [Ashen Bell III，骑龙飞过中世纪市集](https://carpentry-liu.github.io/awesome-astra-3d/cases/gremlin-dragon-flight/) | [洛杉矶在日落前一座座拼起来](https://carpentry-liu.github.io/awesome-astra-3d/cases/los-angeles-in-code/) |
+| [鼠标掠过，机械表把机芯拆给你看](https://carpentry-liu.github.io/awesome-astra-3d/cases/cranefomo-watch/) | [云上活字局，跟小墨狸印一封信](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [《题金山寺》，倒放时月亮钓起了船](https://carpentry-liu.github.io/awesome-astra-3d/cases/reverse-poem/) |
 | --- | --- | --- |
-| [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="云上活字局，跟小墨狸印一封信">](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/gremlin-dragon-flight-preview.jpg" width="310" alt="Ashen Bell III，骑龙飞过中世纪市集">](https://carpentry-liu.github.io/awesome-astra-3d/cases/gremlin-dragon-flight/) | [<img src="https://raw.githubusercontent.com/tomdmeredith/los-angeles-in-code/c8c32b19d2302f7caa111e4bc6433df6b356727a/media/wheel.jpg" width="310" alt="洛杉矶在日落前一座座拼起来">](https://carpentry-liu.github.io/awesome-astra-3d/cases/los-angeles-in-code/) |
-| Edwin Chen / @cnedwin · [演示](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | Token Gremlin / @TokenGremlin · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/gremlin-dragon-flight/#videos) | Tom Meredith · [GitHub](https://github.com/tomdmeredith/los-angeles-in-code/blob/c8c32b19d2302f7caa111e4bc6433df6b356727a/README.md) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-18/cranefomo-watch-preview.jpg" width="310" alt="鼠标掠过，机械表把机芯拆给你看">](https://carpentry-liu.github.io/awesome-astra-3d/cases/cranefomo-watch/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="云上活字局，跟小墨狸印一封信">](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-18/reverse-poem-preview.jpg" width="310" alt="《题金山寺》，倒放时月亮钓起了船">](https://carpentry-liu.github.io/awesome-astra-3d/cases/reverse-poem/) |
+| Cranefomo · [GitHub](https://github.com/Cranefomo/watch/blob/fb920bcd61a0e88b434e67e4a00d8792b3168912/README.md) | Edwin Chen / @cnedwin · [演示](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | 星尘豆豉 · [Bilibili](https://www.bilibili.com/video/BV1S8UtzKEqw/) |
 
-| [走过沈阳建筑大学的四季](https://carpentry-liu.github.io/awesome-astra-3d/cases/sjzu-campus/) | [平潭长江澳，潮水把脚印抹平](https://carpentry-liu.github.io/awesome-astra-3d/cases/pingtan-blue-tears/) | [《紫袍之下》安西唐卫的盔甲与衣褶](https://carpentry-liu.github.io/awesome-astra-3d/cases/anxi-cloth/) |
+| [桌面拉力赛，从沙盘全景冲上木桥](https://carpentry-liu.github.io/awesome-astra-3d/cases/ninja-retro-rally/) | [《又到珞珈春》，从樱花大道走到老图书馆](https://carpentry-liu.github.io/awesome-astra-3d/cases/whu-luojia-spring/) | [Sunset Rush，一条海岸公路相隔一百年](https://carpentry-liu.github.io/awesome-astra-3d/cases/sunset-rush/) |
 | --- | --- | --- |
-| [<img src="https://raw.githubusercontent.com/mutianwei521/SJZU-Modeling/f26a7f08b189d2417b9e755f46c21cb99aae7d99/library.jpg" width="310" alt="走过沈阳建筑大学的四季">](https://carpentry-liu.github.io/awesome-astra-3d/cases/sjzu-campus/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/pingtan-blue-tears-preview.jpg" width="310" alt="平潭长江澳，潮水把脚印抹平">](https://carpentry-liu.github.io/awesome-astra-3d/cases/pingtan-blue-tears/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/anxi-cloth-preview.jpg" width="310" alt="《紫袍之下》安西唐卫的盔甲与衣褶">](https://carpentry-liu.github.io/awesome-astra-3d/cases/anxi-cloth/) |
-| 盛京之魂 · [Bilibili](https://www.bilibili.com/video/BV1gUmXzTE5y/) | 牛魔程序员 · [Bilibili](https://www.bilibili.com/video/BV1FMm9zWEPT/) | Joel0608 · [Bilibili](https://www.bilibili.com/video/BV1dTmSzqEQA/) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-18/ninja-retro-rally-preview.jpg" width="310" alt="桌面拉力赛，从沙盘全景冲上木桥">](https://carpentry-liu.github.io/awesome-astra-3d/cases/ninja-retro-rally/) | [<img src="https://raw.githubusercontent.com/cmol95/WHU-Luojia-Spring/f2e11cec11d13489401842b3601e4ac436f75337/docs/stills/avenue.jpg" width="310" alt="《又到珞珈春》，从樱花大道走到老图书馆">](https://carpentry-liu.github.io/awesome-astra-3d/cases/whu-luojia-spring/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-18/sunset-rush-preview.jpg" width="310" alt="Sunset Rush，一条海岸公路相隔一百年">](https://carpentry-liu.github.io/awesome-astra-3d/cases/sunset-rush/) |
+| NinjaCodex / @N1njaCodex · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/ninja-retro-rally/#videos) | cmol95 · [GitHub](https://github.com/cmol95/WHU-Luojia-Spring/blob/f2e11cec11d13489401842b3601e4ac436f75337/README.md) | BIVR · [GitHub](https://github.com/bivr-dev/sunset-rush/blob/fcc9514ab51230cf717f5fa01558fc203f975c8f/README.md) |
 <!-- atlas:update-previews:end -->
 
-[12 月 17 日全部 28 件新作](docs/catalog/updates.md#2026-12-17--28-个案例) · 4 段完整 X 录像、18 条 B 站原片和 6 个 GitHub 项目。另补 [The Broken Sky 的工程与新片](https://carpentry-liu.github.io/awesome-astra-3d/cases/stefan-broken-sky/)和[流水别墅的瀑布镜头](https://carpentry-liu.github.io/awesome-astra-3d/cases/fallingwater-creek/)。
+[12 月 18 日全部 28 件新作](docs/catalog/updates.md#2026-12-18--28-个案例) · [5 段完整 X 录像](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-18)、14 条 B 站原片和 9 个 GitHub 项目。Fable 5.2 分区新增[《许愿 MMORPG》](https://carpentry-liu.github.io/awesome-astra-3d/cases/wish-mmorpg/)。
 
 同题对照可出现在多个模型中，未标明版本的 Astra 作品保留在全系列里。Claude Code 按作者披露的使用方式区分「参与制作」与「同题对照」。
 
@@ -44,16 +44,16 @@
 
 ## 网站实拍
 
-[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](docs/media/homepage-2026-12-17.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
+[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](docs/media/homepage-2026-12-18.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
 
 <details>
-<summary>查看桌面、手机端的模型筛选与作品详情 · 2026-12-17</summary>
+<summary>查看桌面、手机端的模型筛选与作品详情 · 2026-12-18</summary>
 
-[![GPT-6.3 Astra](docs/media/collection-2026-12-17.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
+[![GPT-6.3 Astra](docs/media/collection-2026-12-18.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
 
-[![Astra 3D Atlas · Mobile](docs/media/mobile-2026-12-17.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
+[![Astra 3D Atlas · Mobile](docs/media/mobile-2026-12-18.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
 
-[![Skybound Press · Edwin Chen](docs/media/case-2026-12-17.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/)
+[![机械表交互拆解 · Cranefomo](docs/media/case-2026-12-18.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/cranefomo-watch/)
 
 </details>
 
@@ -68,10 +68,10 @@
 | [桥梁压力测试](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-bridge-stress-test/) | Ant Games | [演示](https://antgames.ai/zh/play/bridge-stress-test/) · [Issue #34](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) |
 | [战舰工坊](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-warship-workshop/) | Ant Games | [演示](https://antgames.ai/zh/play/warship-workshop/#play) · [Issue #33](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) |
 | [亚洲一号：圆筒太空城全景](https://carpentry-liu.github.io/awesome-astra-3d/cases/w1379-asia-one-space-city/) | w1379 | [演示](https://w1379.com/asia-one/) · [源码](https://github.com/w1379/Asia-One) · [Issue #29](https://github.com/carpentry-liu/awesome-astra-3d/issues/29) · [原始来源](https://www.bilibili.com/video/BV1YtyZzLEpY/) |
-| [Ashen Bell III，骑龙飞过中世纪市集](https://carpentry-liu.github.io/awesome-astra-3d/cases/gremlin-dragon-flight/) | Token Gremlin / @TokenGremlin | [演示](https://ashen-bell-iii.tokengremlin.chatgpt.site/) · [原始来源](https://x.com/TokenGremlin/status/2133285790893633568) |
-| [洛杉矶在日落前一座座拼起来](https://carpentry-liu.github.io/awesome-astra-3d/cases/los-angeles-in-code/) | Tom Meredith | [源码](https://github.com/tomdmeredith/los-angeles-in-code) · [原始来源](https://github.com/tomdmeredith/los-angeles-in-code/blob/c8c32b19d2302f7caa111e4bc6433df6b356727a/README.md) |
-| [走过沈阳建筑大学的四季](https://carpentry-liu.github.io/awesome-astra-3d/cases/sjzu-campus/) | 盛京之魂 | [演示](https://mutianwei521.github.io/SJZU-Modeling/) · [源码](https://github.com/mutianwei521/SJZU-Modeling) · [原始来源](https://www.bilibili.com/video/BV1gUmXzTE5y/) |
-| [平潭长江澳，潮水把脚印抹平](https://carpentry-liu.github.io/awesome-astra-3d/cases/pingtan-blue-tears/) | 牛魔程序员 | [原始来源](https://www.bilibili.com/video/BV1FMm9zWEPT/) |
+| [鼠标掠过，机械表把机芯拆给你看](https://carpentry-liu.github.io/awesome-astra-3d/cases/cranefomo-watch/) | Cranefomo | [演示](https://cranefomo.github.io/watch/) · [源码](https://github.com/Cranefomo/watch) · [原始来源](https://github.com/Cranefomo/watch/blob/fb920bcd61a0e88b434e67e4a00d8792b3168912/README.md) |
+| [《题金山寺》，倒放时月亮钓起了船](https://carpentry-liu.github.io/awesome-astra-3d/cases/reverse-poem/) | 星尘豆豉 | [原始来源](https://www.bilibili.com/video/BV1S8UtzKEqw/) |
+| [桌面拉力赛，从沙盘全景冲上木桥](https://carpentry-liu.github.io/awesome-astra-3d/cases/ninja-retro-rally/) | NinjaCodex / @N1njaCodex | [原始来源](https://x.com/N1njaCodex/status/2133688336246251807) |
+| [《又到珞珈春》，从樱花大道走到老图书馆](https://carpentry-liu.github.io/awesome-astra-3d/cases/whu-luojia-spring/) | cmol95 | [源码](https://github.com/cmol95/WHU-Luojia-Spring) · [原始来源](https://github.com/cmol95/WHU-Luojia-Spring/blob/f2e11cec11d13489401842b3601e4ac436f75337/README.md) |
 <!-- atlas:latest:end -->
 
 [完整更新目录 →](docs/catalog/updates.md) · [维护与核查说明](docs/maintenance.md)

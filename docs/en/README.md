@@ -13,30 +13,30 @@ Explore [3D projects made with GPT-6.3 Astra](https://carpentry-liu.github.io/aw
 </div>
 
 <!-- atlas:summary:start -->
-Updated **2026-12-17 (Asia/Shanghai)** · **814 Astra examples** (168 source / project links, 182 demo links, 496 complete clips) · **63 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
+Updated **2026-12-18 (Asia/Shanghai)** · **841 Astra examples** (177 source / project links, 188 demo links, 501 complete clips) · **64 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
 <!-- atlas:summary:end -->
 
 ## GPT-6.3 Astra · Latest 3D projects
 
-Explore 28 GPT-6.3 Astra works added on December 17. Start with Skybound Press, submitted by its creator. Jump across floating type with an ink fox, ride a dragon over a medieval market or watch Los Angeles take shape at sunset.
+Move the pointer over [a mechanical watch](https://cranefomo.github.io/watch/) to lift its gears out of the case, then [read the prompt](https://github.com/Cranefomo/watch/blob/fb920bcd61a0e88b434e67e4a00d8792b3168912/README.md#prompt). Of the 28 additions on December 18, 26 credit GPT-6.3 Astra.
 
 <!-- atlas:update-previews:start -->
-**Models** · [GPT-6.3 Astra · 125](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63#collection) · [GPT-6.2 Astra · 203](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62#collection) · [GPT-6 Astra · 453](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6#collection)
+**Models** · [GPT-6.3 Astra · 151](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63#collection) · [GPT-6.2 Astra · 203](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6#collection)
 
 **Tool** · [Claude Code · 13](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code#collection)
 
-| [Skybound Press](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [Ashen Bell III, a Dragon Ride over a Medieval Market](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/gremlin-dragon-flight/) | [Los Angeles in Code, One Landmark at a Time](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/los-angeles-in-code/) |
+| [Touch the Watch, a Mechanical Movement Under the Cursor](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cranefomo-watch/) | [Skybound Press](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [A Moon Fishing for a Boat, a Palindrome in One Shot](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/reverse-poem/) |
 | --- | --- | --- |
-| [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="Skybound Press">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/gremlin-dragon-flight-preview.jpg" width="310" alt="Ashen Bell III, a Dragon Ride over a Medieval Market">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/gremlin-dragon-flight/) | [<img src="https://raw.githubusercontent.com/tomdmeredith/los-angeles-in-code/c8c32b19d2302f7caa111e4bc6433df6b356727a/media/wheel.jpg" width="310" alt="Los Angeles in Code, One Landmark at a Time">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/los-angeles-in-code/) |
-| Edwin Chen / @cnedwin · [Demo](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | Token Gremlin / @TokenGremlin · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/gremlin-dragon-flight/#videos) | Tom Meredith · [GitHub](https://github.com/tomdmeredith/los-angeles-in-code/blob/c8c32b19d2302f7caa111e4bc6433df6b356727a/README.md) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-18/cranefomo-watch-preview.jpg" width="310" alt="Touch the Watch, a Mechanical Movement Under the Cursor">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cranefomo-watch/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="Skybound Press">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-18/reverse-poem-preview.jpg" width="310" alt="A Moon Fishing for a Boat, a Palindrome in One Shot">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/reverse-poem/) |
+| Cranefomo · [GitHub](https://github.com/Cranefomo/watch/blob/fb920bcd61a0e88b434e67e4a00d8792b3168912/README.md) | Edwin Chen / @cnedwin · [Demo](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | 星尘豆豉 · [Bilibili](https://www.bilibili.com/video/BV1S8UtzKEqw/) |
 
-| [Four Seasons on the Shenyang Jianzhu University Campus](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sjzu-campus/) | [Pingtan Beach, Footprints Washed Away by the Tide](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/pingtan-blue-tears/) | [Under the Purple Robe, Armor and Cloth of an Anxi Guard](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/anxi-cloth/) |
+| [Miniature Rally, from Diorama to Dirt Track](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ninja-retro-rally/) | [Spring on Luojia Hill, from Cherry Avenue to the Old Library](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/whu-luojia-spring/) | [Sunset Rush, One Coastal Road a Century Apart](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sunset-rush/) |
 | --- | --- | --- |
-| [<img src="https://raw.githubusercontent.com/mutianwei521/SJZU-Modeling/f26a7f08b189d2417b9e755f46c21cb99aae7d99/library.jpg" width="310" alt="Four Seasons on the Shenyang Jianzhu University Campus">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sjzu-campus/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/pingtan-blue-tears-preview.jpg" width="310" alt="Pingtan Beach, Footprints Washed Away by the Tide">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/pingtan-blue-tears/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-17/anxi-cloth-preview.jpg" width="310" alt="Under the Purple Robe, Armor and Cloth of an Anxi Guard">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/anxi-cloth/) |
-| 盛京之魂 · [Bilibili](https://www.bilibili.com/video/BV1gUmXzTE5y/) | 牛魔程序员 · [Bilibili](https://www.bilibili.com/video/BV1FMm9zWEPT/) | Joel0608 · [Bilibili](https://www.bilibili.com/video/BV1dTmSzqEQA/) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-18/ninja-retro-rally-preview.jpg" width="310" alt="Miniature Rally, from Diorama to Dirt Track">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ninja-retro-rally/) | [<img src="https://raw.githubusercontent.com/cmol95/WHU-Luojia-Spring/f2e11cec11d13489401842b3601e4ac436f75337/docs/stills/avenue.jpg" width="310" alt="Spring on Luojia Hill, from Cherry Avenue to the Old Library">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/whu-luojia-spring/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-18/sunset-rush-preview.jpg" width="310" alt="Sunset Rush, One Coastal Road a Century Apart">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sunset-rush/) |
+| NinjaCodex / @N1njaCodex · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ninja-retro-rally/#videos) | cmol95 · [GitHub](https://github.com/cmol95/WHU-Luojia-Spring/blob/f2e11cec11d13489401842b3601e4ac436f75337/README.md) | BIVR · [GitHub](https://github.com/bivr-dev/sunset-rush/blob/fcc9514ab51230cf717f5fa01558fc203f975c8f/README.md) |
 <!-- atlas:update-previews:end -->
 
-[All 28 additions on December 17](../catalog/updates.md#2026-12-17--28-个案例) · 4 full X recordings, 18 Bilibili videos and 6 GitHub projects. Also updated [The Broken Sky with source code and footage](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/stefan-broken-sky/) and [Fallingwater with a closer view of the cascade](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fallingwater-creek/).
+[All 28 additions on December 18](../catalog/updates.md#2026-12-18--28-个案例) · [5 full X recordings](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-18), 14 Bilibili videos and 9 GitHub projects. Also new in Fable 5.2 · [Wish MMORPG](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/wish-mmorpg/).
 
 Comparisons can appear under multiple models. Works with no stated version stay in All Astra. Claude Code entries distinguish production from same-task comparisons.
 
@@ -44,16 +44,16 @@ Comparisons can appear under multiple models. Works with no stated version stay 
 
 ## Website preview
 
-[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](../media/homepage-2026-12-17.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
+[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](../media/homepage-2026-12-18.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
 
 <details>
-<summary>See model filters on desktop and mobile, plus a case page · 2026-12-17</summary>
+<summary>See model filters on desktop and mobile, plus a case page · 2026-12-18</summary>
 
-[![GPT-6.3 Astra](../media/collection-2026-12-17.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
+[![GPT-6.3 Astra](../media/collection-2026-12-18.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
-[![Astra 3D Atlas · Mobile](../media/mobile-2026-12-17.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
+[![Astra 3D Atlas · Mobile](../media/mobile-2026-12-18.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
-[![Skybound Press · Edwin Chen](../media/case-2026-12-17.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/)
+[![Touch the Watch · Cranefomo](../media/case-2026-12-18.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cranefomo-watch/)
 
 </details>
 
@@ -68,10 +68,10 @@ Works submitted or updated through this repository’s issues appear first. Open
 | [Bridge Stress Test](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-bridge-stress-test/) | Ant Games | [Demo](https://antgames.ai/play/bridge-stress-test/) · [Issue #34](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) |
 | [Warship Workshop](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-warship-workshop/) | Ant Games | [Demo](https://antgames.ai/play/warship-workshop/#play) · [Issue #33](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) |
 | [Asia One: A Panoramic Space City from The Three-Body Problem](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/w1379-asia-one-space-city/) | w1379 | [Demo](https://w1379.com/asia-one/) · [Source](https://github.com/w1379/Asia-One) · [Issue #29](https://github.com/carpentry-liu/awesome-astra-3d/issues/29) · [Original](https://www.bilibili.com/video/BV1YtyZzLEpY/) |
-| [Ashen Bell III, a Dragon Ride over a Medieval Market](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/gremlin-dragon-flight/) | Token Gremlin / @TokenGremlin | [Demo](https://ashen-bell-iii.tokengremlin.chatgpt.site/) · [Original](https://x.com/TokenGremlin/status/2133285790893633568) |
-| [Los Angeles in Code, One Landmark at a Time](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/los-angeles-in-code/) | Tom Meredith | [Source](https://github.com/tomdmeredith/los-angeles-in-code) · [Original](https://github.com/tomdmeredith/los-angeles-in-code/blob/c8c32b19d2302f7caa111e4bc6433df6b356727a/README.md) |
-| [Four Seasons on the Shenyang Jianzhu University Campus](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sjzu-campus/) | 盛京之魂 | [Demo](https://mutianwei521.github.io/SJZU-Modeling/) · [Source](https://github.com/mutianwei521/SJZU-Modeling) · [Original](https://www.bilibili.com/video/BV1gUmXzTE5y/) |
-| [Pingtan Beach, Footprints Washed Away by the Tide](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/pingtan-blue-tears/) | 牛魔程序员 | [Original](https://www.bilibili.com/video/BV1FMm9zWEPT/) |
+| [Touch the Watch, a Mechanical Movement Under the Cursor](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cranefomo-watch/) | Cranefomo | [Demo](https://cranefomo.github.io/watch/) · [Source](https://github.com/Cranefomo/watch) · [Original](https://github.com/Cranefomo/watch/blob/fb920bcd61a0e88b434e67e4a00d8792b3168912/README.md) |
+| [A Moon Fishing for a Boat, a Palindrome in One Shot](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/reverse-poem/) | 星尘豆豉 | [Original](https://www.bilibili.com/video/BV1S8UtzKEqw/) |
+| [Miniature Rally, from Diorama to Dirt Track](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ninja-retro-rally/) | NinjaCodex / @N1njaCodex | [Original](https://x.com/N1njaCodex/status/2133688336246251807) |
+| [Spring on Luojia Hill, from Cherry Avenue to the Old Library](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/whu-luojia-spring/) | cmol95 | [Source](https://github.com/cmol95/WHU-Luojia-Spring) · [Original](https://github.com/cmol95/WHU-Luojia-Spring/blob/f2e11cec11d13489401842b3601e4ac436f75337/README.md) |
 <!-- atlas:latest:end -->
 
 [Full update history →](../catalog/updates.md) · [Maintenance and verification](../maintenance.md)
