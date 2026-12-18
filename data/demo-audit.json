@@ -1492,6 +1492,60 @@
       "result": "verified-rendered",
       "scope": "Desktop Chrome, first level only. No independent build.",
       "browserEvidence": "Chrome 进入“雨霁开版”，方向键跑动并按空格跳跃，确认角色、活字平台、远景和计时显示。"
+    },
+    {
+      "id": "cranefomo-watch",
+      "url": "https://cranefomo.github.io/watch/",
+      "status": 200,
+      "observedAt": "2026-12-18",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "将光标移过表盘，已看到齿轮从机芯中分离。"
+    },
+    {
+      "id": "sunset-rush",
+      "url": "https://bivr.dev/rush/",
+      "status": 200,
+      "observedAt": "2026-12-18",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击海岸试驾后进入街道，车辆、速度表和年代切换按钮均可见。"
+    },
+    {
+      "id": "pip-and-pigment",
+      "url": "https://linuskon.github.io/pip-and-pigment/",
+      "status": 200,
+      "observedAt": "2026-12-18",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击 Start run 后进入跑道，结算页可见距离和水晶计数。"
+    },
+    {
+      "id": "dustline-rover",
+      "url": "https://dustline-lunar.vercel.app/",
+      "status": 200,
+      "observedAt": "2026-12-18",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击 Start chase 后驾驶月球车，里程和车速发生变化。"
+    },
+    {
+      "id": "afterlight-renverse",
+      "url": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=renverse",
+      "status": 200,
+      "observedAt": "2026-12-18",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "从作者给出的专属入口点击 Explore，进入有梯子和红管的泳池大厅。"
+    },
+    {
+      "id": "kestrel-skylines",
+      "url": "https://kestrel-open-skies.kestrelstudios.workers.dev/",
+      "status": 200,
+      "observedAt": "2026-12-18",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击 Watch run，看到角色沿楼群落下并穿过街道。"
     }
   ]
 }

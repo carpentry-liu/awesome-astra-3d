@@ -4,6 +4,39 @@
 
 根据 [案例数据](../../data/cases.json) 按收录日期排列。作品首次发布日期可能更早。
 
+## 2026-12-18 · 28 个案例
+
+| 作品 / Example | 作者 | 可用材料 |
+| --- | --- | --- |
+| [鼠标掠过，机械表把机芯拆给你看 / Touch the Watch, a Mechanical Movement Under the Cursor](https://carpentry-liu.github.io/awesome-astra-3d/cases/cranefomo-watch/) | Cranefomo | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [《题金山寺》，倒放时月亮钓起了船 / A Moon Fishing for a Boat, a Palindrome in One Shot](https://carpentry-liu.github.io/awesome-astra-3d/cases/reverse-poem/) | 星尘豆豉 | 作者展示 |
+| [桌面拉力赛，从沙盘全景冲上木桥 / Miniature Rally, from Diorama to Dirt Track](https://carpentry-liu.github.io/awesome-astra-3d/cases/ninja-retro-rally/) | NinjaCodex / @N1njaCodex | 完整视频 |
+| [《又到珞珈春》，从樱花大道走到老图书馆 / Spring on Luojia Hill, from Cherry Avenue to the Old Library](https://carpentry-liu.github.io/awesome-astra-3d/cases/whu-luojia-spring/) | cmol95 | 源码 / 工程 · 提示词 / 过程 |
+| [Sunset Rush，一条海岸公路相隔一百年 / Sunset Rush, One Coastal Road a Century Apart](https://carpentry-liu.github.io/awesome-astra-3d/cases/sunset-rush/) | BIVR | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [Pip & Pigment，沿流动的颜料跑酷 / Pip and Pigment, Running on Wet Paint](https://carpentry-liu.github.io/awesome-astra-3d/cases/pip-and-pigment/) | LinusKon | 源码 / 工程 · 演示入口 |
+| [把 F1 赛车变透明，看刹车时能量往哪走 / Inside an F1 Hybrid Power Unit](https://carpentry-liu.github.io/awesome-astra-3d/cases/f1-hybrid/) | Min_Verstappen_ | 作者展示 |
+| [DUSTLINE，开月球车穿过射电望远镜遗址 / DUSTLINE, a Chase Across a Lunar Radio Telescope](https://carpentry-liu.github.io/awesome-astra-3d/cases/dustline-rover/) | will-decker | 源码 / 工程 · 演示入口 |
+| [Afterlight 倒悬泳池，水面爬上了天花板 / Afterlight Renverse, a Swimming Pool Overhead](https://carpentry-liu.github.io/awesome-astra-3d/cases/afterlight-renverse/) | Thomas Ricouard / @Dimillian | 演示入口 · 完整视频 |
+| [Kestrel，从楼顶荡进纽约街谷 / Kestrel, Swinging Between New York Rooftops](https://carpentry-liu.github.io/awesome-astra-3d/cases/kestrel-skylines/) | Shazeb | 源码 / 工程 · 演示入口 |
+| [极光下的冰原，开车穿过蓝色冰壁 / Driving Between Ice Walls Under the Aurora](https://carpentry-liu.github.io/awesome-astra-3d/cases/icefield-drive/) | ゚过江之鲫 | 提示词 / 过程 |
+| [从喷泉到发光巨树，逛一座奇幻主题乐园 / Meng To’s Fantasy Theme Park in Three.js](https://carpentry-liu.github.io/awesome-astra-3d/cases/mengto-theme-park/) | Meng To / @MengTo | 完整视频 |
+| [Last Ferry，牵着小狗走过黑白雨街 / Last Ferry, a Rainy Walk to the Cinema](https://carpentry-liu.github.io/awesome-astra-3d/cases/last-ferry/) | SomeNewKid | 源码 / 工程 |
+| [164 KB 的太空射击，从楼群冲向轨道 / A 164 KB WebGL Space Shooter](https://carpentry-liu.github.io/awesome-astra-3d/cases/vib3-orbit-shooter/) | Vib3Coded / @vib3coded | 完整视频 |
+| [同一辆越野车，两次穿过林间弯道 / One Car and Two Three.js Forest Drives](https://carpentry-liu.github.io/awesome-astra-3d/cases/promptcat-three-car/) | PromptCat / @pr0mptcat | 完整视频 |
+| [大航海，从月下锚地驶进晨光 / A Sailing Ship from Moonrise to Morning](https://carpentry-liu.github.io/awesome-astra-3d/cases/moon-voyage/) | 草文木 | 作者展示 |
+| [《深空失联》，九名幸存者和十个心跳 / Signal Lost, Nine Survivors and Ten Heartbeats](https://carpentry-liu.github.io/awesome-astra-3d/cases/signal-lost/) | FANG CHEN · E9 Intelligent Technology | 源码 / 工程 |
+| [临江琴房，从空屋到钢琴弦床 / A Riverside Music Room, from Empty Walls to Piano Strings](https://carpentry-liu.github.io/awesome-astra-3d/cases/indoor-limit/) | 守望星空はは | 作者展示 |
+| [Mamama，把鼓点变成穿过球群的光环 / Mamama, a Bass Drum Sends Waves Through a Tunnel](https://carpentry-liu.github.io/awesome-astra-3d/cases/mamama-visualizer/) | jmtdev0 | 源码 / 工程 · 提示词 / 过程 |
+| [土星五号，从喷管下方看到地球弧线 / Saturn V, from Engine Bells to the Curve of Earth](https://carpentry-liu.github.io/awesome-astra-3d/cases/saturn-v/) | 清栀丶沐雨 | 作者展示 |
+| [ZenithXFS，从跑道边看客机起飞 / ZenithXFS, a Passenger Jet from Runway to Cruise](https://carpentry-liu.github.io/awesome-astra-3d/cases/zenithxfs/) | GAMFAL披萨 | 作者展示 |
+| [山东科技大学图书馆，从立面看到中庭 / Shandong University of Science and Technology Library, from the Atrium to the Facade](https://carpentry-liu.github.io/awesome-astra-3d/cases/sdu-library/) | Lighting-Tom | 作者展示 |
+| [永恒圣龙，方块巨龙展开双翼时 / An Articulated Block Dragon in Flight](https://carpentry-liu.github.io/awesome-astra-3d/cases/eternal-dragon/) | 奶龙大皇帝深蓝鲸 | 作者展示 |
+| [同一名角色，两组灰模转台 / One Character, Two Clay Turntables](https://carpentry-liu.github.io/awesome-astra-3d/cases/compare-figure/) | Shiroko白子酱qwq | 作者展示 |
+| [睨宸的“大肥鱼”建模过程，从参考图到全身预览 / Building a Blue-Haired Figure, a Modeling Walkthrough](https://carpentry-liu.github.io/awesome-astra-3d/cases/fish-process/) | 睨宸 | 作者展示 |
+| [大黄蜂表情包，从屏幕造型到打印托盘 / A Horned Figure on the Print Bed](https://carpentry-liu.github.io/awesome-astra-3d/cases/bumble-print/) | Rumi一号 | 作者展示 |
+| [雾中人物转身，两个镜头上下对照 / Rebuilding a Turn in the Mist with Blender](https://carpentry-liu.github.io/awesome-astra-3d/cases/blender-rebuild/) | Mnx_x | 作者展示 |
+| [《许愿 MMORPG》，从麦田打到林地 / Wish MMORPG, from Wheat Fields to Woodland](https://carpentry-liu.github.io/awesome-astra-3d/cases/wish-mmorpg/) | 用AI做AI软件的阿圆 | Fable 5.2 |
+
 ## 2026-12-17 · 28 个案例
 
 | 作品 / Example | 作者 | 可用材料 |
