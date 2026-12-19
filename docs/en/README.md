@@ -13,30 +13,30 @@ Explore [3D projects made with GPT-6.3 Astra](https://carpentry-liu.github.io/aw
 </div>
 
 <!-- atlas:summary:start -->
-Updated **2026-12-18 (Asia/Shanghai)** · **841 Astra examples** (177 source / project links, 188 demo links, 501 complete clips) · **64 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
+Updated **2026-12-19 (Asia/Shanghai)** · **891 Astra examples** (189 source / project links, 196 demo links, 513 complete clips) · **65 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
 <!-- atlas:summary:end -->
 
 ## GPT-6.3 Astra · Latest 3D projects
 
-Move the pointer over [a mechanical watch](https://cranefomo.github.io/watch/) to lift its gears out of the case, then [read the prompt](https://github.com/Cranefomo/watch/blob/fb920bcd61a0e88b434e67e4a00d8792b3168912/README.md#prompt). Of the 28 additions on December 18, 26 credit GPT-6.3 Astra.
+Open [AERIS](https://lakenyao.github.io/cloud-city-3d-benchmark/) and select 钟楼 to fly from the floating island to its clock face. The creator used [one prompt](https://github.com/LakenYao/cloud-city-3d-benchmark/blob/677e55f6bd0469934964f9fce699460f94182e9a/PROMPT.md) for five cities. Of the 51 works added on December 19, 49 credit GPT-6.3 Astra.
 
 <!-- atlas:update-previews:start -->
-**Models** · [GPT-6.3 Astra · 151](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63#collection) · [GPT-6.2 Astra · 203](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6#collection)
+**Models** · [GPT-6.3 Astra · 200](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63#collection) · [GPT-6.2 Astra · 203](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6#collection)
 
-**Tool** · [Claude Code · 13](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code#collection)
+**Tool** · [Claude Code · 14](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code#collection)
 
-| [Touch the Watch, a Mechanical Movement Under the Cursor](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cranefomo-watch/) | [Skybound Press](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [A Moon Fishing for a Boat, a Palindrome in One Shot](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/reverse-poem/) |
+| [AERIS, a Clock Tower Above the Clouds](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/aeris-cloud-city/) | [Skybound Press](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [Kowloon Walled City, 1987, from Street to Roof](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/mizugame-kowloon-1987/) |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-18/cranefomo-watch-preview.jpg" width="310" alt="Touch the Watch, a Mechanical Movement Under the Cursor">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cranefomo-watch/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="Skybound Press">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-18/reverse-poem-preview.jpg" width="310" alt="A Moon Fishing for a Boat, a Palindrome in One Shot">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/reverse-poem/) |
-| Cranefomo · [GitHub](https://github.com/Cranefomo/watch/blob/fb920bcd61a0e88b434e67e4a00d8792b3168912/README.md) | Edwin Chen / @cnedwin · [Demo](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | 星尘豆豉 · [Bilibili](https://www.bilibili.com/video/BV1S8UtzKEqw/) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-19/aeris-cloud-city-preview.jpg" width="310" alt="AERIS, a Clock Tower Above the Clouds">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/aeris-cloud-city/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="Skybound Press">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-19/mizugame-kowloon-1987-preview.jpg" width="310" alt="Kowloon Walled City, 1987, from Street to Roof">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/mizugame-kowloon-1987/) |
+| LakenYao · [GitHub](https://github.com/LakenYao/cloud-city-3d-benchmark/blob/677e55f6bd0469934964f9fce699460f94182e9a/README.md) | Edwin Chen / @cnedwin · [Demo](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | MizuGame / @mizugame_22 · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/mizugame-kowloon-1987/#videos) |
 
-| [Miniature Rally, from Diorama to Dirt Track](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ninja-retro-rally/) | [Spring on Luojia Hill, from Cherry Avenue to the Old Library](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/whu-luojia-spring/) | [Sunset Rush, One Coastal Road a Century Apart](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sunset-rush/) |
+| [ASTRA XI, a Kerr Black Hole Above the Sea](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/astra-xi-kerr/) | [Walking into a Snowy Night in Chang’an](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/changan-night/) | [A Sliding PSP Go That Turns into a Clock](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sabraman-psp-go/) |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-18/ninja-retro-rally-preview.jpg" width="310" alt="Miniature Rally, from Diorama to Dirt Track">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ninja-retro-rally/) | [<img src="https://raw.githubusercontent.com/cmol95/WHU-Luojia-Spring/f2e11cec11d13489401842b3601e4ac436f75337/docs/stills/avenue.jpg" width="310" alt="Spring on Luojia Hill, from Cherry Avenue to the Old Library">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/whu-luojia-spring/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-18/sunset-rush-preview.jpg" width="310" alt="Sunset Rush, One Coastal Road a Century Apart">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sunset-rush/) |
-| NinjaCodex / @N1njaCodex · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ninja-retro-rally/#videos) | cmol95 · [GitHub](https://github.com/cmol95/WHU-Luojia-Spring/blob/f2e11cec11d13489401842b3601e4ac436f75337/README.md) | BIVR · [GitHub](https://github.com/bivr-dev/sunset-rush/blob/fcc9514ab51230cf717f5fa01558fc203f975c8f/README.md) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-19/astra-xi-kerr-preview.jpg" width="310" alt="ASTRA XI, a Kerr Black Hole Above the Sea">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/astra-xi-kerr/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-19/changan-night-preview.jpg" width="310" alt="Walking into a Snowy Night in Chang’an">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/changan-night/) | [<img src="https://raw.githubusercontent.com/sabraman/psp-go/b6e41b304b1eb5607a3e8f3a97460aa2875a5a3c/public/preview.jpg" width="310" alt="A Sliding PSP Go That Turns into a Clock">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sabraman-psp-go/) |
+| userpx1 · [GitHub](https://github.com/userpx1/astra-11/blob/d9fc2155ef31e5cf3848c6f75700b6126ef3dda1/README.md) | 最爱椰子水的胖虎 · [Bilibili](https://www.bilibili.com/video/BV1wpUBzQE9q/) | sabraman · [GitHub](https://github.com/sabraman/psp-go/blob/b6e41b304b1eb5607a3e8f3a97460aa2875a5a3c/README.md) |
 <!-- atlas:update-previews:end -->
 
-[All 28 additions on December 18](../catalog/updates.md#2026-12-18--28-个案例) · [5 full X recordings](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-18), 14 Bilibili videos and 9 GitHub projects. Also new in Fable 5.2 · [Wish MMORPG](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/wish-mmorpg/).
+[All 51 additions on December 19](../catalog/updates.md#2026-12-19--51-个案例) · [12 full X recordings](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-19), 27 Bilibili videos and 12 works from GitHub. See [a single-camera volleyball replay](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/napo-volley-replay/) in Fable 5.2.
 
 Comparisons can appear under multiple models. Works with no stated version stay in All Astra. Claude Code entries distinguish production from same-task comparisons.
 
@@ -44,16 +44,16 @@ Comparisons can appear under multiple models. Works with no stated version stay 
 
 ## Website preview
 
-[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](../media/homepage-2026-12-18.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
+[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](../media/homepage-2026-12-19.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
 
 <details>
-<summary>See model filters on desktop and mobile, plus a case page · 2026-12-18</summary>
+<summary>See model filters on desktop and mobile, plus a case page · 2026-12-19</summary>
 
-[![GPT-6.3 Astra](../media/collection-2026-12-18.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
+[![GPT-6.3 Astra](../media/collection-2026-12-19.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
-[![Astra 3D Atlas · Mobile](../media/mobile-2026-12-18.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
+[![Astra 3D Atlas · Mobile](../media/mobile-2026-12-19.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
-[![Touch the Watch · Cranefomo](../media/case-2026-12-18.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cranefomo-watch/)
+[![AERIS · LakenYao](../media/case-2026-12-19.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/aeris-cloud-city/)
 
 </details>
 
@@ -68,10 +68,10 @@ Works submitted or updated through this repository’s issues appear first. Open
 | [Bridge Stress Test](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-bridge-stress-test/) | Ant Games | [Demo](https://antgames.ai/play/bridge-stress-test/) · [Issue #34](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) |
 | [Warship Workshop](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-warship-workshop/) | Ant Games | [Demo](https://antgames.ai/play/warship-workshop/#play) · [Issue #33](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) |
 | [Asia One: A Panoramic Space City from The Three-Body Problem](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/w1379-asia-one-space-city/) | w1379 | [Demo](https://w1379.com/asia-one/) · [Source](https://github.com/w1379/Asia-One) · [Issue #29](https://github.com/carpentry-liu/awesome-astra-3d/issues/29) · [Original](https://www.bilibili.com/video/BV1YtyZzLEpY/) |
-| [Touch the Watch, a Mechanical Movement Under the Cursor](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cranefomo-watch/) | Cranefomo | [Demo](https://cranefomo.github.io/watch/) · [Source](https://github.com/Cranefomo/watch) · [Original](https://github.com/Cranefomo/watch/blob/fb920bcd61a0e88b434e67e4a00d8792b3168912/README.md) |
-| [A Moon Fishing for a Boat, a Palindrome in One Shot](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/reverse-poem/) | 星尘豆豉 | [Original](https://www.bilibili.com/video/BV1S8UtzKEqw/) |
-| [Miniature Rally, from Diorama to Dirt Track](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ninja-retro-rally/) | NinjaCodex / @N1njaCodex | [Original](https://x.com/N1njaCodex/status/2133688336246251807) |
-| [Spring on Luojia Hill, from Cherry Avenue to the Old Library](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/whu-luojia-spring/) | cmol95 | [Source](https://github.com/cmol95/WHU-Luojia-Spring) · [Original](https://github.com/cmol95/WHU-Luojia-Spring/blob/f2e11cec11d13489401842b3601e4ac436f75337/README.md) |
+| [AERIS, a Clock Tower Above the Clouds](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/aeris-cloud-city/) | LakenYao | [Demo](https://lakenyao.github.io/cloud-city-3d-benchmark/) · [Source](https://github.com/LakenYao/cloud-city-3d-benchmark) · [Original](https://github.com/LakenYao/cloud-city-3d-benchmark/blob/677e55f6bd0469934964f9fce699460f94182e9a/README.md) |
+| [Kowloon Walled City, 1987, from Street to Roof](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/mizugame-kowloon-1987/) | MizuGame / @mizugame_22 | [Original](https://x.com/mizugame_22/status/2134093259790221614) |
+| [ASTRA XI, a Kerr Black Hole Above the Sea](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/astra-xi-kerr/) | userpx1 | [Demo](https://userpx1.github.io/astra-11/) · [Source](https://github.com/userpx1/astra-11) · [Original](https://github.com/userpx1/astra-11/blob/d9fc2155ef31e5cf3848c6f75700b6126ef3dda1/README.md) |
+| [Walking into a Snowy Night in Chang’an](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/changan-night/) | 最爱椰子水的胖虎 | [Original](https://www.bilibili.com/video/BV1wpUBzQE9q/) |
 <!-- atlas:latest:end -->
 
 [Full update history →](../catalog/updates.md) · [Maintenance and verification](../maintenance.md)
