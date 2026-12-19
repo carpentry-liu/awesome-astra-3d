@@ -1546,6 +1546,87 @@
       "result": "verified-rendered",
       "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
       "browserEvidence": "点击 Watch run，看到角色沿楼群落下并穿过街道。"
+    },
+    {
+      "id": "aeris-cloud-city",
+      "url": "https://lakenyao.github.io/cloud-city-3d-benchmark/",
+      "status": 200,
+      "observedAt": "2026-12-19",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击钟楼后，镜头移到了星轨钟楼，地标说明随之展开。"
+    },
+    {
+      "id": "astra-xi-kerr",
+      "url": "https://userpx1.github.io/astra-11/",
+      "status": 200,
+      "observedAt": "2026-12-19",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "桌面版已呈现吸积盘、海岸倒影和视角控件。"
+    },
+    {
+      "id": "sabraman-psp-go",
+      "url": "https://pspgo.sabraman.art/",
+      "status": 200,
+      "observedAt": "2026-12-19",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击 Close slider 后滑盖合拢，屏幕切换到时钟。"
+    },
+    {
+      "id": "eustia",
+      "url": "https://zippy-island-t4kj.here.now/",
+      "status": 200,
+      "observedAt": "2026-12-19",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "从牢狱入口进入水渠，按 W 后看见巷道和附近地点指示。"
+    },
+    {
+      "id": "kanat-station",
+      "url": "https://amanboronbaev.github.io/LLMfight/",
+      "status": 200,
+      "observedAt": "2026-12-19",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "已看到山顶站、木结构立面、山谷和路线控件。"
+    },
+    {
+      "id": "napo-volley-replay",
+      "url": "https://napo.github.io/volleyreplay3d/",
+      "status": 200,
+      "observedAt": "2026-12-19",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击 Play 后第一回合开始，球场、球员和触球记录可见。"
+    },
+    {
+      "id": "clos-ardelle",
+      "url": "https://sam1983aing.github.io/clos-ardelle/",
+      "status": 200,
+      "observedAt": "2026-12-19",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "首次载入较慢，等待后已看到酒标、酒瓶、葡萄和酒杯。"
+    },
+    {
+      "id": "trisolaris-departure",
+      "url": "https://freefoxcm.github.io/trisolaris-departure/?lang=zh&ship=20&view=3d",
+      "status": 200,
+      "observedAt": "2026-12-19",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "加载后可见天枢的三维模型、双叉长梁和版本切换栏。"
+    },
+    {
+      "id": "morax-vale-drive",
+      "url": "https://vale-drive.basicdough1.chatgpt.site/",
+      "status": 200,
+      "observedAt": "2026-12-19",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击 Play in Browser，等待资源加载后进入林间停车场，可以看到三辆车和移动提示。"
     }
   ]
 }
