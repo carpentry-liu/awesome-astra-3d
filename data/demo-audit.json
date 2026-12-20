@@ -1690,6 +1690,96 @@
       "result": "verified-rendered",
       "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
       "browserEvidence": "点击 Degauss / Switch，六台显示器与控制台正常显示。"
+    },
+    {
+      "id": "danyiimp-feline-navidad",
+      "url": "https://danyiimp.github.io/astra-worlds-2026-feline-navidad/",
+      "status": 200,
+      "observedAt": "2026-12-20",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "点 Play 进入第一波，画面里可以看到玩家控制的圣诞树。"
+    },
+    {
+      "id": "forbidden-city-night",
+      "url": "https://keyelifeai.github.io/forbidden-city-3d/",
+      "status": 200,
+      "observedAt": "2026-12-20",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击开始游戏后进入月下宫门前的寻宝场景。"
+    },
+    {
+      "id": "ecnu-minhang",
+      "url": "https://2067169120-png.github.io/ECNU-Minhang/",
+      "status": 200,
+      "observedAt": "2026-12-20",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "等资源加载后到达光华门，可切换漫游模式。"
+    },
+    {
+      "id": "danyiimp-kowloon-1989",
+      "url": "https://danyiimp.github.io/astra-worlds-2026-kowloon-1989/r3/?walk",
+      "status": 200,
+      "observedAt": "2026-12-20",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "直接进入步行模式，按 W 走进挂灯笼的雨巷。"
+    },
+    {
+      "id": "webgpu-third",
+      "url": "https://jemius.github.io/zero-axis/",
+      "status": 200,
+      "observedAt": "2026-12-20",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击开始战斗后，可见白色竞技场和红黑机甲。"
+    },
+    {
+      "id": "vib3-dust-arena",
+      "url": "https://iron-maw.vercel.app/",
+      "status": 200,
+      "observedAt": "2026-12-20",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "进入选车页，能看到 SHAKAL 车型、赛道和 START RACE 按钮。"
+    },
+    {
+      "id": "shanghai-school",
+      "url": "https://virtual-shs.github.io/",
+      "status": 200,
+      "observedAt": "2026-12-20",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "进入校园鸟瞰，页面提供骑行、步行和地点检索。"
+    },
+    {
+      "id": "norse-web",
+      "url": "https://val-ccy-heim.surge.sh/",
+      "status": 200,
+      "observedAt": "2026-12-20",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击进入霜河谷后，营地中出现角色和火堆。"
+    },
+    {
+      "id": "ali-mini-room",
+      "url": "https://mini-room.netlify.app/",
+      "status": 200,
+      "observedAt": "2026-12-20",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "选择 Read 后进入夜间读书场景。"
+    },
+    {
+      "id": "porto-sole-town",
+      "url": "https://uestc-nad.github.io/aihubmix-disaster-town/towns/GPT-astra-6.3/",
+      "status": 200,
+      "observedAt": "2026-12-20",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "进入 Astra 版本，点 Earthquake 后查看地震效果。"
     }
   ]
 }
