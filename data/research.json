@@ -28731,6 +28731,608 @@
       "newMediaFiles": 36,
       "newMediaBytes": 1001523590,
       "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-20"
+    },
+    {
+      "observedAt": "2026-12-20",
+      "timezone": "Asia/Shanghai",
+      "round": "evening",
+      "baselineCommit": "6b42fa64fab92da1a19586cf666090874312ec11",
+      "baselineCount": 1057,
+      "resultingCount": 1118,
+      "addedCaseIds": [
+        "danyiimp-feline-navidad",
+        "density-ink-scroll",
+        "forbidden-city-night",
+        "ecnu-minhang",
+        "klaus-flooded-cathedral",
+        "danyiimp-kowloon-1989",
+        "webgpu-third",
+        "vib3-dust-arena",
+        "rage-snowman",
+        "shanghai-school",
+        "mengto-rain-hollow",
+        "norse-web",
+        "ali-mini-room",
+        "porto-sole-town",
+        "kevin-game-emotes",
+        "cyber-room",
+        "vigilia-eclipse",
+        "volley-tactics",
+        "raindrop-whale",
+        "jayas-ketchup",
+        "kaji-cabin-sound",
+        "copper-gorge",
+        "nanjing-pagoda",
+        "suzhou-2009",
+        "shapowei",
+        "hznu-campus",
+        "pest-defense",
+        "tactical-walk-cycle",
+        "keydol-aging",
+        "keydol-face-nine",
+        "promptcat-rail-chase",
+        "screening-lunar-lander",
+        "tactical-warship",
+        "ai-guy-scene",
+        "genesis-array",
+        "god-machine",
+        "elevator-vr180",
+        "way-home",
+        "concorde-sunset",
+        "an225",
+        "blender-spot",
+        "icecream-truck",
+        "hard-surface",
+        "fyt-robot",
+        "winter-village",
+        "wuxia-journey",
+        "guofeng-game",
+        "baixi-city",
+        "cloud-isles",
+        "xirang-line",
+        "cenxiang-rig",
+        "vtuber-reveal",
+        "ice-empress",
+        "medusa-study",
+        "cotton-arena",
+        "vr-town",
+        "starcity-shot",
+        "doctor-tardis",
+        "planet-drive",
+        "nightmare-cg",
+        "steel-works"
+      ],
+      "updatedCaseIds": [
+        "grid-shell"
+      ],
+      "removedCaseIds": [],
+      "observations": [
+        {
+          "id": "danyiimp-feline-navidad",
+          "sourceUrl": "https://github.com/danyiimp/astra-worlds-2026-feline-navidad/blob/c1b6c5c24a5fa6f10e59cc63b1a6d4a109deb139/README.md",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Codex · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "density-ink-scroll",
+          "sourceUrl": "https://x.com/Densitylucky/status/2134576785488793677",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · WebGPU · WebGL 2",
+          "group": "astra"
+        },
+        {
+          "id": "forbidden-city-night",
+          "sourceUrl": "https://github.com/keyelifeai/forbidden-city-3d/blob/1ca0f2432d7fcb746311eef16dc37d0a5f42cf59/README.md",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Blender · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "ecnu-minhang",
+          "sourceUrl": "https://www.bilibili.com/video/BV17NUHzFETp/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Codex · Blender · WebGL 2",
+          "group": "astra"
+        },
+        {
+          "id": "klaus-flooded-cathedral",
+          "sourceUrl": "https://x.com/askKlaus/status/2134611629635485878",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Three.js · GLSL",
+          "group": "astra"
+        },
+        {
+          "id": "danyiimp-kowloon-1989",
+          "sourceUrl": "https://github.com/danyiimp/astra-worlds-2026-kowloon-1989/blob/bdadec1e01311b8b2f71ef8aba7d8794f70856b6/README.md",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "webgpu-third",
+          "sourceUrl": "https://www.bilibili.com/video/BV143UszQEGE/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Three.js · WebGPU · TSL",
+          "group": "astra"
+        },
+        {
+          "id": "vib3-dust-arena",
+          "sourceUrl": "https://x.com/vib3coded/status/2134601915220533466",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Three.js · Rapier · Tripo",
+          "group": "astra"
+        },
+        {
+          "id": "rage-snowman",
+          "sourceUrl": "https://github.com/bwege2/RageOfTheSnowman/blob/63208fe42c96a6a3fdf4a918222cce53929fd015/README.md",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "Claude Fable 5.2 · Claude Opus 5.5 · Three.js",
+          "group": "fable"
+        },
+        {
+          "id": "shanghai-school",
+          "sourceUrl": "https://www.bilibili.com/video/BV1ViUpzoEt7/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Blender · WebGL 2",
+          "group": "astra"
+        },
+        {
+          "id": "mengto-rain-hollow",
+          "sourceUrl": "https://x.com/MengTo/status/2134596906563280927",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Three.js · Muse Video 2",
+          "group": "astra"
+        },
+        {
+          "id": "norse-web",
+          "sourceUrl": "https://www.bilibili.com/video/BV1wZUpzkEpe/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "ali-mini-room",
+          "sourceUrl": "https://github.com/alizhdanov/mini-room/blob/5f67e3f4c58454cfcfb0211b811f6f2b035b62517a6f5f168df3e69aa1be4fbe/README.md",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "porto-sole-town",
+          "sourceUrl": "https://github.com/UESTC-NAD/aihubmix-disaster-town/blob/0eda47be59c77d9ce680c55dae4a97a0635999e6/README.md",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "kevin-game-emotes",
+          "sourceUrl": "https://x.com/kevin_t_ngo/status/2134521729766887537",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Blender · Three.js · Unreal Engine",
+          "group": "astra"
+        },
+        {
+          "id": "cyber-room",
+          "sourceUrl": "https://www.bilibili.com/video/BV1FBUHzqEQv/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "vigilia-eclipse",
+          "sourceUrl": "https://github.com/caosordenadogerencia-crypto/vigilia-do-eclipse/blob/fa757f42af16c2360d53ec0c1b23807f79223f0b/README.md",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Godot",
+          "group": "astra"
+        },
+        {
+          "id": "volley-tactics",
+          "sourceUrl": "https://github.com/mxjjk/JustVolleyball-Tactics/blob/89cb5566d43fcca9c9614465198f9a062177e40a/README.md",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "raindrop-whale",
+          "sourceUrl": "https://www.bilibili.com/video/BV11vUWzjE7Q/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "jayas-ketchup",
+          "sourceUrl": "https://x.com/TimJayas/status/2134611261560402371",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "kaji-cabin-sound",
+          "sourceUrl": "https://x.com/kaji0x/status/2134607751166759243",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "copper-gorge",
+          "sourceUrl": "https://www.bilibili.com/video/BV1rqUHzTEDK/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Houdini · Unreal Engine",
+          "group": "astra"
+        },
+        {
+          "id": "nanjing-pagoda",
+          "sourceUrl": "https://www.bilibili.com/video/BV1ARUpzyEVJ/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "suzhou-2009",
+          "sourceUrl": "https://www.bilibili.com/video/BV1aVUHz9EoU/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "shapowei",
+          "sourceUrl": "https://www.bilibili.com/video/BV1oDUWzKEmb/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "hznu-campus",
+          "sourceUrl": "https://www.bilibili.com/video/BV143UszQEhj/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "pest-defense",
+          "sourceUrl": "https://www.bilibili.com/video/BV1wZUpzkEap/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Godot",
+          "group": "astra"
+        },
+        {
+          "id": "tactical-walk-cycle",
+          "sourceUrl": "https://x.com/MrTacticalX/status/2134370526185312338",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "Claude Fable 5.2",
+          "group": "fable"
+        },
+        {
+          "id": "keydol-aging",
+          "sourceUrl": "https://x.com/keydol123/status/2134405935875371452",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "keydol-face-nine",
+          "sourceUrl": "https://x.com/keydol123/status/2134575323937460709",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "promptcat-rail-chase",
+          "sourceUrl": "https://x.com/pr0mptcat/status/2134606317230731374",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "screening-lunar-lander",
+          "sourceUrl": "https://x.com/AI_Screening/status/2134335519098359820",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "tactical-warship",
+          "sourceUrl": "https://x.com/MrTacticalX/status/2134332788778185146",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "Claude Fable 5.2",
+          "group": "fable"
+        },
+        {
+          "id": "ai-guy-scene",
+          "sourceUrl": "https://x.com/That1AiGuy/status/2134383709994238379",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "genesis-array",
+          "sourceUrl": "https://www.bilibili.com/video/BV1NvUWz7ErQ/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "god-machine",
+          "sourceUrl": "https://www.bilibili.com/video/BV1UxUWzpEev/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Codex · OpenAI ImageGen",
+          "group": "astra"
+        },
+        {
+          "id": "elevator-vr180",
+          "sourceUrl": "https://www.bilibili.com/video/BV19LUWzFERu/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Codex · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "way-home",
+          "sourceUrl": "https://www.bilibili.com/video/BV11YUWzmEfJ/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "concorde-sunset",
+          "sourceUrl": "https://www.bilibili.com/video/BV1fFUHzaE71/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "an225",
+          "sourceUrl": "https://www.bilibili.com/video/BV1VYUpzfEXk/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "blender-spot",
+          "sourceUrl": "https://www.bilibili.com/video/BV1DJUHzUEeA/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "icecream-truck",
+          "sourceUrl": "https://www.bilibili.com/video/BV1BCUHzAEMU/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · SketchUp · MCP",
+          "group": "astra"
+        },
+        {
+          "id": "hard-surface",
+          "sourceUrl": "https://www.bilibili.com/video/BV1q2UHzcEvh/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "fyt-robot",
+          "sourceUrl": "https://www.bilibili.com/video/BV1HFUWz3E16/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "winter-village",
+          "sourceUrl": "https://www.bilibili.com/video/BV1bkUpzXEmU/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · WebGL",
+          "group": "astra"
+        },
+        {
+          "id": "wuxia-journey",
+          "sourceUrl": "https://www.bilibili.com/video/BV1v9UWzPEHT/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · HD-2D",
+          "group": "astra"
+        },
+        {
+          "id": "guofeng-game",
+          "sourceUrl": "https://www.bilibili.com/video/BV1cBUHzqEJh/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "baixi-city",
+          "sourceUrl": "https://www.bilibili.com/video/BV166UHzNEEs/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "cloud-isles",
+          "sourceUrl": "https://www.bilibili.com/video/BV1nFUWz3E8b/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Tripo",
+          "group": "astra"
+        },
+        {
+          "id": "xirang-line",
+          "sourceUrl": "https://www.bilibili.com/video/BV1ZmUWzMEbH/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "cenxiang-rig",
+          "sourceUrl": "https://www.bilibili.com/video/BV1CvUWzjEbd/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "vtuber-reveal",
+          "sourceUrl": "https://www.bilibili.com/video/BV1KxUHz1E1Q/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Blender · Godot",
+          "group": "astra"
+        },
+        {
+          "id": "ice-empress",
+          "sourceUrl": "https://www.bilibili.com/video/BV19VUWzhEYo/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · MMD",
+          "group": "astra"
+        },
+        {
+          "id": "medusa-study",
+          "sourceUrl": "https://www.bilibili.com/video/BV1gpUWzxER4/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "cotton-arena",
+          "sourceUrl": "https://www.bilibili.com/video/BV14KUpz7Edg/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "vr-town",
+          "sourceUrl": "https://www.bilibili.com/video/BV1MyUpzHEGb/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "starcity-shot",
+          "sourceUrl": "https://www.bilibili.com/video/BV1rzUWzCEqE/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "doctor-tardis",
+          "sourceUrl": "https://www.bilibili.com/video/BV15gUHzdEsh/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "planet-drive",
+          "sourceUrl": "https://www.bilibili.com/video/BV1DKULzPEeo/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "nightmare-cg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1EsUpzNEYx/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra · Blender · Codex · Tripo",
+          "group": "astra"
+        },
+        {
+          "id": "steel-works",
+          "sourceUrl": "https://www.bilibili.com/video/BV1aBUpzxEci/",
+          "sourceDate": "2026-12-20",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        }
+      ],
+      "queries": [
+        "GPT-6.3 Astra 3D Blender Three.js Godot Unreal Engine",
+        "GPT-6.3 created:>=2026-12-20T03:00:00Z",
+        "Astra Three.js",
+        "Fable 5.2 3D",
+        "Claude Code 3D",
+        "GPT-Image-2.6 GIF"
+      ],
+      "discoverySources": [
+        "https://lab.finiyang.com/demos.json",
+        "https://madewiththreejs.com/",
+        "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/games.md",
+        "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/3d.md",
+        "https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/README.md",
+        "https://raw.githubusercontent.com/coolbat/awesome-gpt-6-3-astra/main/README.md",
+        "https://raw.githubusercontent.com/yihui-dev/awesome-gpt-astra-6-3/main/README.md",
+        "https://raw.githubusercontent.com/dataelement/awesome-gpt-6.3-astra/main/README.md",
+        "https://www.douyin.com/search/GPT-6.3%20Astra",
+        "https://runblob.io/en/models/chatgpt-image-2-6-gif-sunburst",
+        "https://www.xiaohongshu.com/search_result?keyword=GPT-6.3%20Astra%20Blender",
+        "https://www.segmind.com/%40shrey/gpt-image-2-6",
+        "https://frameloop.ai/research/gpt-image-2-6-vs-2-5-comprehensive-benchmark",
+        "https://fablelist.000ooo.ooo/",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.3+Astra&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+6.3+Blender&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+%E4%B8%89%E7%BB%B4&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+Blender%E5%BB%BA%E6%A8%A1&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Claude+Code+3D&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3+Astra&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.3+Three.js&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=gpt+6.3+3d&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.3+3D%E5%8A%A8%E7%94%BB&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=fable5.2+%E6%B8%B8%E6%88%8F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=astra+%E5%BB%BA%E6%A8%A1&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=gpt+6.3&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=astra6.3&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=gpt+6.3+3d+%E6%B8%B8%E6%88%8F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=gpt6.3+%E5%BB%BA%E6%A8%A1&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.3+Blender&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.3+3D&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=gpt+6.3+%E5%BB%BA%E6%A8%A1&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT+image+GIF&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Fable5.2&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.3+%E8%A7%86%E9%A2%91&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra6.3+3D&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=gpt6.3+%E7%82%AB%E6%8A%80&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT+6.3+unity&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Claude+Fable+5.2&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=gpt-6.3+%E6%A8%A1%E6%8B%9F%E5%99%A8&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3+Astra%E5%8A%A8%E7%94%BB&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-Image+2.6&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.3+%E4%BA%A4%E4%BA%92&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3astra+%E8%BF%98%E5%8E%9F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+6.3+%E5%8A%A8%E7%94%BB&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+6.3+%E8%99%9A%E5%B9%BB&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+6.3+%E5%A4%AA%E7%A9%BA&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3+Astra+%E6%A0%A1%E5%9B%AD&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3+Astra+%E6%A8%A1%E5%9E%8B&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+%E7%9F%AD%E7%89%87&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Codex+6.3+Blender&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra6.3+%E8%BF%98%E5%8E%9F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=gpt6.3+%E7%94%B5%E5%BD%B1&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=gpt6.3+3D+%E7%BD%91%E9%A1%B5&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+6.3+%E8%A7%92%E8%89%B2&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3astra+%E5%90%8C%E4%BA%BA&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3astra+Blender&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3astra+%E7%89%A9%E7%90%86&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3astra+%E5%85%B3%E5%8D%A1&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3astra+UE&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3Astra+ThreeJS&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=astra6.3%E5%BC%80%E5%8F%91&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.3Astra+%E7%9F%AD%E7%89%87&order=pubdate&page=1",
+        "https://github.com/danyiimp/astra-worlds-2026-feline-navidad",
+        "https://github.com/EVEDensity/Density-List",
+        "https://github.com/keyelifeai/forbidden-city-3d",
+        "https://github.com/2067169120-png/ECNU-Minhang",
+        "https://github.com/danyiimp/astra-worlds-2026-kowloon-1989",
+        "https://github.com/Jemius/zero-axis",
+        "https://github.com/bwege2/RageOfTheSnowman",
+        "https://github.com/KevinTan0520/Virtual-SHS",
+        "https://github.com/MengTo/Skills",
+        "https://github.com/alizhdanov/mini-room",
+        "https://github.com/UESTC-NAD/aihubmix-disaster-town",
+        "https://github.com/kevintngo/emotes",
+        "https://github.com/ylty0713/Rainroom",
+        "https://github.com/caosordenadogerencia-crypto/vigilia-do-eclipse",
+        "https://github.com/mxjjk/JustVolleyball-Tactics"
+      ],
+      "notes": [
+        "14 X posts, 39 Bilibili premieres and eight GitHub-first projects, all dated December 20 in Asia/Shanghai. Use the original post date for mixed-source works, and creation date for GitHub-first entries. The second grid shell video is a supplement.",
+        "Cross-checked X oEmbed, public mirrors, media IDs, timestamps and complete playback files. No additional qualifying native GIF or primary work on Xiaohongshu or Douyin was confirmed this round.",
+        "Chrome rendered ten author demos. Excluded a 404 for the standalone ink scroll experience, keeping the author recording, original prompt and HTML. The cathedral toolkit is not the scene source."
+      ],
+      "completeSourceClips": 14,
+      "newGifWorks": 0,
+      "newMediaFiles": 28,
+      "newMediaBytes": 878619544,
+      "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-20-pm"
     }
   ]
 }

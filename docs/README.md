@@ -28,7 +28,7 @@
 
 [桌面首页](media/homepage-2026-12-20.jpg) · [模型筛选](media/collection-2026-12-20.jpg) · [手机布局](media/mobile-2026-12-20.jpg) · [作品详情](media/case-2026-12-20.jpg)
 
-2026-12-20 从 GitHub Pages 生产构建实拍。中英文首页共用四张截图，分享封面与桌面首页图一致。第三方作品权利归原作者。
+2026-12-20 晚间从 GitHub Pages 生产构建实拍，详情图为 danyiimp 的 Feline Navidad。中英文首页共用四张截图，分享封面与桌面首页图一致。第三方作品权利归原作者。
 
 ## 需求与实现
 
