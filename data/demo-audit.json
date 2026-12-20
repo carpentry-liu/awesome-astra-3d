@@ -1627,6 +1627,69 @@
       "result": "verified-rendered",
       "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
       "browserEvidence": "点击 Play in Browser，等待资源加载后进入林间停车场，可以看到三辆车和移动提示。"
+    },
+    {
+      "id": "alesha-fractal-carpet",
+      "url": "https://bench-portal.pages.dev/games/astra-08-carpet-underside/",
+      "status": 200,
+      "observedAt": "2026-12-20",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击 СТАРТ 后，客厅里的花纹翻成立体街巷，能看到桥和红色穹顶。"
+    },
+    {
+      "id": "seu-campus",
+      "url": "https://zxn091651.github.io/seu-spl/explore/?view=walk&spot=grove",
+      "status": 200,
+      "observedAt": "2026-12-20",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "从作者首页进入三维校园，在梧桐树廊看到步行角色、地图和人眼视角切换。"
+    },
+    {
+      "id": "scott-stormwatch",
+      "url": "https://stormwatch.scottsun.io/",
+      "status": 200,
+      "observedAt": "2026-12-20",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "资源加载需要一些时间，点 ENTER 后进入有沙发、仪表台和雪景车窗的座舱。"
+    },
+    {
+      "id": "vib3-combat-bikes",
+      "url": "https://kitewake-chainbreakers.vercel.app/",
+      "status": 200,
+      "observedAt": "2026-12-20",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "按 Enter 后进入赛道，可见对手、速度和实时名次。"
+    },
+    {
+      "id": "saturndec-press-lab",
+      "url": "https://pressitall.pages.dev/",
+      "status": 200,
+      "observedAt": "2026-12-20",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "按住画面后压头下降，汽水罐压扁，页面显示已收集。"
+    },
+    {
+      "id": "ballena-camp",
+      "url": "https://gavilanbe.github.io/la-ballena-alegre/",
+      "status": 200,
+      "observedAt": "2026-12-20",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "从营地入口选择 Paseo libre，打开有编号和地点列表的地图。"
+    },
+    {
+      "id": "alesha-midnight-vhs",
+      "url": "https://bench-portal.pages.dev/games/vhs-crt-arcade-corner-90s/",
+      "status": 200,
+      "observedAt": "2026-12-20",
+      "result": "verified-rendered",
+      "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击 Degauss / Switch，六台显示器与控制台正常显示。"
     }
   ]
 }

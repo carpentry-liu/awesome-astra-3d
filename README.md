@@ -13,30 +13,30 @@
 </div>
 
 <!-- atlas:summary:start -->
-更新于 **2026-12-19（Asia/Shanghai）** · **891** 条 Astra 案例（189 条源码 / 工程、196 个演示入口、513 个完整视频） · **65** 条 Fable 5.2 案例 · **32** 件 GIF 动图 · **12** 条方法参考。
+更新于 **2026-12-20（Asia/Shanghai）** · **948** 条 Astra 案例（197 条源码 / 工程、203 个演示入口、531 个完整视频） · **65** 条 Fable 5.2 案例 · **32** 件 GIF 动图 · **12** 条方法参考。
 <!-- atlas:summary:end -->
 
 ## GPT-6.3 Astra · 最新作品
 
-在[云端之城](https://lakenyao.github.io/cloud-city-3d-benchmark/)里点「钟楼」，镜头会从整座浮岛推到钟面前。作者用[同一份英文提示词](https://github.com/LakenYao/cloud-city-3d-benchmark/blob/677e55f6bd0469934964f9fce699460f94182e9a/PROMPT.md)做了五座城，你可以换个版本看看飞艇停在哪儿。12 月 19 日新增 51 件作品，其中 49 件注明使用 GPT-6.3 Astra。
+小企鹅第一次摸海豹的头，为什么翅尖和头顶之间要留一道缝？对照[《Welcome Home》的三版画面](https://carpentry-liu.github.io/awesome-astra-3d/cases/welcome-home-seal/)和[作者的分镜任务书](https://github.com/randallvollen-boop/welcome-home-ai-cartoon/blob/297bb5d6ff37f3518cc0ce85dba2709de2edf861/briefs/README.md)，再[播放 22 秒无声样片](https://cdn.jsdelivr.net/gh/randallvollen-boop/welcome-home-ai-cartoon@297bb5d6ff37f3518cc0ce85dba2709de2edf861/media/polish.mp4)，看看绒毛怎样填满那一点距离。12 月 20 日新增 57 件作品，其中 55 件注明使用 GPT-6.3 Astra。
 
 <!-- atlas:update-previews:start -->
-**生成模型** · [GPT-6.3 Astra · 200](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63#collection) · [GPT-6.2 Astra · 203](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra6#collection)
+**生成模型** · [GPT-6.3 Astra · 255](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63#collection) · [GPT-6.2 Astra · 204](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra6#collection)
 
-**创作工具** · [Claude Code · 14](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code#collection)
+**创作工具** · [Claude Code · 15](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code#collection)
 
-| [云端之城，从飞艇港望向星轨钟楼](https://carpentry-liu.github.io/awesome-astra-3d/cases/aeris-cloud-city/) | [云上活字局，跟小墨狸印一封信](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [1987 九龙城寨，从霓虹窄巷走到屋顶](https://carpentry-liu.github.io/awesome-astra-3d/cases/mizugame-kowloon-1987/) |
+| [《Welcome Home》，小企鹅的翅尖该停在哪儿](https://carpentry-liu.github.io/awesome-astra-3d/cases/welcome-home-seal/) | [云上活字局，跟小墨狸印一封信](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [墙毯翻面，客厅里长出一座分形城](https://carpentry-liu.github.io/awesome-astra-3d/cases/alesha-fractal-carpet/) |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-19/aeris-cloud-city-preview.jpg" width="310" alt="云端之城，从飞艇港望向星轨钟楼">](https://carpentry-liu.github.io/awesome-astra-3d/cases/aeris-cloud-city/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="云上活字局，跟小墨狸印一封信">](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-19/mizugame-kowloon-1987-preview.jpg" width="310" alt="1987 九龙城寨，从霓虹窄巷走到屋顶">](https://carpentry-liu.github.io/awesome-astra-3d/cases/mizugame-kowloon-1987/) |
-| LakenYao · [GitHub](https://github.com/LakenYao/cloud-city-3d-benchmark/blob/677e55f6bd0469934964f9fce699460f94182e9a/README.md) | Edwin Chen / @cnedwin · [演示](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | MizuGame / @mizugame_22 · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/mizugame-kowloon-1987/#videos) |
+| [<img src="https://raw.githubusercontent.com/randallvollen-boop/welcome-home-ai-cartoon/297bb5d6ff37f3518cc0ce85dba2709de2edf861/media/a1/together.jpg" width="310" alt="《Welcome Home》，小企鹅的翅尖该停在哪儿">](https://carpentry-liu.github.io/awesome-astra-3d/cases/welcome-home-seal/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="云上活字局，跟小墨狸印一封信">](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-20/alesha-fractal-carpet-preview.jpg" width="310" alt="墙毯翻面，客厅里长出一座分形城">](https://carpentry-liu.github.io/awesome-astra-3d/cases/alesha-fractal-carpet/) |
+| Randall Vollen / randallvollen-boop · [GitHub](https://github.com/randallvollen-boop/welcome-home-ai-cartoon/blob/297bb5d6ff37f3518cc0ce85dba2709de2edf861/README.md) | Edwin Chen / @cnedwin · [演示](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | Alexey Fateev / @superalesha · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/alesha-fractal-carpet/#videos) |
 
-| [拖动海岸上空的黑洞，看光环弯向哪边](https://carpentry-liu.github.io/awesome-astra-3d/cases/astra-xi-kerr/) | [岁岁长安，按下 W 走进雪夜](https://carpentry-liu.github.io/awesome-astra-3d/cases/changan-night/) | [合上 PSP Go，掌机就变成了桌钟](https://carpentry-liu.github.io/awesome-astra-3d/cases/sabraman-psp-go/) |
+| [《梧桐之下》，坐一趟穿过东南大学的秋日列车](https://carpentry-liu.github.io/awesome-astra-3d/cases/seu-campus/) | [Stormwatch，在雪原履带车里过一天](https://carpentry-liu.github.io/awesome-astra-3d/cases/scott-stormwatch/) | [从六张夜景参考图拆出东方明珠](https://carpentry-liu.github.io/awesome-astra-3d/cases/shanghai-oriental-pearl/) |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-19/astra-xi-kerr-preview.jpg" width="310" alt="拖动海岸上空的黑洞，看光环弯向哪边">](https://carpentry-liu.github.io/awesome-astra-3d/cases/astra-xi-kerr/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-19/changan-night-preview.jpg" width="310" alt="岁岁长安，按下 W 走进雪夜">](https://carpentry-liu.github.io/awesome-astra-3d/cases/changan-night/) | [<img src="https://raw.githubusercontent.com/sabraman/psp-go/b6e41b304b1eb5607a3e8f3a97460aa2875a5a3c/public/preview.jpg" width="310" alt="合上 PSP Go，掌机就变成了桌钟">](https://carpentry-liu.github.io/awesome-astra-3d/cases/sabraman-psp-go/) |
-| userpx1 · [GitHub](https://github.com/userpx1/astra-11/blob/d9fc2155ef31e5cf3848c6f75700b6126ef3dda1/README.md) | 最爱椰子水的胖虎 · [Bilibili](https://www.bilibili.com/video/BV1wpUBzQE9q/) | sabraman · [GitHub](https://github.com/sabraman/psp-go/blob/b6e41b304b1eb5607a3e8f3a97460aa2875a5a3c/README.md) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-20/seu-campus-preview.jpg" width="310" alt="《梧桐之下》，坐一趟穿过东南大学的秋日列车">](https://carpentry-liu.github.io/awesome-astra-3d/cases/seu-campus/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-20/scott-stormwatch-preview.jpg" width="310" alt="Stormwatch，在雪原履带车里过一天">](https://carpentry-liu.github.io/awesome-astra-3d/cases/scott-stormwatch/) | [<img src="https://raw.githubusercontent.com/zhangsscc99/shanghai-bund-blender/acde2d7a3c465954f68333ff2a0b531609975940/blender/01_oriental_pearl/renders/oriental_pearl_tower_threeq.png" width="310" alt="从六张夜景参考图拆出东方明珠">](https://carpentry-liu.github.io/awesome-astra-3d/cases/shanghai-oriental-pearl/) |
+| 炸鲜奶_Official · [Bilibili](https://www.bilibili.com/video/BV1U7UJzGErm/) | Scott / @scottstts · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/scott-stormwatch/#videos) | zhangsscc99 · [GitHub](https://github.com/zhangsscc99/shanghai-bund-blender/blob/acde2d7a3c465954f68333ff2a0b531609975940/README.md) |
 <!-- atlas:update-previews:end -->
 
-[12 月 19 日全部 51 件新作](docs/catalog/updates.md#2026-12-19--51-个案例) · [12 段完整 X 录像](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-19)、27 条 B 站视频和 12 件从 GitHub 收录的作品。Fable 5.2 分区新增[单机位排球回放](https://carpentry-liu.github.io/awesome-astra-3d/cases/napo-volley-replay/)。
+[12 月 20 日全部 57 件新作](docs/catalog/updates.md#2026-12-20--57-个案例) · [18 段完整 X 录像](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-20)、32 条 B 站视频和 7 件从 GitHub 收录的作品。试试在[东南大学梧桐树廊](https://carpentry-liu.github.io/awesome-astra-3d/cases/seu-campus/)步行，或者[把一罐汽水压扁](https://carpentry-liu.github.io/awesome-astra-3d/cases/saturndec-press-lab/)。也可以看 [6.2 Astra 的福斯桥列车短片](https://cdn.jsdelivr.net/gh/yunwoong7/north-british-express@58c2c0281e6ae46996b470ba408644efcb77836b/film/north-british-express-readme.mp4)。
 
 同题对照可出现在多个模型中，未标明版本的 Astra 作品保留在全系列里。Claude Code 按作者披露的使用方式区分「参与制作」与「同题对照」。
 
@@ -44,16 +44,16 @@
 
 ## 网站实拍
 
-[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](docs/media/homepage-2026-12-19.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
+[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](docs/media/homepage-2026-12-20.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
 
 <details>
-<summary>查看桌面、手机端的模型筛选与作品详情 · 2026-12-19</summary>
+<summary>查看桌面、手机端的模型筛选与作品详情 · 2026-12-20</summary>
 
-[![GPT-6.3 Astra](docs/media/collection-2026-12-19.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
+[![GPT-6.3 Astra](docs/media/collection-2026-12-20.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
 
-[![Astra 3D Atlas · Mobile](docs/media/mobile-2026-12-19.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
+[![Astra 3D Atlas · Mobile](docs/media/mobile-2026-12-20.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
 
-[![云端之城 · LakenYao](docs/media/case-2026-12-19.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/aeris-cloud-city/)
+[![Welcome Home · Randall Vollen](docs/media/case-2026-12-20.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/welcome-home-seal/)
 
 </details>
 
@@ -68,10 +68,10 @@
 | [桥梁压力测试](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-bridge-stress-test/) | Ant Games | [演示](https://antgames.ai/zh/play/bridge-stress-test/) · [Issue #34](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) |
 | [战舰工坊](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-warship-workshop/) | Ant Games | [演示](https://antgames.ai/zh/play/warship-workshop/#play) · [Issue #33](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) |
 | [亚洲一号：圆筒太空城全景](https://carpentry-liu.github.io/awesome-astra-3d/cases/w1379-asia-one-space-city/) | w1379 | [演示](https://w1379.com/asia-one/) · [源码](https://github.com/w1379/Asia-One) · [Issue #29](https://github.com/carpentry-liu/awesome-astra-3d/issues/29) · [原始来源](https://www.bilibili.com/video/BV1YtyZzLEpY/) |
-| [云端之城，从飞艇港望向星轨钟楼](https://carpentry-liu.github.io/awesome-astra-3d/cases/aeris-cloud-city/) | LakenYao | [演示](https://lakenyao.github.io/cloud-city-3d-benchmark/) · [源码](https://github.com/LakenYao/cloud-city-3d-benchmark) · [原始来源](https://github.com/LakenYao/cloud-city-3d-benchmark/blob/677e55f6bd0469934964f9fce699460f94182e9a/README.md) |
-| [1987 九龙城寨，从霓虹窄巷走到屋顶](https://carpentry-liu.github.io/awesome-astra-3d/cases/mizugame-kowloon-1987/) | MizuGame / @mizugame_22 | [原始来源](https://x.com/mizugame_22/status/2134093259790221614) |
-| [拖动海岸上空的黑洞，看光环弯向哪边](https://carpentry-liu.github.io/awesome-astra-3d/cases/astra-xi-kerr/) | userpx1 | [演示](https://userpx1.github.io/astra-11/) · [源码](https://github.com/userpx1/astra-11) · [原始来源](https://github.com/userpx1/astra-11/blob/d9fc2155ef31e5cf3848c6f75700b6126ef3dda1/README.md) |
-| [岁岁长安，按下 W 走进雪夜](https://carpentry-liu.github.io/awesome-astra-3d/cases/changan-night/) | 最爱椰子水的胖虎 | [原始来源](https://www.bilibili.com/video/BV1wpUBzQE9q/) |
+| [《Welcome Home》，小企鹅的翅尖该停在哪儿](https://carpentry-liu.github.io/awesome-astra-3d/cases/welcome-home-seal/) | Randall Vollen / randallvollen-boop | [源码](https://github.com/randallvollen-boop/welcome-home-ai-cartoon) · [原始来源](https://github.com/randallvollen-boop/welcome-home-ai-cartoon/blob/297bb5d6ff37f3518cc0ce85dba2709de2edf861/README.md) |
+| [墙毯翻面，客厅里长出一座分形城](https://carpentry-liu.github.io/awesome-astra-3d/cases/alesha-fractal-carpet/) | Alexey Fateev / @superalesha | [演示](https://bench-portal.pages.dev/games/astra-08-carpet-underside/) · [原始来源](https://x.com/superalesha/status/2134489159956124086) |
+| [《梧桐之下》，坐一趟穿过东南大学的秋日列车](https://carpentry-liu.github.io/awesome-astra-3d/cases/seu-campus/) | 炸鲜奶_Official | [演示](https://zxn091651.github.io/seu-spl/explore/?view=walk&spot=grove) · [源码](https://github.com/zxn091651/seu-spl) · [原始来源](https://www.bilibili.com/video/BV1U7UJzGErm/) |
+| [Stormwatch，在雪原履带车里过一天](https://carpentry-liu.github.io/awesome-astra-3d/cases/scott-stormwatch/) | Scott / @scottstts | [演示](https://stormwatch.scottsun.io/) · [原始来源](https://x.com/scottstts/status/2134406674009989515) |
 <!-- atlas:latest:end -->
 
 [完整更新目录 →](docs/catalog/updates.md) · [维护与核查说明](docs/maintenance.md)
