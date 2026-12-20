@@ -13,30 +13,30 @@ Explore [3D projects made with GPT-6.3 Astra](https://carpentry-liu.github.io/aw
 </div>
 
 <!-- atlas:summary:start -->
-Updated **2026-12-19 (Asia/Shanghai)** · **891 Astra examples** (189 source / project links, 196 demo links, 513 complete clips) · **65 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
+Updated **2026-12-20 (Asia/Shanghai)** · **948 Astra examples** (197 source / project links, 203 demo links, 531 complete clips) · **65 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
 <!-- atlas:summary:end -->
 
 ## GPT-6.3 Astra · Latest 3D projects
 
-Open [AERIS](https://lakenyao.github.io/cloud-city-3d-benchmark/) and select 钟楼 to fly from the floating island to its clock face. The creator used [one prompt](https://github.com/LakenYao/cloud-city-3d-benchmark/blob/677e55f6bd0469934964f9fce699460f94182e9a/PROMPT.md) for five cities. Of the 51 works added on December 19, 49 credit GPT-6.3 Astra.
+Why does the penguin’s flipper stop just short of the seal’s head? Compare [three passes of the same frame in Welcome Home](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/welcome-home-seal/) with [the production briefs](https://github.com/randallvollen-boop/welcome-home-ai-cartoon/blob/297bb5d6ff37f3518cc0ce85dba2709de2edf861/briefs/README.md) and [watch the fur close the gap in the 22-second silent preview](https://cdn.jsdelivr.net/gh/randallvollen-boop/welcome-home-ai-cartoon@297bb5d6ff37f3518cc0ce85dba2709de2edf861/media/polish.mp4). Of 57 works added on December 20, 55 credit GPT-6.3 Astra.
 
 <!-- atlas:update-previews:start -->
-**Models** · [GPT-6.3 Astra · 200](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63#collection) · [GPT-6.2 Astra · 203](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6#collection)
+**Models** · [GPT-6.3 Astra · 255](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63#collection) · [GPT-6.2 Astra · 204](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6#collection)
 
-**Tool** · [Claude Code · 14](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code#collection)
+**Tool** · [Claude Code · 15](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code#collection)
 
-| [AERIS, a Clock Tower Above the Clouds](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/aeris-cloud-city/) | [Skybound Press](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [Kowloon Walled City, 1987, from Street to Roof](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/mizugame-kowloon-1987/) |
+| [Welcome Home, A Flipper’s Width Away](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/welcome-home-seal/) | [Skybound Press](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [A Fractal City Behind the Carpet](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/alesha-fractal-carpet/) |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-19/aeris-cloud-city-preview.jpg" width="310" alt="AERIS, a Clock Tower Above the Clouds">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/aeris-cloud-city/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="Skybound Press">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-19/mizugame-kowloon-1987-preview.jpg" width="310" alt="Kowloon Walled City, 1987, from Street to Roof">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/mizugame-kowloon-1987/) |
-| LakenYao · [GitHub](https://github.com/LakenYao/cloud-city-3d-benchmark/blob/677e55f6bd0469934964f9fce699460f94182e9a/README.md) | Edwin Chen / @cnedwin · [Demo](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | MizuGame / @mizugame_22 · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/mizugame-kowloon-1987/#videos) |
+| [<img src="https://raw.githubusercontent.com/randallvollen-boop/welcome-home-ai-cartoon/297bb5d6ff37f3518cc0ce85dba2709de2edf861/media/a1/together.jpg" width="310" alt="Welcome Home, A Flipper’s Width Away">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/welcome-home-seal/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="Skybound Press">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-20/alesha-fractal-carpet-preview.jpg" width="310" alt="A Fractal City Behind the Carpet">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/alesha-fractal-carpet/) |
+| Randall Vollen / randallvollen-boop · [GitHub](https://github.com/randallvollen-boop/welcome-home-ai-cartoon/blob/297bb5d6ff37f3518cc0ce85dba2709de2edf861/README.md) | Edwin Chen / @cnedwin · [Demo](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | Alexey Fateev / @superalesha · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/alesha-fractal-carpet/#videos) |
 
-| [ASTRA XI, a Kerr Black Hole Above the Sea](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/astra-xi-kerr/) | [Walking into a Snowy Night in Chang’an](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/changan-night/) | [A Sliding PSP Go That Turns into a Clock](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sabraman-psp-go/) |
+| [Beneath the Plane Trees at Southeast University](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/seu-campus/) | [Stormwatch, A Home on Tracks](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/scott-stormwatch/) | [The Oriental Pearl Tower, One Asset at a Time](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/shanghai-oriental-pearl/) |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-19/astra-xi-kerr-preview.jpg" width="310" alt="ASTRA XI, a Kerr Black Hole Above the Sea">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/astra-xi-kerr/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-19/changan-night-preview.jpg" width="310" alt="Walking into a Snowy Night in Chang’an">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/changan-night/) | [<img src="https://raw.githubusercontent.com/sabraman/psp-go/b6e41b304b1eb5607a3e8f3a97460aa2875a5a3c/public/preview.jpg" width="310" alt="A Sliding PSP Go That Turns into a Clock">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sabraman-psp-go/) |
-| userpx1 · [GitHub](https://github.com/userpx1/astra-11/blob/d9fc2155ef31e5cf3848c6f75700b6126ef3dda1/README.md) | 最爱椰子水的胖虎 · [Bilibili](https://www.bilibili.com/video/BV1wpUBzQE9q/) | sabraman · [GitHub](https://github.com/sabraman/psp-go/blob/b6e41b304b1eb5607a3e8f3a97460aa2875a5a3c/README.md) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-20/seu-campus-preview.jpg" width="310" alt="Beneath the Plane Trees at Southeast University">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/seu-campus/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-20/scott-stormwatch-preview.jpg" width="310" alt="Stormwatch, A Home on Tracks">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/scott-stormwatch/) | [<img src="https://raw.githubusercontent.com/zhangsscc99/shanghai-bund-blender/acde2d7a3c465954f68333ff2a0b531609975940/blender/01_oriental_pearl/renders/oriental_pearl_tower_threeq.png" width="310" alt="The Oriental Pearl Tower, One Asset at a Time">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/shanghai-oriental-pearl/) |
+| 炸鲜奶_Official · [Bilibili](https://www.bilibili.com/video/BV1U7UJzGErm/) | Scott / @scottstts · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/scott-stormwatch/#videos) | zhangsscc99 · [GitHub](https://github.com/zhangsscc99/shanghai-bund-blender/blob/acde2d7a3c465954f68333ff2a0b531609975940/README.md) |
 <!-- atlas:update-previews:end -->
 
-[All 51 additions on December 19](../catalog/updates.md#2026-12-19--51-个案例) · [12 full X recordings](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-19), 27 Bilibili videos and 12 works from GitHub. See [a single-camera volleyball replay](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/napo-volley-replay/) in Fable 5.2.
+[All 57 additions on December 20](../catalog/updates.md#2026-12-20--57-个案例) · [18 full X recordings](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-20), 32 Bilibili videos and 7 works from GitHub. [Walk under the plane trees at Southeast University](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/seu-campus/) or [crush a soda can](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/saturndec-press-lab/). Watch [a 32-second film of the Forth Bridge made with Astra 6.2](https://cdn.jsdelivr.net/gh/yunwoong7/north-british-express@58c2c0281e6ae46996b470ba408644efcb77836b/film/north-british-express-readme.mp4).
 
 Comparisons can appear under multiple models. Works with no stated version stay in All Astra. Claude Code entries distinguish production from same-task comparisons.
 
@@ -44,16 +44,16 @@ Comparisons can appear under multiple models. Works with no stated version stay 
 
 ## Website preview
 
-[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](../media/homepage-2026-12-19.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
+[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](../media/homepage-2026-12-20.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
 
 <details>
-<summary>See model filters on desktop and mobile, plus a case page · 2026-12-19</summary>
+<summary>See model filters on desktop and mobile, plus a case page · 2026-12-20</summary>
 
-[![GPT-6.3 Astra](../media/collection-2026-12-19.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
+[![GPT-6.3 Astra](../media/collection-2026-12-20.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
-[![Astra 3D Atlas · Mobile](../media/mobile-2026-12-19.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
+[![Astra 3D Atlas · Mobile](../media/mobile-2026-12-20.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
-[![AERIS · LakenYao](../media/case-2026-12-19.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/aeris-cloud-city/)
+[![Welcome Home · Randall Vollen](../media/case-2026-12-20.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/welcome-home-seal/)
 
 </details>
 
@@ -68,10 +68,10 @@ Works submitted or updated through this repository’s issues appear first. Open
 | [Bridge Stress Test](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-bridge-stress-test/) | Ant Games | [Demo](https://antgames.ai/play/bridge-stress-test/) · [Issue #34](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) |
 | [Warship Workshop](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-warship-workshop/) | Ant Games | [Demo](https://antgames.ai/play/warship-workshop/#play) · [Issue #33](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) |
 | [Asia One: A Panoramic Space City from The Three-Body Problem](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/w1379-asia-one-space-city/) | w1379 | [Demo](https://w1379.com/asia-one/) · [Source](https://github.com/w1379/Asia-One) · [Issue #29](https://github.com/carpentry-liu/awesome-astra-3d/issues/29) · [Original](https://www.bilibili.com/video/BV1YtyZzLEpY/) |
-| [AERIS, a Clock Tower Above the Clouds](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/aeris-cloud-city/) | LakenYao | [Demo](https://lakenyao.github.io/cloud-city-3d-benchmark/) · [Source](https://github.com/LakenYao/cloud-city-3d-benchmark) · [Original](https://github.com/LakenYao/cloud-city-3d-benchmark/blob/677e55f6bd0469934964f9fce699460f94182e9a/README.md) |
-| [Kowloon Walled City, 1987, from Street to Roof](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/mizugame-kowloon-1987/) | MizuGame / @mizugame_22 | [Original](https://x.com/mizugame_22/status/2134093259790221614) |
-| [ASTRA XI, a Kerr Black Hole Above the Sea](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/astra-xi-kerr/) | userpx1 | [Demo](https://userpx1.github.io/astra-11/) · [Source](https://github.com/userpx1/astra-11) · [Original](https://github.com/userpx1/astra-11/blob/d9fc2155ef31e5cf3848c6f75700b6126ef3dda1/README.md) |
-| [Walking into a Snowy Night in Chang’an](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/changan-night/) | 最爱椰子水的胖虎 | [Original](https://www.bilibili.com/video/BV1wpUBzQE9q/) |
+| [Welcome Home, A Flipper’s Width Away](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/welcome-home-seal/) | Randall Vollen / randallvollen-boop | [Source](https://github.com/randallvollen-boop/welcome-home-ai-cartoon) · [Original](https://github.com/randallvollen-boop/welcome-home-ai-cartoon/blob/297bb5d6ff37f3518cc0ce85dba2709de2edf861/README.md) |
+| [A Fractal City Behind the Carpet](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/alesha-fractal-carpet/) | Alexey Fateev / @superalesha | [Demo](https://bench-portal.pages.dev/games/astra-08-carpet-underside/) · [Original](https://x.com/superalesha/status/2134489159956124086) |
+| [Beneath the Plane Trees at Southeast University](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/seu-campus/) | 炸鲜奶_Official | [Demo](https://zxn091651.github.io/seu-spl/explore/?view=walk&spot=grove) · [Source](https://github.com/zxn091651/seu-spl) · [Original](https://www.bilibili.com/video/BV1U7UJzGErm/) |
+| [Stormwatch, A Home on Tracks](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/scott-stormwatch/) | Scott / @scottstts | [Demo](https://stormwatch.scottsun.io/) · [Original](https://x.com/scottstts/status/2134406674009989515) |
 <!-- atlas:latest:end -->
 
 [Full update history →](../catalog/updates.md) · [Maintenance and verification](../maintenance.md)
