@@ -1780,6 +1780,114 @@
       "result": "verified-rendered",
       "scope": "Chrome. Confirmed the 3D scene visually. No complete playthrough or independent build.",
       "browserEvidence": "进入 Astra 版本，点 Earthquake 后查看地震效果。"
+    },
+    {
+      "id": "hole-in-sun",
+      "url": "https://a-hole-in-the-sun.vercel.app/",
+      "status": 200,
+      "observedAt": "2026-12-21",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or storyboard visually. No complete playthrough or independent build.",
+      "browserEvidence": "拖动可拨开鸟群。点 Starling 后实测可查看单只椋鸟的羽毛。"
+    },
+    {
+      "id": "wuyin-shanmen",
+      "url": "https://wuyin-shanmen.op7418.chatgpt.site/",
+      "status": 200,
+      "observedAt": "2026-12-21",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or storyboard visually. No complete playthrough or independent build.",
+      "browserEvidence": "实测点击提剑入山进入五档难度选择。"
+    },
+    {
+      "id": "flying-stars-sundial",
+      "url": "https://yiksze.github.io/flying-stars-3d/",
+      "status": 200,
+      "observedAt": "2026-12-21",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or storyboard visually. No complete playthrough or independent build.",
+      "browserEvidence": "作者提供九张可切换的剧照和模型索引。已从 S22 切到 S23 观察日晷的三道影子。"
+    },
+    {
+      "id": "vib3-airship",
+      "url": "https://sky-raiders-metal-storm-hd.vercel.app/",
+      "status": 200,
+      "observedAt": "2026-12-21",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or storyboard visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击 TAKE OFF 后进入第一关，已看到飞机和任务目标。"
+    },
+    {
+      "id": "sagrada-atelier",
+      "url": "https://sagrada-bricks.vercel.app/atelier.html",
+      "status": 200,
+      "observedAt": "2026-12-21",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or storyboard visually. No complete playthrough or independent build.",
+      "browserEvidence": "直达 Atelier 版本，实测能看到亮灯的教堂、拼装章节及 12,060 件的计数。"
+    },
+    {
+      "id": "pplx-snowmobile",
+      "url": "https://snowmobile.pplx.app/",
+      "status": 200,
+      "observedAt": "2026-12-21",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or storyboard visually. No complete playthrough or independent build.",
+      "browserEvidence": "等待加载完成，选择 AURORA 后点击 START RIDE，已进入雪坡并观察到距离变化。"
+    },
+    {
+      "id": "heart-grove",
+      "url": "https://heartgrove.vercel.app/",
+      "status": 200,
+      "observedAt": "2026-12-21",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or storyboard visually. No complete playthrough or independent build.",
+      "browserEvidence": "点 Begin journey 进入晨雾中的花园，看到点灯任务。"
+    },
+    {
+      "id": "cytology-unit",
+      "url": "https://arboledaleon.github.io/unidad-citologia/",
+      "status": 200,
+      "observedAt": "2026-12-21",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or storyboard visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击 Maqueta 进入标注房间编号的楼层模型。"
+    },
+    {
+      "id": "alesha-bathysphere",
+      "url": "https://bench-portal.pages.dev/games/bioluminescent-abyss-bathysphere/",
+      "status": 200,
+      "observedAt": "2026-12-21",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or storyboard visually. No complete playthrough or independent build.",
+      "browserEvidence": "实测进入深海场景并触发 Sonar ping。"
+    },
+    {
+      "id": "undertow-piano",
+      "url": "https://undertow-piano.vercel.app/",
+      "status": 200,
+      "observedAt": "2026-12-21",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or storyboard visually. No complete playthrough or independent build.",
+      "browserEvidence": "进入水下琴键界面，点击 Concert 能查看演奏曲目。"
+    },
+    {
+      "id": "alesha-orbit-blocks",
+      "url": "https://bench-portal.pages.dev/games/astra-01-panelki-ring/",
+      "status": 200,
+      "observedAt": "2026-12-21",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or storyboard visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击 Старт 后从雪地小区开始播放实时场景。"
+    },
+    {
+      "id": "gremlin-dungeon",
+      "url": "https://ossaria-ii-wings-of-dusk.tokengremlin.chatgpt.site/",
+      "status": 200,
+      "observedAt": "2026-12-21",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or storyboard visually. No complete playthrough or independent build.",
+      "browserEvidence": "首次加载需要等待。已进入 Vesper Abbey 第一波战斗。"
     }
   ]
 }

@@ -4,6 +4,72 @@
 
 根据 [案例数据](../../data/cases.json) 按收录日期排列。作品首次发布日期可能更早。
 
+## 2026-12-21 · 61 个案例
+
+| 作品 / Example | 作者 | 可用材料 |
+| --- | --- | --- |
+| [拨开 6,144 只椋鸟，光从鸟群中穿过 / A Hole in the Sun, Parting 6,144 Starlings](https://carpentry-liu.github.io/awesome-astra-3d/cases/hole-in-sun/) | Will Decker / will-decker | 源码 / 工程 · 演示入口 |
+| [雾隐山门，提剑走进苍梧的月夜 / Gate of Mists, A Moonlit Ascent](https://carpentry-liu.github.io/awesome-astra-3d/cases/wuyin-shanmen/) | 歸藏(guizang.ai) / @op7418 | 演示入口 · 完整视频 |
+| [飞星纪，三颗太阳下的日晷怎么报时 / Flying Stars, Reading a Sundial Under Three Suns](https://carpentry-liu.github.io/awesome-astra-3d/cases/flying-stars-sundial/) | 梁亦诗 / yiksze | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [大明宫的檐与柱，拆开一攒 44 件铺作 / Daming Palace, Inside a 44-Piece Bracket Set](https://carpentry-liu.github.io/awesome-astra-3d/cases/daming-palace/) | 三顾游研室 | 作者展示 |
+| [Sky Raiders，贴着海面迎战钢铁飞艇 / Sky Raiders, Metal Storm HD](https://carpentry-liu.github.io/awesome-astra-3d/cases/vib3-airship/) | Vib3Coded / @vib3coded | 演示入口 · 完整视频 · 提示词 / 过程 |
+| [圣家堂的 12,060 块积木，换一套灯光会怎样 / Sagrada Família, A New Light on 12,060 Bricks](https://carpentry-liu.github.io/awesome-astra-3d/cases/sagrada-atelier/) | thatsavant | 源码 / 工程 · 演示入口 |
+| [Whitefall，在极光下骑雪地摩托 / Whitefall, A Snowmobile Ride Under the Aurora](https://carpentry-liu.github.io/awesome-astra-3d/cases/pplx-snowmobile/) | Aravind Srinivas / @AravSrinivas | 演示入口 · 完整视频 · Fable 5.2 |
+| [Heart Grove，点亮雾里的第一盏灯 / Heart Grove, A Lantern in the Mist](https://carpentry-liu.github.io/awesome-astra-3d/cases/heart-grove/) | Burconsult | 源码 / 工程 · 演示入口 |
+| [从一份 YAML 走进一层门诊楼 / A Clinical Floor Plan Built From One YAML File](https://carpentry-liu.github.io/awesome-astra-3d/cases/cytology-unit/) | arboledaLeon | 源码 / 工程 · 演示入口 · Fable 5.2 |
+| [智子，三分钟里把粒子展开成一颗星球 / Sophon, Unfolding a Particle Across a Planet](https://carpentry-liu.github.io/awesome-astra-3d/cases/sophon-factory/) | 机智の小尼玛 | 作者展示 |
+| [穿过加拉塔塔的拱窗，飞向金角湾 / One FPV Loop Through Galata Tower](https://carpentry-liu.github.io/awesome-astra-3d/cases/galata-fpv/) | ogulcanodemis | 源码 / 工程 · 提示词 / 过程 |
+| [下潜四千米，在舷窗外点亮水母 / Bioluminescent Abyss, Four Kilometers Down](https://carpentry-liu.github.io/awesome-astra-3d/cases/alesha-bathysphere/) | Alexey Fateev / @superalesha | 演示入口 · 完整视频 |
+| [Undertow，一架记得上个乐句的钢琴 / Undertow, A Piano That Remembers a Phrase](https://carpentry-liu.github.io/awesome-astra-3d/cases/undertow-piano/) | thatsavant | 源码 / 工程 · 演示入口 |
+| [从零长出圣托里尼，四个模型并排搭岛 / Four Voxel Builds of Santorini](https://carpentry-liu.github.io/awesome-astra-3d/cases/santorini-compare/) | oh-ashen-one | 源码 / 工程 · 提示词 / 过程 |
+| [同一个后空翻，两套物理引擎落地时差在哪 / A Backflip Across Two Physics Engines](https://carpentry-liu.github.io/awesome-astra-3d/cases/better-mujoco/) | danialhasan | 源码 / 工程 · 提示词 / 过程 |
+| [绕到登月照片背后，看看是谁按下快门 / Behind the Camera on Apollo 11](https://carpentry-liu.github.io/awesome-astra-3d/cases/mizugame-apollo/) | MizuGame / @mizugame_22 | 完整视频 |
+| [从雪地小区拉远，楼群弯成一圈太空城 / A Snowy Courtyard Becomes an Orbital Ring](https://carpentry-liu.github.io/awesome-astra-3d/cases/alesha-orbit-blocks/) | Alexey Fateev / @superalesha | 演示入口 · 完整视频 |
+| [雨夜洗衣店，绕到招牌背后 / A Laundromat on a Rainy Night](https://carpentry-liu.github.io/awesome-astra-3d/cases/cfeng-laundromat/) | CF长风 / @cfenghub | 完整视频 |
+| [同一节地铁车厢，去掉贴图再看一次 / A Subway Car Before and After the Blender Brief](https://carpentry-liu.github.io/awesome-astra-3d/cases/semichenkko-subway/) | Semichenko / @semichenkko | 完整视频 · 提示词 / 过程 |
+| [同一名飞行员，Blender 和 Three.js 各做一次 / One Pilot in Blender and Three.js](https://carpentry-liu.github.io/awesome-astra-3d/cases/shmopix-pilot/) | shmopix / @shmopixbzn | 完整视频 |
+| [湖底休息室，壁炉旁的窗外有东西游过 / A Common Room Beneath the Lake](https://carpentry-liu.github.io/awesome-astra-3d/cases/max-common-room/) | Max / @maxt3chno | 完整视频 |
+| [从挑魔杖到念出第一道咒语 / From Choosing a Wand to Casting a Spell](https://carpentry-liu.github.io/awesome-astra-3d/cases/sot-wand/) | Sotiris Kaniras / @itssotsot | 完整视频 |
+| [Ossaria II，修道院里的第一波来客 / Ossaria II, Wings of Dusk](https://carpentry-liu.github.io/awesome-astra-3d/cases/gremlin-dungeon/) | Token Gremlin / @TokenGremlin | 演示入口 · 完整视频 |
+| [吊起一条鱼，旁边的螃蟹也在等 / A Fishing Shack and a Crab With Other Plans](https://carpentry-liu.github.io/awesome-astra-3d/cases/shaya-fishing/) | Serik / @sshayahmet | 完整视频 |
+| [冰面上的狼群，贴着倒影追过去 / Arctic Wolves Across a Frozen Lake](https://carpentry-liu.github.io/awesome-astra-3d/cases/camper-arctic/) | camper 🦎🎣 / @camperaigg | 完整视频 |
+| [同一块冰，两种雕刻过程 / Two Takes on an Ice Sculpture](https://carpentry-liu.github.io/awesome-astra-3d/cases/ninja-ice/) | NinjaCodex / @N1njaCodex | 完整视频 |
+| [粉色水鸟起飞，三版滩涂并排看 / Copper Wings of the Floodplain](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-floodplain/) | Tony / @EnvolDev | 完整视频 |
+| [虚拟头像转到侧面，张嘴时哪里会变形 / A Virtual Avatar From the Side and Above](https://carpentry-liu.github.io/awesome-astra-3d/cases/hajime-ponpon/) | ついはじめ \| Hajime Tsui / @hajimetwi3 | 完整视频 |
+| [掌心里的星球长出第一艘飞船 / A Planet and Its First Spaceship](https://carpentry-liu.github.io/awesome-astra-3d/cases/keydol-starship/) | Harry Jackson / @keydol123 | 完整视频 |
+| [换个内壁曲线，水滴还会溅回来吗 / Splashback Across 48 Bowl Profiles](https://carpentry-liu.github.io/awesome-astra-3d/cases/misat-fluid/) | Misato / @misat0x | 完整视频 |
+| [跑车冲出云层，两场空中追逐 / Two Cars in a Race Above the Clouds](https://carpentry-liu.github.io/awesome-astra-3d/cases/promptcat-dec21/) | PromptCat / @pr0mptcat | 完整视频 |
+| [阿斯加德竞技场，落锤前的一道闪电 / A Thunder Strike in Asgard](https://carpentry-liu.github.io/awesome-astra-3d/cases/aniket-asgard/) | Aniket J / @aniketjart | 完整视频 |
+| [奔跑的老虎，四肢什么时候离地 / A Tiger at Full Stride](https://carpentry-liu.github.io/awesome-astra-3d/cases/screening-contest/) | Pranav Reddy / @AI_Screening | 完整视频 |
+| [圣诞夜的玩具桌，走进水晶球里过节 / Inside a Christmas Snow Globe](https://carpentry-liu.github.io/awesome-astra-3d/cases/toy-snowglobe/) | 小龟龟吃愤怒野猪 | 作者展示 |
+| [星潮之门，海边一座会发光的舞台 / Stargate, A Seaside Festival Stage](https://carpentry-liu.github.io/awesome-astra-3d/cases/seaside-stage/) | yuanyuangong | 作者展示 |
+| [贴着轮胎看一辆 F1 赛车驶过湿滑赛道 / An F1 Car on a Rain-Soaked Track](https://carpentry-liu.github.io/awesome-astra-3d/cases/f1-workshop/) | 神奇的逗绊酱 | 作者展示 |
+| [坐进驾驶室，沿城市街道开一班公交 / A City Bus From the Driver’s Seat](https://carpentry-liu.github.io/awesome-astra-3d/cases/bus-sim/) | 芋头202332 | 作者展示 |
+| [珠峰模拟器，从北坡大本营出发 / Everest Simulator, The North Route](https://carpentry-liu.github.io/awesome-astra-3d/cases/everest-north/) | 我叫张大喵 | 作者展示 |
+| [走进山村，屋檐下的石磨也能转 / A Mountain Village With a Working Millstone](https://carpentry-liu.github.io/awesome-astra-3d/cases/bryce-scene/) | Bryce101 | 作者展示 |
+| [从麦田一路拉高，看看 6,480 人怎样同屏 / From a Wheat Field to 6,480 Characters](https://carpentry-liu.github.io/awesome-astra-3d/cases/crowd-6480/) | 马罗 | 作者展示 |
+| [先做出傀儡师，再把她放进对战地图 / A Puppeteer Enters a Solo MOBA Prototype](https://carpentry-liu.github.io/awesome-astra-3d/cases/moba-sprint/) | 方块超会剪 | 作者展示 |
+| [绝欧米茄 P6，把圆形场地变成练习场 / A Circular Arena for Omega Phase Six](https://carpentry-liu.github.io/awesome-astra-3d/cases/omega-sim/) | 一只鸱鸺 | 作者展示 |
+| [傻傻鸡鸡冒险，霓虹街区的一次技能测试 / A Skill Test on a Neon City Block](https://carpentry-liu.github.io/awesome-astra-3d/cases/zombie-cosmos/) | 上只当麻_1047008888 | 作者展示 |
+| [尘与星，从双翼机飞到深空望远镜 / Dust and Stars, From a Biplane to a Space Telescope](https://carpentry-liu.github.io/awesome-astra-3d/cases/dust-stars/) | 车尼斯 | 作者展示 |
+| [天阙，行星边缘亮起一座金色巨城 / Golden Age, A City on the Planet’s Rim](https://carpentry-liu.github.io/awesome-astra-3d/cases/golden-vault/) | 明北军 | 作者展示 |
+| [十秒掠过空间站，从灰模切到行星云层 / A Space Station From Clay to Color](https://carpentry-liu.github.io/awesome-astra-3d/cases/toon-scene/) | 腾讯老母 | 作者展示 |
+| [从穹顶向下看，红光照亮整座深井 / A Red Glow Beneath a Gothic Skyline](https://carpentry-liu.github.io/awesome-astra-3d/cases/ue-halfday/) | Lan无摩 | 作者展示 |
+| [无限剑制，齿轮下方的金色杯盏 / A Golden Chalice Beneath Turning Gears](https://carpentry-liu.github.io/awesome-astra-3d/cases/sword-plain/) | 烧猫定食 | 作者展示 |
+| [从一座石狮看山寺场景怎样上色 / A Mountain Temple Before and After Shading](https://carpentry-liu.github.io/awesome-astra-3d/cases/monkey-scene/) | 走走走拍拍拍 | 作者展示 |
+| [一条红色波纹串起四件产品 / A Red Wave Across Four Product Shots](https://carpentry-liu.github.io/awesome-astra-3d/cases/apple-product/) | 蛋挞2890 | 作者展示 |
+| [从选手视角切到球台上空 / A Table Tennis Rally From Two Angles](https://carpentry-liu.github.io/awesome-astra-3d/cases/pingpong-contact/) | 冶承w | 作者展示 |
+| [Blurring，金属曲面怎样接住歌词 / Blurring, Lyrics Across Metallic Surfaces](https://carpentry-liu.github.io/awesome-astra-3d/cases/blurring-pv/) | RandomType | 作者展示 |
+| [Runaway，走廊尽头的水正在涨 / Runaway, A Flood at the End of the Hall](https://carpentry-liu.github.io/awesome-astra-3d/cases/particle-escape/) | 无敌火枪鸡腿 | 作者展示 |
+| [一支舞拍两遍，第二遍换了 69 个镜头 / One Dance Reframed in 69 Shots](https://carpentry-liu.github.io/awesome-astra-3d/cases/mona-shot/) | 予你の安好 | 作者展示 |
+| [换装镜头重做一遍，布料和表情怎么接 / Rebuilding a Costume Change in Blender](https://carpentry-liu.github.io/awesome-astra-3d/cases/blender-wardrobe/) | 藍羽浅葱Asagi | 作者展示 |
+| [大肥鱼角色，两套骨骼和一组可调表情 / Sivan’s Character With PMX and VRM Rigs](https://carpentry-liu.github.io/awesome-astra-3d/cases/sivan-character/) | 星玄Sivan | 作者展示 |
+| [给渡鸦穿上外骨骼，再单独看胸挂 / A Character Harness and Exoskeleton in Motion](https://carpentry-liu.github.io/awesome-astra-3d/cases/raven-exo/) | Mitisan | 作者展示 |
+| [从角色预览到持琴动作，二十五分钟建模记录 / From a Character Preview to a Guitar Pose](https://carpentry-liu.github.io/awesome-astra-3d/cases/human-model/) | _Feast | 作者展示 |
+| [萨姆沙，白色兽人角色的表情测试 / Samsa, A Character Dance and Expression Test](https://carpentry-liu.github.io/awesome-astra-3d/cases/samsa-dance/) | 爱干饭的马喽 | 作者展示 |
+| [世界全剧终，屋顶上的新艾利都 / A Rooftop Above New Eridu](https://carpentry-liu.github.io/awesome-astra-3d/cases/new-eridu/) | 小乔她妹的 | 作者展示 |
+| [艾米莉亚，从第一版上色到第六版 / Emilia, Six Passes of Cel Shading](https://carpentry-liu.github.io/awesome-astra-3d/cases/emilia-cel/) | CKssss | 作者展示 |
+
 ## 2026-12-20 · 118 个案例
 
 | 作品 / Example | 作者 | 可用材料 |
