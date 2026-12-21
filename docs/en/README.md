@@ -13,30 +13,30 @@ Explore [3D projects made with GPT-6.3 Astra](https://carpentry-liu.github.io/aw
 </div>
 
 <!-- atlas:summary:start -->
-Updated **2026-12-20 (Asia/Shanghai)** · **1006 Astra examples** (211 source / project links, 213 demo links, 543 complete clips) · **68 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
+Updated **2026-12-21 (Asia/Shanghai)** · **1065 Astra examples** (219 source / project links, 223 demo links, 564 complete clips) · **70 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
 <!-- atlas:summary:end -->
 
 ## GPT-6.3 Astra · Latest 3D projects
 
-What if you played the Christmas tree and the cat came after your ornaments? [Dodge Newton in Feline Navidad](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/danyiimp-feline-navidad/), then [step into the rainy lanes of Kowloon](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/danyiimp-kowloon-1989/). The same creator built both. Of 118 works added on December 20, 113 credit GPT-6.3 Astra.
+What looks like an eclipse is a flock of 6,144 starlings. [Drag a gap through the flock](https://a-hole-in-the-sun.vercel.app/), then click the center and find the same opening reflected in a bird’s eye. [See how Will Decker built the feathers](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/hole-in-sun/). Of 61 works added on December 21, 55 are in the GPT-6.3 Astra collection.
 
 <!-- atlas:update-previews:start -->
-**Models** · [GPT-6.3 Astra · 313](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63#collection) · [GPT-6.2 Astra · 204](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6#collection)
+**Models** · [GPT-6.3 Astra · 368](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63#collection) · [GPT-6.2 Astra · 204](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6#collection)
 
-**Tool** · [Claude Code · 15](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code#collection)
+**Tool** · [Claude Code · 18](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code#collection)
 
-| [Feline Navidad, You’re the Christmas Tree](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/danyiimp-feline-navidad/) | [Skybound Press](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [An Ink Landscape Unfolds Into a River Crossing](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/density-ink-scroll/) |
+| [A Hole in the Sun, Parting 6,144 Starlings](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/hole-in-sun/) | [Skybound Press](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [Gate of Mists, A Moonlit Ascent](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/wuyin-shanmen/) |
 | --- | --- | --- |
-| [<img src="https://raw.githubusercontent.com/danyiimp/astra-worlds-2026-feline-navidad/c1b6c5c24a5fa6f10e59cc63b1a6d4a109deb139/docs/screens/02-free-dodge.jpg" width="310" alt="Feline Navidad, You’re the Christmas Tree">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/danyiimp-feline-navidad/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="Skybound Press">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-20-pm/density-ink-scroll-preview.jpg" width="310" alt="An Ink Landscape Unfolds Into a River Crossing">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/density-ink-scroll/) |
-| danyiimp · [GitHub](https://github.com/danyiimp/astra-worlds-2026-feline-navidad/blob/c1b6c5c24a5fa6f10e59cc63b1a6d4a109deb139/README.md) | Edwin Chen / @cnedwin · [Demo](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | Density \| AI 魔法师 / @Densitylucky · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/density-ink-scroll/#videos) |
+| [<img src="https://raw.githubusercontent.com/will-decker/a-hole-in-the-sun/079efbda75a52514aa3cff4aeee85cd2c7c3936c/docs/Opening.jpg" width="310" alt="A Hole in the Sun, Parting 6,144 Starlings">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/hole-in-sun/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="Skybound Press">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-21/wuyin-shanmen-preview.jpg" width="310" alt="Gate of Mists, A Moonlit Ascent">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/wuyin-shanmen/) |
+| Will Decker / will-decker · [GitHub](https://github.com/will-decker/a-hole-in-the-sun/blob/079efbda75a52514aa3cff4aeee85cd2c7c3936c/README.md) | Edwin Chen / @cnedwin · [Demo](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | 歸藏(guizang.ai) / @op7418 · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/wuyin-shanmen/#videos) |
 
-| [Forbidden City, Night of the Undead](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/forbidden-city-night/) | [Along the Cherry River at ECNU Minhang](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ecnu-minhang/) | [A Flooded Cathedral After the Candles Go Out](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/klaus-flooded-cathedral/) |
+| [Flying Stars, Reading a Sundial Under Three Suns](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/flying-stars-sundial/) | [Daming Palace, Inside a 44-Piece Bracket Set](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/daming-palace/) | [Sky Raiders, Metal Storm HD](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/vib3-airship/) |
 | --- | --- | --- |
-| [<img src="https://raw.githubusercontent.com/keyelifeai/forbidden-city-3d/1ca0f2432d7fcb746311eef16dc37d0a5f42cf59/screenshots/06-bridge.png" width="310" alt="Forbidden City, Night of the Undead">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/forbidden-city-night/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-20-pm/ecnu-minhang-preview.jpg" width="310" alt="Along the Cherry River at ECNU Minhang">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ecnu-minhang/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-20-pm/klaus-flooded-cathedral-preview.jpg" width="310" alt="A Flooded Cathedral After the Candles Go Out">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/klaus-flooded-cathedral/) |
-| keyelifeai · [GitHub](https://github.com/keyelifeai/forbidden-city-3d/blob/1ca0f2432d7fcb746311eef16dc37d0a5f42cf59/README.md) | 匿尼害hide没这冠军 · [Bilibili](https://www.bilibili.com/video/BV17NUHzFETp/) | Klaus / @askKlaus · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/klaus-flooded-cathedral/#videos) |
+| [<img src="https://raw.githubusercontent.com/yiksze/flying-stars-3d/9b829e520d437af38740d3eb36db67fb47e0810c/docs/zenith.jpg" width="310" alt="Flying Stars, Reading a Sundial Under Three Suns">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/flying-stars-sundial/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-21/daming-palace-preview.jpg" width="310" alt="Daming Palace, Inside a 44-Piece Bracket Set">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/daming-palace/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-21/vib3-airship-preview.jpg" width="310" alt="Sky Raiders, Metal Storm HD">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/vib3-airship/) |
+| 梁亦诗 / yiksze · [GitHub](https://github.com/yiksze/flying-stars-3d/blob/9b829e520d437af38740d3eb36db67fb47e0810c/README.md) | 三顾游研室 · [Bilibili](https://www.bilibili.com/video/BV1EpURzdESL/) | Vib3Coded / @vib3coded · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/vib3-airship/#videos) |
 <!-- atlas:update-previews:end -->
 
-[All 118 additions on December 20](../catalog/updates.md#2026-12-20--118-个案例) · 71 Bilibili videos, 15 works from GitHub and 32 complete X recordings ([18 this morning](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-20), [14 this evening](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-20-pm)). Watch [a bridge rise from an ink scroll](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/density-ink-scroll/#videos) and [read the original prompt](https://github.com/EVEDensity/Density-List/blob/9162bdd8496934058d02dac98841cfa41884ca08/reels/12/prompt.txt). The [grid shell case](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/grid-shell/) now includes the author’s walkthrough of the brief.
+[All 61 additions on December 21](../catalog/updates.md#2026-12-21--61-个案例) · [22 full X recordings](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-21), 30 Bilibili videos and 9 GitHub projects. [Read the 44-shot reconstruction brief for Flying Stars](https://github.com/yiksze/flying-stars-3d/blob/9b829e520d437af38740d3eb36db67fb47e0810c/PROMPT.md) or [look inside a bracket set at Daming Palace](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/daming-palace/).
 
 Comparisons can appear under multiple models. Works with no stated version stay in All Astra. Claude Code entries distinguish production from same-task comparisons.
 
@@ -44,16 +44,16 @@ Comparisons can appear under multiple models. Works with no stated version stay 
 
 ## Website preview
 
-[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](../media/homepage-2026-12-20.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
+[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](../media/homepage-2026-12-21.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
 
 <details>
-<summary>See model filters on desktop and mobile, plus a case page · 2026-12-20</summary>
+<summary>See model filters on desktop and mobile, plus a case page · 2026-12-21</summary>
 
-[![GPT-6.3 Astra](../media/collection-2026-12-20.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
+[![GPT-6.3 Astra](../media/collection-2026-12-21.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
-[![Astra 3D Atlas · Mobile](../media/mobile-2026-12-20.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
+[![Astra 3D Atlas · Mobile](../media/mobile-2026-12-21.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
-[![Feline Navidad · danyiimp](../media/case-2026-12-20.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/danyiimp-feline-navidad/)
+[![A Hole in the Sun · Will Decker](../media/case-2026-12-21.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/hole-in-sun/)
 
 </details>
 
@@ -68,10 +68,10 @@ Works submitted or updated through this repository’s issues appear first. Open
 | [Bridge Stress Test](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-bridge-stress-test/) | Ant Games | [Demo](https://antgames.ai/play/bridge-stress-test/) · [Issue #34](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) |
 | [Warship Workshop](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-warship-workshop/) | Ant Games | [Demo](https://antgames.ai/play/warship-workshop/#play) · [Issue #33](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) |
 | [Asia One: A Panoramic Space City from The Three-Body Problem](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/w1379-asia-one-space-city/) | w1379 | [Demo](https://w1379.com/asia-one/) · [Source](https://github.com/w1379/Asia-One) · [Issue #29](https://github.com/carpentry-liu/awesome-astra-3d/issues/29) · [Original](https://www.bilibili.com/video/BV1YtyZzLEpY/) |
-| [Feline Navidad, You’re the Christmas Tree](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/danyiimp-feline-navidad/) | danyiimp | [Demo](https://danyiimp.github.io/astra-worlds-2026-feline-navidad/) · [Source](https://github.com/danyiimp/astra-worlds-2026-feline-navidad) · [Original](https://github.com/danyiimp/astra-worlds-2026-feline-navidad/blob/c1b6c5c24a5fa6f10e59cc63b1a6d4a109deb139/README.md) |
-| [An Ink Landscape Unfolds Into a River Crossing](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/density-ink-scroll/) | Density \| AI 魔法师 / @Densitylucky | [Source](https://github.com/EVEDensity/Density-List) · [Original](https://x.com/Densitylucky/status/2134576785488793677) |
-| [Forbidden City, Night of the Undead](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/forbidden-city-night/) | keyelifeai | [Demo](https://keyelifeai.github.io/forbidden-city-3d/) · [Source](https://github.com/keyelifeai/forbidden-city-3d) · [Original](https://github.com/keyelifeai/forbidden-city-3d/blob/1ca0f2432d7fcb746311eef16dc37d0a5f42cf59/README.md) |
-| [Along the Cherry River at ECNU Minhang](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ecnu-minhang/) | 匿尼害hide没这冠军 | [Demo](https://2067169120-png.github.io/ECNU-Minhang/) · [Source](https://github.com/2067169120-png/ECNU-Minhang) · [Original](https://www.bilibili.com/video/BV17NUHzFETp/) |
+| [A Hole in the Sun, Parting 6,144 Starlings](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/hole-in-sun/) | Will Decker / will-decker | [Demo](https://a-hole-in-the-sun.vercel.app/) · [Source](https://github.com/will-decker/a-hole-in-the-sun) · [Original](https://github.com/will-decker/a-hole-in-the-sun/blob/079efbda75a52514aa3cff4aeee85cd2c7c3936c/README.md) |
+| [Gate of Mists, A Moonlit Ascent](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/wuyin-shanmen/) | 歸藏(guizang.ai) / @op7418 | [Demo](https://wuyin-shanmen.op7418.chatgpt.site/) · [Original](https://x.com/op7418/status/2134840940666003521) |
+| [Flying Stars, Reading a Sundial Under Three Suns](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/flying-stars-sundial/) | 梁亦诗 / yiksze | [Demo](https://yiksze.github.io/flying-stars-3d/) · [Source](https://github.com/yiksze/flying-stars-3d) · [Original](https://github.com/yiksze/flying-stars-3d/blob/9b829e520d437af38740d3eb36db67fb47e0810c/README.md) |
+| [Daming Palace, Inside a 44-Piece Bracket Set](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/daming-palace/) | 三顾游研室 | [Original](https://www.bilibili.com/video/BV1EpURzdESL/) |
 <!-- atlas:latest:end -->
 
 [Full update history →](../catalog/updates.md) · [Maintenance and verification](../maintenance.md)
