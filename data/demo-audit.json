@@ -1888,6 +1888,123 @@
       "result": "verified-rendered",
       "scope": "Chrome. Checked the rendered scene or storyboard visually. No complete playthrough or independent build.",
       "browserEvidence": "首次加载需要等待。已进入 Vesper Abbey 第一波战斗。"
+    },
+    {
+      "id": "zipper-alps",
+      "url": "https://zipper-alps.vercel.app/",
+      "status": 200,
+      "observedAt": "2026-12-22",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "实测空格可合拢和拉开雪山，按 V 进入村庄后可按 G 过桥。"
+    },
+    {
+      "id": "new-year-quest",
+      "url": "https://hello-2027-4n6.pages.dev/",
+      "status": 200,
+      "observedAt": "2026-12-22",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "等待加载后点击开始旅程，已进入白龙与陆闲的序幕。"
+    },
+    {
+      "id": "starlight-town",
+      "url": "https://ayi-ai.github.io/box-starlight-town/",
+      "status": 200,
+      "observedAt": "2026-12-22",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "实测拧开发条后可进入蒸汽车站，地图能切到石板集市、古籍星象馆和齿轮钟芯殿。"
+    },
+    {
+      "id": "seoraksan",
+      "url": "https://freeboxwork.github.io/seoraksan/",
+      "status": 200,
+      "observedAt": "2026-12-22",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "载入时间较长。实测点 Start hike 后进入五色林道，按 W 行走时出现体力、速度和地标。"
+    },
+    {
+      "id": "powder-line",
+      "url": "https://powder-line-six.vercel.app/",
+      "status": 200,
+      "observedAt": "2026-12-22",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "实测按空格后滑行距离增加，方向键可转向。"
+    },
+    {
+      "id": "world-within",
+      "url": "https://alanjlj2202.github.io/world_within/",
+      "status": 200,
+      "observedAt": "2026-12-22",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已从实际 Pages 网址进入花园并切换尺度。网页和封面均与固定提交中的文件逐字节一致。"
+    },
+    {
+      "id": "nova-bridges",
+      "url": "https://semihkislar.github.io/nova-city-astra-6-3/",
+      "status": 200,
+      "observedAt": "2026-12-22",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "实测从全城视角点选中央大桥后可查看桥面与实时车流。"
+    },
+    {
+      "id": "aeterna-watch",
+      "url": "https://semihkislar.github.io/saat-astra-6-3/",
+      "status": 200,
+      "observedAt": "2026-12-22",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "网页播放到第四章时已看到装配完成的表盘。"
+    },
+    {
+      "id": "eranthir",
+      "url": "https://erago-entertainment.github.io/Battle-for-Eranthir/",
+      "status": 200,
+      "observedAt": "2026-12-22",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已通过主菜单进入 3D 模型查看器，看到阵营列表与独立建筑。"
+    },
+    {
+      "id": "room-door",
+      "url": "https://ggiftkin-bit.github.io/room3d-astra-tour/",
+      "status": 200,
+      "observedAt": "2026-12-22",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "实测可以在顶视平面和三维房间视角间切换。"
+    },
+    {
+      "id": "neon-coast",
+      "url": "https://semihkislar.github.io/drift-astra-6-3/",
+      "status": 200,
+      "observedAt": "2026-12-22",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "实测开始后按 W 加速，速度表与道路同步变化。"
+    },
+    {
+      "id": "bob-steampunk",
+      "url": "https://n0bl3z.github.io/bob-3d-test/",
+      "status": 200,
+      "observedAt": "2026-12-22",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "在交互对照页中实测可选择侧面视角查看四版渲染图。"
+    },
+    {
+      "id": "clock-anatomy",
+      "url": "https://sahinparlak.github.io/turn-back-the-clock/astra-6.3.html",
+      "status": 200,
+      "observedAt": "2026-12-22",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "实测点击 Play story 后模型和进度条开始运动。"
     }
   ]
 }

@@ -13,30 +13,30 @@
 </div>
 
 <!-- atlas:summary:start -->
-更新于 **2026-12-21（Asia/Shanghai）** · **1065** 条 Astra 案例（219 条源码 / 工程、223 个演示入口、564 个完整视频） · **70** 条 Fable 5.2 案例 · **32** 件 GIF 动图 · **12** 条方法参考。
+更新于 **2026-12-22（Asia/Shanghai）** · **1095** 条 Astra 案例（234 条源码 / 工程、236 个演示入口、565 个完整视频） · **70** 条 Fable 5.2 案例 · **32** 件 GIF 动图 · **12** 条方法参考。
 <!-- atlas:summary:end -->
 
 ## GPT-6.3 Astra · 最新作品
 
-挡住夕阳的是 6,144 只椋鸟。[在鸟群里划开一道缝](https://a-hole-in-the-sun.vercel.app/)，等它们重新合拢，再点中心，看刚才那道光如何映进鸟的眼睛。[作者公开了生成羽毛的 Blender 脚本](https://carpentry-liu.github.io/awesome-astra-3d/cases/hole-in-sun/)。12 月 21 日新增 61 件作品，其中 55 件归入 GPT-6.3 Astra。
+[拉开毛线雪山上的红色拉环](https://zipper-alps.vercel.app/)，藏在里面的圣诞村就亮了。按 **V** 进村，按 **G** 过桥。每走过一对灯笼就响一个音，回头走一遍，旋律也倒过来了。[拆开看村庄和拉链的 Blender 脚本](https://carpentry-liu.github.io/awesome-astra-3d/cases/zipper-alps/)。
 
 <!-- atlas:update-previews:start -->
-**生成模型** · [GPT-6.3 Astra · 368](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63#collection) · [GPT-6.2 Astra · 204](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra6#collection)
+**生成模型** · [GPT-6.3 Astra · 398](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63#collection) · [GPT-6.2 Astra · 204](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra6#collection)
 
 **创作工具** · [Claude Code · 18](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code#collection)
 
-| [拨开 6,144 只椋鸟，光从鸟群中穿过](https://carpentry-liu.github.io/awesome-astra-3d/cases/hole-in-sun/) | [云上活字局，跟小墨狸印一封信](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [雾隐山门，提剑走进苍梧的月夜](https://carpentry-liu.github.io/awesome-astra-3d/cases/wuyin-shanmen/) |
+| [拉开毛线雪山，村里亮起一盏盏灯](https://carpentry-liu.github.io/awesome-astra-3d/cases/zipper-alps/) | [云上活字局，跟小墨狸印一封信](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [乘龙赴岁，骑白龙找回一年的 24 段记忆](https://carpentry-liu.github.io/awesome-astra-3d/cases/new-year-quest/) |
 | --- | --- | --- |
-| [<img src="https://raw.githubusercontent.com/will-decker/a-hole-in-the-sun/079efbda75a52514aa3cff4aeee85cd2c7c3936c/docs/Opening.jpg" width="310" alt="拨开 6,144 只椋鸟，光从鸟群中穿过">](https://carpentry-liu.github.io/awesome-astra-3d/cases/hole-in-sun/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="云上活字局，跟小墨狸印一封信">](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-21/wuyin-shanmen-preview.jpg" width="310" alt="雾隐山门，提剑走进苍梧的月夜">](https://carpentry-liu.github.io/awesome-astra-3d/cases/wuyin-shanmen/) |
-| Will Decker / will-decker · [GitHub](https://github.com/will-decker/a-hole-in-the-sun/blob/079efbda75a52514aa3cff4aeee85cd2c7c3936c/README.md) | Edwin Chen / @cnedwin · [演示](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | 歸藏(guizang.ai) / @op7418 · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/wuyin-shanmen/#videos) |
+| [<img src="https://raw.githubusercontent.com/will-decker/zipper-alps/6bc2c8286808e2f4fccfe601bac50846efc79017/public/zipper-alps.jpg" width="310" alt="拉开毛线雪山，村里亮起一盏盏灯">](https://carpentry-liu.github.io/awesome-astra-3d/cases/zipper-alps/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="云上活字局，跟小墨狸印一封信">](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/new-year-quest-preview.jpg" width="310" alt="乘龙赴岁，骑白龙找回一年的 24 段记忆">](https://carpentry-liu.github.io/awesome-astra-3d/cases/new-year-quest/) |
+| Will Decker / will-decker · [GitHub](https://github.com/will-decker/zipper-alps/blob/6bc2c8286808e2f4fccfe601bac50846efc79017/README.md) | Edwin Chen / @cnedwin · [演示](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | 黄昏引烛 · [Bilibili](https://www.bilibili.com/video/BV1RHSwzzER3/) |
 
-| [飞星纪，三颗太阳下的日晷怎么报时](https://carpentry-liu.github.io/awesome-astra-3d/cases/flying-stars-sundial/) | [大明宫的檐与柱，拆开一攒 44 件铺作](https://carpentry-liu.github.io/awesome-astra-3d/cases/daming-palace/) | [Sky Raiders，贴着海面迎战钢铁飞艇](https://carpentry-liu.github.io/awesome-astra-3d/cases/vib3-airship/) |
+| [盒里有个镇，午夜前要送完四封信](https://carpentry-liu.github.io/awesome-astra-3d/cases/starlight-town/) | [雪岳山，背着头灯等山脊上的第一束光](https://carpentry-liu.github.io/awesome-astra-3d/cases/seoraksan/) | [滑雪镜头改了四轮，最后一轮先看雪](https://carpentry-liu.github.io/awesome-astra-3d/cases/powder-line/) |
 | --- | --- | --- |
-| [<img src="https://raw.githubusercontent.com/yiksze/flying-stars-3d/9b829e520d437af38740d3eb36db67fb47e0810c/docs/zenith.jpg" width="310" alt="飞星纪，三颗太阳下的日晷怎么报时">](https://carpentry-liu.github.io/awesome-astra-3d/cases/flying-stars-sundial/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-21/daming-palace-preview.jpg" width="310" alt="大明宫的檐与柱，拆开一攒 44 件铺作">](https://carpentry-liu.github.io/awesome-astra-3d/cases/daming-palace/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-21/vib3-airship-preview.jpg" width="310" alt="Sky Raiders，贴着海面迎战钢铁飞艇">](https://carpentry-liu.github.io/awesome-astra-3d/cases/vib3-airship/) |
-| 梁亦诗 / yiksze · [GitHub](https://github.com/yiksze/flying-stars-3d/blob/9b829e520d437af38740d3eb36db67fb47e0810c/README.md) | 三顾游研室 · [Bilibili](https://www.bilibili.com/video/BV1EpURzdESL/) | Vib3Coded / @vib3coded · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/vib3-airship/#videos) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/starlight-town-preview.jpg" width="310" alt="盒里有个镇，午夜前要送完四封信">](https://carpentry-liu.github.io/awesome-astra-3d/cases/starlight-town/) | [<img src="https://raw.githubusercontent.com/freeboxwork/seoraksan/a2ecaaa7621b43da170d962a2c8db983c99d1710/screenshots/gongnyong-ridge.jpg" width="310" alt="雪岳山，背着头灯等山脊上的第一束光">](https://carpentry-liu.github.io/awesome-astra-3d/cases/seoraksan/) | [<img src="https://raw.githubusercontent.com/SignalShinobi/powder-line/b2487dfafff4aed06e091e6628e4eae317aa2aa1/media/before-after.jpg" width="310" alt="滑雪镜头改了四轮，最后一轮先看雪">](https://carpentry-liu.github.io/awesome-astra-3d/cases/powder-line/) |
+| ayi-ai · [GitHub](https://github.com/ayi-ai/box-starlight-town) | freeboxwork · [GitHub](https://github.com/freeboxwork/seoraksan/blob/a2ecaaa7621b43da170d962a2c8db983c99d1710/README.md) | SignalShinobi · [GitHub](https://github.com/SignalShinobi/powder-line/blob/b2487dfafff4aed06e091e6628e4eae317aa2aa1/README.md) |
 <!-- atlas:update-previews:end -->
 
-[12 月 21 日全部 61 件新作](docs/catalog/updates.md#2026-12-21--61-个案例) · [22 段完整 X 录像](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-21)、30 条 B 站视频和 9 件来自 GitHub 的作品。读一读[《飞星纪》的 44 镜复现提示词](https://github.com/yiksze/flying-stars-3d/blob/9b829e520d437af38740d3eb36db67fb47e0810c/PROMPT.md)，或者[拆开大明宫的一攒斗拱](https://carpentry-liu.github.io/awesome-astra-3d/cases/daming-palace/)。
+[12 月 22 日全部 30 件新作](docs/catalog/updates.md#2026-12-22--30-个案例) · 15 个 GitHub 项目、14 条 B 站视频和 [1 段完整 X 对比录像](https://carpentry-liu.github.io/awesome-astra-3d/cases/wolf-chase/#videos)。读一读[滑雪游戏的四轮原始提示词](https://github.com/SignalShinobi/powder-line/blob/b2487dfafff4aed06e091e6628e4eae317aa2aa1/PROMPTS.md)，或者[对照五个模型各写一次的赛车游戏](https://carpentry-liu.github.io/awesome-astra-3d/cases/racing-five/)。
 
 同题对照可出现在多个模型中，未标明版本的 Astra 作品保留在全系列里。Claude Code 按作者披露的使用方式区分「参与制作」与「同题对照」。
 
@@ -44,16 +44,16 @@
 
 ## 网站实拍
 
-[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](docs/media/homepage-2026-12-21.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
+[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](docs/media/homepage-2026-12-22.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
 
 <details>
-<summary>查看桌面、手机端的模型筛选与作品详情 · 2026-12-21</summary>
+<summary>查看桌面、手机端的模型筛选与作品详情 · 2026-12-22</summary>
 
-[![GPT-6.3 Astra](docs/media/collection-2026-12-21.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
+[![GPT-6.3 Astra](docs/media/collection-2026-12-22.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
 
-[![Astra 3D Atlas · Mobile](docs/media/mobile-2026-12-21.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
+[![Astra 3D Atlas · Mobile](docs/media/mobile-2026-12-22.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
 
-[![A Hole in the Sun · Will Decker](docs/media/case-2026-12-21.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/hole-in-sun/)
+[![The Zipper Alps · Will Decker](docs/media/case-2026-12-22.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/zipper-alps/)
 
 </details>
 
@@ -68,10 +68,10 @@
 | [桥梁压力测试](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-bridge-stress-test/) | Ant Games | [演示](https://antgames.ai/zh/play/bridge-stress-test/) · [Issue #34](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) |
 | [战舰工坊](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-warship-workshop/) | Ant Games | [演示](https://antgames.ai/zh/play/warship-workshop/#play) · [Issue #33](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) |
 | [亚洲一号：圆筒太空城全景](https://carpentry-liu.github.io/awesome-astra-3d/cases/w1379-asia-one-space-city/) | w1379 | [演示](https://w1379.com/asia-one/) · [源码](https://github.com/w1379/Asia-One) · [Issue #29](https://github.com/carpentry-liu/awesome-astra-3d/issues/29) · [原始来源](https://www.bilibili.com/video/BV1YtyZzLEpY/) |
-| [拨开 6,144 只椋鸟，光从鸟群中穿过](https://carpentry-liu.github.io/awesome-astra-3d/cases/hole-in-sun/) | Will Decker / will-decker | [演示](https://a-hole-in-the-sun.vercel.app/) · [源码](https://github.com/will-decker/a-hole-in-the-sun) · [原始来源](https://github.com/will-decker/a-hole-in-the-sun/blob/079efbda75a52514aa3cff4aeee85cd2c7c3936c/README.md) |
-| [雾隐山门，提剑走进苍梧的月夜](https://carpentry-liu.github.io/awesome-astra-3d/cases/wuyin-shanmen/) | 歸藏(guizang.ai) / @op7418 | [演示](https://wuyin-shanmen.op7418.chatgpt.site/) · [原始来源](https://x.com/op7418/status/2134840940666003521) |
-| [飞星纪，三颗太阳下的日晷怎么报时](https://carpentry-liu.github.io/awesome-astra-3d/cases/flying-stars-sundial/) | 梁亦诗 / yiksze | [演示](https://yiksze.github.io/flying-stars-3d/) · [源码](https://github.com/yiksze/flying-stars-3d) · [原始来源](https://github.com/yiksze/flying-stars-3d/blob/9b829e520d437af38740d3eb36db67fb47e0810c/README.md) |
-| [大明宫的檐与柱，拆开一攒 44 件铺作](https://carpentry-liu.github.io/awesome-astra-3d/cases/daming-palace/) | 三顾游研室 | [原始来源](https://www.bilibili.com/video/BV1EpURzdESL/) |
+| [拉开毛线雪山，村里亮起一盏盏灯](https://carpentry-liu.github.io/awesome-astra-3d/cases/zipper-alps/) | Will Decker / will-decker | [演示](https://zipper-alps.vercel.app/) · [源码](https://github.com/will-decker/zipper-alps) · [原始来源](https://github.com/will-decker/zipper-alps/blob/6bc2c8286808e2f4fccfe601bac50846efc79017/README.md) |
+| [乘龙赴岁，骑白龙找回一年的 24 段记忆](https://carpentry-liu.github.io/awesome-astra-3d/cases/new-year-quest/) | 黄昏引烛 | [演示](https://hello-2027-4n6.pages.dev/) · [原始来源](https://www.bilibili.com/video/BV1RHSwzzER3/) |
+| [盒里有个镇，午夜前要送完四封信](https://carpentry-liu.github.io/awesome-astra-3d/cases/starlight-town/) | ayi-ai | [演示](https://ayi-ai.github.io/box-starlight-town/) · [源码](https://github.com/ayi-ai/box-starlight-town) · [原始来源](https://github.com/ayi-ai/box-starlight-town) |
+| [雪岳山，背着头灯等山脊上的第一束光](https://carpentry-liu.github.io/awesome-astra-3d/cases/seoraksan/) | freeboxwork | [演示](https://freeboxwork.github.io/seoraksan/) · [源码](https://github.com/freeboxwork/seoraksan) · [原始来源](https://github.com/freeboxwork/seoraksan/blob/a2ecaaa7621b43da170d962a2c8db983c99d1710/README.md) |
 <!-- atlas:latest:end -->
 
 [完整更新目录 →](docs/catalog/updates.md) · [维护与核查说明](docs/maintenance.md)

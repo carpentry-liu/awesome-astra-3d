@@ -4,6 +4,41 @@
 
 根据 [案例数据](../../data/cases.json) 按收录日期排列。作品首次发布日期可能更早。
 
+## 2026-12-22 · 30 个案例
+
+| 作品 / Example | 作者 | 可用材料 |
+| --- | --- | --- |
+| [拉开毛线雪山，村里亮起一盏盏灯 / The Zipper Alps, A Village Inside a Knitted Mountain](https://carpentry-liu.github.io/awesome-astra-3d/cases/zipper-alps/) | Will Decker / will-decker | 源码 / 工程 · 演示入口 |
+| [乘龙赴岁，骑白龙找回一年的 24 段记忆 / Riding a White Dragon into 2027](https://carpentry-liu.github.io/awesome-astra-3d/cases/new-year-quest/) | 黄昏引烛 | 演示入口 |
+| [盒里有个镇，午夜前要送完四封信 / Four Letters Before Midnight in Starlight Town](https://carpentry-liu.github.io/awesome-astra-3d/cases/starlight-town/) | ayi-ai | 源码 / 工程 · 演示入口 |
+| [雪岳山，背着头灯等山脊上的第一束光 / Seoraksan, First Light on the Ridge](https://carpentry-liu.github.io/awesome-astra-3d/cases/seoraksan/) | freeboxwork | 源码 / 工程 · 演示入口 |
+| [滑雪镜头改了四轮，最后一轮先看雪 / Powder Line, Four Prompts for a Snowboard Run](https://carpentry-liu.github.io/awesome-astra-3d/cases/powder-line/) | SignalShinobi | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [从蜂鸟到蚂蚁，换个身高看同一座花园 / A World Within, Four Views of One Garden](https://carpentry-liu.github.io/awesome-astra-3d/cases/world-within/) | Alan J. López Jacinto / AlanJLJ2202 | 源码 / 工程 · 演示入口 |
+| [从厂房走到发射台，升空后还能找到原路吗 / A Spaceport That Holds Together from Above](https://carpentry-liu.github.io/awesome-astra-3d/cases/spaceport-walk/) | 束马车悬 | 作者展示 |
+| [雪原追逐，同一句话跑出两支狼群 / Arctic Wolf Pack Chase, Two Takes on One Prompt](https://carpentry-liu.github.io/awesome-astra-3d/cases/wolf-chase/) | şan / @SAN_AI_FACTS | 完整视频 · 提示词 / 过程 |
+| [五个模型各跑一回，谁把海岸公路做成了赛道 / Five Single-Attempt Racing Games in Vulkan](https://carpentry-liu.github.io/awesome-astra-3d/cases/racing-five/) | makarov-mm | 源码 / 工程 · 提示词 / 过程 |
+| [鲨鱼帽下的小肥鱼，从头部布线到抬手跳舞 / From Shark Hood to a Dancing VRChat Avatar](https://carpentry-liu.github.io/awesome-astra-3d/cases/avatar-dance/) | 风屿初 | 作者展示 |
+| [NOVA CITY，把镜头移到两座桥上看车流 / Nova City, Traffic Across Two Bridges](https://carpentry-liu.github.io/awesome-astra-3d/cases/nova-bridges/) | semihkislar | 源码 / 工程 · 演示入口 |
+| [魔法密林，沿着木栈道走进树屋村 / A Boardwalk Through a Forest Village](https://carpentry-liu.github.io/awesome-astra-3d/cases/tree-village/) | 童话岛冒险 | 作者展示 |
+| [从耳机外壳到藤编孔洞，五款工具各做了什么 / Headphones and Woven Materials Across Five 3D Tools](https://carpentry-liu.github.io/awesome-astra-3d/cases/model-bench/) | 无霜建模 | 作者展示 |
+| [AETERNA，二十秒看机芯合成一只腕表 / Aeterna, From Gears to a Finished Watch](https://carpentry-liu.github.io/awesome-astra-3d/cases/aeterna-watch/) | semihkislar | 源码 / 工程 · 演示入口 |
+| [从舷窗往外看，僚机何时脱离编队 / Watching a Wingman Break Formation](https://carpentry-liu.github.io/awesome-astra-3d/cases/peel-off/) | Yryyy319 | 作者展示 |
+| [在 Eranthir 的模型查看器里挑一座主城 / Inside the Model Viewer of Battle for Eranthir](https://carpentry-liu.github.io/awesome-astra-3d/cases/eranthir/) | Erago Entertainment | 源码 / 工程 · 演示入口 |
+| [雨后的高架桥，从远景切进两人对话 / From a Wet Overpass to a Two-Person Cutscene](https://carpentry-liu.github.io/awesome-astra-3d/cases/ue-stage/) | 薄情寡义顽皮猫 | 作者展示 |
+| [一扇门两种视角，从房间走进玄关 / Through the Door, A Room and Its Hallway](https://carpentry-liu.github.io/awesome-astra-3d/cases/room-door/) | ggiftkin-bit | 源码 / 工程 · 演示入口 |
+| [滑板车和麦克风，Blender 怎样拍出平面感 / A Scooter and a Microphone in Flat-Shaded 3D](https://carpentry-liu.github.io/awesome-astra-3d/cases/summer-animation/) | FLOTHING | 作者展示 |
+| [十分钟、一小时和一天，三种地下车站 / Zaton, Three Godot Games on Three Time Budgets](https://carpentry-liu.github.io/awesome-astra-3d/cases/zaton-three/) | Cryptopiy | 源码 / 工程 |
+| [从线条分镜到 Maya 角色，肩膀先往哪边转 / Turning a Rough Animatic into a Maya Pose](https://carpentry-liu.github.io/awesome-astra-3d/cases/maya-blocking/) | 为无维 | 作者展示 |
+| [Neon Coast，雨夜弯道上的霓虹倒影 / Neon Coast, Drifting on a Rain-Slick Track](https://carpentry-liu.github.io/awesome-astra-3d/cases/neon-coast/) | semihkislar | 源码 / 工程 · 演示入口 |
+| [一张全息面罩，怎样切换三种表情 / A Holographic Face Built from Flat Expressions](https://carpentry-liu.github.io/awesome-astra-3d/cases/holo-mask/) | bili_12798605920 | 作者展示 |
+| [沿着线圈进入托卡马克，九段镜头怎样衔接 / Inside a Tokamak, Nine Chapters in Sixty Seconds](https://carpentry-liu.github.io/awesome-astra-3d/cases/tokamak-inside/) | Aether Reel / aether-reel | 源码 / 工程 |
+| [把重庆交通大学放进第一人称游戏 / A First-Person Walk Through a Campus Game](https://carpentry-liu.github.io/awesome-astra-3d/cases/day-game/) | 猫鱼CatfishW | 作者展示 |
+| [同一张四视图，四种蒸汽朋克道具 / One Reference, Four Steampunk Props in Bob](https://carpentry-liu.github.io/awesome-astra-3d/cases/bob-steampunk/) | n0bl3z | 源码 / 工程 · 演示入口 |
+| [过一座石桥，再从门洞看见小巷 / A Stone Bridge and a Framed View of an Alley](https://carpentry-liu.github.io/awesome-astra-3d/cases/model-study/) | 天天锯木头 | 作者展示 |
+| [同一份任务，两个可旋转的解剖动画 / Turn Back the Clock, Two Interactive Anatomy Animations](https://carpentry-liu.github.io/awesome-astra-3d/cases/clock-anatomy/) | sahinparlak | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [花夜行，跟着角色从木屋走进夜色 / A Walk from Lamplight into the Woods](https://carpentry-liu.github.io/awesome-astra-3d/cases/flower-night/) | 小稚三玖 | 作者展示 |
+| [把冰晶定在挥手的一刻 / Timing an Ice Burst to a Character Gesture](https://carpentry-liu.github.io/awesome-astra-3d/cases/ice-skill/) | 黑嘴酱 | 作者展示 |
+
 ## 2026-12-21 · 61 个案例
 
 | 作品 / Example | 作者 | 可用材料 |
