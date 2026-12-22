@@ -127692,6 +127692,904 @@
         }
       ],
       "scope": "22 X recordings and 22 full-length playback variants decoded and verified by public hash. Browser playback started on 30 Bilibili posts. The Galata Drone source matched the Git blob and decoded in full. 53 video stills, one demo screenshot and seven pinned author images."
+    },
+    {
+      "checkedAt": "2026-12-22",
+      "round": "daily",
+      "addedCaseIds": [
+        "zipper-alps",
+        "new-year-quest",
+        "starlight-town",
+        "seoraksan",
+        "powder-line",
+        "world-within",
+        "spaceport-walk",
+        "wolf-chase",
+        "racing-five",
+        "avatar-dance",
+        "nova-bridges",
+        "tree-village",
+        "model-bench",
+        "aeterna-watch",
+        "peel-off",
+        "eranthir",
+        "ue-stage",
+        "room-door",
+        "summer-animation",
+        "zaton-three",
+        "maya-blocking",
+        "neon-coast",
+        "holo-mask",
+        "tokamak-inside",
+        "day-game",
+        "bob-steampunk",
+        "model-study",
+        "clock-anatomy",
+        "flower-night",
+        "ice-skill"
+      ],
+      "updatedCaseIds": [],
+      "previews": [
+        {
+          "url": "https://raw.githubusercontent.com/will-decker/zipper-alps/6bc2c8286808e2f4fccfe601bac50846efc79017/public/zipper-alps.jpg",
+          "bytes": 301675,
+          "sha256": "f0464552754daca3c97c76e9718f08d9081cf4c549e24ce3e4c26fec41da2921",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "caseId": "zipper-alps",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "new-year-quest",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "new-year-quest-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1RHSwzzER3/",
+          "timestampSeconds": 56,
+          "archiveOrdinal": 1,
+          "bytes": 46845,
+          "sha256": "4c4c5075dccda98c7fddc0a12e7f4745a0b8bbe7689558bb6daa95df24ce5709",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 918870797,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/new-year-quest-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "starlight-town",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "starlight-town-preview.jpg",
+          "sourceUrl": "https://ayi-ai.github.io/box-starlight-town/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 427576,
+          "sha256": "9e5443665347351bf0eb2e74632008d26e4f9f6172332e9d8a46c9445cc05f9b",
+          "dimensions": [
+            1280,
+            760
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 918870067,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/starlight-town-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/freeboxwork/seoraksan/a2ecaaa7621b43da170d962a2c8db983c99d1710/screenshots/gongnyong-ridge.jpg",
+          "bytes": 1928362,
+          "sha256": "c6d82d73d2b466cb327c213787aa4c09dd50335fcb9d1074539c3104b4f0ff62",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            2560,
+            1440
+          ],
+          "format": "JPEG",
+          "caseId": "seoraksan",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SignalShinobi/powder-line/b2487dfafff4aed06e091e6628e4eae317aa2aa1/media/before-after.jpg",
+          "bytes": 437176,
+          "sha256": "dd1b064583e847acf004fe125e47f68491b50111a768a6b81520336362738d38",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "JPEG",
+          "caseId": "powder-line",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/AlanJLJ2202/world_within/fb5e36e294fce8b6bcca9d858a90457d775791dc/cover.png",
+          "bytes": 672456,
+          "sha256": "c50be915491cac2038017baea87743bf58d4b87a264263cb8188db65f18b74d2",
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "dimensions": [
+            960,
+            540
+          ],
+          "format": "PNG",
+          "caseId": "world-within",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "spaceport-walk",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "spaceport-walk-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1bLSAzYEGX/",
+          "timestampSeconds": 210.8,
+          "archiveOrdinal": 1,
+          "bytes": 87775,
+          "sha256": "27d431bf68cee21024362e5bd2a03e53b4f06cd2dbcec6804293213c21384a7e",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 918870576,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/spaceport-walk-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "wolf-chase",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "wolf-chase-preview.jpg",
+          "sourceUrl": "https://x.com/SAN_AI_FACTS/status/2135113804870770850",
+          "timestampSeconds": 2.4,
+          "archiveOrdinal": 1,
+          "bytes": 164282,
+          "sha256": "9f4e028461903e029c32d33a5a589c78d438df405002ba0ec0a4060d71599063",
+          "dimensions": [
+            1600,
+            2134
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 918870512,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/wolf-chase-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/makarov-mm/ai-racing-benchmark/9a2da32225f803aff6c1a450d5493455cc2a7fd81e2991dd685648dd5a467fca/images/racing-comparison.jpg",
+          "bytes": 785602,
+          "sha256": "4a56147d22b24776cf25f71a420d9b250812fcbfa033d48f539071f8c00e84ac",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "format": "JPEG",
+          "caseId": "racing-five",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "avatar-dance",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "avatar-dance-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV18LSAzYEq8/",
+          "timestampSeconds": 29.8,
+          "archiveOrdinal": 1,
+          "bytes": 56014,
+          "sha256": "28b6dedfdfb514f1df91af7b3c1769c1101d558a24c2ff23bddc3d51a6b3368d",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 918870692,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/avatar-dance-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "nova-bridges",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "nova-bridges-preview.jpg",
+          "sourceUrl": "https://semihkislar.github.io/nova-city-astra-6-3/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 301616,
+          "sha256": "8087006348e8f86c8d9d80c010c9a0a117566e18ad84ec29dd9d316228a81cd1",
+          "dimensions": [
+            1280,
+            760
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 918870268,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/nova-bridges-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "tree-village",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "tree-village-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1KHSAz8EEt/",
+          "timestampSeconds": 38.2,
+          "archiveOrdinal": 1,
+          "bytes": 47182,
+          "sha256": "edfcd7e4eb42e97cc72752072b987637c15e3322c05a9f843be60401f458581e",
+          "dimensions": [
+            639,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 918870750,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/tree-village-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "model-bench",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "model-bench-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1BiScz3EKn/",
+          "timestampSeconds": 143.8,
+          "archiveOrdinal": 1,
+          "bytes": 51299,
+          "sha256": "067a541856d9240b74c1fd3d41377ba7d30517fc9b00bc690b0ae0ddc01ce7db",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 918870752,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/model-bench-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "aeterna-watch",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "aeterna-watch-preview.jpg",
+          "sourceUrl": "https://semihkislar.github.io/saat-astra-6-3/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 255175,
+          "sha256": "856a6b20b526359804f2cf9b6561a4871b6555f579830d93621accf13da3304f",
+          "dimensions": [
+            1280,
+            760
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 918870257,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/aeterna-watch-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "peel-off",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "peel-off-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1LrSAz1E9E/",
+          "timestampSeconds": 18,
+          "archiveOrdinal": 1,
+          "bytes": 25028,
+          "sha256": "867d435d665e094f0d952d3a9d0d760f126267572354bc78d58de760dea43d8b",
+          "dimensions": [
+            450,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 918870944,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/peel-off-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "eranthir",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "eranthir-preview.jpg",
+          "sourceUrl": "https://erago-entertainment.github.io/Battle-for-Eranthir/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 134853,
+          "sha256": "d3e0e30e0820b91b503263908d5bb8517590dcbd6382ccedac25b0bf0e11c52f",
+          "dimensions": [
+            1280,
+            760
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 918870513,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/eranthir-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "ue-stage",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "ue-stage-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV19tSPzVEMb/",
+          "timestampSeconds": 17.4,
+          "archiveOrdinal": 1,
+          "bytes": 65815,
+          "sha256": "212c7626412169bdf97dea99b979924a0ff2d5cf2da4af49d43a2b2c36e93ea7",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 918870653,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/ue-stage-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "room-door",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "room-door-preview.jpg",
+          "sourceUrl": "https://ggiftkin-bit.github.io/room3d-astra-tour/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 199460,
+          "sha256": "aa50754d4aeac61e38b961027a4e3c9f58963afed93ecf856f8c2d071cbff38c",
+          "dimensions": [
+            1280,
+            760
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 918870414,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/room-door-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "summer-animation",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "summer-animation-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV15ySAzCEew/",
+          "timestampSeconds": 21.7,
+          "archiveOrdinal": 1,
+          "bytes": 67579,
+          "sha256": "c4482ec410c01209251471442a278740e14c7740f33e441e9d5cb4f19275c053",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 918870590,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/summer-animation-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Cryptopiy/GPT-6.3-ASTRA-1MIN-10MIN-24H-METRO/3fd685cc69c594af8b20662666be07f93fdb9d32/03-24h-Persistent/preview.png",
+          "bytes": 2558155,
+          "sha256": "e2b34bfc9cb38e7f1ecd21faf9d308886095389613e23435496d8d70851d72e8",
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "PNG",
+          "caseId": "zaton-three",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "maya-blocking",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "maya-blocking-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV11ySwz9EN1/",
+          "timestampSeconds": 19.2,
+          "archiveOrdinal": 1,
+          "bytes": 33002,
+          "sha256": "06524c51e32989bf53164fda8ee744d74df4dc2d6702850797ffea7dfcb21a92",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 918870903,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/maya-blocking-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "neon-coast",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "neon-coast-preview.jpg",
+          "sourceUrl": "https://semihkislar.github.io/drift-astra-6-3/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 331799,
+          "sha256": "3a1dae6cf4233d2a5404f1cbdd25192300936c2c9bfccfb73165d36dde2f30d4",
+          "dimensions": [
+            1280,
+            760
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 918870061,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/neon-coast-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "holo-mask",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "holo-mask-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV11HSAzbEaY/",
+          "timestampSeconds": 4,
+          "archiveOrdinal": 1,
+          "bytes": 23472,
+          "sha256": "d19e7080add8b907add09e435e2c43f9add3ac35454ae1a404fb16fd1a271976",
+          "dimensions": [
+            400,
+            300
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 918870998,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/holo-mask-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/aether-reel/kernfusion-3d-film/1935e5293c5fea90dbc2076adcc6d1f3cc96408f/contact-sheet.jpg",
+          "bytes": 524376,
+          "sha256": "137d21118f5de7be38371a637de05c38ed9ec99c71e1d3defcc759d00200baa7",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1728,
+            1350
+          ],
+          "format": "JPEG",
+          "caseId": "tokamak-inside",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "day-game",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "day-game-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1FjSPzQEVL/",
+          "timestampSeconds": 181.7,
+          "archiveOrdinal": 1,
+          "bytes": 54633,
+          "sha256": "ad369a2fd7f96ca97fa58b3dc2c44f074c8276846ba8b4e42202ce3a747dcc72",
+          "dimensions": [
+            640,
+            290
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 918870708,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/day-game-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/n0bl3z/bob-3d-test/627053d3c6d4aee2804a0954fe885756155bc24f/gpt-6-3-astra-high/render_34.png",
+          "bytes": 1320697,
+          "sha256": "de9686db7cfe9f247e52d39a833738e5680fe1c743fdee2b0f58015172ad70ff",
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "PNG",
+          "caseId": "bob-steampunk",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "model-study",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "model-study-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1XhSPz3Eo8/",
+          "timestampSeconds": 8.4,
+          "archiveOrdinal": 1,
+          "bytes": 65371,
+          "sha256": "8a89f74813c73e3ed1c71499066e2b2b3dbaaada5066b43e859aaeaf449d9913",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 918870661,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/model-study-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sahinparlak/turn-back-the-clock/ce9b7825fc04a22482e027add2b82fe47dea8539/assets/astra-3-volvulus.jpg",
+          "bytes": 32366,
+          "sha256": "780d8dfffb41ccb782faca90884ead68911be1f45dfb52ad76b773e2428068cd",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            640,
+            360
+          ],
+          "format": "JPEG",
+          "caseId": "clock-anatomy",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "flower-night",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "flower-night-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV16RSPzREiF/",
+          "timestampSeconds": 34.7,
+          "archiveOrdinal": 1,
+          "bytes": 38511,
+          "sha256": "3f5556245bdeb1726f343083cc18e9299b267392ff3991f4b4d7953d20d65702",
+          "dimensions": [
+            588,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 918870897,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/flower-night-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "ice-skill",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "ice-skill-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1b7SAzAEvn/",
+          "timestampSeconds": 74.8,
+          "archiveOrdinal": 1,
+          "bytes": 44712,
+          "sha256": "8762059cd08575de215ce8825c162fa10a33cd312802ddec2872d273736de74c",
+          "dimensions": [
+            576,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 918870827,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/ice-skill-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        }
+      ],
+      "animatedGifs": [],
+      "newVideos": [
+        {
+          "caseId": "wolf-chase",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/SAN_AI_FACTS/status/2135113804870770850",
+          "kind": "original",
+          "filename": "wolf-chase-1-original.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2135113740991569920/vid/avc1/1080x1440/9TbNBwJzzrATyzUS.mp4?tag=29",
+          "mediaId": "2135113740991569920",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 30,
+          "bitrate": 10368000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2135113740991569920/img/RnQY0sqT2rhdn3ec.jpg",
+          "metadataSource": "https://api.fxtwitter.com/SAN_AI_FACTS/status/2135113804870770850",
+          "label": "原帖完整对比录像",
+          "durationSeconds": 30.0,
+          "bytes": 25609697,
+          "contentLength": 25609697,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "1ab0b471034b3b710ab5a3310ee14c42cf3bd171d5dd43eade08431c55aba155",
+          "downloadedAt": "2026-12-22",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "HTTP byte ranges matched to original Content-Length",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "assetId": 918870040,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/wolf-chase-1-original.mp4"
+        },
+        {
+          "caseId": "wolf-chase",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/SAN_AI_FACTS/status/2135113804870770850",
+          "kind": "web",
+          "filename": "wolf-chase-1-web.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2135113740991569920/vid/avc1/480x640/RPXwWJf28Eesik1f.mp4?tag=29",
+          "mediaId": "2135113740991569920",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 30,
+          "bitrate": 950000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2135113740991569920/img/RnQY0sqT2rhdn3ec.jpg",
+          "metadataSource": "https://api.fxtwitter.com/SAN_AI_FACTS/status/2135113804870770850",
+          "label": "原帖完整对比录像",
+          "durationSeconds": 30.0,
+          "bytes": 3350733,
+          "contentLength": 3350733,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "4c1e65fafde0ac469dfdc99ee1ab9772cc8f4339f5a53cc5d44b5db48acb8533",
+          "downloadedAt": "2026-12-22",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "HTTP byte ranges matched to original Content-Length",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "delivery": "release",
+          "assetId": 918870042,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/wolf-chase-1-web.mp4"
+        }
+      ],
+      "sourceMedia": [
+        {
+          "caseId": "new-year-quest",
+          "sourceUrl": "https://www.bilibili.com/video/BV1RHSwzzER3/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RHSwzzER3",
+          "sourceDate": "2026-12-22",
+          "author": "黄昏引烛",
+          "durationSeconds": 160,
+          "parts": [
+            {
+              "title": "gpt6.3强成这样了？3天在浏览器做出3D国风跨年游戏",
+              "duration": 160
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 160,
+          "observedSeconds": 56
+        },
+        {
+          "caseId": "spaceport-walk",
+          "sourceUrl": "https://www.bilibili.com/video/BV1bLSAzYEGX/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bLSAzYEGX",
+          "sourceDate": "2026-12-22",
+          "author": "束马车悬",
+          "durationSeconds": 251,
+          "parts": [
+            {
+              "title": "这不是一张效果图：GPT-6.3 做的航天中心，真的能走进去",
+              "duration": 251
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 251,
+          "observedSeconds": 210.8
+        },
+        {
+          "caseId": "avatar-dance",
+          "sourceUrl": "https://www.bilibili.com/video/BV18LSAzYEq8/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18LSAzYEq8",
+          "sourceDate": "2026-12-22",
+          "author": "风屿初",
+          "durationSeconds": 48,
+          "parts": [
+            {
+              "title": "【GPT建模小肥鱼】从原画到VRChat模型｜ds建模、绑定与舞蹈测试",
+              "duration": 48
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 48,
+          "observedSeconds": 29.8
+        },
+        {
+          "caseId": "tree-village",
+          "sourceUrl": "https://www.bilibili.com/video/BV1KHSAz8EEt/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KHSAz8EEt",
+          "sourceDate": "2026-12-22",
+          "author": "童话岛冒险",
+          "durationSeconds": 109,
+          "parts": [
+            {
+              "title": "自制冒险岛3d astra6.3魔法密林村庄",
+              "duration": 109
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 109,
+          "observedSeconds": 38.2
+        },
+        {
+          "caseId": "model-bench",
+          "sourceUrl": "https://www.bilibili.com/video/BV1BiScz3EKn/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BiScz3EKn",
+          "sourceDate": "2026-12-22",
+          "author": "无霜建模",
+          "durationSeconds": 1027,
+          "parts": [
+            {
+              "title": "测试GTP6.3Astra3在3dsmax、plasticity、Blender、substance designer、painter中的表现",
+              "duration": 1027
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 1027,
+          "observedSeconds": 143.8
+        },
+        {
+          "caseId": "peel-off",
+          "sourceUrl": "https://www.bilibili.com/video/BV1LrSAz1E9E/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LrSAz1E9E",
+          "sourceDate": "2026-12-22",
+          "author": "Yryyy319",
+          "durationSeconds": 29,
+          "parts": [
+            {
+              "title": "【由GPT 6.3 Astra制作的编队脱离画面】",
+              "duration": 29
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 29,
+          "observedSeconds": 18
+        },
+        {
+          "caseId": "ue-stage",
+          "sourceUrl": "https://www.bilibili.com/video/BV19tSPzVEMb/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19tSPzVEMb",
+          "sourceDate": "2026-12-22",
+          "author": "薄情寡义顽皮猫",
+          "durationSeconds": 28,
+          "parts": [
+            {
+              "title": "video_1797861301094.mp4",
+              "duration": 28
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 28,
+          "observedSeconds": 17.4
+        },
+        {
+          "caseId": "summer-animation",
+          "sourceUrl": "https://www.bilibili.com/video/BV15ySAzCEew/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15ySAzCEew",
+          "sourceDate": "2026-12-22",
+          "author": "FLOTHING",
+          "durationSeconds": 36,
+          "parts": [
+            {
+              "title": "GPT6.3astra接管blender复刻hurray Popurika风格化动画",
+              "duration": 36
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 35.04138,
+          "observedSeconds": 21.7
+        },
+        {
+          "caseId": "maya-blocking",
+          "sourceUrl": "https://www.bilibili.com/video/BV11ySwz9EN1/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11ySwz9EN1",
+          "sourceDate": "2026-12-22",
+          "author": "为无维",
+          "durationSeconds": 31,
+          "parts": [
+            {
+              "title": "Gpt6.3用Codex接maya然后动态分镜做参考自动调动作-只需要一句话",
+              "duration": 31
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 31,
+          "observedSeconds": 19.2
+        },
+        {
+          "caseId": "holo-mask",
+          "sourceUrl": "https://www.bilibili.com/video/BV11HSAzbEaY/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11HSAzbEaY",
+          "sourceDate": "2026-12-22",
+          "author": "bili_12798605920",
+          "durationSeconds": 12,
+          "parts": [
+            {
+              "title": "机娘_v08P9_面部投影演示",
+              "duration": 12
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 11.499999,
+          "observedSeconds": 4
+        },
+        {
+          "caseId": "day-game",
+          "sourceUrl": "https://www.bilibili.com/video/BV1FjSPzQEVL/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1FjSPzQEVL",
+          "sourceDate": "2026-12-22",
+          "author": "猫鱼CatfishW",
+          "durationSeconds": 293,
+          "parts": [
+            {
+              "title": "Record_2026-12-21-17-03-41",
+              "duration": 293
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 293,
+          "observedSeconds": 181.7
+        },
+        {
+          "caseId": "model-study",
+          "sourceUrl": "https://www.bilibili.com/video/BV1XhSPz3Eo8/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XhSPz3Eo8",
+          "sourceDate": "2026-12-22",
+          "author": "天天锯木头",
+          "durationSeconds": 60,
+          "parts": [
+            {
+              "title": "GPT 6.3 Astra三维建模",
+              "duration": 60
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 60,
+          "observedSeconds": 8.4
+        },
+        {
+          "caseId": "flower-night",
+          "sourceUrl": "https://www.bilibili.com/video/BV16RSPzREiF/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV16RSPzREiF",
+          "sourceDate": "2026-12-22",
+          "author": "小稚三玖",
+          "durationSeconds": 248,
+          "parts": [
+            {
+              "title": "让astra6.3也来参与东方花夜行3d版的制作，效果真的太好了…",
+              "duration": 248
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 248,
+          "observedSeconds": 34.7
+        },
+        {
+          "caseId": "ice-skill",
+          "sourceUrl": "https://www.bilibili.com/video/BV1b7SAzAEvn/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1b7SAzAEvn",
+          "sourceDate": "2026-12-22",
+          "author": "黑嘴酱",
+          "durationSeconds": 89,
+          "parts": [
+            {
+              "title": "6.3 Astra 尝试复刻冰神技能特效",
+              "duration": 89
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 89,
+          "observedSeconds": 74.8
+        }
+      ],
+      "scope": "One full X recording and its full-length playback variant decoded and downloaded again by digest. Checked playback on the 14 listed Bilibili pages. Inspected 15 video stills, six demo captures and nine source images."
     }
   ]
 }

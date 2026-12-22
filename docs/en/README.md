@@ -13,30 +13,30 @@ Explore [3D projects made with GPT-6.3 Astra](https://carpentry-liu.github.io/aw
 </div>
 
 <!-- atlas:summary:start -->
-Updated **2026-12-21 (Asia/Shanghai)** · **1065 Astra examples** (219 source / project links, 223 demo links, 564 complete clips) · **70 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
+Updated **2026-12-22 (Asia/Shanghai)** · **1095 Astra examples** (234 source / project links, 236 demo links, 565 complete clips) · **70 Fable 5.2 examples** · **32 GIF animations** · **12 method references**.
 <!-- atlas:summary:end -->
 
 ## GPT-6.3 Astra · Latest 3D projects
 
-What looks like an eclipse is a flock of 6,144 starlings. [Drag a gap through the flock](https://a-hole-in-the-sun.vercel.app/), then click the center and find the same opening reflected in a bird’s eye. [See how Will Decker built the feathers](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/hole-in-sun/). Of 61 works added on December 21, 55 are in the GPT-6.3 Astra collection.
+[Pull the red loop on a knitted mountain](https://zipper-alps.vercel.app/) and a village lights up. Press **V** to enter, then **G** to cross the bridge. Each pair of lanterns plays a note. Walk back and the melody reverses. [Explore Will Decker’s Blender scripts and Three.js scene](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/zipper-alps/).
 
 <!-- atlas:update-previews:start -->
-**Models** · [GPT-6.3 Astra · 368](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63#collection) · [GPT-6.2 Astra · 204](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6#collection)
+**Models** · [GPT-6.3 Astra · 398](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63#collection) · [GPT-6.2 Astra · 204](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6#collection)
 
 **Tool** · [Claude Code · 18](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code#collection)
 
-| [A Hole in the Sun, Parting 6,144 Starlings](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/hole-in-sun/) | [Skybound Press](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [Gate of Mists, A Moonlit Ascent](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/wuyin-shanmen/) |
+| [The Zipper Alps, A Village Inside a Knitted Mountain](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/zipper-alps/) | [Skybound Press](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [Riding a White Dragon into 2027](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/new-year-quest/) |
 | --- | --- | --- |
-| [<img src="https://raw.githubusercontent.com/will-decker/a-hole-in-the-sun/079efbda75a52514aa3cff4aeee85cd2c7c3936c/docs/Opening.jpg" width="310" alt="A Hole in the Sun, Parting 6,144 Starlings">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/hole-in-sun/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="Skybound Press">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-21/wuyin-shanmen-preview.jpg" width="310" alt="Gate of Mists, A Moonlit Ascent">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/wuyin-shanmen/) |
-| Will Decker / will-decker · [GitHub](https://github.com/will-decker/a-hole-in-the-sun/blob/079efbda75a52514aa3cff4aeee85cd2c7c3936c/README.md) | Edwin Chen / @cnedwin · [Demo](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | 歸藏(guizang.ai) / @op7418 · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/wuyin-shanmen/#videos) |
+| [<img src="https://raw.githubusercontent.com/will-decker/zipper-alps/6bc2c8286808e2f4fccfe601bac50846efc79017/public/zipper-alps.jpg" width="310" alt="The Zipper Alps, A Village Inside a Knitted Mountain">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/zipper-alps/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="Skybound Press">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/new-year-quest-preview.jpg" width="310" alt="Riding a White Dragon into 2027">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/new-year-quest/) |
+| Will Decker / will-decker · [GitHub](https://github.com/will-decker/zipper-alps/blob/6bc2c8286808e2f4fccfe601bac50846efc79017/README.md) | Edwin Chen / @cnedwin · [Demo](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | 黄昏引烛 · [Bilibili](https://www.bilibili.com/video/BV1RHSwzzER3/) |
 
-| [Flying Stars, Reading a Sundial Under Three Suns](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/flying-stars-sundial/) | [Daming Palace, Inside a 44-Piece Bracket Set](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/daming-palace/) | [Sky Raiders, Metal Storm HD](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/vib3-airship/) |
+| [Four Letters Before Midnight in Starlight Town](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/starlight-town/) | [Seoraksan, First Light on the Ridge](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/seoraksan/) | [Powder Line, Four Prompts for a Snowboard Run](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/powder-line/) |
 | --- | --- | --- |
-| [<img src="https://raw.githubusercontent.com/yiksze/flying-stars-3d/9b829e520d437af38740d3eb36db67fb47e0810c/docs/zenith.jpg" width="310" alt="Flying Stars, Reading a Sundial Under Three Suns">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/flying-stars-sundial/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-21/daming-palace-preview.jpg" width="310" alt="Daming Palace, Inside a 44-Piece Bracket Set">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/daming-palace/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-21/vib3-airship-preview.jpg" width="310" alt="Sky Raiders, Metal Storm HD">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/vib3-airship/) |
-| 梁亦诗 / yiksze · [GitHub](https://github.com/yiksze/flying-stars-3d/blob/9b829e520d437af38740d3eb36db67fb47e0810c/README.md) | 三顾游研室 · [Bilibili](https://www.bilibili.com/video/BV1EpURzdESL/) | Vib3Coded / @vib3coded · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/vib3-airship/#videos) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-22/starlight-town-preview.jpg" width="310" alt="Four Letters Before Midnight in Starlight Town">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/starlight-town/) | [<img src="https://raw.githubusercontent.com/freeboxwork/seoraksan/a2ecaaa7621b43da170d962a2c8db983c99d1710/screenshots/gongnyong-ridge.jpg" width="310" alt="Seoraksan, First Light on the Ridge">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/seoraksan/) | [<img src="https://raw.githubusercontent.com/SignalShinobi/powder-line/b2487dfafff4aed06e091e6628e4eae317aa2aa1/media/before-after.jpg" width="310" alt="Powder Line, Four Prompts for a Snowboard Run">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/powder-line/) |
+| ayi-ai · [GitHub](https://github.com/ayi-ai/box-starlight-town) | freeboxwork · [GitHub](https://github.com/freeboxwork/seoraksan/blob/a2ecaaa7621b43da170d962a2c8db983c99d1710/README.md) | SignalShinobi · [GitHub](https://github.com/SignalShinobi/powder-line/blob/b2487dfafff4aed06e091e6628e4eae317aa2aa1/README.md) |
 <!-- atlas:update-previews:end -->
 
-[All 61 additions on December 21](../catalog/updates.md#2026-12-21--61-个案例) · [22 full X recordings](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-21), 30 Bilibili videos and 9 GitHub projects. [Read the 44-shot reconstruction brief for Flying Stars](https://github.com/yiksze/flying-stars-3d/blob/9b829e520d437af38740d3eb36db67fb47e0810c/PROMPT.md) or [look inside a bracket set at Daming Palace](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/daming-palace/).
+[All 30 additions for December 22](../catalog/updates.md#2026-12-22--30-个案例) · 15 GitHub projects, 14 Bilibili videos and [one full X comparison](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/wolf-chase/#videos). [Read four snowboard prompts](https://github.com/SignalShinobi/powder-line/blob/b2487dfafff4aed06e091e6628e4eae317aa2aa1/PROMPTS.md) or [compare five Vulkan racing games](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/racing-five/).
 
 Comparisons can appear under multiple models. Works with no stated version stay in All Astra. Claude Code entries distinguish production from same-task comparisons.
 
@@ -44,16 +44,16 @@ Comparisons can appear under multiple models. Works with no stated version stay 
 
 ## Website preview
 
-[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](../media/homepage-2026-12-21.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
+[![GPT-6.3 Astra · Claude Code · Fable 5.2 · GIF](../media/homepage-2026-12-22.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
 
 <details>
-<summary>See model filters on desktop and mobile, plus a case page · 2026-12-21</summary>
+<summary>See model filters on desktop and mobile, plus a case page · 2026-12-22</summary>
 
-[![GPT-6.3 Astra](../media/collection-2026-12-21.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
+[![GPT-6.3 Astra](../media/collection-2026-12-22.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
-[![Astra 3D Atlas · Mobile](../media/mobile-2026-12-21.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
+[![Astra 3D Atlas · Mobile](../media/mobile-2026-12-22.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
-[![A Hole in the Sun · Will Decker](../media/case-2026-12-21.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/hole-in-sun/)
+[![The Zipper Alps · Will Decker](../media/case-2026-12-22.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/zipper-alps/)
 
 </details>
 
@@ -68,10 +68,10 @@ Works submitted or updated through this repository’s issues appear first. Open
 | [Bridge Stress Test](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-bridge-stress-test/) | Ant Games | [Demo](https://antgames.ai/play/bridge-stress-test/) · [Issue #34](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) |
 | [Warship Workshop](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-warship-workshop/) | Ant Games | [Demo](https://antgames.ai/play/warship-workshop/#play) · [Issue #33](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) |
 | [Asia One: A Panoramic Space City from The Three-Body Problem](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/w1379-asia-one-space-city/) | w1379 | [Demo](https://w1379.com/asia-one/) · [Source](https://github.com/w1379/Asia-One) · [Issue #29](https://github.com/carpentry-liu/awesome-astra-3d/issues/29) · [Original](https://www.bilibili.com/video/BV1YtyZzLEpY/) |
-| [A Hole in the Sun, Parting 6,144 Starlings](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/hole-in-sun/) | Will Decker / will-decker | [Demo](https://a-hole-in-the-sun.vercel.app/) · [Source](https://github.com/will-decker/a-hole-in-the-sun) · [Original](https://github.com/will-decker/a-hole-in-the-sun/blob/079efbda75a52514aa3cff4aeee85cd2c7c3936c/README.md) |
-| [Gate of Mists, A Moonlit Ascent](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/wuyin-shanmen/) | 歸藏(guizang.ai) / @op7418 | [Demo](https://wuyin-shanmen.op7418.chatgpt.site/) · [Original](https://x.com/op7418/status/2134840940666003521) |
-| [Flying Stars, Reading a Sundial Under Three Suns](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/flying-stars-sundial/) | 梁亦诗 / yiksze | [Demo](https://yiksze.github.io/flying-stars-3d/) · [Source](https://github.com/yiksze/flying-stars-3d) · [Original](https://github.com/yiksze/flying-stars-3d/blob/9b829e520d437af38740d3eb36db67fb47e0810c/README.md) |
-| [Daming Palace, Inside a 44-Piece Bracket Set](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/daming-palace/) | 三顾游研室 | [Original](https://www.bilibili.com/video/BV1EpURzdESL/) |
+| [The Zipper Alps, A Village Inside a Knitted Mountain](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/zipper-alps/) | Will Decker / will-decker | [Demo](https://zipper-alps.vercel.app/) · [Source](https://github.com/will-decker/zipper-alps) · [Original](https://github.com/will-decker/zipper-alps/blob/6bc2c8286808e2f4fccfe601bac50846efc79017/README.md) |
+| [Riding a White Dragon into 2027](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/new-year-quest/) | 黄昏引烛 | [Demo](https://hello-2027-4n6.pages.dev/) · [Original](https://www.bilibili.com/video/BV1RHSwzzER3/) |
+| [Four Letters Before Midnight in Starlight Town](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/starlight-town/) | ayi-ai | [Demo](https://ayi-ai.github.io/box-starlight-town/) · [Source](https://github.com/ayi-ai/box-starlight-town) · [Original](https://github.com/ayi-ai/box-starlight-town) |
+| [Seoraksan, First Light on the Ridge](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/seoraksan/) | freeboxwork | [Demo](https://freeboxwork.github.io/seoraksan/) · [Source](https://github.com/freeboxwork/seoraksan) · [Original](https://github.com/freeboxwork/seoraksan/blob/a2ecaaa7621b43da170d962a2c8db983c99d1710/README.md) |
 <!-- atlas:latest:end -->
 
 [Full update history →](../catalog/updates.md) · [Maintenance and verification](../maintenance.md)
