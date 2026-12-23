@@ -7,13 +7,11 @@ import './gallery.css';
 import cases from '../../data/catalog-index.json';
 import { ENGLISH_HOME, SITE_URL } from '@/lib/site.mjs';
 const shareImage = new URL('share.jpg', SITE_URL).href;
-const title = 'GPT-6.3 Astra & Claude Fable 5.2 3D Examples | Astra 3D Atlas';
-const astraCount = cases.filter((c) => c.group === 'astra').length;
-const fableCount = cases.filter((c) => c.group === 'fable').length;
+const title = 'GPT-Ada, Claude 5.6 & GPT-6.3 Astra 3D Examples | Astra 3D Atlas';
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title,
-  description: `浏览 ${astraCount} 个 GPT-6 系列 Astra 三维案例（含 GPT-6.3）与 ${fableCount} 个 Claude Fable 5.2 案例。查看 Blender 工程、Three.js 演示、完整录像、原作者过程与 GPT-Image-2.6 GIF 动图。`,
+  description: `浏览 ${cases.length} 条记录，涵盖 GPT-Ada、Claude Opus 5.6、Sonnet 5.6、GPT-6.3 Astra 与 Claude Fable 5.2。查看 Blender 工程、Three.js 源码、游戏实录与 GIF 动图。`,
   alternates: {
     canonical: SITE_URL,
     languages: {

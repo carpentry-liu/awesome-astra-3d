@@ -1,7 +1,8 @@
 import { readerStatus } from '../../src/lib/case-copy.ts';
-import { communityIssue, demoHref, latestAstraWorks } from '../../src/lib/catalog.ts';
+import { communityIssue, demoHref, latestModelWorks, matchesGroup } from '../../src/lib/catalog.ts';
 import {
   CASE_GROUPS,
+  RECENT_MODELS,
   ENGLISH_HOME,
   METRICS_NOTICE,
   METRICS_NOTICE_URL,
@@ -244,8 +245,8 @@ function comparisonGroups(records, currentPath, language) {
 
 export function renderEnglishHome(records) {
   const currentPath = ENGLISH_HOME;
-  const title = 'GPT-6.3 Astra & Claude Fable 5.2 3D Examples';
-  const description = 'Browse AI 3D projects with Blender files, Three.js source code, original prompts and playable demos. Compare GPT-6.3 Astra and Claude Fable 5.2 on shared tasks.';
+  const title = 'GPT-Ada, Claude 5.6 & GPT-6.3 Astra 3D Examples';
+  const description = 'Explore GPT-Ada, Claude Opus 5.6 and Sonnet 5.6 through game demos, Blender files, Three.js source code and original prompts. Compare GPT-6.3 Astra and Claude Fable 5.2 on shared tasks.';
   const comparison = TOPICS.find((topic) => topic.slug === 'model-comparison');
   const [feature] = selectTopicRecords(comparison, records);
   const links = TOPICS.map((topic) =>
@@ -259,10 +260,13 @@ export function renderEnglishHome(records) {
       ${imageMarkup(feature.imageUrl, languageTitle(feature, 'en'), currentPath, 'en', '', true)}
       <span>${escapeHtml(feature.author)} · Compare the models ↗</span>
     </a></div>
+    <div class="resource-links">${RECENT_MODELS.map(({ key, label }) =>
+      `<a class="button" href="../?lang=en&amp;group=${key}#collection">${label}</a>`
+    ).join('')}</div>
     <nav id="topics" class="project-guides" aria-label="3D project collections">${links}</nav></section>
-    <section class="directory-group"><h2>New and community-submitted GPT-6.3 Astra projects</h2>
+    <section class="directory-group"><h2>Latest 3D projects and community picks</h2>
     <p class="comparison-note">Open a project to see who made it, which tools they used and what you can download. Model credits come from the original sources.</p>
-    ${workGrid(latestAstraWorks(records, 6), currentPath, 'en')}</section>`;
+    ${workGrid(latestModelWorks(records, 6), currentPath, 'en')}</section>`;
   return pageTemplate({currentPath, language: 'en', title, description, image: feature.imageUrl, body});
 }
 
@@ -298,8 +302,8 @@ export function renderBrowse(records, page, language) {
   const title = `${t.browse} · ${t.page} ${page} / ${pageCount}`;
   const description =
     language === 'en'
-      ? `${astra} Astra works, ${fable} Claude Fable 5.2 works, ${gif} GIFs and ${reference} method references. ${t.intro}`
-      : `${astra} 条 Astra 案例、${fable} 条 Claude Fable 5.2 案例、${gif} 件 GIF 动图与 ${reference} 条方法参考。${t.intro}`;
+      ? `${records.length} records including GPT-Ada, Claude Opus 5.6 and Sonnet 5.6, ${astra} Astra works, ${fable} Claude Fable 5.2 works, ${gif} GIFs and ${reference} method references. ${t.intro}`
+      : `共 ${records.length} 条，包含 GPT-Ada、Claude Opus 5.6、Sonnet 5.6、${astra} 条 Astra 案例、${fable} 条 Claude Fable 5.2 案例、${gif} 件 GIF 动图与 ${reference} 条方法参考。${t.intro}`;
   const sections = CASE_GROUPS
     .map((group) => {
       const groupRecords = selected.filter((record) => record.group === group);
@@ -308,8 +312,13 @@ export function renderBrowse(records, page, language) {
         : '';
     })
     .join('');
+  const modelLinks = RECENT_MODELS.map(({ key, label }) => {
+    const count = records.filter((record) => matchesGroup(record, key)).length;
+    const url = `${relativeHref(currentPath, '')}?${language === 'en' ? 'lang=en&' : ''}group=${key}#collection`;
+    return count ? `<a href="${escapeHtml(url)}">${count} ${label}</a> · ` : '';
+  }).join('');
   const fableHref = `${relativeHref(currentPath, '')}?${language === 'en' ? 'lang=en&' : ''}group=fable#collection`;
-  const body = `<section class="directory-heading"><p class="eyebrow">ASTRA 3D ATLAS / INDEX</p><h1>${t.browse}</h1><p class="lede">${t.intro}</p><p>${astra} Astra · <a href="${escapeHtml(fableHref)}">${fable} Fable 5.2</a> · ${gif} GIF · ${reference} ${language === 'en' ? 'separate references' : '独立参考'} · ${t.page} ${page} / ${pageCount}</p><p class="media-note">${t.methods}</p>${topicLinks(currentPath, language)}</section>${sections}
+  const body = `<section class="directory-heading"><p class="eyebrow">ASTRA 3D ATLAS / INDEX</p><h1>${t.browse}</h1><p class="lede">${t.intro}</p><p>${modelLinks}${astra} Astra · <a href="${escapeHtml(fableHref)}">${fable} Fable 5.2</a> · ${gif} GIF · ${reference} ${language === 'en' ? 'separate references' : '独立参考'} · ${t.page} ${page} / ${pageCount}</p><p class="media-note">${t.methods}</p>${topicLinks(currentPath, language)}</section>${sections}
 <nav class="pagination" aria-label="${t.allPages}">${page > 1 ? `<a class="button" rel="prev" href="${relativeHref(currentPath, browsePath(page - 1, language))}">${t.prev}</a>` : ''}<div class="page-links">${Array.from({ length: pageCount }, (_, i) => `<a href="${relativeHref(currentPath, browsePath(i + 1, language))}"${page === i + 1 ? ' aria-current="page"' : ''}>${i + 1}</a>`).join('')}</div>${page < pageCount ? `<a class="button" rel="next" href="${relativeHref(currentPath, browsePath(page + 1, language))}">${t.next}</a>` : ''}</nav>`;
   return pageTemplate({ currentPath, language, title, description, body });
 }

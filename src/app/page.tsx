@@ -668,6 +668,7 @@ export default function Home() {
         </nav>
       </header>
       <Welcome
+        records={allCases}
         groups={groupCases}
         locale={locale}
         search={activeSearch}

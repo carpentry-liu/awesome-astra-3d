@@ -13,7 +13,7 @@ import {
   type Locale,
 } from '@/lib/catalog';
 import { messages } from '@/lib/i18n';
-import { FABLE_RELEASE_URL } from '@/lib/site.mjs';
+import { FABLE_RELEASE_URL, RECENT_MODELS } from '@/lib/site.mjs';
 
 type Props = {
   locale: Locale;
@@ -48,7 +48,11 @@ export function CollectionNav({
   onExplore,
 }: Props) {
   const t = messages[locale];
+  const model = RECENT_MODELS.find(({ key }) => key === group);
   const models = {
+    ada: t.ada,
+    opus56: t.opus56,
+    sonnet56: t.sonnet56,
     astra: t.astraSeries,
     fable: 'Claude Fable 5.2',
     gif: 'GPT-Image-2.6',
@@ -127,6 +131,14 @@ export function CollectionNav({
       )}
       {group === 'reference' && (
         <p className="reference-notice">{t.referenceNotice}</p>
+      )}
+      {model && (
+        <p className="reference-notice">
+          {model.key === 'ada' ? t.adaNotice : t.claude56Notice}{' '}
+          <a href={model.url} target="_blank" rel="noreferrer">
+            {model.key === 'ada' ? 'OpenAI Voyager' : t.fableDocs} ↗
+          </a>
+        </p>
       )}
       {group === 'fable' && (
         <p className="reference-notice">

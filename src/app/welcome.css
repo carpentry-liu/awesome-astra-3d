@@ -27,7 +27,8 @@
 }
 .welcome h1 {
   font-weight: 650;
-  font-size: clamp(40px, 4vw, 62px);
+  font-size: clamp(26px, 3.25vw, 54px);
+  text-wrap: balance;
   line-height: 1.05;
 }
 .discovery-links,

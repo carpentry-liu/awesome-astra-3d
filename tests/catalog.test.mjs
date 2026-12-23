@@ -7,7 +7,7 @@ import {
   catalogFacets,
   communityIssue,
   filterCases,
-  latestAstraWorks,
+  latestModelWorks,
   validateSearch,
   readCatalogSearch,
   writeCatalogSearch,
@@ -33,7 +33,7 @@ test('reference selection has separate counts', () => {
   );
 });
 test('model links are separate from tools, reference material and curation notes', () => {
-  assert.deepEqual([...MODEL_GROUPS], ['astra', 'astra63', 'astra62', 'astra6', 'fable', 'gif']);
+  assert.deepEqual([...MODEL_GROUPS], ['astra', 'ada', 'opus56', 'sonnet56', 'astra63', 'astra62', 'astra6', 'fable', 'gif']);
   assert.deepEqual(BROWSE_GROUPS.filter(g => !MODEL_GROUPS.includes(g)), ['claude-code', 'reference']);
   for (const group of [...BROWSE_GROUPS, 'about']) {
     const target = collectionHref('all', 'curated', '?lang=en&q=old&category=old&platform=X&resource=video&utm_source=readme', group);
@@ -47,6 +47,33 @@ test('model links are separate from tools, reference material and curation notes
     else assert.equal(validateSearch(filters).group, group);
   }
 });
+test('new models need explicit credits, including assistants on shared projects', () => {
+  const base = { ...cases[0], group: 'astra', author: 'GPT-Ada', summary: 'Claude Sonnet 5.6' };
+  const samples = [
+    { ...base, id: 'cross', modelLabel: 'GPT-6.3 Astra · Claude Opus 5.6 · Sonnet 5.6' },
+    { ...base, id: 'ada', group: 'ada', modelLabel: 'GPT-Ada · Codex' },
+    { ...base, id: 'near', modelLabel: 'GPT-Adapter · Opus 5.60 · Sonnet 5.6.1' },
+    { ...base, id: 'tool', modelLabel: 'Claude Code · GPT-5.6' },
+    { ...base, id: 'ref', group: 'reference', modelLabel: 'GPT-Ada · Claude Opus 5.6' },
+  ];
+  for (const [group, id] of [['opus56','cross'], ['sonnet56','cross'], ['ada','ada']]) {
+    assert.deepEqual(filterCases(samples, { group }).map(c => c.id), [id]);
+    assert(filterCases(cases, { group }).length > 0);
+  }
+  const url = collectionHref('source', 'newest', '?lang=en', 'sonnet56');
+  const links = filterCases(cases, readCatalogSearch(url.slice(2).split('#')[0]));
+  assert(links.some(c => c.id === 'sonnet-drive'));
+  assert(links.every(c => c.repositoryUrl));
+});
+
+test('latest projects feature different models in the same batch, keeping one card per work', () => {
+  const items = ['ada', 'ada', 'opus56', 'sonnet56'].map((group, index) => ({
+    ...cases[0], id: String(index), group, sourceUrl: 'https://example.org/', evidenceUrls: [],
+  }));
+  assert.deepEqual(latestModelWorks(items).map(c => c.id), ['0', '2', '3']);
+  assert.deepEqual(latestModelWorks(items, 4).map(c => c.id), ['0', '2', '3', '1']);
+});
+
 test('Astra versions rely on explicit labels, including comparisons and legacy spelling', () => {
   const work = { ...cases[0], group: 'astra', title: 'GPT-6.2 Astra' };
   const rows = [
@@ -91,8 +118,8 @@ test('model discovery uses the version on the record, and the homepage only prom
   const index = makeCatalogIndex(rows);
   assert.deepEqual(filterCases(index, {group: 'astra63'}).map(c => c.id),
     ['older', 'dual', 'missing', 'failed', 'latest']);
-  assert.deepEqual(latestAstraWorks(index).map(c => c.id), ['latest', 'older']);
-  assert.deepEqual(latestAstraWorks([]), []);
+  assert.deepEqual(latestModelWorks(index).map(c => c.id), ['latest', 'older']);
+  assert.deepEqual(latestModelWorks([]), []);
 });
 test('Claude Code discovery separates production and comparison from display names and standalone models', () => {
   const all = filterCases(cases, {group: 'claude-code'});
@@ -243,9 +270,9 @@ test('prioritize contributions without changing explicit date order, filters or 
     assert.deepEqual(ids({group: 'astra63', order: 'newest'}), ['today', 'a', 'b', 'older']);
     assert.deepEqual(ids({resource: 'demo'}), ['today']);
     assert.deepEqual(ids({group: 'fable'}), ['elsewhere']);
-    assert.deepEqual(latestAstraWorks(records).map(c => c.id), ['today', 'a', 'b']);
+    assert.deepEqual(latestModelWorks(records).map(c => c.id), ['today', 'a', 'b']);
     const later = [0, 1, 2].map(id => ({ ...base, id, addedAt: '2026-12-18' }));
-    const nextDay = latestAstraWorks([...later, ...records]);
+    const nextDay = latestModelWorks([...later, ...records]);
     assert.deepEqual(nextDay.map(c => c.id), [0, 'today', 1]);
     assert.deepEqual(records.map(c => c.id), ['a', 'b', 'older', 'today', 'elsewhere']);
   }

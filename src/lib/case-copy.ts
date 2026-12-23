@@ -99,6 +99,14 @@ const statusCopy: Record<
       '来源明确提到 Astra；具体模型设置以原文为准，未独立复现。',
       'The source explicitly mentions Astra. Consult the original model settings; the work is not independently reproduced.',
     ],
+    'official-ada': [
+      'OpenAI 发布的 GPT-Ada 演示，制作过程和参与团队见原始资料。',
+      'OpenAI published this GPT-Ada demo. See the source for the workflow and team credits.',
+    ],
+    'creator-model-credit': [
+      '模型与工具分工来自作者说明，未独立复现。',
+      'Model and tool credits come from the creator. The work has not been independently reproduced.',
+    ],
     'explicit-fable': [
       '作者明确提到 Claude Fable 5.2，设置和工具分工见原始说明。',
       'The creator explicitly names Claude Fable 5.2. See their original notes for settings and tool roles.',

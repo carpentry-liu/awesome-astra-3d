@@ -14,8 +14,31 @@ export const GUIDE_URLS = {
 };
 export const CONTRIBUTING_URL = `${REPOSITORY_URL}/blob/main/.github/CONTRIBUTING.md`;
 export const PAGE_SIZE = 36;
+// Each case has one primary group. Model filters can also find credited collaborators.
+const claude56Release = 'https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6';
+export const RECENT_MODELS = /** @type {const} */ ([
+  {
+    key: 'ada',
+    label: 'GPT-Ada',
+    pattern: /\bGPT[- ]Ada\b/i,
+    url: 'https://openai.com/index/voyager/',
+  },
+  {
+    key: 'opus56',
+    label: 'Claude Opus 5.6',
+    pattern: /\bOpus[- ]?5\.6\b(?!\.\d)/i,
+    url: claude56Release,
+  },
+  {
+    key: 'sonnet56',
+    label: 'Claude Sonnet 5.6',
+    pattern: /\bSonnet[- ]?5\.6\b(?!\.\d)/i,
+    url: claude56Release,
+  },
+]);
 export const CASE_GROUPS = /** @type {const} */ ([
   'astra',
+  ...RECENT_MODELS.map(({ key }) => key),
   'fable',
   'gif',
   'reference',

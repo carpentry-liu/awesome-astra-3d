@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import { resolveArchivedVideo } from './video-contract.mjs';
 import { validateAnimatedGif } from './gif-contract.mjs';
-import { assertCaseId, CASE_GROUPS } from '../src/lib/site.mjs';
+import { assertCaseId, CASE_GROUPS, RECENT_MODELS } from '../src/lib/site.mjs';
 const cases = JSON.parse(
   fs.readFileSync(new URL('../data/cases.json', import.meta.url), 'utf8'),
 );
@@ -53,6 +53,11 @@ for (const c of cases) {
   );
   if (c.group === 'astra')
     assert(/astra/i.test(c.modelLabel), `${c.id}: no Astra statement`);
+  const model = RECENT_MODELS.find(({ key }) => key === c.group);
+  if (model) {
+    assert(model.pattern.test(c.modelLabel), `${c.id}: missing ${model.label} credit`);
+    assert(['official', 'author'].includes(c.evidenceLevel), `${c.id}: model needs a primary source`);
+  }
   if (c.group === 'fable') {
     assert(/\bfable\s+5\.2(?![.\d])/i.test(c.modelLabel), `${c.id}: no Fable 5.2 statement`);
     assert(['official', 'author'].includes(c.evidenceLevel), `${c.id}: Fable attribution needs a primary source`);
