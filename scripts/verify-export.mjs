@@ -12,6 +12,7 @@ import {
   browsePath,
   sitemapEntries,
 } from './static-pages/routes.mjs';
+import { RECENT_MODELS } from '../src/lib/site.mjs';
 import { resolveArchivedVideo } from './video-contract.mjs';
 
 // A successful bundler exit does not guarantee that static routes and assets exist.
@@ -222,6 +223,11 @@ for (const language of ['zh', 'en']) {
         ),
         `Reference is not distinguished: ${record.id}`,
       );
+    const model = RECENT_MODELS.find(({ key }) => key === record.group);
+    if (model) {
+      const suffix = language === 'en' ? ' example' : ' 案例';
+      assert(page.includes(model.label + suffix), `Missing ${model.label} attribution: ${record.id}`);
+    }
     if (record.group === 'fable')
       assert(
         page.includes(language === 'en' ? 'Claude Fable 5.2 example' : 'Claude Fable 5.2 案例'),

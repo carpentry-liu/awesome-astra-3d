@@ -4,6 +4,46 @@
 
 根据 [案例数据](../../data/cases.json) 按收录日期排列。作品首次发布日期可能更早。
 
+## 2026-12-23 · 35 个案例
+
+| 作品 / Example | 作者 | 可用材料 |
+| --- | --- | --- |
+| [CRITTERZ · 跟着 Skye 滑翔穿过山谷 / CRITTERZ · Glide across the island](https://carpentry-liu.github.io/awesome-astra-3d/cases/openai-critterz-island/) | OpenAI / @OpenAI | 完整视频 · GPT-Ada · 提示词 / 过程 |
+| [行星环下，点一下海面 / Under the Rings](https://carpentry-liu.github.io/awesome-astra-3d/cases/under-rings/) | rlschuller | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [夕阳海岸线 · 一道赛车题的三种做法 / Sunset Coast · Three Sonnet runs](https://carpentry-liu.github.io/awesome-astra-3d/cases/sonnet-drive/) | emilyduet | 源码 / 工程 · 演示入口 · Claude Sonnet 5.6 · 提示词 / 过程 |
+| [雨夜水族站 · 列车驶过蝠鲼身边 / Rainy Aquarium Station](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-rainy-aquarium/) | Teddy / @teddyaisi | 完整视频 |
+| [Bite Size Town · 订书机吞掉整间屋子 / Bite Size Town](https://carpentry-liu.github.io/awesome-astra-3d/cases/openai-bite-size-town/) | OpenAI / @OpenAI | 完整视频 · GPT-Ada · 提示词 / 过程 |
+| [枫树中庭 · 从玄关走进日式住宅 / Japanese Modern House](https://carpentry-liu.github.io/awesome-astra-3d/cases/maple-court/) | VSrikanth05 | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [Character Studio · 毛发湿了怎么甩干 / Character Studio · Animating wet fur](https://carpentry-liu.github.io/awesome-astra-3d/cases/openai-character-studio/) | OpenAI / @OpenAI | 完整视频 · GPT-Ada · 提示词 / 过程 |
+| [TIDELINE · 从发车位到落日弯道 / TIDELINE · Racing at dusk](https://carpentry-liu.github.io/awesome-astra-3d/cases/sonnet-circuit/) | 俗人希文 | Claude Sonnet 5.6 |
+| [九缸星形发动机 · 看一根曲轴带动全机 / Nine-cylinder radial engine](https://carpentry-liu.github.io/awesome-astra-3d/cases/radial-wasp/) | Yusufkuscu | 源码 / 工程 · Claude Opus 5.6 |
+| [峡谷晨雾里升起一群热气球 / Balloons over a misty canyon](https://carpentry-liu.github.io/awesome-astra-3d/cases/krong-canyon-balloon/) | 크롱 / @Krongggggg | 完整视频 · Claude Opus 5.6 · 提示词 / 过程 |
+| [把手机拍到的办公室变成第一人称关卡 / Office walkthrough to first-person game](https://carpentry-liu.github.io/awesome-astra-3d/cases/higgsfield-office-pov/) | Higgsfield AI 🧩 / @higgsfield_ai | 完整视频 · GPT-Ada |
+| [从骨架到材质 · 角色特效的上下对照 / Rigging and procedural shading](https://carpentry-liu.github.io/awesome-astra-3d/cases/higgsfield-ada-vfx/) | Higgsfield AI 🧩 / @higgsfield_ai | 完整视频 · GPT-Ada |
+| [雨中追车 · 把摄影机架到车上 / Camera Car · A wet road chase](https://carpentry-liu.github.io/awesome-astra-3d/cases/workman-camera-car/) | Matt Workman / @mattworkman | 完整视频 · Claude Opus 5.6 |
+| [飞越浮岛 · 用声音提示下一道光环 / Flying through a Three.js world](https://carpentry-liu.github.io/awesome-astra-3d/cases/elevencreative-three-world/) | ElevenCreative / @ElevenCreative | 完整视频 · Claude Opus 5.6 |
+| [雨夜里的蜗牛 · 用水滴交代尺度 / A snail in the rain](https://carpentry-liu.github.io/awesome-astra-3d/cases/higgsfield-opus-water/) | Higgsfield AI 🧩 / @higgsfield_ai | 完整视频 · Claude Opus 5.6 |
+| [同题恐怖游戏 · 两条第一人称路线 / Two first-person horror games](https://carpentry-liu.github.io/awesome-astra-3d/cases/typingmind-horror-duel/) | TypingMind / @TypingMindApp | 完整视频 |
+| [Cold Smoke · 雪崩追到山脚之前 / Cold Smoke](https://carpentry-liu.github.io/awesome-astra-3d/cases/cold-smoke/) | Moh4696 | 源码 / 工程 · 演示入口 · Claude Opus 5.6 · 提示词 / 过程 |
+| [如果湖边的天空被黑洞占满 / TON 618 over an Alpine lake](https://carpentry-liu.github.io/awesome-astra-3d/cases/ton618-alps/) | MrFruitDude | 源码 / 工程 · 演示入口 · Claude Opus 5.6 · 提示词 / 过程 |
+| [把蟹状星云的膨胀倒放到 1054 年 / Crab Nebula · Back to 1054](https://carpentry-liu.github.io/awesome-astra-3d/cases/crab-time/) | astronomer-alkor | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [画一条线，让骨牌奏出旋律 / Domino Composer](https://carpentry-liu.github.io/awesome-astra-3d/cases/domino-composer/) | emilyduet | 源码 / 工程 · 演示入口 · Claude Opus 5.6 · 提示词 / 过程 |
+| [UNDERGLASS · 一只果冻去跳水 / UNDERGLASS · Pip’s cannonball](https://carpentry-liu.github.io/awesome-astra-3d/cases/underglass-pip/) | mattvideoproductions | 源码 / 工程 · Claude Opus 5.6 |
+| [王看见的河 · 从小船仰看空中花园 / The River Seen by the King](https://carpentry-liu.github.io/awesome-astra-3d/cases/babylon-river/) | tina1yan | 源码 / 工程 |
+| [Farlight · 从驾驶舱看行星与碎石带 / Farlight · Inside the cockpit](https://carpentry-liu.github.io/awesome-astra-3d/cases/farlight-cockpit/) | zeljkokalezic | 源码 / 工程 · Claude Opus 5.6 · 提示词 / 过程 |
+| [海边的合影 · 小鸟按下快门前 / A seaside photograph](https://carpentry-liu.github.io/awesome-astra-3d/cases/first-blend/) | 念头编译中 | 作者展示 |
+| [跑车发布会 · 用一条轮廓光开场 / Roadster launch film](https://carpentry-liu.github.io/awesome-astra-3d/cases/ev-launch/) | 甲维斯C | Claude Opus 5.6 |
+| [非凡之爱 · 走过莫比乌斯带的两面 / A Möbius love story](https://carpentry-liu.github.io/awesome-astra-3d/cases/love-longtake/) | 年轻的小丁丁 | Claude Opus 5.6 · 提示词 / 过程 |
+| [Skywake · 把联机赛道沉入海底 / Skywake · An underwater circuit](https://carpentry-liu.github.io/awesome-astra-3d/cases/crayon-coast/) | usecrayonai | Claude Opus 5.6 |
+| [传送带旁的机械臂 / A robotic assembly line](https://carpentry-liu.github.io/awesome-astra-3d/cases/factory-line/) | Steven-Kerman | Claude Opus 5.6 |
+| [柿子树下 · 从堂屋走进江南小院 / A courtyard under the persimmon tree](https://carpentry-liu.github.io/awesome-astra-3d/cases/jiangnan-persimmon/) | Gary曹淦- | Claude Opus 5.6 |
+| [NEREID · 白模亮灯后，鲸从窗前游过 / NEREID · A whale outside the lab](https://carpentry-liu.github.io/awesome-astra-3d/cases/seaglass-redux/) | 不喝香薰 | 作者展示 |
+| [四格冲浪 · 同时看浪壁和板上的人 / Four surfing simulations side by side](https://carpentry-liu.github.io/awesome-astra-3d/cases/three-race/) | AI-GAME-LAB | 作者展示 |
+| [一封家书里的南洋骑楼街 / A walk through a Nanyang arcade](https://carpentry-liu.github.io/awesome-astra-3d/cases/alley-letter/) | 是我是我JO | 作者展示 |
+| [街角裸眼 3D 屏 · 把转角藏在画面里 / A wraparound street display](https://carpentry-liu.github.io/awesome-astra-3d/cases/corner-screen/) | FindExistence | 作者展示 |
+| [从地基看金字塔一层层合拢 / A pyramid built course by course](https://carpentry-liu.github.io/awesome-astra-3d/cases/pyramid-assembly/) | -TirpitZ_030 | 作者展示 |
+| [山地速降 · 把镜头压到车把上 / Downhill from the handlebars](https://carpentry-liu.github.io/awesome-astra-3d/cases/downhill-sim/) | CaviJeffren | 作者展示 |
+
 ## 2026-12-22 · 30 个案例
 
 | 作品 / Example | 作者 | 可用材料 |

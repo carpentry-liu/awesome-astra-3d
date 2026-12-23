@@ -2005,6 +2005,69 @@
       "result": "verified-rendered",
       "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
       "browserEvidence": "实测点击 Play story 后模型和进度条开始运动。"
+    },
+    {
+      "id": "under-rings",
+      "url": "https://rlschuller.github.io/under-the-rings/",
+      "status": 200,
+      "observedAt": "2026-12-23",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "等待载入后出现海面、石拱门、行星与水母。"
+    },
+    {
+      "id": "sonnet-drive",
+      "url": "https://emilyduet.github.io/sonnet-demos/works/drive/high/",
+      "status": 200,
+      "observedAt": "2026-12-23",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已打开低、中、高三种版本并核对发车画面。"
+    },
+    {
+      "id": "maple-court",
+      "url": "https://vsrikanth05.github.io/japanese-modern-house/",
+      "status": 200,
+      "observedAt": "2026-12-23",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "等待素材下载后看到室内与漫游控制提示。"
+    },
+    {
+      "id": "cold-smoke",
+      "url": "https://moh4696.github.io/cold-smoke/",
+      "status": 200,
+      "observedAt": "2026-12-23",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已加载雪地摩托与按键开始画面。"
+    },
+    {
+      "id": "ton618-alps",
+      "url": "https://mrfruitdude.github.io/ton618-from-earth/",
+      "status": 200,
+      "observedAt": "2026-12-23",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "加载较久。实测出现步行和导览两个入口。"
+    },
+    {
+      "id": "crab-time",
+      "url": "https://astronomer-alkor.github.io/crab-nebula/",
+      "status": 200,
+      "observedAt": "2026-12-23",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已显示 2026 年的星云点云、时间轴与多角度控件。"
+    },
+    {
+      "id": "domino-composer",
+      "url": "https://emilyduet.github.io/rapier-domino-music/",
+      "status": 200,
+      "observedAt": "2026-12-23",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已显示桌面绘图区和推倒按钮。"
     }
   ]
 }

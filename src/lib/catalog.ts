@@ -1,4 +1,4 @@
-import { CASE_GROUPS, REPOSITORY_URL } from './site.mjs';
+import { CASE_GROUPS, RECENT_MODELS, REPOSITORY_URL } from './site.mjs';
 
 export type EvidenceLevel = 'official' | 'author' | 'secondary' | 'reference';
 export type ArchivedVideo = {
@@ -130,7 +130,7 @@ export type Filters = {
   resource?: string;
   order?: string;
 };
-// Browser filters overlap. The four source groups in site.mjs remain unchanged.
+// Browser filters overlap. Primary groups remain mutually exclusive.
 export const ASTRA_VERSIONS = {
   astra63: { label: 'GPT-6.3 Astra', pattern: /\bGPT-6\.3\s+Astra\b/i },
   astra62: { label: 'GPT-6.2 Astra', pattern: /\bGPT-6\.2\s+Astra\b/i },
@@ -147,6 +147,7 @@ export function isAstraVersion(group: string): group is AstraVersion {
 
 export const MODEL_GROUPS = [
   'astra',
+  ...RECENT_MODELS.map(({ key }) => key),
   ...(Object.keys(ASTRA_VERSIONS) as AstraVersion[]),
   'fable',
   'gif',
@@ -162,12 +163,10 @@ export function matchesGroup(item: CaseIndex, group: string) {
   if (group === 'claude-code') {
     return item.claudeCode === 'creation' || item.claudeCode === 'comparison';
   }
-  if (isAstraVersion(group)) {
-    return (
-      (item.group === 'astra' || item.group === 'fable') &&
-      ASTRA_VERSIONS[group].pattern.test(item.modelLabel)
-    );
-  }
+  if (item.group === 'gif' || item.group === 'reference') return item.group === group;
+  if (isAstraVersion(group)) return ASTRA_VERSIONS[group].pattern.test(item.modelLabel);
+  const model = RECENT_MODELS.find(({ key }) => key === group);
+  if (model) return model.pattern.test(item.modelLabel);
   return item.group === group;
 }
 
@@ -262,20 +261,33 @@ export function filterCases<T extends CaseIndex>(
   return result.sort(order === 'newest' ? newestFirst : communityFirst);
 }
 
-export function latestAstraWorks(cases: CaseIndex[], limit = 3) {
-  const works = filterCases(cases, {
-    group: 'astra63',
-    order: 'newest',
-  }).filter(
-    (item) =>
-      item.group === 'astra' && item.imageUrl && item.outcome !== 'failure',
-  );
+export function latestModelWorks(cases: CaseIndex[], limit = 3) {
+  const works = cases
+    .filter(
+      (item) =>
+        item.imageUrl &&
+        item.outcome !== 'failure' &&
+        ((item.group === 'astra' && matchesGroup(item, 'astra63')) ||
+          RECENT_MODELS.some(({ key }) => key === item.group)),
+    )
+    .sort(newestFirst);
   // Keep the lead and its date current. Reserve one supporting slot when
   // the most recently added community work would otherwise fall behind.
   const firstIssue = works.findIndex((item) => communityIssue(item) > 0);
   if (firstIssue > 1) {
     const [submission] = works.splice(firstIssue, 1);
     works.splice(1, 0, submission);
+  }
+  // Prefer a mix of models within the latest batch, without promoting older work.
+  const seen = new Set(works.slice(0, 1).map((item) => item.group));
+  for (let i = 1; i < limit && i < works.length; i++) {
+    if (!communityIssue(works[i]) && seen.has(works[i].group)) {
+      const next = works.findIndex((item, j) =>
+        j > i && item.addedAt === works[i].addedAt && !seen.has(item.group),
+      );
+      if (next !== -1) works.splice(i, 0, ...works.splice(next, 1));
+    }
+    seen.add(works[i].group);
   }
   return works.slice(0, limit);
 }

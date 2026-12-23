@@ -79,7 +79,10 @@
 .model-nav {
   margin: 14px 0 20px;
   border-bottom: 1px solid var(--border);
-  gap: clamp(16px, 2vw, 36px);
+  flex-wrap: wrap;
+  gap: 0 14px;
+  justify-content: space-between;
+  font-size: 14px;
   color: #acbdd5;
 }
 .model-nav > span,
@@ -311,11 +314,6 @@
     padding-right: 14px;
   }
 
-  .model-nav {
-    font-size: 14px;
-    gap: 16px;
-    justify-content: space-between;
-  }
   .collection-head {
     gap: 18px;
   }
@@ -339,6 +337,8 @@
   .search {
     width: min(45%, 360px);
   }
+}
+@media (max-width: 1360px) {
   .model-nav {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -444,6 +444,9 @@
   .model-nav {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     margin: 4px 0 16px;
+  }
+  .model-nav a:last-child {
+    grid-column: 1 / -1;
   }
   .model-nav a {
     gap: 4px;

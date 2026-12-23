@@ -6,7 +6,7 @@
 
 1. 在 `data/cases.json` 添加唯一 kebab-case ID。
    `addedAt` 为本库收录日期，`observedAt` 为核查日期，`sourceDate` 为可核实的原始日期；三者不要混用。同一作品的转载或后续展示不重复计数。
-2. 有明确 Astra 归属证据的条目进入 `group: astra`。Claude Fable 5.2 的三维案例使用 `group: fable`，附官方或原作者明确写出 5.2 的出处和联合创作工具。方法参考使用 `reference`。
+2. 有明确 Astra 归属证据的条目进入 `group: astra`。Claude Fable 5.2 的三维案例使用 `group: fable`，附官方或原作者明确写出 5.2 的出处和联合创作工具。GPT-Ada、Claude Opus 5.6 和 Sonnet 5.6 分别使用 `ada`、`opus56`、`sonnet56`，需官方或作者明确署名。联合制作或对照只提交一条记录，在 `modelLabel` 中保留版本，在证据说明中写明分工。方法参考使用 `reference`。
 3. 官方、作者原文、转引分别设置 evidenceLevel。不把演示或作者自报性能标为独立复现。
 4. 仅添加 HTTPS 链接，不能包含登录 token、个人地址或秘密信息。图片需来自该作品并有图注，不用另一作品代替。
 5. 提示词最多摘录 25 个英文单词；优先中文简述和回源链接。多个案例来自同页时合并核算摘录与摘要长度。

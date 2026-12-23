@@ -5,11 +5,11 @@ import {
   communityFirst,
   communityIssue,
   demoHref,
-  latestAstraWorks,
+  latestModelWorks,
   matchesGroup,
   newestFirst,
 } from '../src/lib/catalog.ts';
-import { REPOSITORY_URL } from '../src/lib/site.mjs';
+import { RECENT_MODELS, REPOSITORY_URL } from '../src/lib/site.mjs';
 import { prepareCatalog } from './catalog-index.mjs';
 import {
   casePath,
@@ -29,21 +29,13 @@ const safe = (s) =>
   String(s ?? '未核实')
     .replaceAll('|', '\\|')
     .replaceAll('\n', ' ');
-const astra = data.filter((c) => c.group === 'astra');
-const fable = data.filter((c) => c.group === 'fable');
 const gif = data.filter((c) => c.group === 'gif');
 const references = data.filter((c) => c.group === 'reference');
 const latest = data
   .map((c) => c.observedAt)
   .sort((a, b) => a.localeCompare(b))
   .at(-1);
-const videoCount = astra.reduce(
-  (n, c) => n + (c.archivedVideos?.length ?? 0),
-  0,
-);
-const sourceCount = astra.filter((c) => c.repositoryUrl).length;
-const demoCount = astra.filter((c) => c.demoUrl).length;
-const previews = latestAstraWorks(data, 6);
+const previews = latestModelWorks(data, 6);
 const countView = (group) => data.filter((c) => matchesGroup(c, group)).length;
 
 function previewTable(english) {
@@ -52,7 +44,11 @@ function previewTable(english) {
     const path = collectionHref('all', 'curated', english ? '?lang=en' : '', group);
     return `[${label} · ${countView(group)}](${new URL(path, SITE_URL)})`;
   };
-  const versions = Object.entries(ASTRA_VERSIONS).map(([key, item]) => link(key, item.label));
+  const versions = [
+    ...RECENT_MODELS.map(({ key, label }) => link(key, label)),
+    ...Object.entries(ASTRA_VERSIONS).map(([key, item]) => link(key, item.label)),
+    link('fable', 'Fable 5.2'),
+  ];
   const sections = [
     `**${english ? 'Models' : '生成模型'}** · ${versions.join(' · ')}`,
     `**${english ? 'Tool' : '创作工具'}** · ${link('claude-code', 'Claude Code')}`,
@@ -98,6 +94,7 @@ const catalogDir = new URL('docs/catalog/', root);
 fs.mkdirSync(catalogDir, { recursive: true });
 let text = `# 案例目录\n\n[文档首页](../README.md) · [上手路线](../guide.md) · [按日期浏览](updates.md)\n\n根据 [案例数据](../../data/cases.json) 生成，最近核查于 ${latest}。作品归属依据公开来源，未逐项独立复现。\n\n`;
 for (const [group, title] of [
+  ...RECENT_MODELS.map(({ key, label }) => [key, label + ' 案例']),
   ['astra', 'GPT-6 系列 Astra 案例'],
   ['fable', 'Claude Fable 5.2 案例'],
   ['gif', 'GPT-Image-2.6 GIF 动图'],
@@ -136,6 +133,7 @@ for (const date of [...new Set(data.map((c) => c.addedAt))].sort((a, b) =>
         c.repositoryUrl ? '源码 / 工程' : null,
         c.demoUrl ? '演示入口' : null,
         c.archivedVideos?.length ? '完整视频' : null,
+        RECENT_MODELS.find(({ key }) => key === c.group)?.label,
         c.group === 'fable' ? 'Fable 5.2' : null,
         c.animatedGif ? 'GIF 动图（独立分组）' : null,
         c.promptUrl ? '提示词 / 过程' : null,
@@ -147,6 +145,10 @@ for (const date of [...new Set(data.map((c) => c.addedAt))].sort((a, b) =>
   updates += '\n';
 }
 fs.writeFileSync(new URL('updates.md', catalogDir), updates.trimEnd() + '\n');
+const sourceCount = data.filter((c) => c.repositoryUrl).length;
+const demoCount = data.filter((c) => c.demoUrl).length;
+const workCount = data.length - references.length - gif.length;
+const clipCount = data.reduce((n, c) => n + (c.archivedVideos?.length ?? 0), 0);
 const highlights = data
   .toSorted((a, b) => communityFirst(a, b) || newestFirst(a, b))
   .slice(0, 8);
@@ -154,12 +156,12 @@ for (const [file, language, summary] of [
   [
     'README.md',
     'zh',
-    `更新于 **${latest}（Asia/Shanghai）** · **${astra.length}** 条 Astra 案例（${sourceCount} 条源码 / 工程、${demoCount} 个演示入口、${videoCount} 个完整视频） · **${fable.length}** 条 Fable 5.2 案例 · **${gif.length}** 件 GIF 动图 · **${references.length}** 条方法参考。`,
+    `更新于 **${latest}（Asia/Shanghai）** · **${data.length}** 条记录（**${workCount}** 件三维作品、**${gif.length}** 件 GIF 动图、**${references.length}** 条方法参考） · **${sourceCount}** 个源码或工程入口、**${demoCount}** 个演示入口、**${clipCount}** 段完整录像。跨模型作品只计一次。`,
   ],
   [
     'docs/en/README.md',
     'en',
-    `Updated **${latest} (Asia/Shanghai)** · **${astra.length} Astra examples** (${sourceCount} source / project links, ${demoCount} demo links, ${videoCount} complete clips) · **${fable.length} Fable 5.2 examples** · **${gif.length} GIF animations** · **${references.length} method references**.`,
+    `Updated **${latest} (Asia/Shanghai)** · **${data.length}** records (**${workCount}** 3D projects, **${gif.length}** GIFs, **${references.length}** method references) · **${sourceCount}** source or project links, **${demoCount}** demos and **${clipCount}** full recordings. Each collaboration counts once.`,
   ],
 ]) {
   const url = new URL(file, root),

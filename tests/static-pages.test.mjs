@@ -125,6 +125,22 @@ test('references have independent routes, attribution and correct counts', () =>
   assert(html.includes('name="twitter:card" content="summary_large_image"'));
 });
 
+test('new models have bilingual detail labels and searchable links without duplicate cards', () => {
+  const sample = ['openai-critterz-island', 'sonnet-drive', 'underglass-pip']
+    .map(id => records.find(r => r.id === id));
+  for (const lang of ['zh', 'en']) {
+    const directory = renderBrowse(sample, 1, lang);
+    assert.equal(directory.match(/data-case-id=/g).length, 3);
+    assert(directory.includes('2 Claude Sonnet 5.6'));
+    for (const [group, label] of [['ada','GPT-Ada'], ['opus56','Claude Opus 5.6'], ['sonnet56','Claude Sonnet 5.6']]) {
+      const search = (lang === 'en' ? '?lang=en&amp;' : '?') + 'group=' + group + '#collection';
+      assert(directory.includes(search));
+      const page = renderCase(sample.find(r => r.group === group), lang);
+      assert(page.includes(label + (lang === 'en' ? ' example' : ' 案例')));
+    }
+  }
+});
+
 test('Fable 5.2 works link to their collection and keep their model in bilingual details', () => {
   const record = records.find((item) => item.group === 'fable');
   for (const [language, label, search] of [

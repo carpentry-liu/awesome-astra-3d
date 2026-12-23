@@ -20,7 +20,7 @@ import {
 import {
   caseHref,
   demoHref,
-  latestAstraWorks,
+  latestModelWorks,
   collectionHref,
   type CaseIndex,
   type Locale,
@@ -101,7 +101,7 @@ type WorkProps = {
   onOpen: (event: MouseEvent<HTMLAnchorElement>, item: CaseIndex) => void;
 };
 
-const shortcuts = ['astra63', 'claude-code', 'fable', 'gif'] as const;
+const shortcuts = ['ada', 'opus56', 'sonnet56', 'astra63'] as const;
 
 function LatestWork({
   item,
@@ -142,7 +142,7 @@ function LatestWork({
         <div className="latest-caption">
           <span>
             {item.issueNumber && `${t.community} · `}
-            {item.author ?? t.unknownAuthor}
+            {item.group === 'astra' ? 'GPT-6.3 Astra' : t[item.group]} · {item.author ?? t.unknownAuthor}
           </span>
           <h2>{title}</h2>
         </div>
@@ -178,18 +178,20 @@ function LatestWork({
 }
 
 export function Welcome({
+  records,
   groups,
   locale,
   search,
   onOpen,
   onExplore,
 }: WorkProps & {
+  records: CaseIndex[];
   groups: Record<string, CaseIndex[]>;
   search: string;
   onExplore: (event: MouseEvent<HTMLAnchorElement>) => void;
 }) {
   const t = messages[locale];
-  const latest = useMemo(() => latestAstraWorks(groups.astra63), [groups]);
+  const latest = useMemo(() => latestModelWorks(records), [records]);
   const astra = groups.astra;
   const resources = useMemo(
     () => [
@@ -229,7 +231,7 @@ export function Welcome({
             )}
           </p>
           <h1 id="welcome-title">
-            GPT-6.3 <span>Astra</span>
+            GPT-Ada <span>× Claude 5.6</span>
           </h1>
         </div>
         <nav className="discovery-links" aria-label={t.byTool}>
