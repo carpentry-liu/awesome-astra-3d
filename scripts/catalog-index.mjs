@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { communityIssue } from '../src/lib/catalog.ts';
+import { communityIssue, fullPromptUrl } from '../src/lib/catalog.ts';
 import { assertCaseId } from '../src/lib/site.mjs';
 
 export const indexFields = [
@@ -31,9 +31,12 @@ export const indexFields = [
 export function makeCatalogIndex(records) {
   return records.map((record) => {
     const issueNumber = communityIssue(record);
+    const prompt = fullPromptUrl(record);
     return {
       ...(issueNumber ? { issueNumber } : {}),
       ...Object.fromEntries(indexFields.map((key) => [key, record[key]])),
+      ...(prompt ? { fullPromptUrl: prompt } : {}),
+      ...(record.demoPair ? { demoPair: record.demoPair } : {}),
       ...(record.demoUrlEn ? { demoUrlEn: record.demoUrlEn } : {}),
       ...(record.claudeCode ? { claudeCode: record.claudeCode } : {}),
       ...(record.animatedGif

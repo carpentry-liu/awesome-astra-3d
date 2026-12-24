@@ -53,6 +53,13 @@ export type Case = {
   imageCaption: string;
   demoUrl: string | null;
   demoUrlEn?: string;
+  demoPair?: {
+    primary: string;
+    secondary: string;
+    url: string;
+    imageUrl?: string;
+    imageCaption?: string;
+  };
   videoUrl: string | null;
   repositoryUrl: string | null;
   evidenceUrls: string[];
@@ -86,10 +93,12 @@ export type CaseIndex = Pick<
   | 'imageCaption'
   | 'demoUrl'
   | 'demoUrlEn'
+  | 'demoPair'
   | 'repositoryUrl'
   | 'outcome'
 > & {
   issueNumber?: number;
+  fullPromptUrl?: string;
   archivedVideos?: Pick<ArchivedVideo, 'durationSeconds'>[];
   animatedGif?: Pick<AnimatedGif, 'url'>;
 };
@@ -120,7 +129,17 @@ export function collectionHref(
 ): string {
   return `./${writeCatalogSearch(search, { group, resource, order })}#collection`;
 }
-export const RESOURCES = ['all', 'source', 'demo', 'video'] as const;
+// Full records describe many kinds of evidence. Only expose confirmed original
+// tasks in the prompt filter, keeping summaries and process links in the detail.
+export function fullPromptUrl(item: Case | CaseIndex) {
+  if (!('promptAvailability' in item)) return item.fullPromptUrl;
+  const status = item.promptAvailability;
+  return status === 'full' || status === 'full-linked' || status?.startsWith('full-prompt-')
+    ? item.promptUrl ?? undefined
+    : undefined;
+}
+
+export const RESOURCES = ['all', 'source', 'demo', 'video', 'prompt'] as const;
 export const SORT_ORDERS = ['curated', 'newest'] as const;
 export type Filters = {
   query?: string;
@@ -239,6 +258,7 @@ export function filterCases<T extends CaseIndex>(
       return false;
     if (category !== '全部' && c.category !== category) return false;
     if (platform !== '全部' && c.platform !== platform) return false;
+    if (resource === 'prompt' && !fullPromptUrl(c)) return false;
     if (resource === 'source' && !c.repositoryUrl) return false;
     if (resource === 'demo' && !c.demoUrl) return false;
     if (resource === 'video' && !c.archivedVideos?.length) return false;

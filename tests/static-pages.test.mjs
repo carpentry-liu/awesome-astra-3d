@@ -216,7 +216,7 @@ test('curated topics have 8–12 distinct works and the advertised materials', (
     assert(selected.every((record) => record.titleEn && record.imageUrl));
     if (topic.slug === 'model-comparison') {
       assert(selected.some((record) => record.group === 'fable'));
-      assert(selected.every((record) => /GPT-6\.[23] Astra/.test(record.modelLabel) && /Fable 5\.2/.test(record.modelLabel)));
+      assert(selected.every((record) => /GPT-6\.[23] Astra/.test(record.modelLabel) && /Fable 5\.2|Opus 5\.6/.test(record.modelLabel)));
     } else {
       assert(selected.every((record) => record.group === 'astra'));
     }
@@ -292,4 +292,40 @@ test('sitemap lists every bilingual case and all discoverable directory routes',
           entry.modified === record.observedAt,
       ),
     );
+});
+
+test('both comparison demos and each stage are linked even without JavaScript', () => {
+  const topic = TOPICS.find((entry) => entry.slug === 'model-comparison');
+  const story = records.find((record) => record.comparisonSteps);
+  assert.deepEqual(story.comparisonSteps.map((s) => s.id), ['river', 'grass', 'snow', 'trees', 'town']);
+  for (const lang of ['zh', 'en']) {
+    const page = renderTopic(topic, records, lang);
+    const readme = fs.readFileSync(new URL(lang === 'zh' ? '../README.md' : '../docs/en/README.md', import.meta.url), 'utf8');
+    const prefix = lang === 'en' ? 'en/' : '';
+    const rendered = [...page.matchAll(/data-case-id="([^"]+)"/g)].map((m) => m[1]);
+    assert.deepEqual(rendered, topic.ids);
+    assert(page.includes(lang === 'en' ? 'extra corrections' : '追加过纠错'));
+    for (const record of records.filter((c) => c.demoPair)) {
+      const detail = renderCase(record, lang);
+      for (const url of [record.demoUrl, record.demoPair.url, record.promptUrl, record.repositoryUrl]) {
+        for (const html of [page, detail]) assert(html.includes('href="' + escapeHtml(url) + '"'), url);
+      }
+    }
+    for (const step of story.comparisonSteps) {
+      assert(readme.includes(SITE_URL + prefix + 'topics/model-comparison/#' + step.id));
+      assert(page.includes('href="#' + step.id + '"'));
+      const section = page.split('class="scene" id="' + step.id + '">')[1].split('</section>')[0];
+      for (const url of [step.demoUrl ?? story.demoUrl, step.alternateUrl ?? story.demoPair.url]) {
+        assert(section.includes('href="' + escapeHtml(url) + '"'));
+      }
+    }
+    for (const url of [story.demoUrl, story.demoPair.url, story.promptUrl, story.repositoryUrl])
+      assert(readme.includes('](' + url + ')'));
+  }
+});
+
+test('a joint credit alone does not qualify as a comparison', () => {
+  const topic = TOPICS.find((entry) => entry.slug === 'model-comparison');
+  for (const id of ['under-rings', 'tiny-resort'])
+    assert.throws(() => selectTopicRecords({ ...topic, ids: [id] }, records), /Missing comparison evidence/);
 });

@@ -670,3 +670,122 @@ footer > a:last-child {
 .gif-controls button { padding: 9px 18px; border: 1px solid #75a7ff; border-radius: 6px; background: #182c4a; color: #e9f2ff; cursor: pointer; font: inherit; }
 .gif-controls button:focus-visible { outline: 2px solid #b4d0ff; outline-offset: 3px; }
 .gif-controls span, .gif-player > p { font-size: 13px; color: #aebbd0; }
+
+.study-link {
+  display: inline-block;
+  margin-top: 16px;
+  color: var(--blue);
+}
+.directory-heading:has(+ .play-study) {
+  margin-bottom: 26px;
+}
+.play-study {
+  margin-bottom: 44px;
+  padding-block: 22px 28px;
+  border-block: 1px solid var(--line);
+}
+.study-title {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+.directory-heading:has(+ .play-study) h1 {
+  text-wrap: balance;
+  font-size: clamp(23px, 6.8vw, 44px);
+}
+.directory-heading:has(+ .play-study) .lede {
+  font-size: clamp(15px, 1.5vw, 18px);
+  max-width: 100%;
+  margin: 12px 0 0;
+}
+.save-study {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  color: #c5d8f3;
+  font-size: 14px;
+  margin-top: 20px;
+}
+.study-title h2, .scene h3, .study-title .resource-links { margin: 0; }
+.study-title .resource-links { gap: 6px; }
+.share-step {
+  font: inherit;
+  font-size: 13px;
+  background: var(--panel);
+  color: var(--text);
+  cursor: pointer;
+}
+.share-step:focus-visible { outline: 2px solid var(--blue); }
+.share-step:hover, .play-study nav a:hover { border-color: var(--blue); }
+.play-study nav {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+}
+.play-study nav a {
+  padding: 10px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  text-align: center;
+}
+.play-study nav small {
+  margin-right: 10px;
+  font-family: Consolas, monospace;
+  opacity: .74;
+}
+.play-study nav a[aria-current] {
+  color: #091931;
+  background: #c0daff;
+  border-color: transparent;
+  font-weight: 600;
+}
+.scene { scroll-margin-top: 110px; margin-block: 16px; }
+.scene h3 { display: inline; margin-right: 12px; }
+.scene p { display: inline; color: #c9d6e3; font-size: 15px; }
+.scene-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 16px;
+}
+.scene-demo {
+  overflow: hidden;
+  border-radius: 7px;
+  background: #142338;
+  color: #c6deff;
+}
+.scene-demo:last-child { background: #30231c; color: #ffe0bf; }
+.scene-demo:hover { outline: 1px solid currentColor; }
+.scene-demo .image-container { aspect-ratio: 16/9; }
+.scene-demo img { height: 100%; object-fit: cover; }
+.scene-demo span {
+  padding: 11px 16px;
+  display: flex;
+  font-size: 14px;
+  justify-content: space-between;
+  align-items: center;
+}
+.play-study .media-note { margin-top: 14px; }
+.play-study + .directory-group .work-grid {
+  grid-template-columns: repeat(2,minmax(0,1fr));
+}
+@media (max-width: 650px) {
+  .scene-pair, .play-study + .directory-group .work-grid { grid-template-columns: 1fr; }
+  .play-study nav { gap: 4px; }
+  .play-study nav a { padding: 5px 1px; font-size: 13px; }
+  .play-study nav small { display: block; margin: 0; }
+  .scene-demo span { padding: 8px 12px; }
+  .scene h3, .scene p { font-size: 14px; }
+  .play-study .button { font-size: 13px; padding: 7px 9px; }
+  .study-title h2 { font-size: 19px; }
+  .study-title .resource-links { gap: 4px; }
+  .study-title .button { padding: 6px; font-size: 12px; }
+  .directory-heading:has(+ .play-study) { margin-bottom: 14px; }
+  .play-study { padding-top: 12px; }
+}

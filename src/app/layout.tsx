@@ -11,7 +11,7 @@ const title = 'GPT-Ada, Claude 5.6 & GPT-6.3 Astra 3D Examples | Astra 3D Atlas'
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title,
-  description: `浏览 ${cases.length} 条记录，涵盖 GPT-Ada、Claude Opus 5.6、Sonnet 5.6、GPT-6.3 Astra 与 Claude Fable 5.2。查看 Blender 工程、Three.js 源码、游戏实录与 GIF 动图。`,
+  description: `浏览 ${cases.length} 条记录，涵盖 GPT-Ada、Claude Opus 5.6、Sonnet 5.6、GPT-6.3 Astra 与 Claude Fable 5.2。对照试玩同题作品，查看原始提示词、Blender 工程、Three.js 源码、游戏实录与 GIF 动图。`,
   alternates: {
     canonical: SITE_URL,
     languages: {
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'Astra 3D Atlas',
     title,
-    description: 'Explore public Blender projects, Three.js demos and complete creator recordings, plus native GPT-Image-2.6 GIF loops.',
+    description: 'Compare playable 3D demos, read original prompts and explore Blender projects, Three.js code, full recordings and GIFs.',
     url: SITE_URL,
     images: [{url:shareImage,alt:'Astra 3D Atlas — actual gallery preview'}],
   },

@@ -6,8 +6,8 @@
     "titleEn": "Two Christmas Towns from the Same Prompts",
     "category": "3D 游戏",
     "modelLabel": "GPT-6.3 Astra · Claude Opus 5.6 · WebGL 2",
-    "summary": "先在雪地踩出脚印，再点亮镇上的灯。作者把河流、草地、雪与树林的实验组合成两座小镇，能分别进入 Astra 的 Frostbell 和 Opus 的 Lanternfall。",
-    "evidenceNote": "作者公开分步提示词与两套网页源码，注明 Astra 版有追加调整。两个版本都已打开，适合对照交互和光照。",
+    "summary": "在 Frostbell，带小狐狸沿河找五颗星。在 Lanternfall，走近没亮的灯笼。两座小镇都从河流、草地、积雪和树林四段实验开始。",
+    "evidenceNote": "作者公开了按顺序在同一对话中使用的五段提示词。Astra 版另有追问与纠错，不能据此给模型排名。",
     "outputType": [
       "着色器实验",
       "同题对照",
@@ -23,7 +23,7 @@
     "repositoryUrl": "https://github.com/jayl-dev/shaders",
     "demoUrl": "https://jayl-dev.github.io/shaders/astra/town.html",
     "videoUrl": null,
-    "promptAvailability": "linked",
+    "promptAvailability": "full-prompt-in-repository",
     "evidenceLevel": "author",
     "evidenceStatus": "explicit-astra",
     "evidenceUrls": [
@@ -39,13 +39,73 @@
     "platform": "GitHub",
     "author": "jayl-dev",
     "sourceUrl": "https://github.com/jayl-dev/shaders/blob/83baf7b5735af9423ff3c236a18ad8c873b78756/README.md",
-    "sourceAccess": "已核对作者仓库与发布说明，日期按公开仓库创建日记录。未独立构建。实测两座小镇均显示街景与操作提示。演示直达 Astra 版，其他来源含 Opus 版与两条河流实验。",
+    "sourceAccess": "已核对作者仓库与发布说明，日期按仓库创建日记录。在 Chrome 打开两座小镇和八个单项演示，分别在两版雪地里拖出折线。Frostbell 图来自作者，Lanternfall 为本库从 https://jayl-dev.github.io/shaders/town.html 实拍，权利归 jayl-dev。未重新生成游戏。",
     "imageUrl": "https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/astra/town.jpg",
     "imageKind": "author-result",
     "imageCaption": "Astra 版 Frostbell 的圣诞树、屋顶和雪地。",
     "platforms": [
       "GitHub",
       "作者网站"
+    ],
+    "demoPair": {
+      "primary": "GPT-6.3 Astra",
+      "secondary": "Claude Opus 5.6",
+      "url": "https://jayl-dev.github.io/shaders/town.html",
+      "imageUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/winter-shader-pair-opus.jpg",
+      "imageCaption": "本库实拍 jayl-dev 的 Lanternfall，桥边的灯笼和小镇雪景。"
+    },
+    "comparisonSteps": [
+      {
+        "id": "river",
+        "title": "河流",
+        "titleEn": "River",
+        "instruction": "切到 Draw river 和 Draw，画一道急弯。对照河道转弯时的水纹和岩石边缘的泡沫。",
+        "instructionEn": "Choose Draw river or Draw. Sketch a tight bend and compare the current and the foam around the rocks.",
+        "demoUrl": "https://jayl-dev.github.io/shaders/astra/river.html",
+        "alternateUrl": "https://jayl-dev.github.io/shaders/river.html",
+        "imageUrl": "https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/astra/river.jpg",
+        "alternateImageUrl": "https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/river.jpg"
+      },
+      {
+        "id": "grass",
+        "title": "草地",
+        "titleEn": "Grass",
+        "instruction": "两边都选 Touch，沿小路划过草丛，观察草叶倒伏后多久回弹。",
+        "instructionEn": "Select Touch in both demos. Sweep along the path and watch the blades spring back.",
+        "demoUrl": "https://jayl-dev.github.io/shaders/astra/grass.html",
+        "alternateUrl": "https://jayl-dev.github.io/shaders/grass.html",
+        "imageUrl": "https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/astra/grass.jpg",
+        "alternateImageUrl": "https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/grass.jpg"
+      },
+      {
+        "id": "snow",
+        "title": "积雪",
+        "titleEn": "Snow",
+        "instruction": "选 Walk，在雪里拖出一个 V。松手后，看看弯道两侧隆起的雪和沟底的阴影。",
+        "instructionEn": "Select Walk and drag a V through the snow. Release and inspect the ridges and the shadows inside the track.",
+        "demoUrl": "https://jayl-dev.github.io/shaders/astra/snow.html",
+        "alternateUrl": "https://jayl-dev.github.io/shaders/snow.html",
+        "imageUrl": "https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/astra/snow.jpg",
+        "alternateImageUrl": "https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/snow.jpg"
+      },
+      {
+        "id": "trees",
+        "title": "树林",
+        "titleEn": "Trees",
+        "instruction": "切到 Touch，划过相邻树冠。观察树梢摆动和地面光斑是否一起变化。",
+        "instructionEn": "Switch to Touch and sweep across two treetops. Watch the branches move and look at the light on the ground.",
+        "demoUrl": "https://jayl-dev.github.io/shaders/astra/trees.html",
+        "alternateUrl": "https://jayl-dev.github.io/shaders/trees.html",
+        "imageUrl": "https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/astra/trees.jpg",
+        "alternateImageUrl": "https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/trees.jpg"
+      },
+      {
+        "id": "town",
+        "title": "小镇",
+        "titleEn": "Town",
+        "instruction": "在 Frostbell 带小狐狸找五颗星，在 Lanternfall 靠近暗着的灯笼。走到河边，看灯光如何映在水面。",
+        "instructionEn": "Find five stars with the fox in Frostbell. Approach unlit lanterns in Lanternfall. Walk to the river and compare the reflections."
+      }
     ]
   },
   {
@@ -6112,12 +6172,13 @@
     "repositoryUrl": "https://github.com/sahinparlak/turn-back-the-clock",
     "demoUrl": "https://sahinparlak.github.io/turn-back-the-clock/astra-6.3.html",
     "videoUrl": null,
-    "promptAvailability": "linked",
+    "promptAvailability": "full-prompt-in-repository",
     "evidenceLevel": "author",
     "evidenceStatus": "explicit-astra",
     "evidenceUrls": [
       "https://github.com/sahinparlak/turn-back-the-clock",
-      "https://github.com/sahinparlak/turn-back-the-clock/blob/ce9b7825fc04a22482e027add2b82fe47dea8539/astra-6.3.html"
+      "https://github.com/sahinparlak/turn-back-the-clock/blob/ce9b7825fc04a22482e027add2b82fe47dea8539/astra-6.3.html",
+      "https://sahinparlak.github.io/turn-back-the-clock/opus-5.6.html"
     ],
     "licenseNotes": "作品与原始媒体权利归作者。使用作者素材时遵循来源页的权利说明。",
     "outcome": "showcase",
@@ -6135,7 +6196,12 @@
     "platforms": [
       "GitHub",
       "作者网站"
-    ]
+    ],
+    "demoPair": {
+      "primary": "GPT-6.3 Astra",
+      "secondary": "Claude Opus 5.6",
+      "url": "https://sahinparlak.github.io/turn-back-the-clock/opus-5.6.html"
+    }
   },
   {
     "id": "flower-night",
