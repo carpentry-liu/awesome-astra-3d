@@ -38,12 +38,16 @@
     if (!event.isTrusted || event.defaultPrevented) return;
     if (event.button !== (event.type === 'auxclick' ? 1 : 0)) return;
     const anchor = event.target.closest?.('a[data-atlas-star]');
-    if (anchor?.href === 'https://github.com/carpentry-liu/awesome-astra-3d')
-      count('star_clicks');
+    if (anchor?.href !== 'https://github.com/carpentry-liu/awesome-astra-3d')
+      return;
+    // Hydration can stop bubbling. Let later handlers cancel navigation first.
+    window.setTimeout(() => {
+      if (!event.defaultPrevented) count('star_clicks');
+    }, 0);
   }
 
   document.addEventListener('visibilitychange', opened);
-  document.addEventListener('click', clicked);
-  document.addEventListener('auxclick', clicked);
+  document.addEventListener('click', clicked, true);
+  document.addEventListener('auxclick', clicked, true);
   opened();
 })();

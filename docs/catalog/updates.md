@@ -4,10 +4,30 @@
 
 根据 [案例数据](../../data/cases.json) 按收录日期排列。作品首次发布日期可能更早。
 
-## 2026-12-24 · 48 个案例
+## 2026-12-24 · 68 个案例
 
 | 作品 / Example | 作者 | 可用材料 |
 | --- | --- | --- |
+| [同一套提示词，两座圣诞小镇 / Two Christmas Towns from the Same Prompts](https://carpentry-liu.github.io/awesome-astra-3d/cases/winter-shader-pair/) | jayl-dev | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [江南老家 · 起身去院里看一眼 / A Courtyard in Jiangnan](https://carpentry-liu.github.io/awesome-astra-3d/cases/gary-hometown/) | Gary曹淦 / @GaryAIytb | 源码 / 工程 · 完整视频 · Claude Opus 5.6 |
+| [一朵睡莲的五种材质 / One Water Lily in Five Materials](https://carpentry-liu.github.io/awesome-astra-3d/cases/five-lilies/) | UESTC-NAD | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [让机场大屏里的第一架飞机滑起来 / Airport District in Motion](https://carpentry-liu.github.io/awesome-astra-3d/cases/airport-motion/) | Notowe | 作者展示 |
+| [Phantom · 拆开机械翼和胸甲 / Phantom · An Interactive Robot Teardown](https://carpentry-liu.github.io/awesome-astra-3d/cases/phantom-kit/) | RayanYousef | 源码 / 工程 · 演示入口 · Claude Opus 5.6 · 提示词 / 过程 |
+| [拨慢一秒，看清怀表的 118 个零件 / Calibre 56 · Inside a Running Pocket Watch](https://carpentry-liu.github.io/awesome-astra-3d/cases/calibre-watch/) | r1tvic | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [从长城到国贸 · 一分钟走过北京 / A Minute Across Beijing](https://carpentry-liu.github.io/awesome-astra-3d/cases/beijing-clockwork/) | 一麟读书官方版频道 | Claude Opus 5.6 |
+| [雨停之后，从台北巷猫的眼睛看出去 / Taipei Through an Alley Cat’s Eyes](https://carpentry-liu.github.io/awesome-astra-3d/cases/taipei-alley-cat/) | ammosu | 源码 / 工程 · Claude Opus 5.6 · 提示词 / 过程 |
+| [灰港 · 在浪尖找三盏求救灯 / Grey Harbour · A Storm Rescue](https://carpentry-liu.github.io/awesome-astra-3d/cases/grey-harbour/) | patexplaintech | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [从车站走向伦敦大学学院 / University College London and Its Neighbours](https://carpentry-liu.github.io/awesome-astra-3d/cases/ucl-walk/) | 熊的名字还挺多 | 作者展示 |
+| [同一辆三轮车，两套渲染，四个世界 / One Rickshaw, Four Worlds](https://carpentry-liu.github.io/awesome-astra-3d/cases/rickshaw-worlds/) | qualixar | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [瀑布与空中楼阁 · 一万五千帧的旅程 / Waterfalls and Towers in the Sky](https://carpentry-liu.github.io/awesome-astra-3d/cases/cycles-five-days/) | 岩岩不会微分几何 | 作者展示 |
+| [河内夜赛 · 暴雨中的 23 个弯 / Final Lap · A Wet Night in Hanoi](https://carpentry-liu.github.io/awesome-astra-3d/cases/hanoi-final-lap/) | huypham85 | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [晨雾路亚 · 鱼跃出水面的一刻 / Lure Fishing in the Morning Mist](https://carpentry-liu.github.io/awesome-astra-3d/cases/fishing-mist/) | ammosu | 源码 / 工程 · 演示入口 · Claude Opus 5.6 · 提示词 / 过程 |
+| [在斯帕赛道上下一场大雨 / A Downpour at Spa-Francorchamps](https://carpentry-liu.github.io/awesome-astra-3d/cases/spa-circuit/) | F1围场传媒中心 | 作者展示 |
+| [飞碟打灯，整座小镇开始跳舞 / The Light Made Me Do It](https://carpentry-liu.github.io/awesome-astra-3d/cases/dancing-lights/) | bkotrys | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [镜头跑得比主角快，怎样找回画面？ / Kinoform · When the Camera Overtakes the Subject](https://carpentry-liu.github.io/awesome-astra-3d/cases/kinoform-train/) | nurikw3 | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [夜城漫步 · 街角的立体大屏 / Night City · Street-Level Billboards](https://carpentry-liu.github.io/awesome-astra-3d/cases/metropolis-59/) | FindExistence | 作者展示 |
+| [夜班 · 集装箱码头的追逐镜头 / Night Shift · A Chase Through the Container Port](https://carpentry-liu.github.io/awesome-astra-3d/cases/night-shift-4k/) | serhat961 | 源码 / 工程 · Claude Opus 5.6 |
+| [地下室 · 从管道声辨认来路 / The Basement · Listening in the Dark](https://carpentry-liu.github.io/awesome-astra-3d/cases/basement-254/) | SisGad889 | 源码 / 工程 · 提示词 / 过程 |
 | [Animating Worlds · 蝠鲼快线 / Animating Worlds · The Manta Express](https://carpentry-liu.github.io/awesome-astra-3d/cases/ada-animating-worlds/) | OpenAI / @OpenAI | 完整视频 · GPT-Ada · 提示词 / 过程 |
 | [窗霜上的猫爪 · 18 秒圣诞短片 / The Snowflake and the Cat](https://carpentry-liu.github.io/awesome-astra-3d/cases/snowflake-cat-film/) | NeuN0mad | 源码 / 工程 · Claude Opus 5.6 |
 | [墙纸背后 · 两个模型各造一座迷宫 / Behind the Wallpaper · Two Level Zero Games](https://carpentry-liu.github.io/awesome-astra-3d/cases/backrooms-pair/) | Benitoow | 源码 / 工程 · Claude Sonnet 5.6 |

@@ -132842,6 +132842,552 @@
         }
       ],
       "scope": "Decoded all 34 X renditions and verified SHA-256 after download. Checked playback on 14 Bilibili pages. Inspected 31 video stills and 22 author images."
+    },
+    {
+      "checkedAt": "2026-12-24",
+      "round": "afternoon",
+      "addedCaseIds": [
+        "winter-shader-pair",
+        "gary-hometown",
+        "five-lilies",
+        "airport-motion",
+        "phantom-kit",
+        "calibre-watch",
+        "beijing-clockwork",
+        "taipei-alley-cat",
+        "grey-harbour",
+        "ucl-walk",
+        "rickshaw-worlds",
+        "cycles-five-days",
+        "hanoi-final-lap",
+        "fishing-mist",
+        "spa-circuit",
+        "dancing-lights",
+        "kinoform-train",
+        "metropolis-59",
+        "night-shift-4k",
+        "basement-254"
+      ],
+      "updatedCaseIds": [],
+      "previews": [
+        {
+          "url": "https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/astra/town.jpg",
+          "bytes": 139545,
+          "sha256": "f2f14ecd35362604ee8ec2ada7a1b9db57389783ba789812939f1792e976d95f",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            800,
+            450
+          ],
+          "format": "JPEG",
+          "caseId": "winter-shader-pair",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "gary-hometown",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "gary-hometown-preview.jpg",
+          "sourceUrl": "https://x.com/GaryAIytb/status/2135698097284194445",
+          "timestampSeconds": 35.42,
+          "archiveOrdinal": 1,
+          "bytes": 210874,
+          "sha256": "9fd471f48d5803335c0b99880ec120be9bcd744380be167d2d856ab59d44a268",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 933266932,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/gary-hometown-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/UESTC-NAD/water-lily/83a427222e9614459d90585930b79cd9b8074417/wide-porcelain.jpg",
+          "bytes": 159361,
+          "sha256": "0833fe9421e3344328caef5ee9bd645726931dc6e5404265e05c239b5913622e",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "JPEG",
+          "caseId": "five-lilies",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "airport-motion",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "airport-motion-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1GeS4zBErx/",
+          "timestampSeconds": 25.1,
+          "archiveOrdinal": 1,
+          "bytes": 98179,
+          "sha256": "13de49f2d45fe897befc0a3236cc6a17893db4d5f3a236a9e3de376e66631250",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 933267715,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/airport-motion-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/RayanYousef/phantom-3d-kit/5f7df91a0ef3ae1e8c2a7d6d33b9d614e7a2c332/phantom/renders/three-quarter.png",
+          "bytes": 3674637,
+          "sha256": "cacd8723109426fece94093ff680347ff06e0ed1f96a7eae33b7e55a5fcaf429",
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "dimensions": [
+            3464,
+            2304
+          ],
+          "format": "PNG",
+          "caseId": "phantom-kit",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "calibre-watch",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "calibre-watch-preview.jpg",
+          "sourceUrl": "https://calibre-56.vercel.app",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 139358,
+          "sha256": "6d71afcb46f4be514dead49c87520d82d58ca0b2f92f0c0bee9ea54b8a7d8839",
+          "dimensions": [
+            1024,
+            610
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 933267214,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/calibre-watch-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "beijing-clockwork",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "beijing-clockwork-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1zaSWzGEQE/",
+          "timestampSeconds": 21.3,
+          "archiveOrdinal": 1,
+          "bytes": 67857,
+          "sha256": "cffde690ee20a6dcc59ac4605bd53a54186efdb18545d2120ecbfc5f99a5ff2e",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 933267814,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/beijing-clockwork-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ammosu/opus56-alley-cat/31f47f8e2f025fb22a4e1afd26ea25a5c15d6f9d/docs/cover.jpg",
+          "bytes": 365300,
+          "sha256": "1cace77dc756761a241de68def735e52bf373ed3a84e49a7eaf4a55af22adf1b",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1606,
+            1362
+          ],
+          "format": "JPEG",
+          "caseId": "taipei-alley-cat",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "grey-harbour",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "grey-harbour-preview.jpg",
+          "sourceUrl": "https://patexplaintech.github.io/grey-harbour/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 215337,
+          "sha256": "8111c7ebea71f0f24068b51c0172d256bb2c980f97fbc3812aaa0777cb933e3e",
+          "dimensions": [
+            1024,
+            610
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 933266926,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/grey-harbour-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "ucl-walk",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "ucl-walk-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1NwSszXEs3/",
+          "timestampSeconds": 76.4,
+          "archiveOrdinal": 1,
+          "bytes": 78172,
+          "sha256": "4c0b7606a1627395df55bc3139adca08123e32150f05fdea6097ea3b79275af5",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 933267667,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/ucl-walk-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/qualixar/opus-5.6-rickshaw-film/394102b62f5e381e831807bb625151a48b5d21ed/docs/both-films.jpg",
+          "bytes": 147078,
+          "sha256": "c0d04231f1ba8faca20f5922e7e57fb24f7be8ba540b556ef670059452113fa4",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            2560,
+            720
+          ],
+          "format": "JPEG",
+          "caseId": "rickshaw-worlds",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "cycles-five-days",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "cycles-five-days-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1uiSszbEfw/",
+          "timestampSeconds": 155.6,
+          "archiveOrdinal": 1,
+          "bytes": 71865,
+          "sha256": "d713e421144842cbb751331c8509f5bf1473decb741e02d42c9aaf3e2515eb87",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 933267907,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/cycles-five-days-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/huypham85/final-lap/94ac3af707c833b089f2aa6cc9f8a6243e4f095e/docs/onboard.jpg",
+          "bytes": 286531,
+          "sha256": "53950202c5ac443206585596e072dfedcf340c70f8e18ad9b0c885dc7786cb5c",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "format": "JPEG",
+          "caseId": "hanoi-final-lap",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ammosu/opus56-fishing/57ef4731766d9e7aa8adcf84e03a8e183645409f/docs/jump.jpg",
+          "bytes": 100600,
+          "sha256": "02df23afe19cfd94428ec89e3ca5b2f2339fd281d64ac14298c4defe50262417",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1200,
+            630
+          ],
+          "format": "JPEG",
+          "caseId": "fishing-mist",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "spa-circuit",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "spa-circuit-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1xPSsznEMb/",
+          "timestampSeconds": 6.3,
+          "archiveOrdinal": 1,
+          "bytes": 49626,
+          "sha256": "ca9c45b188a0be2842536562999ea0b76889305edfbea6b07e2ef89ccdc7c80b",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 933267992,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/spa-circuit-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bkotrys/advent-of-slop-24-dancing-lights/a903142b2bba1cdded56ed9adc6ae28a7d886e5e/public/preview.png",
+          "bytes": 1062797,
+          "sha256": "86c9c4bf04dad4a14b9ef223bef0d0c12f83918ff33fe01539a8a07629d24cd2",
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "dimensions": [
+            1200,
+            630
+          ],
+          "format": "PNG",
+          "caseId": "dancing-lights",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "kinoform-train",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "kinoform-train-preview.jpg",
+          "sourceUrl": "https://nurikw3.github.io/kinoform/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 146002,
+          "sha256": "a20a8ace995b282bad6dae71d21cccd123185a44c5eaf8e7c8db8ab5583f1246",
+          "dimensions": [
+            1024,
+            610
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 933267144,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/kinoform-train-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "metropolis-59",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "metropolis-59-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1mAS4zfExD/",
+          "timestampSeconds": 51.5,
+          "archiveOrdinal": 1,
+          "bytes": 83012,
+          "sha256": "3d6edd15500b91cff0b267eefb25c23f9719e09f206d04c9e69eabeaee111479",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 933267677,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/metropolis-59-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/serhat961/gece-vardiyasi/bc3193b04deb1cdd3eda79f62baa76d35577cb5c/img/hero.jpg",
+          "bytes": 216654,
+          "sha256": "5ff9a2bd2e98b705834e53089a7228033301f395f1951439bde8672b9803963e",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "JPEG",
+          "caseId": "night-shift-4k",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SisGad889/HORROR-GAME/0a8c4e1f734af1a22e62be4a39ef3013c4ecf1aa/docs/media/43-lights.jpg",
+          "bytes": 1418975,
+          "sha256": "6b9384f75d0283346bb997f69acc0e3920ed80d6b70c5030ef56f0d5b2068842",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1908,
+            1617
+          ],
+          "format": "JPEG",
+          "caseId": "basement-254",
+          "visuallyReviewed": true
+        }
+      ],
+      "animatedGifs": [],
+      "newVideos": [
+        {
+          "caseId": "gary-hometown",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/GaryAIytb/status/2135698097284194445",
+          "kind": "original",
+          "filename": "gary-hometown-1-original.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2135697802436960257/vid/avc1/1920x1080/O07ftD01Hg4qgPPW.mp4?tag=29",
+          "mediaId": "2135697802436960257",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 46,
+          "bitrate": 10368000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2135697802436960257/img/IKclo2n-xmZAwMiH.jpg",
+          "metadataSource": "https://api.fxtwitter.com/GaryAIytb/status/2135698097284194445",
+          "label": "江南老家 · 46 秒完整长镜头",
+          "durationSeconds": 46.0,
+          "bytes": 46565400,
+          "contentLength": 46565400,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "8e72b559ef4557a43f067c7e63cb9125adbdf29adb3e22c4f413c44fcb9ee843",
+          "downloadedAt": "2026-12-24",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "HTTP byte ranges matched to original Content-Length",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "assetId": 933266919,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/gary-hometown-1-original.mp4"
+        },
+        {
+          "caseId": "gary-hometown",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/GaryAIytb/status/2135698097284194445",
+          "kind": "web",
+          "filename": "gary-hometown-1-web.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2135697802436960257/vid/avc1/640x360/WyZ-Ee3F377ObO7i.mp4?tag=29",
+          "mediaId": "2135697802436960257",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 46,
+          "bitrate": 832000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2135697802436960257/img/IKclo2n-xmZAwMiH.jpg",
+          "metadataSource": "https://api.fxtwitter.com/GaryAIytb/status/2135698097284194445",
+          "label": "江南老家 · 46 秒完整长镜头",
+          "durationSeconds": 46.0,
+          "bytes": 3509249,
+          "contentLength": 3509249,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "f39e4d6145a490aa71bbddc5c5dce9f65d218e246dca4a0a9da70568c4d1e7e7",
+          "downloadedAt": "2026-12-24",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "HTTP byte ranges matched to original Content-Length",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "delivery": "release",
+          "assetId": 933266920,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/gary-hometown-1-web.mp4"
+        }
+      ],
+      "sourceMedia": [
+        {
+          "caseId": "airport-motion",
+          "sourceUrl": "https://www.bilibili.com/video/BV1GeS4zBErx/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GeS4zBErx",
+          "sourceDate": "2026-12-24",
+          "author": "Notowe",
+          "durationSeconds": 31,
+          "parts": [
+            {
+              "title": "GPT-6.3 Astra Ultra 制作CG级动态可视化大屏｜空港新城区",
+              "duration": 31
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 29.899874999999998,
+          "observedSeconds": 25.1
+        },
+        {
+          "caseId": "beijing-clockwork",
+          "sourceUrl": "https://www.bilibili.com/video/BV1zaSWzGEQE/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zaSWzGEQE",
+          "sourceDate": "2026-12-24",
+          "author": "一麟读书官方版频道",
+          "durationSeconds": 61,
+          "parts": [
+            {
+              "title": "如果《权力的游戏》的故事发生在北京，片头大概就是这样【Claude Opus 5.6 版】",
+              "duration": 61
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 61,
+          "observedSeconds": 21.3
+        },
+        {
+          "caseId": "ucl-walk",
+          "sourceUrl": "https://www.bilibili.com/video/BV1NwSszXEs3/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NwSszXEs3",
+          "sourceDate": "2026-12-24",
+          "author": "熊的名字还挺多",
+          "durationSeconds": 91,
+          "parts": [
+            {
+              "title": "6.3Astra 还原了UCL",
+              "duration": 91
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 91,
+          "observedSeconds": 76.4
+        },
+        {
+          "caseId": "cycles-five-days",
+          "sourceUrl": "https://www.bilibili.com/video/BV1uiSszbEfw/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uiSszbEfw",
+          "sourceDate": "2026-12-24",
+          "author": "岩岩不会微分几何",
+          "durationSeconds": 251,
+          "parts": [
+            {
+              "title": "吓哭了6.3Astra大人的建模能力😭",
+              "duration": 251
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 251,
+          "observedSeconds": 155.6
+        },
+        {
+          "caseId": "spa-circuit",
+          "sourceUrl": "https://www.bilibili.com/video/BV1xPSsznEMb/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xPSsznEMb",
+          "sourceDate": "2026-12-24",
+          "author": "F1围场传媒中心",
+          "durationSeconds": 46,
+          "parts": [
+            {
+              "title": "让Astra 6.3在Blender里把斯帕-弗朗科尔尚赛道搬出来，还顺手整了场大雨F1车载视角",
+              "duration": 46
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 44.8994375,
+          "observedSeconds": 6.3
+        },
+        {
+          "caseId": "metropolis-59",
+          "sourceUrl": "https://www.bilibili.com/video/BV1mAS4zfExD/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mAS4zfExD",
+          "sourceDate": "2026-12-24",
+          "author": "FindExistence",
+          "durationSeconds": 147,
+          "parts": [
+            {
+              "title": "Video_1798094380353_466",
+              "duration": 147
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 147,
+          "observedSeconds": 51.5
+        }
+      ],
+      "scope": "Decoded both X renditions and verified SHA-256 after download. Played six Bilibili videos, inspected seven stills, three live demo screenshots and ten creator images."
     }
   ]
 }

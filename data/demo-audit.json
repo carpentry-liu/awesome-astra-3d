@@ -2221,6 +2221,96 @@
       "result": "verified-rendered",
       "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
       "browserEvidence": "已载入花田场景，含频闪和快速运动。"
+    },
+    {
+      "id": "winter-shader-pair",
+      "url": "https://jayl-dev.github.io/shaders/astra/town.html",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "实测两座小镇均显示街景与操作提示。演示直达 Astra 版，其他来源含 Opus 版与两条河流实验。"
+    },
+    {
+      "id": "five-lilies",
+      "url": "https://uestc-nad.github.io/water-lily/",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已滚动页面并看到睡莲展开与下方的材质选项。"
+    },
+    {
+      "id": "phantom-kit",
+      "url": "https://rayanyousef.github.io/phantom-3d-kit/phantom/teardown/phantom-teardown.html",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已显示可选部件与剖开的躯干。"
+    },
+    {
+      "id": "calibre-watch",
+      "url": "https://calibre-56.vercel.app",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已看到表盘、齿轮和走时画面。"
+    },
+    {
+      "id": "grey-harbour",
+      "url": "https://patexplaintech.github.io/grey-harbour/",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击出海后看到了船只、灯塔和计时器。"
+    },
+    {
+      "id": "rickshaw-worlds",
+      "url": "https://qualixar.github.io/opus-5.6-rickshaw-film/",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击驾驶入口后，已看到公路、三轮车与操作提示。"
+    },
+    {
+      "id": "hanoi-final-lap",
+      "url": "https://final-lap-hanoi.vercel.app",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击比赛后进入雨夜发车格。"
+    },
+    {
+      "id": "fishing-mist",
+      "url": "https://ammosu.github.io/opus56-fishing/",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "实测显示湖面、鱼竿和操作提示。需支持 WebGPU。"
+    },
+    {
+      "id": "dancing-lights",
+      "url": "https://bkotrys.github.io/advent-of-slop-24-dancing-lights/",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已显示街道、小镇和互动入口。"
+    },
+    {
+      "id": "kinoform-train",
+      "url": "https://nurikw3.github.io/kinoform/",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已点击镜头修复，看到两幅保龄球画面和构图检测结果。"
     }
   ]
 }

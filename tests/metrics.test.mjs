@@ -16,9 +16,12 @@ function run({
 } = {}) {
   const requests = [];
   const handlers = new Map();
+  const capture = new Set();
+  const pending = [];
   const document = {
     visibilityState: hidden ? 'hidden' : 'visible',
-    addEventListener(name, fn) {
+    addEventListener(name, fn, options) {
+      if (options === true || options?.capture) capture.add(name);
       assert(!handlers.has(name));
       handlers.set(name, fn);
     },
@@ -27,6 +30,7 @@ function run({
     },
   };
   const window = {
+    setTimeout: (fn) => pending.push(fn),
     fetch: (endpoint, options) => {
       requests.push({ endpoint, options });
       return Promise.reject(new Error('Service unavailable'));
@@ -35,7 +39,8 @@ function run({
   const context = { location: new URL(url), document, navigator, window };
   runInNewContext(script, context);
   runInNewContext(script, context);
-  return { handlers, requests, document };
+  const flush = () => pending.splice(0).forEach((fn) => fn());
+  return { handlers, requests, document, capture, flush };
 }
 
 test('site counters skip previews, forks, other projects and privacy opt-outs', () => {
@@ -74,7 +79,7 @@ test('count each visible document once, without credentials, paths or search ter
 });
 
 test('only real primary and middle clicks on a Star action count, even when offline', () => {
-  const { requests, handlers } = run();
+  const { requests, handlers, flush } = run();
   const target = {
     closest: (selector) =>
       selector === 'a[data-atlas-star]' && { href: REPOSITORY_URL },
@@ -88,6 +93,7 @@ test('only real primary and middle clicks on a Star action count, even when offl
       ...overrides,
     };
     handlers.get(event.type)(event);
+    flush();
   };
   click({ isTrusted: false });
   click({ defaultPrevented: true });
@@ -103,4 +109,31 @@ test('only real primary and middle clicks on a Star action count, even when offl
     requests[0].endpoint.replace(/views$/, 'star_clicks'),
   );
   assert.equal(requests[2].endpoint, requests[1].endpoint);
+});
+
+test('a Star click can stop bubbling but must still respect later cancellation', () => {
+  const { requests, handlers, capture, flush } = run();
+  for (const [type, button] of [
+    ['click', 0],
+    ['auxclick', 1],
+  ]) {
+    assert(capture.has(type));
+    const event = {
+      type,
+      button,
+      isTrusted: true,
+      defaultPrevented: false,
+      target: { closest: () => ({ href: REPOSITORY_URL }) },
+    };
+    const before = requests.length;
+    handlers.get(type)(event);
+    assert.equal(requests.length, before);
+    event.defaultPrevented = true;
+    flush();
+    assert.equal(requests.length, before);
+
+    handlers.get(type)({ ...event, defaultPrevented: false });
+    flush();
+    assert.equal(requests.length, before + 1);
+  }
 });
