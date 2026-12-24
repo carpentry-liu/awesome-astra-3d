@@ -2,13 +2,11 @@
 
 # Awesome AI 3D · GPT-Ada, Claude 5.6 & GPT-6 Astra
 
-收录 GPT-Ada、Claude Opus 5.6、Claude Sonnet 5.6 和 GPT-6.3 Astra 的 3D 作品。在线试玩、看完整录像，或从 Blender 工程、Three.js 源码与原始提示词开始动手。
+试玩 AI 做的 3D 作品，找到能改的工程和作者的原始提示词。
 
-[Astra 与 Fable 同题对比](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/) · [Blender 工程](https://carpentry-liu.github.io/awesome-astra-3d/topics/blender/) · [Three.js 源码](https://carpentry-liu.github.io/awesome-astra-3d/topics/threejs/) · [原始提示词](https://carpentry-liu.github.io/awesome-astra-3d/topics/prompts/)
+**[打开作品库](https://carpentry-liu.github.io/awesome-astra-3d/) · [模型同题对照](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/) · [Blender 工程](https://carpentry-liu.github.io/awesome-astra-3d/topics/blender/) · [Three.js 源码](https://carpentry-liu.github.io/awesome-astra-3d/topics/threejs/) · [原始提示词](https://carpentry-liu.github.io/awesome-astra-3d/?resource=prompt#collection)**
 
-**[浏览作品库](https://carpentry-liu.github.io/awesome-astra-3d/) · [Claude Code](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code&order=newest#collection) · [Fable 5.2 专区](https://carpentry-liu.github.io/awesome-astra-3d/?group=fable#collection) · [三条上手路线](docs/guide.md) · [最新收录](docs/catalog/updates.md) · [提交案例](.github/CONTRIBUTING.md)**
-
-简体中文 · [文档](docs/README.md) · [English](docs/en/README.md) · [English website](https://carpentry-liu.github.io/awesome-astra-3d/en/) · [Astra 6.3 发布说明](https://openai.com/index/introducing-gpt-6-3-astra/)
+[English](docs/en/README.md) · [上手路线](docs/guide.md) · [最新收录](docs/catalog/updates.md) · [提交案例](.github/CONTRIBUTING.md) · [项目文档](docs/README.md)
 
 </div>
 
@@ -16,24 +14,36 @@
 更新于 **2026-12-24（Asia/Shanghai）** · **1312** 条记录（**1268** 件三维作品、**32** 件 GIF 动图、**12** 条方法参考） · **300** 个源码或工程入口、**288** 个演示入口、**646** 段完整录像。跨模型作品只计一次。
 <!-- atlas:summary:end -->
 
-## 最新作品与社区精选
+<!-- atlas:comparison:start -->
+## [同一套提示词，两座圣诞小镇](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/)
 
-给 Astra 和 Opus 同一套提示词，会得到怎样的圣诞小镇？[试玩两版，查看分步提示词](https://carpentry-liu.github.io/awesome-astra-3d/cases/winter-shader-pair/)。想学运镜，可以先看[《江南老家》的 46 秒长镜头](https://carpentry-liu.github.io/awesome-astra-3d/cases/gary-hometown/#videos)，再打开作者的 Blender 脚本。想看机械结构，试试[把一只走动的怀表拆成 118 个零件](https://carpentry-liu.github.io/awesome-astra-3d/cases/calibre-watch/)。
+| [▶ 试玩 GPT-6.3 Astra](https://jayl-dev.github.io/shaders/astra/town.html) | [▶ 试玩 Claude Opus 5.6](https://jayl-dev.github.io/shaders/town.html) |
+| --- | --- |
+| [<img src="https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/astra/town.jpg" width="460" alt="GPT-6.3 Astra">](https://jayl-dev.github.io/shaders/astra/town.html) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/winter-shader-pair-opus.jpg" width="460" alt="Claude Opus 5.6">](https://jayl-dev.github.io/shaders/town.html) |
+
+[河流](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/#river) → [草地](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/#grass) → [积雪](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/#snow) → [树林](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/#trees) → [小镇](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/#town)
+
+**[五段原始提示词](https://github.com/jayl-dev/shaders/blob/83baf7b5735af9423ff3c236a18ad8c873b78756/README.md#try-it-yourself) · [两版源码](https://github.com/jayl-dev/shaders)** · jayl-dev · 作者给 Astra 版追加过纠错。
+<!-- atlas:comparison:end -->
+
+先在[两版雪地](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/#snow)里选 **Walk**，拖出一个 V。松开鼠标，看积雪沿着哪一侧隆起。想留着这些实验和源码以后改，可以点右上角 **Star** 收藏。
+
+## 最新作品与社区精选
 
 <!-- atlas:update-previews:start -->
 **生成模型** · [GPT-Ada · 6](https://carpentry-liu.github.io/awesome-astra-3d/?group=ada#collection) · [Claude Opus 5.6 · 72](https://carpentry-liu.github.io/awesome-astra-3d/?group=opus56#collection) · [Claude Sonnet 5.6 · 7](https://carpentry-liu.github.io/awesome-astra-3d/?group=sonnet56#collection) · [GPT-6.3 Astra · 436](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63#collection) · [GPT-6.2 Astra · 204](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra6#collection) · [Fable 5.2 · 70](https://carpentry-liu.github.io/awesome-astra-3d/?group=fable#collection)
 
 **创作工具** · [Claude Code · 35](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code#collection)
 
-| [同一套提示词，两座圣诞小镇](https://carpentry-liu.github.io/awesome-astra-3d/cases/winter-shader-pair/) | [云上活字局，跟小墨狸印一封信](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [江南老家 · 起身去院里看一眼](https://carpentry-liu.github.io/awesome-astra-3d/cases/gary-hometown/) |
+| [江南老家 · 起身去院里看一眼](https://carpentry-liu.github.io/awesome-astra-3d/cases/gary-hometown/) | [云上活字局，跟小墨狸印一封信](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [Animating Worlds · 蝠鲼快线](https://carpentry-liu.github.io/awesome-astra-3d/cases/ada-animating-worlds/) |
 | --- | --- | --- |
-| [<img src="https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/astra/town.jpg" width="310" alt="同一套提示词，两座圣诞小镇">](https://carpentry-liu.github.io/awesome-astra-3d/cases/winter-shader-pair/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="云上活字局，跟小墨狸印一封信">](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/gary-hometown-preview.jpg" width="310" alt="江南老家 · 起身去院里看一眼">](https://carpentry-liu.github.io/awesome-astra-3d/cases/gary-hometown/) |
-| jayl-dev · [GitHub](https://github.com/jayl-dev/shaders/blob/83baf7b5735af9423ff3c236a18ad8c873b78756/README.md) | Edwin Chen / @cnedwin · [演示](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | Gary曹淦 / @GaryAIytb · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/gary-hometown/#videos) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/gary-hometown-preview.jpg" width="310" alt="江南老家 · 起身去院里看一眼">](https://carpentry-liu.github.io/awesome-astra-3d/cases/gary-hometown/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="云上活字局，跟小墨狸印一封信">](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24/ada-animating-worlds-preview.jpg" width="310" alt="Animating Worlds · 蝠鲼快线">](https://carpentry-liu.github.io/awesome-astra-3d/cases/ada-animating-worlds/) |
+| Gary曹淦 / @GaryAIytb · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/gary-hometown/#videos) · [源码](https://github.com/garycaogan/gary-hometown-3d) | Edwin Chen / @cnedwin · [试玩](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) · [源码](https://github.com/cnedwin/PortedGamesEgret/tree/main/SkyboundPress) | OpenAI / @OpenAI · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/ada-animating-worlds/#videos) |
 
-| [Animating Worlds · 蝠鲼快线](https://carpentry-liu.github.io/awesome-astra-3d/cases/ada-animating-worlds/) | [墙纸背后 · 两个模型各造一座迷宫](https://carpentry-liu.github.io/awesome-astra-3d/cases/backrooms-pair/) | [一朵睡莲的五种材质](https://carpentry-liu.github.io/awesome-astra-3d/cases/five-lilies/) |
+| [墙纸背后 · 两个模型各造一座迷宫](https://carpentry-liu.github.io/awesome-astra-3d/cases/backrooms-pair/) | [一朵睡莲的五种材质](https://carpentry-liu.github.io/awesome-astra-3d/cases/five-lilies/) | [让机场大屏里的第一架飞机滑起来](https://carpentry-liu.github.io/awesome-astra-3d/cases/airport-motion/) |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24/ada-animating-worlds-preview.jpg" width="310" alt="Animating Worlds · 蝠鲼快线">](https://carpentry-liu.github.io/awesome-astra-3d/cases/ada-animating-worlds/) | [<img src="https://raw.githubusercontent.com/Benitoow/backrooms-sonnet-5.6/327270bbcf6cccd9a8a21c93820608b345c842d7/images/niveau.jpg" width="310" alt="墙纸背后 · 两个模型各造一座迷宫">](https://carpentry-liu.github.io/awesome-astra-3d/cases/backrooms-pair/) | [<img src="https://raw.githubusercontent.com/UESTC-NAD/water-lily/83a427222e9614459d90585930b79cd9b8074417/wide-porcelain.jpg" width="310" alt="一朵睡莲的五种材质">](https://carpentry-liu.github.io/awesome-astra-3d/cases/five-lilies/) |
-| OpenAI / @OpenAI · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/ada-animating-worlds/#videos) | Benitoow · [GitHub](https://github.com/Benitoow/backrooms-sonnet-5.6/blob/327270bbcf6cccd9a8a21c93820608b345c842d7/README.md) | UESTC-NAD · [GitHub](https://github.com/UESTC-NAD/water-lily/blob/83a427222e9614459d90585930b79cd9b8074417/README.md) |
+| [<img src="https://raw.githubusercontent.com/Benitoow/backrooms-sonnet-5.6/327270bbcf6cccd9a8a21c93820608b345c842d7/images/niveau.jpg" width="310" alt="墙纸背后 · 两个模型各造一座迷宫">](https://carpentry-liu.github.io/awesome-astra-3d/cases/backrooms-pair/) | [<img src="https://raw.githubusercontent.com/UESTC-NAD/water-lily/83a427222e9614459d90585930b79cd9b8074417/wide-porcelain.jpg" width="310" alt="一朵睡莲的五种材质">](https://carpentry-liu.github.io/awesome-astra-3d/cases/five-lilies/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/airport-motion-preview.jpg" width="310" alt="让机场大屏里的第一架飞机滑起来">](https://carpentry-liu.github.io/awesome-astra-3d/cases/airport-motion/) |
+| Benitoow · [源码](https://github.com/Benitoow/backrooms-sonnet-5.6) | UESTC-NAD · [试玩](https://uestc-nad.github.io/water-lily/) · [源码](https://github.com/UESTC-NAD/water-lily) | Notowe · [Bilibili](https://www.bilibili.com/video/BV1GeS4zBErx/) |
 <!-- atlas:update-previews:end -->
 
 [12 月 24 日全部 68 个案例](docs/catalog/updates.md#2026-12-24--68-个案例) · 35 个 GitHub 案例、20 条 B 站视频和 13 个 X 案例。完整录像见[首批 17 段](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-24)和[下午补录的《江南老家》](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-24-pm)。同题对照按作品去重。
@@ -67,8 +77,8 @@
 | [云上活字局，跟小墨狸印一封信](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | Edwin Chen / @cnedwin | [演示](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) · [源码](https://github.com/cnedwin/PortedGamesEgret/tree/main/SkyboundPress) · [Issue #49](https://github.com/carpentry-liu/awesome-astra-3d/issues/49) · [原始来源](https://github.com/cnedwin/PortedGamesEgret/blob/3ca05a741918763b334c50891147ed10ba3b1a39/SkyboundPress/docs/ART.md#L3) |
 | [桥梁压力测试](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-bridge-stress-test/) | Ant Games | [演示](https://antgames.ai/zh/play/bridge-stress-test/) · [Issue #34](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) |
 | [战舰工坊](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-warship-workshop/) | Ant Games | [演示](https://antgames.ai/zh/play/warship-workshop/#play) · [Issue #33](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) |
-| [亚洲一号：圆筒太空城全景](https://carpentry-liu.github.io/awesome-astra-3d/cases/w1379-asia-one-space-city/) | w1379 | [演示](https://w1379.com/asia-one/) · [源码](https://github.com/w1379/Asia-One) · [Issue #29](https://github.com/carpentry-liu/awesome-astra-3d/issues/29) · [原始来源](https://www.bilibili.com/video/BV1YtyZzLEpY/) |
-| [同一套提示词，两座圣诞小镇](https://carpentry-liu.github.io/awesome-astra-3d/cases/winter-shader-pair/) | jayl-dev | [演示](https://jayl-dev.github.io/shaders/astra/town.html) · [源码](https://github.com/jayl-dev/shaders) · [原始来源](https://github.com/jayl-dev/shaders/blob/83baf7b5735af9423ff3c236a18ad8c873b78756/README.md) |
+| [亚洲一号：圆筒太空城全景](https://carpentry-liu.github.io/awesome-astra-3d/cases/w1379-asia-one-space-city/) | w1379 | [演示](https://w1379.com/asia-one/) · [提示词](https://github.com/w1379/Asia-One/blob/main/PROMPTS.md) · [源码](https://github.com/w1379/Asia-One) · [Issue #29](https://github.com/carpentry-liu/awesome-astra-3d/issues/29) · [原始来源](https://www.bilibili.com/video/BV1YtyZzLEpY/) |
+| [同一套提示词，两座圣诞小镇](https://carpentry-liu.github.io/awesome-astra-3d/cases/winter-shader-pair/) | jayl-dev | [GPT-6.3 Astra](https://jayl-dev.github.io/shaders/astra/town.html) · [Claude Opus 5.6](https://jayl-dev.github.io/shaders/town.html) · [提示词](https://github.com/jayl-dev/shaders/blob/83baf7b5735af9423ff3c236a18ad8c873b78756/README.md#try-it-yourself) · [源码](https://github.com/jayl-dev/shaders) · [原始来源](https://github.com/jayl-dev/shaders/blob/83baf7b5735af9423ff3c236a18ad8c873b78756/README.md) |
 | [江南老家 · 起身去院里看一眼](https://carpentry-liu.github.io/awesome-astra-3d/cases/gary-hometown/) | Gary曹淦 / @GaryAIytb | [源码](https://github.com/garycaogan/gary-hometown-3d) · [原始来源](https://x.com/GaryAIytb/status/2135698097284194445) |
 | [一朵睡莲的五种材质](https://carpentry-liu.github.io/awesome-astra-3d/cases/five-lilies/) | UESTC-NAD | [演示](https://uestc-nad.github.io/water-lily/) · [源码](https://github.com/UESTC-NAD/water-lily) · [原始来源](https://github.com/UESTC-NAD/water-lily/blob/83a427222e9614459d90585930b79cd9b8074417/README.md) |
 | [让机场大屏里的第一架飞机滑起来](https://carpentry-liu.github.io/awesome-astra-3d/cases/airport-motion/) | Notowe | [原始来源](https://www.bilibili.com/video/BV1GeS4zBErx/) |

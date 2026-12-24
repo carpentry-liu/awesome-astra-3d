@@ -346,11 +346,34 @@ test('language switches preserve gallery filters and shared case URLs stay under
 });
 test('lightweight index preserves every existing query and resource result without full evidence manifests', () => {
   const index = makeCatalogIndex(cases);
-  for (const filters of [{},{query:'SIMON blender'},{query:'three.js'},{resource:'source'},{resource:'demo'},{resource:'video'},{group:'reference'},{category:'3D 游戏',platform:'OpenAI'},{order:'newest'}]) {
+  for (const filters of [{},{query:'SIMON blender'},{query:'three.js'},{resource:'source'},{resource:'demo'},{resource:'prompt'},{resource:'video'},{group:'reference'},{category:'3D 游戏',platform:'OpenAI'},{order:'newest'}]) {
     assert.deepEqual(filterCases(index,filters).map(c=>c.id),filterCases(cases,filters).map(c=>c.id));
   }
   assert(!JSON.stringify(index).includes('playbackUrl'));
   assert(!JSON.stringify(index).includes('evidenceNote'));
   const recorded = JSON.parse(fs.readFileSync(new URL('../data/catalog-index.json',import.meta.url),'utf8'));
   assert.deepEqual(recorded,index,'Run npm run catalog to synchronize the card index');
+});
+
+test('original tasks have a shareable filter and no summary-only links', () => {
+  const demo = cases.find((item) => item.id === 'winter-shader-pair');
+  const inputs = [demo, ...['author-description', 'partial', 'linked', 'linked-unreadable', 'unavailable'].map(
+    (status) => ({ ...demo, id: status, promptAvailability: status }),
+  ), { ...demo, id: 'no-link', promptUrl: null }];
+  const index = makeCatalogIndex(inputs);
+  assert.equal(index[0].fullPromptUrl, demo.promptUrl);
+  assert(!('comparisonSteps' in index[0]));
+  for (const records of [inputs, index]) {
+    for (const group of ['opus56', 'astra63']) {
+      const url = new URL(collectionHref('prompt', 'newest', '?lang=en', group), 'https://example.org/');
+      const filters = readCatalogSearch(url.search);
+      assert.equal(filters.resource, 'prompt');
+      assert.equal(readLocale(url.search), 'en');
+      assert.deepEqual(filterCases(records, filters).map((c) => c.id), [demo.id]);
+    }
+  }
+  const all = filterCases(makeCatalogIndex(cases), { resource: 'prompt' });
+  const asia = all.findIndex((item) => item.id === 'w1379-asia-one-space-city');
+  assert(asia >= 0 && asia < all.findIndex((item) => !item.issueNumber));
+  assert(all.every((c) => c.fullPromptUrl?.startsWith('https://')));
 });

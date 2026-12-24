@@ -20,6 +20,7 @@ import {
   Play,
   Pause,
   FileJson,
+  FileText,
   Link2,
   SlidersHorizontal,
   RotateCcw,
@@ -347,6 +348,7 @@ export default function Home() {
     all: t.allMaterials,
     source: t.sourceFilter,
     demo: t.demo,
+    prompt: t.originalPrompt,
     video: t.video,
   };
   const grid = (
@@ -431,6 +433,7 @@ export default function Home() {
             </button>
           </div>
         </div>
+        {resource === 'prompt' && <p className="resource-note">{t.promptNote}</p>}
         {resource === 'demo' && <p className="resource-note">{t.demoNote}</p>}
         <div className="result-bar">
           <span aria-live="polite">
@@ -545,7 +548,19 @@ export default function Home() {
                         {demo && (
                           <OutLink href={demo}>
                             <ArrowUpRight size={14} />
-                            {t.openDemo}
+                            {item.demoPair?.primary ?? t.openDemo}
+                          </OutLink>
+                        )}
+                        {item.demoPair && (
+                          <OutLink href={item.demoPair.url}>
+                            <ArrowUpRight size={14} />
+                            {item.demoPair.secondary}
+                          </OutLink>
+                        )}
+                        {item.fullPromptUrl && (
+                          <OutLink href={item.fullPromptUrl}>
+                            <FileText size={14} />
+                            {t.originalPrompt}
                           </OutLink>
                         )}
                       </div>
@@ -864,7 +879,13 @@ export default function Home() {
                 )}
                 {selectedDemo && (
                   <OutLink href={selectedDemo}>
-                    {t.openWork}
+                    {selected.demoPair?.primary ?? t.openWork}
+                    <Play size={16} />
+                  </OutLink>
+                )}
+                {selected.demoPair && (
+                  <OutLink href={selected.demoPair.url}>
+                    {selected.demoPair.secondary}
                     <Play size={16} />
                   </OutLink>
                 )}
@@ -873,6 +894,12 @@ export default function Home() {
                     {t.source}
                     <Code2 size={16} />
                   </OutLink>
+                )}
+                {selected.demoPair && (
+                  <a href={`./${locale === 'en' ? 'en/' : ''}topics/model-comparison/`}>
+                    {t.compareWorks}
+                    <ArrowUpRight size={16} />
+                  </a>
                 )}
                 <button onClick={copyCase}>
                   <Link2 size={16} />

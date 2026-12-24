@@ -133388,6 +133388,150 @@
         }
       ],
       "scope": "Decoded both X renditions and verified SHA-256 after download. Played six Bilibili videos, inspected seven stills, three live demo screenshots and ten creator images."
+    },
+    {
+      "checkedAt": "2026-12-24",
+      "round": "playable-comparisons",
+      "addedCaseIds": [],
+      "updatedCaseIds": [
+        "winter-shader-pair",
+        "clock-anatomy"
+      ],
+      "previews": [
+        {
+          "url": "https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/astra/town.jpg",
+          "bytes": 139545,
+          "sha256": "f2f14ecd35362604ee8ec2ada7a1b9db57389783ba789812939f1792e976d95f",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            800,
+            450
+          ],
+          "caseId": "winter-shader-pair",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/astra/river.jpg",
+          "bytes": 129557,
+          "sha256": "a45e4bd2505ca1f3135389947ad457a01360a91bec9c77c329eabda2122dcf6e",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            800,
+            450
+          ],
+          "caseId": "winter-shader-pair",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/astra/grass.jpg",
+          "bytes": 173102,
+          "sha256": "36b851d03c47935b2d82c2df5fd2c55ff7d6a30c1009cf36ca7d0d8f1ec59f9b",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            800,
+            450
+          ],
+          "caseId": "winter-shader-pair",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/astra/snow.jpg",
+          "bytes": 56017,
+          "sha256": "03f713a46a23f5b803d6ffd81f3d5c1a417ce188b5f45055373651083ec23549",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            800,
+            450
+          ],
+          "caseId": "winter-shader-pair",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/astra/trees.jpg",
+          "bytes": 136144,
+          "sha256": "d6a96aa4405bb78283b57bc75ad936dcc35022a2320bceb4061733248a1c60e9",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            800,
+            450
+          ],
+          "caseId": "winter-shader-pair",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/river.jpg",
+          "bytes": 96514,
+          "sha256": "130f893cafb60f63e074e7854fec8d8dbb43bd50a61ed1c147503538d1505cd4",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            800,
+            450
+          ],
+          "caseId": "winter-shader-pair",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/grass.jpg",
+          "bytes": 191027,
+          "sha256": "b39e2e765e07628c73d4cebb412ed563f0689f86d6f362ccf4ca5b33a1ae133b",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            800,
+            450
+          ],
+          "caseId": "winter-shader-pair",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/snow.jpg",
+          "bytes": 56676,
+          "sha256": "af4b57495bfb017c92aeb04cdbb0cc472e61cb93510d7a99ac2d9bc8d6066208",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            800,
+            450
+          ],
+          "caseId": "winter-shader-pair",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/trees.jpg",
+          "bytes": 162254,
+          "sha256": "85a8a565430914dfc646aabd29d6b1fe17e8af470a6e72c4406f6afb95b0fb19",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            800,
+            450
+          ],
+          "caseId": "winter-shader-pair",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/winter-shader-pair-opus.jpg",
+          "bytes": 445477,
+          "sha256": "eed0daaa52679382bf35e6a682bef8f314b190cd0222eddd80af04d456da973f",
+          "caseId": "winter-shader-pair",
+          "dimensions": [
+            1440,
+            810
+          ],
+          "sourceUrl": "https://jayl-dev.github.io/shaders/town.html",
+          "kind": "browser-screenshot",
+          "visuallyReviewed": true
+        }
+      ],
+      "animatedGifs": [],
+      "newVideos": [],
+      "scope": "Verified both author demos for five shader tasks and two interactive timelines in Chrome. The Lanternfall still is an unedited 1440 × 810 browser capture. Other shader images come from jayl-dev."
     }
   ]
 }

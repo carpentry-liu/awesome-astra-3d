@@ -75,7 +75,8 @@ function resources(record, lang) {
     record.repositoryUrl
       ? link(record.repositoryUrl, t.source, 'button primary')
       : null,
-    demo ? link(demo, t.demo, 'button') : null,
+    demo ? link(demo, record.demoPair?.primary ?? t.demo, 'button') : null,
+    record.demoPair ? link(record.demoPair.url, record.demoPair.secondary, 'button') : null,
     record.animatedGif ? link(record.animatedGif.url, t.gifOriginal, 'button') : null,
     link(record.sourceUrl, t.original, 'button'),
     record.promptUrl ? link(record.promptUrl, t.process, 'button') : null,
@@ -186,7 +187,7 @@ export function renderCase(record, language = 'zh') {
   const gif = record.animatedGif;
   const hero = gif ? `<div class="gif-player" data-autoplay="true" data-gif="${external(gif.url)}"><img src="${escapeHtml(mediaHref(record.imageUrl, currentPath))}" data-poster="${escapeHtml(mediaHref(record.imageUrl, currentPath))}" alt="${escapeHtml(title)}" width="${gif.width}" height="${gif.height}" referrerpolicy="no-referrer"/><div class="gif-controls"><button type="button" hidden aria-pressed="false" data-play="${t.gifPlay}" data-stop="${t.gifStop}">${t.gifPlay}</button><span>${gif.frames} ${t.gifFrames} · ${gif.durationMs / 1000}s · ${gif.width} × ${gif.height}</span></div><p role="status" hidden>${t.gifFailed}</p><noscript>${link(gif.url, t.gifOriginal)}</noscript></div>` : imageMarkup(record.imageUrl, record.imageCaption || title, currentPath, language, '', true);
   const body = `<div class="breadcrumbs"><a href="${relativeHref(currentPath, browsePath(1, language))}">${t.browse}</a><span aria-hidden="true">/</span><span>${escapeHtml(t[record.group])}</span></div>
-<section class="record-heading"><p class="eyebrow">${escapeHtml(record.category)} · ${escapeHtml(evidenceLabel(record.evidenceLevel, language))}</p><h1>${escapeHtml(title)}</h1><p class="creator">${escapeHtml(record.author || t.unknown)} · ${escapeHtml(record.platform)}</p>${record.group === 'reference' ? `<p class="notice">${t.methods}</p>` : record.group === 'gif' ? `<p class="notice">${t.gifNotice}</p>` : ''}${resources(record, language)}</section>
+<section class="record-heading"><p class="eyebrow">${escapeHtml(record.category)} · ${escapeHtml(evidenceLabel(record.evidenceLevel, language))}</p><h1>${escapeHtml(title)}</h1><p class="creator">${escapeHtml(record.author || t.unknown)} · ${escapeHtml(record.platform)}</p>${record.group === 'reference' ? `<p class="notice">${t.methods}</p>` : record.group === 'gif' ? `<p class="notice">${t.gifNotice}</p>` : ''}${resources(record, language)}${record.comparisonSteps ? `<a class="study-link" href="${relativeHref(currentPath, topicPath('model-comparison', language))}">${language === 'en' ? 'Play all five stages side by side' : '逐步试玩两版，从河流到小镇'} →</a>` : ''}</section>
 <figure class="hero-image">${hero}<figcaption${sourceLanguageAttribute(record.imageCaption, language)}>${escapeHtml(record.imageCaption)} · ${escapeHtml(record.author || t.unknown)}</figcaption></figure>
 <div class="record-layout"><div class="record-main"><section aria-labelledby="summary"><h2 id="summary">${t.summary}</h2>${sourceText(record.summary, language)}<h3>${t.output}</h3><ul${language === 'en' ? ' lang="zh-Hans"' : ''}>${record.outputType.map((output) => `<li>${escapeHtml(output)}</li>`).join('')}</ul></section>
 ${videos ? `<section aria-labelledby="videos"><h2 id="videos">${t.video}</h2><div class="clips">${videos}</div></section>` : ''}
@@ -211,10 +212,16 @@ export function selectTopicRecords(topic, records) {
   return topic.ids.map((id) => {
     const record = records.find((item) => item.id === id);
     const comparison = topic.slug === 'model-comparison';
-    if (!record || (record.group !== 'astra' && !(comparison && record.group === 'fable')))
+    const allowed = comparison ? ['astra', 'fable', 'opus56'] : ['astra'];
+    if (!record || !allowed.includes(record.group))
       throw new Error(`Invalid topic record: ${topic.slug}/${id}`);
-    if (comparison && (!/GPT-6\.[23] Astra\b/i.test(record.modelLabel) || !/Fable 5\.2\b/i.test(record.modelLabel)))
-      throw new Error(`Missing comparison evidence: ${id}`);
+    if (comparison) {
+      const label = record.modelLabel;
+      const fable = /GPT-6\.[23] Astra\b/.test(label) && /Fable 5\.2\b/.test(label);
+      const opus = /GPT-6\.3 Astra\b/.test(label) && /Opus 5\.6\b/.test(label);
+      const compared = record.outputType.some((tag) => /^(?:同题|多?模型)对[比照]$/.test(tag));
+      if (!compared || !(fable || opus)) throw new Error(`Missing comparison evidence: ${id}`);
+    }
     return record;
   });
 }
@@ -223,8 +230,61 @@ function workGrid(records, currentPath, language) {
   return `<div class="work-grid">${records.map((record) => card(record, currentPath, language)).join('')}</div>`;
 }
 
+function playableComparison(record, currentPath, language) {
+  const t = labels[language];
+  const en = language === 'en';
+  const pair = record.demoPair;
+  const steps = record.comparisonSteps;
+  const tabs = steps.map((step, index) =>
+    `<a href="#${escapeHtml(step.id)}"><small>0${index + 1}</small>${escapeHtml(languageTitle(step, language))}</a>`
+  ).join('');
+  const scenes = steps.map((step, index) => {
+    const final = index === steps.length - 1;
+    const title = languageTitle(step, language);
+    const preview = (model, url, image) =>
+      `<a class="scene-demo" href="${external(url)}" target="_blank" rel="noopener noreferrer">
+         ${imageMarkup(image, model + ' · ' + title, currentPath, language, '', final)}
+         <span><strong>${escapeHtml(model)}</strong> ${en ? 'Try demo' : '试玩'} ↗</span>
+       </a>`;
+    return `<section class="scene" id="${escapeHtml(step.id)}">
+      <h3>${escapeHtml(title)}</h3>
+      <p>${escapeHtml(en ? step.instructionEn : step.instruction)}</p>
+      <div class="scene-pair">
+        ${preview(pair.primary, final ? record.demoUrl : step.demoUrl, final ? record.imageUrl : step.imageUrl)}
+        ${preview(pair.secondary, final ? pair.url : step.alternateUrl, final ? pair.imageUrl : step.alternateImageUrl)}
+      </div>
+    </section>`;
+  }).join('');
+  const note = en
+    ? 'Use the five prompts in order in a single chat for each model. The author made extra corrections to Astra. Compare the scenes with that in mind. Images by jayl-dev, except for our capture of Lanternfall. WebGL 2 required.'
+    : '每个模型各开一段对话，按顺序输入五段提示词。作者给 Astra 追加过纠错，两版迭代次数不同。图片来自 jayl-dev，Lanternfall 为本库实拍。试玩需 WebGL 2。';
+  return `<article class="play-study" data-case-id="${escapeHtml(record.id)}" data-group="${escapeHtml(record.group)}">
+    <div class="study-title"><h2><a href="${relativeHref(currentPath, casePath(record.id, language))}">${escapeHtml(languageTitle(record, language))} ↗</a></h2>
+      <div class="resource-links">
+        ${link(record.promptUrl, en ? 'Five prompts' : '五段提示词', 'button primary')}
+        ${link(record.repositoryUrl, en ? 'Source code' : '两版源码', 'button')}
+        <button type="button" class="button share-step" hidden data-copied="${en ? 'Link copied' : '已复制链接'}" data-failed="${en ? 'Copy the address bar link' : '请复制地址栏链接'}">${en ? 'Copy step link' : '复制步骤链接'}</button>
+      </div>
+    </div>
+    <nav aria-label="${en ? 'Shader experiments' : '分步实验'}">${tabs}</nav>
+    <div aria-live="polite">${scenes}</div>
+    <p class="media-note">${note}</p>
+    <div class="save-study">
+      <span>${en ? 'Save the gallery on GitHub to revisit the prompts and demos.' : '把作品库收藏到 GitHub，随时回来找提示词和源码。'}</span>
+      ${link(REPOSITORY_URL, t.star, 'button')}
+    </div>
+  </article>`;
+}
+
 function comparisonGroups(records, currentPath, language) {
   const en = language === 'en';
+  const study = records.find((r) => r.comparisonSteps);
+  const otherOpus = records.filter((r) => r !== study && r.modelLabel.includes('Opus 5.6'));
+  const opus = otherOpus.length ? `<section class="directory-group"><h2>GPT-6.3 Astra vs Claude Opus 5.6</h2>
+    <p class="comparison-note">${en
+      ? 'Watch the split-screen chase with Astra above and Opus below. In the interactive animation, pause the same scene and compare the labels. The anatomy has no independent expert review.'
+      : '追逐录像上方为 Astra，下方为 Opus。交互动画可以停在同一幕，对照标注与视角。解剖内容未经独立专家审阅，仅供展示。'}</p>
+    ${workGrid(otherOpus, currentPath, language)}</section>` : '';
   const groups = [
     ['6.3', en
       ? 'Compare the fine strands of the jellyfish and the surface of the sphere. For the lighthouse, the author raised the output limit for Fable after its first attempt. The runs used different budgets.'
@@ -233,12 +293,10 @@ function comparisonGroups(records, currentPath, language) {
       ? 'Earlier comparisons cover rain, moving subjects and architecture. The original recordings identify the models. Some include additional systems or third-party assets.'
       : '早期对照收录了雨夜、运动和建筑。原片标有模型位置，部分场景还用了其他模型或外部素材。'],
   ];
-  return groups.map(([version, note]) => {
-    const selected = records.filter((item) => item.modelLabel.includes(`GPT-${version} Astra`));
+  return (study ? playableComparison(study, currentPath, language) : '') + opus + groups.map(([version, note]) => {
+    const selected = records.filter((item) => !item.modelLabel.includes('Opus 5.6') && item.modelLabel.includes(`GPT-${version} Astra`));
     if (!selected.length) return '';
-    const heading = version === '6.3'
-      ? (en ? 'GPT-6.3 Astra · Three shared tasks' : 'GPT-6.3 Astra · 三组同题对照')
-      : `GPT-${version} Astra vs Claude Fable 5.2`;
+    const heading = `GPT-${version} Astra vs Claude Fable 5.2`;
     return `<section class="directory-group"><h2>${heading}</h2><p class="comparison-note">${note}</p>${workGrid(selected, currentPath, language)}</section>`;
   }).join('');
 }
@@ -246,7 +304,7 @@ function comparisonGroups(records, currentPath, language) {
 export function renderEnglishHome(records) {
   const currentPath = ENGLISH_HOME;
   const title = 'GPT-Ada, Claude 5.6 & GPT-6.3 Astra 3D Examples';
-  const description = 'Explore GPT-Ada, Claude Opus 5.6 and Sonnet 5.6 through game demos, Blender files, Three.js source code and original prompts. Compare GPT-6.3 Astra and Claude Fable 5.2 on shared tasks.';
+  const description = 'Explore GPT-Ada, Claude Opus 5.6 and Sonnet 5.6 through game demos, Blender files, Three.js source code and original prompts. Try the same WebGL tasks in GPT-6.3 Astra and Claude Opus 5.6, then compare earlier Fable 5.2 results.';
   const comparison = TOPICS.find((topic) => topic.slug === 'model-comparison');
   const [feature] = selectTopicRecords(comparison, records);
   const links = TOPICS.map((topic) =>
@@ -255,10 +313,10 @@ export function renderEnglishHome(records) {
   const body = `<section class="directory-heading">
     <div class="guide-intro"><div><p class="eyebrow">ASTRA 3D ATLAS / PROJECT GUIDE</p>
     <h1>${escapeHtml(title)}</h1><p class="lede">${description}</p>
-    <div class="resource-links"><a class="button primary" href="../?lang=en#collection">Search the gallery</a><a class="button" href="browse/">All ${records.length} records</a></div></div>
+    <div class="resource-links"><a class="button primary" href="../?lang=en#collection">Search the gallery</a><a class="button" href="topics/model-comparison/">Compare models</a><a class="button" href="../?lang=en&amp;resource=prompt#collection">Original prompts</a><a class="button" href="browse/">All ${records.length} records</a></div></div>
     <a class="guide-preview" href="${relativeHref(currentPath, topicPath(comparison.slug, 'en'))}">
       ${imageMarkup(feature.imageUrl, languageTitle(feature, 'en'), currentPath, 'en', '', true)}
-      <span>${escapeHtml(feature.author)} · Compare the models ↗</span>
+      <span>${escapeHtml(feature.author)} · Play both towns ↗</span>
     </a></div>
     <div class="resource-links">${RECENT_MODELS.map(({ key, label }) =>
       `<a class="button" href="../?lang=en&amp;group=${key}#collection">${label}</a>`

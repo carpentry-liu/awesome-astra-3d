@@ -6,6 +6,7 @@ import {
   communityIssue,
   demoHref,
   latestModelWorks,
+  fullPromptUrl,
   matchesGroup,
   newestFirst,
 } from '../src/lib/catalog.ts';
@@ -13,6 +14,8 @@ import { RECENT_MODELS, REPOSITORY_URL } from '../src/lib/site.mjs';
 import { prepareCatalog } from './catalog-index.mjs';
 import {
   casePath,
+  topicPath,
+  TOPICS,
   escapeHtml,
   renderSitemap,
   SITE_URL,
@@ -35,7 +38,33 @@ const latest = data
   .map((c) => c.observedAt)
   .sort((a, b) => a.localeCompare(b))
   .at(-1);
-const previews = latestModelWorks(data, 6);
+const comparison = TOPICS.find((topic) => topic.slug === 'model-comparison');
+const study = data.find((c) => c.comparisonSteps && comparison.ids.includes(c.id));
+const previews = latestModelWorks(data.filter((c) => c !== study), 6);
+
+function comparisonPreview(english) {
+  if (!study) return '';
+  const path = SITE_URL + topicPath('model-comparison', english ? 'en' : 'zh');
+  const pair = study.demoPair;
+  const cover = (src, alt, demo) =>
+    `[<img src="${escapeHtml(src)}" width="460" alt="${escapeHtml(alt)}">](${demo})`;
+  const steps = study.comparisonSteps.map((step) =>
+    `[${safe(english ? step.titleEn : step.title)}](${path}#${step.id})`
+  ).join(' → ');
+  const play = english ? 'Play' : '试玩';
+  const title = english ? study.titleEn : study.title;
+  return [
+    `## [${safe(title)}](${path})`,
+    '',
+    `| [▶ ${play} ${safe(pair.primary)}](${study.demoUrl}) | [▶ ${play} ${safe(pair.secondary)}](${pair.url}) |`,
+    '| --- | --- |',
+    `| ${cover(study.imageUrl, pair.primary, study.demoUrl)} | ${cover(pair.imageUrl, pair.secondary, pair.url)} |`,
+    '',
+    steps,
+    '',
+    `**[${english ? 'Five original prompts' : '五段原始提示词'}](${study.promptUrl}) · [${english ? 'Source for both versions' : '两版源码'}](${study.repositoryUrl})** · ${safe(study.author)} · ${english ? 'The author made additional corrections to Astra.' : '作者给 Astra 版追加过纠错。'}`,
+  ].join('\n');
+}
 const countView = (group) => data.filter((c) => matchesGroup(c, group)).length;
 
 function previewTable(english) {
@@ -71,19 +100,15 @@ function previewTable(english) {
             `[<img src="${escapeHtml(c.imageUrl)}" width="310" alt="${escapeHtml(title(c))}">](${page(c)})`,
         ),
         cells((c) => {
-          const issue = communityIssue(c);
-          if (issue && c.demoUrl) {
-            const demo = demoHref(c, language);
-            return `${safe(c.author)} · [${english ? 'Demo' : '演示'}](${demo})`;
-          }
-          const clip = c.archivedVideos?.length;
-          const label = clip
-            ? english
-              ? 'Play video'
-              : '播放原片'
-            : c.platform;
-          const url = clip ? page(c) + '#videos' : c.sourceUrl;
-          return `${safe(c.author)} · [${label}](${url})`;
+          const demo = demoHref(c, language);
+          const links = [
+            demo && `[${english ? 'Play' : '试玩'}](${demo})`,
+            c.archivedVideos?.length && `[${english ? 'Watch' : '播放原片'}](${page(c)}#videos)`,
+            c.repositoryUrl && `[${english ? 'Code' : '源码'}](${c.repositoryUrl})`,
+            fullPromptUrl(c) && `[${english ? 'Prompt' : '提示词'}](${c.promptUrl})`,
+          ].filter(Boolean);
+          if (!links.length) links.push(`[${safe(c.platform)}](${c.sourceUrl})`);
+          return `${safe(c.author)} · ${links.join(' · ')}`;
         }),
       ].join('\n'),
     );
@@ -168,8 +193,9 @@ for (const [file, language, summary] of [
     body = fs.readFileSync(url, 'utf8');
   const english = language === 'en';
   const stats = replaceSection(body, file, 'summary', summary);
+  const withStudy = replaceSection(stats, file, 'comparison', comparisonPreview(english));
   const updated = replaceSection(
-    stats,
+    withStudy,
     file,
     'update-previews',
     previewTable(english),
@@ -182,7 +208,9 @@ for (const [file, language, summary] of [
     const issueUrl = issue ? `${REPOSITORY_URL}/issues/${issue}` : null;
     const demo = demoHref(c, language);
     const links = [
-      demo ? `[${english ? 'Demo' : '演示'}](${demo})` : null,
+      demo ? `[${c.demoPair?.primary ?? (english ? 'Demo' : '演示')}](${demo})` : null,
+      c.demoPair ? `[${c.demoPair.secondary}](${c.demoPair.url})` : null,
+      fullPromptUrl(c) ? `[${english ? 'Prompt' : '提示词'}](${c.promptUrl})` : null,
       c.repositoryUrl
         ? `[${english ? 'Source' : '源码'}](${c.repositoryUrl})`
         : null,

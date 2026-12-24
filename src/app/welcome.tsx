@@ -116,9 +116,13 @@ function LatestWork({
   const t = messages[locale];
   const title = workTitle(item, locale);
   const video = item.archivedVideos?.[0];
+  const demo = demoHref(item, locale);
+  const pair = item.demoPair;
+  const [secondFailed, setSecondFailed] = useState(false);
+  const split = lead && pair?.imageUrl && !failed && !secondFailed;
   const original = !video && item.platform === 'Bilibili';
   return (
-    <article className="latest-work">
+    <article className={split ? 'latest-work split-work' : 'latest-work'}>
       <a
         className="latest-art"
         href={caseHref(item.id, locale)}
@@ -129,6 +133,7 @@ function LatestWork({
           <img
             src={item.imageUrl}
             referrerPolicy="no-referrer"
+            className="first-view"
             fetchPriority={lead ? 'high' : 'auto'}
             alt={item.imageCaption}
             onError={() => setFailed(true)}
@@ -139,10 +144,30 @@ function LatestWork({
             {t.imageFailed}
           </span>
         )}
+        {split && (
+          <>
+            <img
+              className="second-view"
+              src={pair.imageUrl}
+              referrerPolicy="no-referrer"
+              alt={pair.imageCaption}
+              onError={() => setSecondFailed(true)}
+            />
+            <div className="model-labels">
+              <span>{pair.primary}</span>
+              <span>{pair.secondary}</span>
+            </div>
+          </>
+        )}
         <div className="latest-caption">
           <span>
             {item.issueNumber && `${t.community} · `}
-            {item.group === 'astra' ? 'GPT-6.3 Astra' : t[item.group]} · {item.author ?? t.unknownAuthor}
+            {pair
+              ? t.compareWorks
+              : item.group === 'astra'
+                ? 'GPT-6.3 Astra'
+                : t[item.group]}{' '}
+            · {item.author ?? t.unknownAuthor}
           </span>
           <h2>{title}</h2>
         </div>
@@ -150,6 +175,57 @@ function LatestWork({
           <ArrowUpRight size={21} />
         </span>
       </a>
+      {lead && (demo || item.fullPromptUrl || item.repositoryUrl) && (
+        <div className="lead-actions">
+          {demo && (
+            <a
+              href={demo}
+              target="_blank"
+              rel="noreferrer"
+              className="play-demo"
+              aria-label={pair ? t.playNow + ' · ' + pair.primary : t.openDemo}
+            >
+              <Play size={14} fill="currentColor" />
+              {pair ? pair.primary.replace(/^GPT-[\d.]+ /, '') : t.openDemo}
+            </a>
+          )}
+          {pair && (
+            <a
+              href={pair.url}
+              target="_blank"
+              rel="noreferrer"
+              className="play-demo"
+              aria-label={t.playNow + ' · ' + pair.secondary}
+            >
+              <Play size={14} fill="currentColor" />
+              {pair.secondary.replace(/^Claude | [\d.]+$/g, '')}
+            </a>
+          )}
+          {item.repositoryUrl && (
+            <a href={item.repositoryUrl} target="_blank" rel="noreferrer">
+              <Code2 size={16} />
+              {t.shortCode}
+            </a>
+          )}
+          {item.fullPromptUrl && (
+            <a href={item.fullPromptUrl} target="_blank" rel="noreferrer">
+              <FileText size={15} />
+              {t.originalPrompt}
+            </a>
+          )}
+        </div>
+      )}
+      {!lead && demo && !video && (
+        <a
+          className="latest-format"
+          href={demo}
+          target="_blank"
+          rel="noreferrer"
+          aria-label={t.openDemo + ' · ' + title}
+        >
+          <Play size={13} fill="currentColor" /> {t.playNow}
+        </a>
+      )}
       {video ? (
         <a
           className="latest-format"
@@ -160,7 +236,8 @@ function LatestWork({
           {videoTime(video.durationSeconds)}
         </a>
       ) : (
-        original && (
+        original &&
+        !demo && (
           <a
             className="latest-format"
             href={item.sourceUrl}
@@ -203,6 +280,12 @@ export function Welcome({
         icon: Code2,
       },
       {
+        value: 'prompt',
+        count: astra.filter((c) => c.fullPromptUrl).length,
+        label: t.originalPrompt,
+        icon: FileText,
+      },
+      {
         value: 'demo',
         count: astra.filter((c) => c.demoUrl).length,
         label: t.demo,
@@ -231,7 +314,7 @@ export function Welcome({
             )}
           </p>
           <h1 id="welcome-title">
-            GPT-Ada <span>× Claude 5.6</span>
+            <span>AI 3D</span> {locale === 'en' ? 'Gallery' : '作品库'}
           </h1>
         </div>
         <nav className="discovery-links" aria-label={t.byTool}>
@@ -262,6 +345,14 @@ export function Welcome({
         </div>
       )}
       <nav className="resource-paths" aria-label={t.allMaterials}>
+        <a
+          className="compare-link"
+          href={`./${locale === 'en' ? 'en/' : ''}topics/model-comparison/`}
+        >
+          <Columns2 size={18} />
+          <span>{t.compareWorks}</span>
+          <ArrowRight size={16} />
+        </a>
         {resources.map(({ value, count, label, icon: Icon }) => (
           <a
             key={value}
@@ -454,8 +545,12 @@ export function Editorial({
               >
                 <Icon size={22} />
                 <span>
-                  <strong>{locale === 'en' ? topic.titleEn : topic.title}</strong>
-                  <small>{topic.ids.length} {locale === 'en' ? 'projects' : '件作品'}</small>
+                  <strong>
+                    {locale === 'en' ? topic.titleEn : topic.title}
+                  </strong>
+                  <small>
+                    {topic.ids.length} {locale === 'en' ? 'projects' : '件作品'}
+                  </small>
                 </span>
                 <ArrowUpRight size={18} />
               </a>

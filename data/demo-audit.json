@@ -2311,6 +2311,94 @@
       "result": "verified-rendered",
       "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
       "browserEvidence": "已点击镜头修复，看到两幅保龄球画面和构图检测结果。"
+    },
+    {
+      "id": "winter-shader-pair",
+      "url": "https://jayl-dev.github.io/shaders/astra/river.html",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "River — Interactive water playground · Chrome, visible canvas, visual inspection."
+    },
+    {
+      "id": "winter-shader-pair",
+      "url": "https://jayl-dev.github.io/shaders/astra/grass.html",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Grass — Interactive landscape · Chrome, visible canvas, visual inspection."
+    },
+    {
+      "id": "winter-shader-pair",
+      "url": "https://jayl-dev.github.io/shaders/astra/snow.html",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Snow — Interactive landscape · Chrome, visible canvas, visual inspection. Walk tool traced a V in the snow."
+    },
+    {
+      "id": "winter-shader-pair",
+      "url": "https://jayl-dev.github.io/shaders/astra/trees.html",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Trees — Interactive landscape · Chrome, visible canvas, visual inspection."
+    },
+    {
+      "id": "winter-shader-pair",
+      "url": "https://jayl-dev.github.io/shaders/town.html",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Lanternfall · Chrome, visible canvas, visual inspection."
+    },
+    {
+      "id": "winter-shader-pair",
+      "url": "https://jayl-dev.github.io/shaders/river.html",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "2D River Water Shader · Chrome, visible canvas, visual inspection."
+    },
+    {
+      "id": "winter-shader-pair",
+      "url": "https://jayl-dev.github.io/shaders/grass.html",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Top-Down Grass Shader · Chrome, visible canvas, visual inspection."
+    },
+    {
+      "id": "winter-shader-pair",
+      "url": "https://jayl-dev.github.io/shaders/snow.html",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Top-Down Snow Shader · Chrome, visible canvas, visual inspection. Walk tool traced a V in the snow."
+    },
+    {
+      "id": "winter-shader-pair",
+      "url": "https://jayl-dev.github.io/shaders/trees.html",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Top-Down Tree Shader · Chrome, visible canvas, visual inspection."
+    },
+    {
+      "id": "clock-anatomy",
+      "url": "https://sahinparlak.github.io/turn-back-the-clock/opus-5.6.html",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Turn Back the Clock · Chrome, visible canvas, visual inspection."
+    },
+    {
+      "id": "clock-anatomy",
+      "url": "https://sahinparlak.github.io/turn-back-the-clock/astra-6.3.html",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Turn Back the Clock · The human midgut · Chrome, visible canvas, visual inspection."
     }
   ]
 }

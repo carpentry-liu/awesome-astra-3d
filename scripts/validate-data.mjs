@@ -82,7 +82,34 @@ for (const c of cases) {
   for (const u of c.evidenceUrls) validUrl(u);
   if (c.demoUrlEn !== undefined)
     assert(c.demoUrl && c.demoUrlEn, `${c.id}: English demo needs both URLs`);
-  for (const demo of [c.demoUrl, c.demoUrlEn].filter(Boolean))
+  const demos = [c.demoUrl, c.demoUrlEn].filter(Boolean);
+  const pair = c.demoPair;
+  if (pair) {
+    assert(c.demoUrl && pair.url !== c.demoUrl, c.id + ': two distinct demos required');
+    assert(pair.primary && pair.secondary && pair.primary !== pair.secondary);
+    for (const model of [pair.primary, pair.secondary]) assert(c.modelLabel.includes(model));
+    assert(c.evidenceUrls.includes(pair.url), c.id + ': missing second demo evidence');
+    validUrl(pair.url);
+    demos.push(pair.url);
+    if (pair.imageUrl) {
+      validUrl(pair.imageUrl);
+      assert(c.imageUrl && pair.imageCaption);
+    }
+  }
+  if (c.comparisonSteps) {
+    assert(pair?.imageUrl && c.promptUrl && c.repositoryUrl);
+    const steps = c.comparisonSteps;
+    assert(steps.length > 1 && steps.at(-1).id);
+    assert.equal(new Set(steps.map((s) => s.id)).size, steps.length);
+    for (const step of steps) {
+      assert(/^[a-z-]+$/.test(step.id) && step.title && step.titleEn && step.instruction && step.instructionEn);
+      if (step === steps.at(-1)) continue; // Final scene uses the two main demos.
+      for (const url of [step.imageUrl, step.alternateImageUrl, step.demoUrl, step.alternateUrl]) validUrl(url);
+      assert(step.demoUrl !== step.alternateUrl && step.imageUrl !== step.alternateImageUrl);
+      demos.push(step.demoUrl, step.alternateUrl);
+    }
+  }
+  for (const demo of demos)
     assert(
       !/youtube\.com|youtu\.be|\.(mp4|webm)(\?|$)/i.test(demo),
       `${c.id}: video is not a live demo`,

@@ -1,11 +1,14 @@
 [
   {
     "slug": "model-comparison",
-    "title": "Astra 与 Fable 同题对照",
-    "titleEn": "GPT-6.3 Astra vs Claude Fable 5.2",
-    "description": "看水母的微丝、灯塔的光照与球面的几何细节。先比较 GPT-6.3 Astra 和 Claude Fable 5.2，再查看早期版本的同题录像。",
-    "descriptionEn": "Compare GPT-6.3 Astra and Claude Fable 5.2 on three 3D tasks. Inspect jellyfish filaments, lighthouse lighting and surface geometry, then explore earlier GPT-6.2 tests.",
+    "title": "Astra 与 Claude 同题对照",
+    "titleEn": "GPT-6.3 Astra vs Claude Opus 5.6 & Fable 5.2",
+    "description": "从一条河到两座圣诞小镇。按 jayl-dev 的五段提示词逐步试玩，再看雪原追逐和交互动画里的镜头差异。",
+    "descriptionEn": "From one river to two Christmas towns. Try five WebGL tasks from jayl-dev, then compare camera work and interactive animation.",
     "ids": [
+      "winter-shader-pair",
+      "wolf-chase",
+      "clock-anatomy",
       "fini-jellyfish-layers",
       "i10x-threejs-lighthouse",
       "death-star-comparison",
