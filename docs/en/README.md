@@ -13,30 +13,30 @@ Explore 3D projects made with GPT-Ada, Claude Opus 5.6, Claude Sonnet 5.6 and GP
 </div>
 
 <!-- atlas:summary:start -->
-Updated **2026-12-23 (Asia/Shanghai)** · **1244** records (**1200** 3D projects, **32** GIFs, **12** method references) · **263** source or project links, **261** demos and **628** full recordings. Each collaboration counts once.
+Updated **2026-12-24 (Asia/Shanghai)** · **1292** records (**1248** 3D projects, **32** GIFs, **12** method references) · **286** source or project links, **278** demos and **645** full recordings. Each collaboration counts once.
 <!-- atlas:summary:end -->
 
 ## New 3D projects and community picks
 
-[Watch Skye swim and glide](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/openai-critterz-island/#videos), then see how [Character Studio handles wet fur](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/openai-character-studio/#videos). Try the same sunset drive at [three Sonnet 5.6 settings](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sonnet-drive/) or explore the [Opus 5.6 engine assembly](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/radial-wasp/).
+How does a scarf catch on a goat’s horn? Watch [Animating Worlds and five scene breakdowns](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ada-animating-worlds/#videos). Then [drive a road zipper on the Golden Gate Bridge](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/road-zipper/), [take apart a running V8](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/v8-lab/) or [unfold a temple from a drawing](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/yugure-do/).
 
 <!-- atlas:update-previews:start -->
-**Models** · [GPT-Ada · 5](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=ada#collection) · [Claude Opus 5.6 · 30](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=opus56#collection) · [Claude Sonnet 5.6 · 5](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=sonnet56#collection) · [GPT-6.3 Astra · 408](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63#collection) · [GPT-6.2 Astra · 204](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6#collection) · [Fable 5.2 · 70](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=fable#collection)
+**Models** · [GPT-Ada · 6](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=ada#collection) · [Claude Opus 5.6 · 58](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=opus56#collection) · [Claude Sonnet 5.6 · 7](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=sonnet56#collection) · [GPT-6.3 Astra · 429](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63#collection) · [GPT-6.2 Astra · 204](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6#collection) · [Fable 5.2 · 70](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=fable#collection)
 
-**Tool** · [Claude Code · 25](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code#collection)
+**Tool** · [Claude Code · 31](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code#collection)
 
-| [CRITTERZ · Glide across the island](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/openai-critterz-island/) | [Skybound Press](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [Under the Rings](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/under-rings/) |
+| [Animating Worlds · The Manta Express](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ada-animating-worlds/) | [Skybound Press](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [The Snowflake and the Cat](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/snowflake-cat-film/) |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-23/openai-critterz-island-preview.jpg" width="310" alt="CRITTERZ · Glide across the island">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/openai-critterz-island/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="Skybound Press">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [<img src="https://raw.githubusercontent.com/rlschuller/under-the-rings/6d6b1f1704e5aa60efa102e9c8c332a2aeeecb2d/screenshot.jpg" width="310" alt="Under the Rings">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/under-rings/) |
-| OpenAI / @OpenAI · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/openai-critterz-island/#videos) | Edwin Chen / @cnedwin · [Demo](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | rlschuller · [GitHub](https://github.com/rlschuller/under-the-rings/blob/6d6b1f1704e5aa60efa102e9c8c332a2aeeecb2d/README.md) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24/ada-animating-worlds-preview.jpg" width="310" alt="Animating Worlds · The Manta Express">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ada-animating-worlds/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="Skybound Press">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [<img src="https://raw.githubusercontent.com/NeuN0mad/snowflake-cat-film/0f7c0ee6341ee58481af9fd6d7f4ced3051110e3/cat.jpg" width="310" alt="The Snowflake and the Cat">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/snowflake-cat-film/) |
+| OpenAI / @OpenAI · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ada-animating-worlds/#videos) | Edwin Chen / @cnedwin · [Demo](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | NeuN0mad · [GitHub](https://github.com/NeuN0mad/snowflake-cat-film/blob/0f7c0ee6341ee58481af9fd6d7f4ced3051110e3/README.md) |
 
-| [Sunset Coast · Three Sonnet runs](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sonnet-drive/) | [Rainy Aquarium Station](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/teddy-rainy-aquarium/) | [Bite Size Town](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/openai-bite-size-town/) |
+| [Behind the Wallpaper · Two Level Zero Games](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/backrooms-pair/) | [Road Zipper on the Golden Gate Bridge](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/road-zipper/) | [Overwater · An Island Resort](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/tiny-resort/) |
 | --- | --- | --- |
-| [<img src="https://raw.githubusercontent.com/emilyduet/sonnet-demos/e69bb892e02f5c6f2b26cc54f545c257bcd2f768/thumbs/drive_high.jpg" width="310" alt="Sunset Coast · Three Sonnet runs">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sonnet-drive/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-23/teddy-rainy-aquarium-preview.jpg" width="310" alt="Rainy Aquarium Station">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/teddy-rainy-aquarium/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-23/openai-bite-size-town-preview.jpg" width="310" alt="Bite Size Town">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/openai-bite-size-town/) |
-| emilyduet · [GitHub](https://github.com/emilyduet/sonnet-demos/blob/e69bb892e02f5c6f2b26cc54f545c257bcd2f768/README.md) | Teddy / @teddyaisi · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/teddy-rainy-aquarium/#videos) | OpenAI / @OpenAI · [Play video](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/openai-bite-size-town/#videos) |
+| [<img src="https://raw.githubusercontent.com/Benitoow/backrooms-sonnet-5.6/327270bbcf6cccd9a8a21c93820608b345c842d7/images/niveau.jpg" width="310" alt="Behind the Wallpaper · Two Level Zero Games">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/backrooms-pair/) | [<img src="https://raw.githubusercontent.com/snowmaker/road-zipper/939afb99ad40b621e6339bdba4e8a67ffbaa0ea0/media/screenshot.jpg" width="310" alt="Road Zipper on the Golden Gate Bridge">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/road-zipper/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24/tiny-resort-preview.jpg" width="310" alt="Overwater · An Island Resort">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/tiny-resort/) |
+| Benitoow · [GitHub](https://github.com/Benitoow/backrooms-sonnet-5.6/blob/327270bbcf6cccd9a8a21c93820608b345c842d7/README.md) | snowmaker · [GitHub](https://github.com/snowmaker/road-zipper/blob/939afb99ad40b621e6339bdba4e8a67ffbaa0ea0/README.md) | 小骞Austin · [Bilibili](https://www.bilibili.com/video/BV1G4SszvE9q/) |
 <!-- atlas:update-previews:end -->
 
-[All 35 additions for December 23](../catalog/updates.md#2026-12-23--35-个案例) · 11 GitHub projects, 13 Bilibili videos and 11 X projects with [13 complete clips](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-23). Model filters include collaborations and comparisons. Each work counts once in the total.
+[All 48 additions for December 24](../catalog/updates.md#2026-12-24--48-个案例) · 22 GitHub entries, 14 Bilibili videos and 12 X projects with [17 complete clips](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-24). Model filters include collaborations and comparisons. Each work counts once in the total.
 
 Comparisons can appear under multiple models. Works with no stated version stay in All Astra. Claude Code entries distinguish production from same-task comparisons.
 
@@ -44,16 +44,16 @@ Comparisons can appear under multiple models. Works with no stated version stay 
 
 ## Website preview
 
-[![GPT-Ada · Claude 5.6 · GPT-6.3 Astra](../media/homepage-2026-12-23.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
+[![GPT-Ada · Claude 5.6 · GPT-6.3 Astra](../media/homepage-2026-12-24.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
 
 <details>
-<summary>See model filters on desktop and mobile, plus a case page · 2026-12-23</summary>
+<summary>See model filters on desktop and mobile, plus a case page · 2026-12-24</summary>
 
-[![GPT-Ada](../media/collection-2026-12-23.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=ada&order=newest#collection)
+[![GPT-Ada](../media/collection-2026-12-24.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=ada&order=newest#collection)
 
-[![Astra 3D Atlas · Mobile](../media/mobile-2026-12-23.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=ada&order=newest#collection)
+[![Astra 3D Atlas · Mobile](../media/mobile-2026-12-24.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=ada&order=newest#collection)
 
-[![CRITTERZ · OpenAI](../media/case-2026-12-23.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/openai-critterz-island/)
+[![Animating Worlds · OpenAI](../media/case-2026-12-24.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ada-animating-worlds/)
 
 </details>
 
@@ -68,10 +68,10 @@ Works submitted or updated through this repository’s issues appear first. Open
 | [Bridge Stress Test](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-bridge-stress-test/) | Ant Games | [Demo](https://antgames.ai/play/bridge-stress-test/) · [Issue #34](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) |
 | [Warship Workshop](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-warship-workshop/) | Ant Games | [Demo](https://antgames.ai/play/warship-workshop/#play) · [Issue #33](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) |
 | [Asia One: A Panoramic Space City from The Three-Body Problem](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/w1379-asia-one-space-city/) | w1379 | [Demo](https://w1379.com/asia-one/) · [Source](https://github.com/w1379/Asia-One) · [Issue #29](https://github.com/carpentry-liu/awesome-astra-3d/issues/29) · [Original](https://www.bilibili.com/video/BV1YtyZzLEpY/) |
-| [CRITTERZ · Glide across the island](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/openai-critterz-island/) | OpenAI / @OpenAI | [Original](https://x.com/OpenAI/status/2135495966816129178) |
-| [Under the Rings](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/under-rings/) | rlschuller | [Demo](https://rlschuller.github.io/under-the-rings/) · [Source](https://github.com/rlschuller/under-the-rings) · [Original](https://github.com/rlschuller/under-the-rings/blob/6d6b1f1704e5aa60efa102e9c8c332a2aeeecb2d/README.md) |
-| [Sunset Coast · Three Sonnet runs](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sonnet-drive/) | emilyduet | [Demo](https://emilyduet.github.io/sonnet-demos/works/drive/high/) · [Source](https://github.com/emilyduet/sonnet-demos) · [Original](https://github.com/emilyduet/sonnet-demos/blob/e69bb892e02f5c6f2b26cc54f545c257bcd2f768/README.md) |
-| [Rainy Aquarium Station](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/teddy-rainy-aquarium/) | Teddy / @teddyaisi | [Original](https://x.com/teddyaisi/status/2135676165377728598) |
+| [Animating Worlds · The Manta Express](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ada-animating-worlds/) | OpenAI / @OpenAI | [Original](https://x.com/OpenAI/status/2135793003688288338) |
+| [The Snowflake and the Cat](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/snowflake-cat-film/) | NeuN0mad | [Source](https://github.com/NeuN0mad/snowflake-cat-film) · [Original](https://github.com/NeuN0mad/snowflake-cat-film/blob/0f7c0ee6341ee58481af9fd6d7f4ced3051110e3/README.md) |
+| [Behind the Wallpaper · Two Level Zero Games](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/backrooms-pair/) | Benitoow | [Source](https://github.com/Benitoow/backrooms-sonnet-5.6) · [Original](https://github.com/Benitoow/backrooms-sonnet-5.6/blob/327270bbcf6cccd9a8a21c93820608b345c842d7/README.md) |
+| [Road Zipper on the Golden Gate Bridge](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/road-zipper/) | snowmaker | [Demo](https://sfroadzipper.com) · [Source](https://github.com/snowmaker/road-zipper) · [Original](https://github.com/snowmaker/road-zipper/blob/939afb99ad40b621e6339bdba4e8a67ffbaa0ea0/README.md) |
 <!-- atlas:latest:end -->
 
 [Full update history →](../catalog/updates.md) · [Maintenance and verification](../maintenance.md)

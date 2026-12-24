@@ -2068,6 +2068,159 @@
       "result": "verified-rendered",
       "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
       "browserEvidence": "已显示桌面绘图区和推倒按钮。"
+    },
+    {
+      "id": "road-zipper",
+      "url": "https://sfroadzipper.com",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已进入大桥上的第一节练习。"
+    },
+    {
+      "id": "tiny-resort",
+      "url": "https://qiqianfu.github.io/overwater/",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已点击启动游戏，进入海岛场景和移动教学。"
+    },
+    {
+      "id": "yugure-do",
+      "url": "https://sam1983aing.github.io/yugure-do/",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已看到桌面图纸和正在立起的建筑构件。"
+    },
+    {
+      "id": "volcanic-lighthouse",
+      "url": "https://phoscult.ai/3d",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已看到灯塔的两个版本与对比滑杆。"
+    },
+    {
+      "id": "v8-lab",
+      "url": "https://tomreilly.dev/v8/",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已看到运转中的发动机、剖面和转速控件。"
+    },
+    {
+      "id": "paper-library",
+      "url": "https://witty-linden-av9a.here.now/",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已看到一楼玫瑰花窗主厅、地图与楼层入口。"
+    },
+    {
+      "id": "taipei-city",
+      "url": "https://hanku652.github.io/taipei-city-3d/",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已显示立体地形、楼群、行政区与地标控件。"
+    },
+    {
+      "id": "grip-school",
+      "url": "https://cablecardriver.com",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "启动首课后看到上车乘客和操作提示。"
+    },
+    {
+      "id": "leeds-nightly",
+      "url": "https://briggate.vercel.app",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "等待街区加载后可看到雨夜行人、路灯和视角选项。"
+    },
+    {
+      "id": "bay-pilot",
+      "url": "https://cargoshipcaptain.com",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已进入海上登船场景。"
+    },
+    {
+      "id": "market-eyes",
+      "url": "https://see-through-their-eyes.vercel.app",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已载入街道和播放、探索入口，资源加载耗时较长。"
+    },
+    {
+      "id": "cadbench-parts",
+      "url": "https://aryanvvemuri.github.io/cadbench/",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "支架模型和剖面、问题演示控件已渲染。"
+    },
+    {
+      "id": "cargo-crane",
+      "url": "https://cargocraneoperator.com",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "开始班次后已进入吊机驾驶座。"
+    },
+    {
+      "id": "knight-motion",
+      "url": "https://floooh.github.io/llm-knight-test/",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已载入角色、场地和操作提示。"
+    },
+    {
+      "id": "recycling-sorter",
+      "url": "https://recyclingsorter.com",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已开始分拣，看到首个物件和倒计时。"
+    },
+    {
+      "id": "under-street",
+      "url": "https://underthestreetsf.com",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "启动第一班后已进入驾驶座教学。"
+    },
+    {
+      "id": "eigengrau-study",
+      "url": "https://john.hartnup.uk/eigengrau/",
+      "status": 200,
+      "observedAt": "2026-12-24",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已载入花田场景，含频闪和快速运动。"
     }
   ]
 }

@@ -13,30 +13,30 @@
 </div>
 
 <!-- atlas:summary:start -->
-更新于 **2026-12-23（Asia/Shanghai）** · **1244** 条记录（**1200** 件三维作品、**32** 件 GIF 动图、**12** 条方法参考） · **263** 个源码或工程入口、**261** 个演示入口、**628** 段完整录像。跨模型作品只计一次。
+更新于 **2026-12-24（Asia/Shanghai）** · **1292** 条记录（**1248** 件三维作品、**32** 件 GIF 动图、**12** 条方法参考） · **286** 个源码或工程入口、**278** 个演示入口、**645** 段完整录像。跨模型作品只计一次。
 <!-- atlas:summary:end -->
 
 ## 最新作品与社区精选
 
-先看 [Skye 从水下游到空中滑翔](https://carpentry-liu.github.io/awesome-astra-3d/cases/openai-critterz-island/#videos)，再看[动画师怎样调整湿毛甩干的动作](https://carpentry-liu.github.io/awesome-astra-3d/cases/openai-character-studio/#videos)。想动手，可以试试 [Sonnet 5.6 用同一条提示词做出的三版赛车](https://carpentry-liu.github.io/awesome-astra-3d/cases/sonnet-drive/)，或者拆开 [Opus 5.6 的九缸发动机工程](https://carpentry-liu.github.io/awesome-astra-3d/cases/radial-wasp/)。
+一条围巾怎样被风吹上羊角？看 [GPT-Ada 的两分钟动画合辑与五段镜头拆解](https://carpentry-liu.github.io/awesome-astra-3d/cases/ada-animating-worlds/#videos)。想亲手试试，可以[开着拉链车给金门大桥换道](https://carpentry-liu.github.io/awesome-astra-3d/cases/road-zipper/)、[拆开正在运转的 V8 发动机](https://carpentry-liu.github.io/awesome-astra-3d/cases/v8-lab/)，或[把一张图纸折成一座大殿](https://carpentry-liu.github.io/awesome-astra-3d/cases/yugure-do/)。
 
 <!-- atlas:update-previews:start -->
-**生成模型** · [GPT-Ada · 5](https://carpentry-liu.github.io/awesome-astra-3d/?group=ada#collection) · [Claude Opus 5.6 · 30](https://carpentry-liu.github.io/awesome-astra-3d/?group=opus56#collection) · [Claude Sonnet 5.6 · 5](https://carpentry-liu.github.io/awesome-astra-3d/?group=sonnet56#collection) · [GPT-6.3 Astra · 408](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63#collection) · [GPT-6.2 Astra · 204](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra6#collection) · [Fable 5.2 · 70](https://carpentry-liu.github.io/awesome-astra-3d/?group=fable#collection)
+**生成模型** · [GPT-Ada · 6](https://carpentry-liu.github.io/awesome-astra-3d/?group=ada#collection) · [Claude Opus 5.6 · 58](https://carpentry-liu.github.io/awesome-astra-3d/?group=opus56#collection) · [Claude Sonnet 5.6 · 7](https://carpentry-liu.github.io/awesome-astra-3d/?group=sonnet56#collection) · [GPT-6.3 Astra · 429](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63#collection) · [GPT-6.2 Astra · 204](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra6#collection) · [Fable 5.2 · 70](https://carpentry-liu.github.io/awesome-astra-3d/?group=fable#collection)
 
-**创作工具** · [Claude Code · 25](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code#collection)
+**创作工具** · [Claude Code · 31](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code#collection)
 
-| [CRITTERZ · 跟着 Skye 滑翔穿过山谷](https://carpentry-liu.github.io/awesome-astra-3d/cases/openai-critterz-island/) | [云上活字局，跟小墨狸印一封信](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [行星环下，点一下海面](https://carpentry-liu.github.io/awesome-astra-3d/cases/under-rings/) |
+| [Animating Worlds · 蝠鲼快线](https://carpentry-liu.github.io/awesome-astra-3d/cases/ada-animating-worlds/) | [云上活字局，跟小墨狸印一封信](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [窗霜上的猫爪 · 18 秒圣诞短片](https://carpentry-liu.github.io/awesome-astra-3d/cases/snowflake-cat-film/) |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-23/openai-critterz-island-preview.jpg" width="310" alt="CRITTERZ · 跟着 Skye 滑翔穿过山谷">](https://carpentry-liu.github.io/awesome-astra-3d/cases/openai-critterz-island/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="云上活字局，跟小墨狸印一封信">](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [<img src="https://raw.githubusercontent.com/rlschuller/under-the-rings/6d6b1f1704e5aa60efa102e9c8c332a2aeeecb2d/screenshot.jpg" width="310" alt="行星环下，点一下海面">](https://carpentry-liu.github.io/awesome-astra-3d/cases/under-rings/) |
-| OpenAI / @OpenAI · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/openai-critterz-island/#videos) | Edwin Chen / @cnedwin · [演示](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | rlschuller · [GitHub](https://github.com/rlschuller/under-the-rings/blob/6d6b1f1704e5aa60efa102e9c8c332a2aeeecb2d/README.md) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24/ada-animating-worlds-preview.jpg" width="310" alt="Animating Worlds · 蝠鲼快线">](https://carpentry-liu.github.io/awesome-astra-3d/cases/ada-animating-worlds/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="云上活字局，跟小墨狸印一封信">](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [<img src="https://raw.githubusercontent.com/NeuN0mad/snowflake-cat-film/0f7c0ee6341ee58481af9fd6d7f4ced3051110e3/cat.jpg" width="310" alt="窗霜上的猫爪 · 18 秒圣诞短片">](https://carpentry-liu.github.io/awesome-astra-3d/cases/snowflake-cat-film/) |
+| OpenAI / @OpenAI · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/ada-animating-worlds/#videos) | Edwin Chen / @cnedwin · [演示](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) | NeuN0mad · [GitHub](https://github.com/NeuN0mad/snowflake-cat-film/blob/0f7c0ee6341ee58481af9fd6d7f4ced3051110e3/README.md) |
 
-| [夕阳海岸线 · 一道赛车题的三种做法](https://carpentry-liu.github.io/awesome-astra-3d/cases/sonnet-drive/) | [雨夜水族站 · 列车驶过蝠鲼身边](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-rainy-aquarium/) | [Bite Size Town · 订书机吞掉整间屋子](https://carpentry-liu.github.io/awesome-astra-3d/cases/openai-bite-size-town/) |
+| [墙纸背后 · 两个模型各造一座迷宫](https://carpentry-liu.github.io/awesome-astra-3d/cases/backrooms-pair/) | [金门大桥的拉链车 · 移动 3,517 块护栏](https://carpentry-liu.github.io/awesome-astra-3d/cases/road-zipper/) | [海上度假村 · 从沙滩走到水下](https://carpentry-liu.github.io/awesome-astra-3d/cases/tiny-resort/) |
 | --- | --- | --- |
-| [<img src="https://raw.githubusercontent.com/emilyduet/sonnet-demos/e69bb892e02f5c6f2b26cc54f545c257bcd2f768/thumbs/drive_high.jpg" width="310" alt="夕阳海岸线 · 一道赛车题的三种做法">](https://carpentry-liu.github.io/awesome-astra-3d/cases/sonnet-drive/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-23/teddy-rainy-aquarium-preview.jpg" width="310" alt="雨夜水族站 · 列车驶过蝠鲼身边">](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-rainy-aquarium/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-23/openai-bite-size-town-preview.jpg" width="310" alt="Bite Size Town · 订书机吞掉整间屋子">](https://carpentry-liu.github.io/awesome-astra-3d/cases/openai-bite-size-town/) |
-| emilyduet · [GitHub](https://github.com/emilyduet/sonnet-demos/blob/e69bb892e02f5c6f2b26cc54f545c257bcd2f768/README.md) | Teddy / @teddyaisi · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-rainy-aquarium/#videos) | OpenAI / @OpenAI · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/openai-bite-size-town/#videos) |
+| [<img src="https://raw.githubusercontent.com/Benitoow/backrooms-sonnet-5.6/327270bbcf6cccd9a8a21c93820608b345c842d7/images/niveau.jpg" width="310" alt="墙纸背后 · 两个模型各造一座迷宫">](https://carpentry-liu.github.io/awesome-astra-3d/cases/backrooms-pair/) | [<img src="https://raw.githubusercontent.com/snowmaker/road-zipper/939afb99ad40b621e6339bdba4e8a67ffbaa0ea0/media/screenshot.jpg" width="310" alt="金门大桥的拉链车 · 移动 3,517 块护栏">](https://carpentry-liu.github.io/awesome-astra-3d/cases/road-zipper/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24/tiny-resort-preview.jpg" width="310" alt="海上度假村 · 从沙滩走到水下">](https://carpentry-liu.github.io/awesome-astra-3d/cases/tiny-resort/) |
+| Benitoow · [GitHub](https://github.com/Benitoow/backrooms-sonnet-5.6/blob/327270bbcf6cccd9a8a21c93820608b345c842d7/README.md) | snowmaker · [GitHub](https://github.com/snowmaker/road-zipper/blob/939afb99ad40b621e6339bdba4e8a67ffbaa0ea0/README.md) | 小骞Austin · [Bilibili](https://www.bilibili.com/video/BV1G4SszvE9q/) |
 <!-- atlas:update-previews:end -->
 
-[12 月 23 日全部 35 件新作](docs/catalog/updates.md#2026-12-23--35-个案例) · 11 个 GitHub 项目、13 条 B 站视频和 11 个 X 项目（[13 段完整录像](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-23)）。模型筛选包含合作与同题对照，总数按作品去重。
+[12 月 24 日全部 48 件收录](docs/catalog/updates.md#2026-12-24--48-个案例) · 22 个 GitHub 案例、14 条 B 站视频和 12 个 X 案例（[17 段完整录像](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-24)）。模型筛选包含合作与同题对照，总数按作品去重。
 
 同题对照可出现在多个模型中，未标明版本的 Astra 作品保留在全系列里。Claude Code 按作者披露的使用方式区分「参与制作」与「同题对照」。
 
@@ -44,16 +44,16 @@
 
 ## 网站实拍
 
-[![GPT-Ada · Claude 5.6 · GPT-6.3 Astra](docs/media/homepage-2026-12-23.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
+[![GPT-Ada · Claude 5.6 · GPT-6.3 Astra](docs/media/homepage-2026-12-24.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
 
 <details>
-<summary>查看桌面、手机端的模型筛选与作品详情 · 2026-12-23</summary>
+<summary>查看桌面、手机端的模型筛选与作品详情 · 2026-12-24</summary>
 
-[![GPT-Ada](docs/media/collection-2026-12-23.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=ada&order=newest#collection)
+[![GPT-Ada](docs/media/collection-2026-12-24.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=ada&order=newest#collection)
 
-[![Astra 3D Atlas · Mobile](docs/media/mobile-2026-12-23.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=ada&order=newest#collection)
+[![Astra 3D Atlas · Mobile](docs/media/mobile-2026-12-24.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=ada&order=newest#collection)
 
-[![CRITTERZ · OpenAI](docs/media/case-2026-12-23.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/openai-critterz-island/)
+[![Animating Worlds · OpenAI](docs/media/case-2026-12-24.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/ada-animating-worlds/)
 
 </details>
 
@@ -68,10 +68,10 @@
 | [桥梁压力测试](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-bridge-stress-test/) | Ant Games | [演示](https://antgames.ai/zh/play/bridge-stress-test/) · [Issue #34](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) |
 | [战舰工坊](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-warship-workshop/) | Ant Games | [演示](https://antgames.ai/zh/play/warship-workshop/#play) · [Issue #33](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) |
 | [亚洲一号：圆筒太空城全景](https://carpentry-liu.github.io/awesome-astra-3d/cases/w1379-asia-one-space-city/) | w1379 | [演示](https://w1379.com/asia-one/) · [源码](https://github.com/w1379/Asia-One) · [Issue #29](https://github.com/carpentry-liu/awesome-astra-3d/issues/29) · [原始来源](https://www.bilibili.com/video/BV1YtyZzLEpY/) |
-| [CRITTERZ · 跟着 Skye 滑翔穿过山谷](https://carpentry-liu.github.io/awesome-astra-3d/cases/openai-critterz-island/) | OpenAI / @OpenAI | [原始来源](https://x.com/OpenAI/status/2135495966816129178) |
-| [行星环下，点一下海面](https://carpentry-liu.github.io/awesome-astra-3d/cases/under-rings/) | rlschuller | [演示](https://rlschuller.github.io/under-the-rings/) · [源码](https://github.com/rlschuller/under-the-rings) · [原始来源](https://github.com/rlschuller/under-the-rings/blob/6d6b1f1704e5aa60efa102e9c8c332a2aeeecb2d/README.md) |
-| [夕阳海岸线 · 一道赛车题的三种做法](https://carpentry-liu.github.io/awesome-astra-3d/cases/sonnet-drive/) | emilyduet | [演示](https://emilyduet.github.io/sonnet-demos/works/drive/high/) · [源码](https://github.com/emilyduet/sonnet-demos) · [原始来源](https://github.com/emilyduet/sonnet-demos/blob/e69bb892e02f5c6f2b26cc54f545c257bcd2f768/README.md) |
-| [雨夜水族站 · 列车驶过蝠鲼身边](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-rainy-aquarium/) | Teddy / @teddyaisi | [原始来源](https://x.com/teddyaisi/status/2135676165377728598) |
+| [Animating Worlds · 蝠鲼快线](https://carpentry-liu.github.io/awesome-astra-3d/cases/ada-animating-worlds/) | OpenAI / @OpenAI | [原始来源](https://x.com/OpenAI/status/2135793003688288338) |
+| [窗霜上的猫爪 · 18 秒圣诞短片](https://carpentry-liu.github.io/awesome-astra-3d/cases/snowflake-cat-film/) | NeuN0mad | [源码](https://github.com/NeuN0mad/snowflake-cat-film) · [原始来源](https://github.com/NeuN0mad/snowflake-cat-film/blob/0f7c0ee6341ee58481af9fd6d7f4ced3051110e3/README.md) |
+| [墙纸背后 · 两个模型各造一座迷宫](https://carpentry-liu.github.io/awesome-astra-3d/cases/backrooms-pair/) | Benitoow | [源码](https://github.com/Benitoow/backrooms-sonnet-5.6) · [原始来源](https://github.com/Benitoow/backrooms-sonnet-5.6/blob/327270bbcf6cccd9a8a21c93820608b345c842d7/README.md) |
+| [金门大桥的拉链车 · 移动 3,517 块护栏](https://carpentry-liu.github.io/awesome-astra-3d/cases/road-zipper/) | snowmaker | [演示](https://sfroadzipper.com) · [源码](https://github.com/snowmaker/road-zipper) · [原始来源](https://github.com/snowmaker/road-zipper/blob/939afb99ad40b621e6339bdba4e8a67ffbaa0ea0/README.md) |
 <!-- atlas:latest:end -->
 
 [完整更新目录 →](docs/catalog/updates.md) · [维护与核查说明](docs/maintenance.md)
