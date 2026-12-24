@@ -54833,6 +54833,570 @@
         }
       ],
       "scope": "Checked 48 additions including 22 GitHub entries with pinned previews and 17 live demos across sources. Verified public SHA-256 for 31 frames and both versions of 17 X recordings."
+    },
+    {
+      "checkedAt": "2026-12-24",
+      "round": "afternoon",
+      "addedCaseIds": [
+        "winter-shader-pair",
+        "gary-hometown",
+        "five-lilies",
+        "airport-motion",
+        "phantom-kit",
+        "calibre-watch",
+        "beijing-clockwork",
+        "taipei-alley-cat",
+        "grey-harbour",
+        "ucl-walk",
+        "rickshaw-worlds",
+        "cycles-five-days",
+        "hanoi-final-lap",
+        "fishing-mist",
+        "spa-circuit",
+        "dancing-lights",
+        "kinoform-train",
+        "metropolis-59",
+        "night-shift-4k",
+        "basement-254"
+      ],
+      "updatedCaseIds": [],
+      "previewChecks": [
+        {
+          "url": "https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/astra/town.jpg",
+          "bytes": 139545,
+          "sha256": "f2f14ecd35362604ee8ec2ada7a1b9db57389783ba789812939f1792e976d95f",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            800,
+            450
+          ],
+          "format": "JPEG",
+          "caseId": "winter-shader-pair",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "gary-hometown",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "gary-hometown-preview.jpg",
+          "sourceUrl": "https://x.com/GaryAIytb/status/2135698097284194445",
+          "timestampSeconds": 35.42,
+          "archiveOrdinal": 1,
+          "bytes": 210874,
+          "sha256": "9fd471f48d5803335c0b99880ec120be9bcd744380be167d2d856ab59d44a268",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 933266932,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/gary-hometown-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/UESTC-NAD/water-lily/83a427222e9614459d90585930b79cd9b8074417/wide-porcelain.jpg",
+          "bytes": 159361,
+          "sha256": "0833fe9421e3344328caef5ee9bd645726931dc6e5404265e05c239b5913622e",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "JPEG",
+          "caseId": "five-lilies",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "airport-motion",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "airport-motion-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1GeS4zBErx/",
+          "timestampSeconds": 25.1,
+          "archiveOrdinal": 1,
+          "bytes": 98179,
+          "sha256": "13de49f2d45fe897befc0a3236cc6a17893db4d5f3a236a9e3de376e66631250",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 933267715,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/airport-motion-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/RayanYousef/phantom-3d-kit/5f7df91a0ef3ae1e8c2a7d6d33b9d614e7a2c332/phantom/renders/three-quarter.png",
+          "bytes": 3674637,
+          "sha256": "cacd8723109426fece94093ff680347ff06e0ed1f96a7eae33b7e55a5fcaf429",
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "dimensions": [
+            3464,
+            2304
+          ],
+          "format": "PNG",
+          "caseId": "phantom-kit",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "calibre-watch",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "calibre-watch-preview.jpg",
+          "sourceUrl": "https://calibre-56.vercel.app",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 139358,
+          "sha256": "6d71afcb46f4be514dead49c87520d82d58ca0b2f92f0c0bee9ea54b8a7d8839",
+          "dimensions": [
+            1024,
+            610
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 933267214,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/calibre-watch-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "beijing-clockwork",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "beijing-clockwork-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1zaSWzGEQE/",
+          "timestampSeconds": 21.3,
+          "archiveOrdinal": 1,
+          "bytes": 67857,
+          "sha256": "cffde690ee20a6dcc59ac4605bd53a54186efdb18545d2120ecbfc5f99a5ff2e",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 933267814,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/beijing-clockwork-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ammosu/opus56-alley-cat/31f47f8e2f025fb22a4e1afd26ea25a5c15d6f9d/docs/cover.jpg",
+          "bytes": 365300,
+          "sha256": "1cace77dc756761a241de68def735e52bf373ed3a84e49a7eaf4a55af22adf1b",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1606,
+            1362
+          ],
+          "format": "JPEG",
+          "caseId": "taipei-alley-cat",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "grey-harbour",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "grey-harbour-preview.jpg",
+          "sourceUrl": "https://patexplaintech.github.io/grey-harbour/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 215337,
+          "sha256": "8111c7ebea71f0f24068b51c0172d256bb2c980f97fbc3812aaa0777cb933e3e",
+          "dimensions": [
+            1024,
+            610
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 933266926,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/grey-harbour-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "ucl-walk",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "ucl-walk-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1NwSszXEs3/",
+          "timestampSeconds": 76.4,
+          "archiveOrdinal": 1,
+          "bytes": 78172,
+          "sha256": "4c0b7606a1627395df55bc3139adca08123e32150f05fdea6097ea3b79275af5",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 933267667,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/ucl-walk-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/qualixar/opus-5.6-rickshaw-film/394102b62f5e381e831807bb625151a48b5d21ed/docs/both-films.jpg",
+          "bytes": 147078,
+          "sha256": "c0d04231f1ba8faca20f5922e7e57fb24f7be8ba540b556ef670059452113fa4",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            2560,
+            720
+          ],
+          "format": "JPEG",
+          "caseId": "rickshaw-worlds",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "cycles-five-days",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "cycles-five-days-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1uiSszbEfw/",
+          "timestampSeconds": 155.6,
+          "archiveOrdinal": 1,
+          "bytes": 71865,
+          "sha256": "d713e421144842cbb751331c8509f5bf1473decb741e02d42c9aaf3e2515eb87",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 933267907,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/cycles-five-days-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/huypham85/final-lap/94ac3af707c833b089f2aa6cc9f8a6243e4f095e/docs/onboard.jpg",
+          "bytes": 286531,
+          "sha256": "53950202c5ac443206585596e072dfedcf340c70f8e18ad9b0c885dc7786cb5c",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "format": "JPEG",
+          "caseId": "hanoi-final-lap",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ammosu/opus56-fishing/57ef4731766d9e7aa8adcf84e03a8e183645409f/docs/jump.jpg",
+          "bytes": 100600,
+          "sha256": "02df23afe19cfd94428ec89e3ca5b2f2339fd281d64ac14298c4defe50262417",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1200,
+            630
+          ],
+          "format": "JPEG",
+          "caseId": "fishing-mist",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "spa-circuit",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "spa-circuit-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1xPSsznEMb/",
+          "timestampSeconds": 6.3,
+          "archiveOrdinal": 1,
+          "bytes": 49626,
+          "sha256": "ca9c45b188a0be2842536562999ea0b76889305edfbea6b07e2ef89ccdc7c80b",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 933267992,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/spa-circuit-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bkotrys/advent-of-slop-24-dancing-lights/a903142b2bba1cdded56ed9adc6ae28a7d886e5e/public/preview.png",
+          "bytes": 1062797,
+          "sha256": "86c9c4bf04dad4a14b9ef223bef0d0c12f83918ff33fe01539a8a07629d24cd2",
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "dimensions": [
+            1200,
+            630
+          ],
+          "format": "PNG",
+          "caseId": "dancing-lights",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "kinoform-train",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "kinoform-train-preview.jpg",
+          "sourceUrl": "https://nurikw3.github.io/kinoform/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 146002,
+          "sha256": "a20a8ace995b282bad6dae71d21cccd123185a44c5eaf8e7c8db8ab5583f1246",
+          "dimensions": [
+            1024,
+            610
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 933267144,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/kinoform-train-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "metropolis-59",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "metropolis-59-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1mAS4zfExD/",
+          "timestampSeconds": 51.5,
+          "archiveOrdinal": 1,
+          "bytes": 83012,
+          "sha256": "3d6edd15500b91cff0b267eefb25c23f9719e09f206d04c9e69eabeaee111479",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 933267677,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/metropolis-59-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/serhat961/gece-vardiyasi/bc3193b04deb1cdd3eda79f62baa76d35577cb5c/img/hero.jpg",
+          "bytes": 216654,
+          "sha256": "5ff9a2bd2e98b705834e53089a7228033301f395f1951439bde8672b9803963e",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "JPEG",
+          "caseId": "night-shift-4k",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SisGad889/HORROR-GAME/0a8c4e1f734af1a22e62be4a39ef3013c4ecf1aa/docs/media/43-lights.jpg",
+          "bytes": 1418975,
+          "sha256": "6b9384f75d0283346bb997f69acc0e3920ed80d6b70c5030ef56f0d5b2068842",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1908,
+            1617
+          ],
+          "format": "JPEG",
+          "caseId": "basement-254",
+          "visuallyReviewed": true
+        }
+      ],
+      "sourceChecks": [
+        {
+          "caseId": "gary-hometown",
+          "sourceUrl": "https://x.com/GaryAIytb/status/2135698097284194445",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-23T19:24:40+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2135697802436960257",
+          "officialEmbedUrl": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2FGaryAIytb%2Fstatus%2F2135698097284194445",
+          "mirrorUrl": "https://api.fxtwitter.com/GaryAIytb/status/2135698097284194445",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true
+        }
+      ],
+      "authorDemos": [
+        {
+          "caseId": "winter-shader-pair",
+          "url": "https://jayl-dev.github.io/shaders/astra/town.html",
+          "checkedAt": "2026-12-24",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "实测两座小镇均显示街景与操作提示。演示直达 Astra 版，其他来源含 Opus 版与两条河流实验。"
+        },
+        {
+          "caseId": "five-lilies",
+          "url": "https://uestc-nad.github.io/water-lily/",
+          "checkedAt": "2026-12-24",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已滚动页面并看到睡莲展开与下方的材质选项。"
+        },
+        {
+          "caseId": "phantom-kit",
+          "url": "https://rayanyousef.github.io/phantom-3d-kit/phantom/teardown/phantom-teardown.html",
+          "checkedAt": "2026-12-24",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已显示可选部件与剖开的躯干。"
+        },
+        {
+          "caseId": "calibre-watch",
+          "url": "https://calibre-56.vercel.app",
+          "checkedAt": "2026-12-24",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已看到表盘、齿轮和走时画面。"
+        },
+        {
+          "caseId": "grey-harbour",
+          "url": "https://patexplaintech.github.io/grey-harbour/",
+          "checkedAt": "2026-12-24",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "点击出海后看到了船只、灯塔和计时器。"
+        },
+        {
+          "caseId": "rickshaw-worlds",
+          "url": "https://qualixar.github.io/opus-5.6-rickshaw-film/",
+          "checkedAt": "2026-12-24",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "点击驾驶入口后，已看到公路、三轮车与操作提示。"
+        },
+        {
+          "caseId": "hanoi-final-lap",
+          "url": "https://final-lap-hanoi.vercel.app",
+          "checkedAt": "2026-12-24",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "点击比赛后进入雨夜发车格。"
+        },
+        {
+          "caseId": "fishing-mist",
+          "url": "https://ammosu.github.io/opus56-fishing/",
+          "checkedAt": "2026-12-24",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "实测显示湖面、鱼竿和操作提示。需支持 WebGPU。"
+        },
+        {
+          "caseId": "dancing-lights",
+          "url": "https://bkotrys.github.io/advent-of-slop-24-dancing-lights/",
+          "checkedAt": "2026-12-24",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已显示街道、小镇和互动入口。"
+        },
+        {
+          "caseId": "kinoform-train",
+          "url": "https://nurikw3.github.io/kinoform/",
+          "checkedAt": "2026-12-24",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已点击镜头修复，看到两幅保龄球画面和构图检测结果。"
+        }
+      ],
+      "sourceDownloads": [],
+      "primarySources": [
+        {
+          "caseId": "winter-shader-pair",
+          "repositoryUrl": "https://github.com/jayl-dev/shaders",
+          "createdAt": "2026-12-24T04:56:58Z",
+          "commit": "83baf7b5735af9423ff3c236a18ad8c873b78756",
+          "readme": "https://github.com/jayl-dev/shaders/blob/83baf7b5735af9423ff3c236a18ad8c873b78756/README.md"
+        },
+        {
+          "caseId": "five-lilies",
+          "repositoryUrl": "https://github.com/UESTC-NAD/water-lily",
+          "createdAt": "2026-12-24T05:03:37Z",
+          "commit": "83a427222e9614459d90585930b79cd9b8074417",
+          "readme": "https://github.com/UESTC-NAD/water-lily/blob/83a427222e9614459d90585930b79cd9b8074417/README.md"
+        },
+        {
+          "caseId": "phantom-kit",
+          "repositoryUrl": "https://github.com/RayanYousef/phantom-3d-kit",
+          "createdAt": "2026-12-24T06:52:57Z",
+          "commit": "5f7df91a0ef3ae1e8c2a7d6d33b9d614e7a2c332",
+          "readme": "https://github.com/RayanYousef/phantom-3d-kit/blob/5f7df91a0ef3ae1e8c2a7d6d33b9d614e7a2c332/README.md"
+        },
+        {
+          "caseId": "calibre-watch",
+          "repositoryUrl": "https://github.com/r1tvic/calibre-56",
+          "createdAt": "2026-12-24T06:08:39Z",
+          "commit": "e327dec4b53652e95a4fad4cb8d459e15e13262e",
+          "readme": "https://github.com/r1tvic/calibre-56/blob/e327dec4b53652e95a4fad4cb8d459e15e13262e/README.md"
+        },
+        {
+          "caseId": "taipei-alley-cat",
+          "repositoryUrl": "https://github.com/ammosu/opus56-alley-cat",
+          "createdAt": "2026-12-24T03:57:14Z",
+          "commit": "31f47f8e2f025fb22a4e1afd26ea25a5c15d6f9d",
+          "readme": "https://github.com/ammosu/opus56-alley-cat/blob/31f47f8e2f025fb22a4e1afd26ea25a5c15d6f9d/README.md"
+        },
+        {
+          "caseId": "grey-harbour",
+          "repositoryUrl": "https://github.com/patexplaintech/grey-harbour",
+          "createdAt": "2026-12-24T02:46:36Z",
+          "commit": "3385c0ea6dd360426fe6d55d66e853b7b8749a0b",
+          "readme": "https://github.com/patexplaintech/grey-harbour/blob/3385c0ea6dd360426fe6d55d66e853b7b8749a0b/README.md"
+        },
+        {
+          "caseId": "rickshaw-worlds",
+          "repositoryUrl": "https://github.com/qualixar/opus-5.6-rickshaw-film",
+          "createdAt": "2026-12-24T05:24:08Z",
+          "commit": "394102b62f5e381e831807bb625151a48b5d21ed",
+          "readme": "https://github.com/qualixar/opus-5.6-rickshaw-film/blob/394102b62f5e381e831807bb625151a48b5d21ed/README.md"
+        },
+        {
+          "caseId": "hanoi-final-lap",
+          "repositoryUrl": "https://github.com/huypham85/final-lap",
+          "createdAt": "2026-12-24T03:46:54Z",
+          "commit": "94ac3af707c833b089f2aa6cc9f8a6243e4f095e",
+          "readme": "https://github.com/huypham85/final-lap/blob/94ac3af707c833b089f2aa6cc9f8a6243e4f095e/README.md"
+        },
+        {
+          "caseId": "fishing-mist",
+          "repositoryUrl": "https://github.com/ammosu/opus56-fishing",
+          "createdAt": "2026-12-24T04:26:49Z",
+          "commit": "57ef4731766d9e7aa8adcf84e03a8e183645409f",
+          "readme": "https://github.com/ammosu/opus56-fishing/blob/57ef4731766d9e7aa8adcf84e03a8e183645409f/README.md"
+        },
+        {
+          "caseId": "dancing-lights",
+          "repositoryUrl": "https://github.com/bkotrys/advent-of-slop-24-dancing-lights",
+          "createdAt": "2026-12-24T06:12:52Z",
+          "commit": "a903142b2bba1cdded56ed9adc6ae28a7d886e5e",
+          "readme": "https://github.com/bkotrys/advent-of-slop-24-dancing-lights/blob/a903142b2bba1cdded56ed9adc6ae28a7d886e5e/README.md"
+        },
+        {
+          "caseId": "kinoform-train",
+          "repositoryUrl": "https://github.com/nurikw3/kinoform",
+          "createdAt": "2026-12-24T06:19:56Z",
+          "commit": "b3f16dc4ee7cfa9b0421030cddf33a2f4ca8fa53",
+          "readme": "https://github.com/nurikw3/kinoform/blob/b3f16dc4ee7cfa9b0421030cddf33a2f4ca8fa53/README.md"
+        },
+        {
+          "caseId": "night-shift-4k",
+          "repositoryUrl": "https://github.com/serhat961/gece-vardiyasi",
+          "createdAt": "2026-12-24T02:59:25Z",
+          "commit": "bc3193b04deb1cdd3eda79f62baa76d35577cb5c",
+          "readme": "https://github.com/serhat961/gece-vardiyasi/blob/bc3193b04deb1cdd3eda79f62baa76d35577cb5c/README.md"
+        },
+        {
+          "caseId": "basement-254",
+          "repositoryUrl": "https://github.com/SisGad889/HORROR-GAME",
+          "createdAt": "2026-12-24T03:26:50Z",
+          "commit": "0a8c4e1f734af1a22e62be4a39ef3013c4ecf1aa",
+          "readme": "https://github.com/SisGad889/HORROR-GAME/blob/0a8c4e1f734af1a22e62be4a39ef3013c4ecf1aa/README.md"
+        }
+      ],
+      "scope": "Checked 20 works, 10 linked demos and three alternate shader demos. Verified SHA-256 after downloading 10 previews and both full-length variants from the afternoon release."
     }
   ]
 }
