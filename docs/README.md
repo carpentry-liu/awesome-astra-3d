@@ -26,9 +26,9 @@
 
 ## 网站实拍
 
-[桌面首页](media/homepage-2026-12-23.jpg) · [模型筛选](media/collection-2026-12-23.jpg) · [手机布局](media/mobile-2026-12-23.jpg) · [作品详情](media/case-2026-12-23.jpg)
+[桌面首页](media/homepage-2026-12-24.jpg) · [模型筛选](media/collection-2026-12-24.jpg) · [手机布局](media/mobile-2026-12-24.jpg) · [作品详情](media/case-2026-12-24.jpg)
 
-2026-12-23 从 GitHub Pages 生产构建实拍，详情图为 OpenAI 的 CRITTERZ 海岛游戏。中英文首页共用四张截图，分享封面与桌面首页图一致。第三方作品权利归原作者。
+2026-12-24 从 GitHub Pages 生产构建实拍，详情图为 OpenAI 的《Animating Worlds》。中英文首页共用四张截图，分享封面与桌面首页图一致。第三方作品权利归原作者。
 
 ## 需求与实现
 

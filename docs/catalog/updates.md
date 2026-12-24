@@ -4,6 +4,59 @@
 
 根据 [案例数据](../../data/cases.json) 按收录日期排列。作品首次发布日期可能更早。
 
+## 2026-12-24 · 48 个案例
+
+| 作品 / Example | 作者 | 可用材料 |
+| --- | --- | --- |
+| [Animating Worlds · 蝠鲼快线 / Animating Worlds · The Manta Express](https://carpentry-liu.github.io/awesome-astra-3d/cases/ada-animating-worlds/) | OpenAI / @OpenAI | 完整视频 · GPT-Ada · 提示词 / 过程 |
+| [窗霜上的猫爪 · 18 秒圣诞短片 / The Snowflake and the Cat](https://carpentry-liu.github.io/awesome-astra-3d/cases/snowflake-cat-film/) | NeuN0mad | 源码 / 工程 · Claude Opus 5.6 |
+| [墙纸背后 · 两个模型各造一座迷宫 / Behind the Wallpaper · Two Level Zero Games](https://carpentry-liu.github.io/awesome-astra-3d/cases/backrooms-pair/) | Benitoow | 源码 / 工程 · Claude Sonnet 5.6 |
+| [金门大桥的拉链车 · 移动 3,517 块护栏 / Road Zipper on the Golden Gate Bridge](https://carpentry-liu.github.io/awesome-astra-3d/cases/road-zipper/) | snowmaker | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [海上度假村 · 从沙滩走到水下 / Overwater · An Island Resort](https://carpentry-liu.github.io/awesome-astra-3d/cases/tiny-resort/) | 小骞Austin | 源码 / 工程 · 演示入口 |
+| [夕暮堂 · 从一张木工图纸走进雨夜 / Yūgure-dō · A Hall at Dusk](https://carpentry-liu.github.io/awesome-astra-3d/cases/yugure-do/) | Sam1983Aing | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [黑沙海岸的灯塔 · 拖动分界线看两版日落 / A Lighthouse on the Black-Sand Coast](https://carpentry-liu.github.io/awesome-astra-3d/cases/volcanic-lighthouse/) | Phosphenq | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [拆开一台正在运转的 V8 发动机 / Live V8 Engine · Interactive Cutaway](https://carpentry-liu.github.io/awesome-astra-3d/cases/v8-lab/) | thom-reilly | 源码 / 工程 · 演示入口 · Claude Opus 5.6 · 提示词 / 过程 |
+| [纸上的魔法使 · 推开图书馆的门 / A Walk Through the Magic Library](https://carpentry-liu.github.io/awesome-astra-3d/cases/paper-library/) | Ogiso幻月 | 演示入口 |
+| [穿过鱼群的长镜头 / A Long Take Through a School of Fish](https://carpentry-liu.github.io/awesome-astra-3d/cases/higgsfield-school/) | Higgsfield AI 🧩 / @higgsfield_ai | 完整视频 · Claude Opus 5.6 |
+| [从台北 101 到十字路口 · 十一万栋建筑 / Taipei City · From the Skyline to the Crosswalk](https://carpentry-liu.github.io/awesome-astra-3d/cases/taipei-city/) | hanku652 | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [玻璃瓶里的海上平台 · 同题双版本 / Two Voxel Oil Rigs in a Bottle](https://carpentry-liu.github.io/awesome-astra-3d/cases/bottled-platform/) | Vib3Coded / @vib3coded | 完整视频 · 提示词 / 过程 |
+| [叮当车驾驶课 · 何时放开牵引索 / Grip School · Driving Car 27](https://carpentry-liu.github.io/awesome-astra-3d/cases/grip-school/) | snowmaker | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [一页 HTML 的篝火 · 从旺火到余烬 / A Campfire in One HTML File](https://carpentry-liu.github.io/awesome-astra-3d/cases/hajime-campfire/) | ついはじめ \| Hajime Tsui / @hajimetwi3 | 完整视频 · Claude Opus 5.6 |
+| [不看盒子，只靠力矩能猜出杯子吗？ / Blind Box Robot · Guessing by Joint Torque](https://carpentry-liu.github.io/awesome-astra-3d/cases/blind-box-robot/) | TheUndercover01 | 源码 / 工程 · Claude Opus 5.6 · 提示词 / 过程 |
+| [同一幅清明上河图，两条三维街市 / Two Takes on Along the River During Qingming](https://carpentry-liu.github.io/awesome-astra-3d/cases/scroll-comparison/) | 鸡叉gx36999 | 作者展示 |
+| [雨夜利兹 · 橱窗和湿路面的倒影 / Leeds After Dark](https://carpentry-liu.github.io/awesome-astra-3d/cases/leeds-nightly/) | Sachin-1712 | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [阿波罗登月 · 从点火到月面 / Apollo Moon Landing Montage](https://carpentry-liu.github.io/awesome-astra-3d/cases/apollo-montage/) | horosde | 作者展示 |
+| [从一颗质子拉远到宇宙网 / From a Proton to the Cosmic Web](https://carpentry-liu.github.io/awesome-astra-3d/cases/higgsfield-universe/) | Higgsfield AI 🧩 / @higgsfield_ai | 完整视频 · Claude Opus 5.6 |
+| [天亮之前，领一艘货轮穿过金门大桥 / Bay Pilot · Before Sunrise](https://carpentry-liu.github.io/awesome-astra-3d/cases/bay-pilot/) | snowmaker | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [看同一条海边街道，换一双眼睛 / See Through Their Eyes](https://carpentry-liu.github.io/awesome-astra-3d/cases/market-eyes/) | abdsaed012 | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [东京漂移 · 用 GLB 换掉占位模型 / Tokyo Drift · Replacing the Placeholders](https://carpentry-liu.github.io/awesome-astra-3d/cases/tripo-tokyo-drift/) | Marlen / @Marlenuii | 完整视频 · 提示词 / 过程 |
+| [通过检查的零件，为什么一装就坏？ / CADBench · Twelve Parts That Passed and Failed](https://carpentry-liu.github.io/awesome-astra-3d/cases/cadbench-parts/) | aryanvvemuri | 源码 / 工程 · 演示入口 · Claude Opus 5.6 · 提示词 / 过程 |
+| [SP3D · 在模型表面实时画贴图 / SP3D · Painting Directly on a Mesh](https://carpentry-liu.github.io/awesome-astra-3d/cases/sp3d-paint/) | vsmmvs | 作者展示 |
+| [港口吊机 · 让摇晃的集装箱落到位 / Cargo Ship Crane Operator](https://carpentry-liu.github.io/awesome-astra-3d/cases/cargo-crane/) | snowmaker | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [贴着地面，跟一只蚂蚁进森林 / The Forest from an Ant’s Perspective](https://carpentry-liu.github.io/awesome-astra-3d/cases/higgsfield-ant/) | Higgsfield AI 🧩 / @higgsfield_ai | 完整视频 · Claude Opus 5.6 |
+| [9,898 个零件合成一辆 T-34/76 / T-34/76 · An Animated Assembly](https://carpentry-liu.github.io/awesome-astra-3d/cases/tank-assembly/) | 雨神py | 作者展示 |
+| [冰谷里的八十人和一座火炉 / Emberhold · One Furnace in the Ice](https://carpentry-liu.github.io/awesome-astra-3d/cases/emberhold/) | tanmay-ai-hash | 源码 / 工程 · Claude Opus 5.6 |
+| [DreamHouse · 推开家门去黑洞 / DreamHouse · A Door to a Black Hole](https://carpentry-liu.github.io/awesome-astra-3d/cases/dreamhouse-windows/) | Hurryy0ung | 作者展示 |
+| [点下发送键，镜头潜进海底 / Look Behind You](https://carpentry-liu.github.io/awesome-astra-3d/cases/look-behind-you/) | itsalexm | 源码 / 工程 · Claude Opus 5.6 |
+| [从一片叶子到整墙藤蔓 / From One Leaf to a Wall of Vines](https://carpentry-liu.github.io/awesome-astra-3d/cases/procedural-vines/) | 城iy | 作者展示 |
+| [小骑士的动作实验 · 模型和动作都写进代码 / A Knight Animated in Code](https://carpentry-liu.github.io/awesome-astra-3d/cases/knight-motion/) | floooh | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [林间拉力赛 · 车外和座舱两个机位 / Forest Rally · From Tire to Cockpit](https://carpentry-liu.github.io/awesome-astra-3d/cases/higgsfield-rally/) | Higgsfield AI 🧩 / @higgsfield_ai | 完整视频 · Claude Opus 5.6 |
+| [从手绘概念稿到 Blender 的第一间房 / A Concept Sketch Rebuilt in Blender](https://carpentry-liu.github.io/awesome-astra-3d/cases/concept-remake/) | 朱老ber | 作者展示 |
+| [回收码头 · 在传送带旁上第一班岗 / Presort · A Shift at the Recycling Pier](https://carpentry-liu.github.io/awesome-astra-3d/cases/recycling-sorter/) | snowmaker | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [Last Light · 提灯穿过废墟 / Last Light · Lantern in the Ruins](https://carpentry-liu.github.io/awesome-astra-3d/cases/last-light-crayon/) | usecrayonai | Claude Opus 5.6 |
+| [奥林匹斯山下 · 八千八百人的黄昏 / The City Under Olympus](https://carpentry-liu.github.io/awesome-astra-3d/cases/olympus-city/) | BadenX | 源码 / 工程 · Claude Opus 5.6 |
+| [风浪里的帆船，桌上的一杯咖啡 / A Ship in a Storm and a Cup of Coffee](https://carpentry-liu.github.io/awesome-astra-3d/cases/higgsfield-scenes/) | Higgsfield AI 🧩 / @higgsfield_ai | 完整视频 · Claude Opus 5.6 |
+| [街道之下 · 从挖掘机驾驶室看管线 / Under the Street · Excavator Shift](https://carpentry-liu.github.io/awesome-astra-3d/cases/under-street/) | snowmaker | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [从灰模到上色 · 一束束搭出角色头发 / Stylized Hair · From Gray Mesh to Color](https://carpentry-liu.github.io/awesome-astra-3d/cases/hair-strands/) | 克神开播啦 | Claude Opus 5.6 |
+| [骑着鸵鸟穿过田野里的圆环 / Ostrich Run · Racing Through Hoops](https://carpentry-liu.github.io/awesome-astra-3d/cases/eleven-game-24/) | ElevenCreative / @ElevenCreative | 完整视频 · Claude Opus 5.6 |
+| [钟楼倾覆 · 从逃生镜头回看 UE5 特效 / A Falling Clock Tower · UE5 Breakdown](https://carpentry-liu.github.io/awesome-astra-3d/cases/tower-break/) | 汤姆拍个片 | 作者展示 |
+| [给触控屏背面做一个无螺丝卡扣壳 / A Snap-Fit Shell for a Touch Display](https://carpentry-liu.github.io/awesome-astra-3d/cases/esp32-shell/) | jaisor | 源码 / 工程 · Claude Opus 5.6 |
+| [拱廊里的 450 帧循环 / An Arcade in a 450-Frame Loop](https://carpentry-liu.github.io/awesome-astra-3d/cases/higgsfield-loop/) | Higgsfield AI 🧩 / @higgsfield_ai | 完整视频 · Claude Opus 5.6 |
+| [ECHO v0.1 · 穿过废弃街区 / ECHO v0.1 · First-Person Gameplay](https://carpentry-liu.github.io/awesome-astra-3d/cases/echo-shooter/) | 最後l最後 | 作者展示 |
+| [EIGENGRAU · 没有固定终点的万花筒 / Eigengrau · An Endless Procedural Demo](https://carpentry-liu.github.io/awesome-astra-3d/cases/eigengrau-study/) | ukslim | 源码 / 工程 · 演示入口 · Claude Opus 5.6 · 提示词 / 过程 |
+| [封锁区 · 一支车队的公路预告 / LastConvoy · A Road Convoy Trailer](https://carpentry-liu.github.io/awesome-astra-3d/cases/lastconvoy/) | 白糖敷氯水 | 作者展示 |
+| [后院奇遇 · 割草机和扫地机器人 / A Backyard Encounter](https://carpentry-liu.github.io/awesome-astra-3d/cases/higgsfield-film/) | Higgsfield AI 🧩 / @higgsfield_ai | 完整视频 · Claude Opus 5.6 |
+
 ## 2026-12-23 · 35 个案例
 
 | 作品 / Example | 作者 | 可用材料 |
