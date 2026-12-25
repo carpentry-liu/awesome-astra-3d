@@ -11,7 +11,7 @@ Try a 3D scene, inspect its code and start with the creator’s own prompts.
 </div>
 
 <!-- atlas:summary:start -->
-Updated **2026-12-24 (Asia/Shanghai)** · **1312** records (**1268** 3D projects, **32** GIFs, **12** method references) · **300** source or project links, **288** demos and **646** full recordings. Each collaboration counts once.
+Updated **2026-12-25 (Asia/Shanghai)** · **1356** records (**1310** 3D projects, **32** GIFs, **14** method references) · **321** source or project links, **300** demos and **658** full recordings. Each collaboration counts once.
 <!-- atlas:summary:end -->
 
 <!-- atlas:comparison:start -->
@@ -31,22 +31,22 @@ Try a V-shaped trail in [both snow demos](https://carpentry-liu.github.io/awesom
 ## New 3D projects and community picks
 
 <!-- atlas:update-previews:start -->
-**Models** · [GPT-Ada · 6](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=ada#collection) · [Claude Opus 5.6 · 72](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=opus56#collection) · [Claude Sonnet 5.6 · 7](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=sonnet56#collection) · [GPT-6.3 Astra · 436](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63#collection) · [GPT-6.2 Astra · 204](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6#collection) · [Fable 5.2 · 70](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=fable#collection)
+**Models** · [GPT-Ada · 7](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=ada#collection) · [Claude Opus 5.6 · 103](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=opus56#collection) · [Claude Sonnet 5.6 · 11](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=sonnet56#collection) · [GPT-6.3 Astra · 449](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63#collection) · [GPT-6.2 Astra · 204](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6#collection) · [Fable 5.2 · 70](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=fable#collection)
 
-**Tool** · [Claude Code · 35](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code#collection)
+**Tool** · [Claude Code · 41](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code#collection)
 
-| [A Courtyard in Jiangnan](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/gary-hometown/) | [Skybound Press](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [Animating Worlds · The Manta Express](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ada-animating-worlds/) |
+| [One Prompt, Four Playable 3D Games](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/four-games-one-prompt/) | [Skybound Press](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [A Substitute Santa for 110 Homes](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/substitute-santa/) |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/gary-hometown-preview.jpg" width="310" alt="A Courtyard in Jiangnan">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/gary-hometown/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="Skybound Press">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24/ada-animating-worlds-preview.jpg" width="310" alt="Animating Worlds · The Manta Express">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ada-animating-worlds/) |
-| Gary曹淦 / @GaryAIytb · [Watch](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/gary-hometown/#videos) · [Code](https://github.com/garycaogan/gary-hometown-3d) | Edwin Chen / @cnedwin · [Play](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) · [Code](https://github.com/cnedwin/PortedGamesEgret/tree/main/SkyboundPress) | OpenAI / @OpenAI · [Watch](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ada-animating-worlds/#videos) |
+| [<img src="https://raw.githubusercontent.com/thetokendesk/3d-games/46263c94a0a45470f86a8e7efcfae22ee685bd81/pictures/wake-rush.jpg" width="310" alt="One Prompt, Four Playable 3D Games">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/four-games-one-prompt/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="Skybound Press">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/cnedwin-skybound-press/) | [<img src="https://raw.githubusercontent.com/ammosu/opus56-substitute-santa/9083d28b4c20166eab86d176e5d1d95ea13bc975/docs/flight.jpg" width="310" alt="A Substitute Santa for 110 Homes">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/substitute-santa/) |
+| The Token Desk / thetokendesk · [Play](https://thetokendesk.github.io/3d-games/) · [Code](https://github.com/thetokendesk/3d-games) · [Prompt](https://github.com/thetokendesk/3d-games/blob/46263c94a0a45470f86a8e7efcfae22ee685bd81/README.md#the-prompt) | Edwin Chen / @cnedwin · [Play](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) · [Code](https://github.com/cnedwin/PortedGamesEgret/tree/main/SkyboundPress) | ammosu · [Play](https://ammosu.github.io/opus56-substitute-santa/) · [Code](https://github.com/ammosu/opus56-substitute-santa) |
 
-| [Behind the Wallpaper · Two Level Zero Games](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/backrooms-pair/) | [One Water Lily in Five Materials](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/five-lilies/) | [Airport District in Motion](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/airport-motion/) |
+| [Hamster Haymaker](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/hamster-haymaker/) | [The Hollow Oath, Beyond the Castle Gate](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/hollow-oath-castle/) | [One Shot from Yangchun Lake to Wuhan Station](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/wuhan-flight/) |
 | --- | --- | --- |
-| [<img src="https://raw.githubusercontent.com/Benitoow/backrooms-sonnet-5.6/327270bbcf6cccd9a8a21c93820608b345c842d7/images/niveau.jpg" width="310" alt="Behind the Wallpaper · Two Level Zero Games">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/backrooms-pair/) | [<img src="https://raw.githubusercontent.com/UESTC-NAD/water-lily/83a427222e9614459d90585930b79cd9b8074417/wide-porcelain.jpg" width="310" alt="One Water Lily in Five Materials">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/five-lilies/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/airport-motion-preview.jpg" width="310" alt="Airport District in Motion">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/airport-motion/) |
-| Benitoow · [Code](https://github.com/Benitoow/backrooms-sonnet-5.6) | UESTC-NAD · [Play](https://uestc-nad.github.io/water-lily/) · [Code](https://github.com/UESTC-NAD/water-lily) | Notowe · [Bilibili](https://www.bilibili.com/video/BV1GeS4zBErx/) |
+| [<img src="https://raw.githubusercontent.com/nzagros/hamster-haymaker/1ade0d5dc0c311b0de161d236c6fe17ce9ec55e2/docs/character.jpg" width="310" alt="Hamster Haymaker">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/hamster-haymaker/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-25/hollow-oath-castle-preview.jpg" width="310" alt="The Hollow Oath, Beyond the Castle Gate">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/hollow-oath-castle/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-25/wuhan-flight-preview.jpg" width="310" alt="One Shot from Yangchun Lake to Wuhan Station">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/wuhan-flight/) |
+| nzagros · [Play](https://nzagros.github.io/hamster-haymaker/) · [Code](https://github.com/nzagros/hamster-haymaker) · [Prompt](https://github.com/nzagros/hamster-haymaker/blob/1ade0d5dc0c311b0de161d236c6fe17ce9ec55e2/docs/model-prompt.md) | Ege Beşe / @egebese · [Watch](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/hollow-oath-castle/#videos) | Distorted_W · [Bilibili](https://www.bilibili.com/video/BV1RVS8zUERg/) |
 <!-- atlas:update-previews:end -->
 
-[All 68 December 24 additions](../catalog/updates.md#2026-12-24--68-个案例) · 35 GitHub entries, 20 Bilibili videos and 13 X projects. Watch [17 recordings from the first batch](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-24) and [the full courtyard film](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-24-pm). Each work counts once, including comparisons.
+[44 additions on December 25](../catalog/updates.md#2026-12-25--44-个案例) · 20 GitHub projects, 12 Bilibili entries and [12 full X recordings](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-25). [Browse the latest original prompts](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&resource=prompt&order=newest#collection)
 
 Comparisons can appear under multiple models. Works with no stated version stay in All Astra. Claude Code entries distinguish production from same-task comparisons.
 
@@ -54,16 +54,16 @@ Comparisons can appear under multiple models. Works with no stated version stay 
 
 ## Website preview
 
-[![GPT-Ada · Claude 5.6 · GPT-6.3 Astra](../media/homepage-2026-12-24.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
+[![GPT-Ada · Claude 5.6 · GPT-6.3 Astra](../media/homepage-2026-12-25.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
 
 <details>
-<summary>See model filters on desktop and mobile, plus a case page · 2026-12-24</summary>
+<summary>See model filters on desktop and mobile, plus a case page · 2026-12-25</summary>
 
-[![GPT-Ada](../media/collection-2026-12-24.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=ada&order=newest#collection)
+[![GPT-6.3 Astra](../media/collection-2026-12-25.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
-[![Astra 3D Atlas · Mobile](../media/mobile-2026-12-24.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=ada&order=newest#collection)
+[![Astra 3D Atlas · Mobile](../media/mobile-2026-12-25.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
-[![Jiangnan Courtyard · Gary](../media/case-2026-12-24.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/gary-hometown/)
+[![One Prompt, Four Playable 3D Games](../media/case-2026-12-25.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/four-games-one-prompt/)
 
 </details>
 
@@ -78,10 +78,10 @@ Works submitted or updated through this repository’s issues appear first. Open
 | [Bridge Stress Test](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-bridge-stress-test/) | Ant Games | [Demo](https://antgames.ai/play/bridge-stress-test/) · [Issue #34](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) |
 | [Warship Workshop](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-warship-workshop/) | Ant Games | [Demo](https://antgames.ai/play/warship-workshop/#play) · [Issue #33](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) |
 | [Asia One: A Panoramic Space City from The Three-Body Problem](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/w1379-asia-one-space-city/) | w1379 | [Demo](https://w1379.com/asia-one/) · [Prompt](https://github.com/w1379/Asia-One/blob/main/PROMPTS.md) · [Source](https://github.com/w1379/Asia-One) · [Issue #29](https://github.com/carpentry-liu/awesome-astra-3d/issues/29) · [Original](https://www.bilibili.com/video/BV1YtyZzLEpY/) |
-| [Two Christmas Towns from the Same Prompts](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/winter-shader-pair/) | jayl-dev | [GPT-6.3 Astra](https://jayl-dev.github.io/shaders/astra/town.html) · [Claude Opus 5.6](https://jayl-dev.github.io/shaders/town.html) · [Prompt](https://github.com/jayl-dev/shaders/blob/83baf7b5735af9423ff3c236a18ad8c873b78756/README.md#try-it-yourself) · [Source](https://github.com/jayl-dev/shaders) · [Original](https://github.com/jayl-dev/shaders/blob/83baf7b5735af9423ff3c236a18ad8c873b78756/README.md) |
-| [A Courtyard in Jiangnan](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/gary-hometown/) | Gary曹淦 / @GaryAIytb | [Source](https://github.com/garycaogan/gary-hometown-3d) · [Original](https://x.com/GaryAIytb/status/2135698097284194445) |
-| [One Water Lily in Five Materials](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/five-lilies/) | UESTC-NAD | [Demo](https://uestc-nad.github.io/water-lily/) · [Source](https://github.com/UESTC-NAD/water-lily) · [Original](https://github.com/UESTC-NAD/water-lily/blob/83a427222e9614459d90585930b79cd9b8074417/README.md) |
-| [Airport District in Motion](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/airport-motion/) | Notowe | [Original](https://www.bilibili.com/video/BV1GeS4zBErx/) |
+| [One Prompt, Four Playable 3D Games](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/four-games-one-prompt/) | The Token Desk / thetokendesk | [Demo](https://thetokendesk.github.io/3d-games/) · [Prompt](https://github.com/thetokendesk/3d-games/blob/46263c94a0a45470f86a8e7efcfae22ee685bd81/README.md#the-prompt) · [Source](https://github.com/thetokendesk/3d-games) · [Original](https://github.com/thetokendesk/3d-games/blob/46263c94a0a45470f86a8e7efcfae22ee685bd81/README.md) |
+| [A Substitute Santa for 110 Homes](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/substitute-santa/) | ammosu | [Demo](https://ammosu.github.io/opus56-substitute-santa/) · [Source](https://github.com/ammosu/opus56-substitute-santa) · [Original](https://github.com/ammosu/opus56-substitute-santa/blob/9083d28b4c20166eab86d176e5d1d95ea13bc975/README.md) |
+| [One Shot from Yangchun Lake to Wuhan Station](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/wuhan-flight/) | Distorted_W | [Original](https://www.bilibili.com/video/BV1RVS8zUERg/) |
+| [Same Room, Eighteen Changes](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/same-room-film/) | arakarefilm | [Demo](https://arakarefilm.github.io/same-room/) · [Source](https://github.com/arakarefilm/same-room) · [Original](https://github.com/arakarefilm/same-room/blob/03555cbe839c7619187e8676350ec384136bbea2/README.md) |
 <!-- atlas:latest:end -->
 
 [Full update history →](../catalog/updates.md) · [Maintenance and verification](../maintenance.md)
