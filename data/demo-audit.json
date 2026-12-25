@@ -2399,6 +2399,114 @@
       "observedAt": "2026-12-24",
       "result": "verified-rendered",
       "scope": "Turn Back the Clock · The human midgut · Chrome, visible canvas, visual inspection."
+    },
+    {
+      "id": "four-games-one-prompt",
+      "url": "https://thetokendesk.github.io/3d-games/",
+      "status": 200,
+      "observedAt": "2026-12-25",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已核对四款游戏的选择页。快艇可起跑并进入赛道，另三款均已显示游戏入口。"
+    },
+    {
+      "id": "substitute-santa",
+      "url": "https://ammosu.github.io/opus56-substitute-santa/",
+      "status": 200,
+      "observedAt": "2026-12-25",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "点选自由飞行，雪橇飞过镇上的屋顶。"
+    },
+    {
+      "id": "same-room-film",
+      "url": "https://arakarefilm.github.io/same-room/",
+      "status": 200,
+      "observedAt": "2026-12-25",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击开始，已看到客厅里的定机位画面与影片开场。"
+    },
+    {
+      "id": "babbage-drawings",
+      "url": "https://guyentract.com/babbage/",
+      "status": 200,
+      "observedAt": "2026-12-25",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "滚动到图纸与三维轮组对照的段落。"
+    },
+    {
+      "id": "hamster-haymaker",
+      "url": "https://nzagros.github.io/hamster-haymaker/",
+      "status": 200,
+      "observedAt": "2026-12-25",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已点选 Fight Bruno 并看到回合计时和连击。"
+    },
+    {
+      "id": "snowfall-three-cards",
+      "url": "https://freeman5860.github.io/Christmas2026/gpt/",
+      "status": 200,
+      "observedAt": "2026-12-25",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已看到雪地、木屋、圣诞树与贺卡入口。另两版已进入开场页面。"
+    },
+    {
+      "id": "green-room-surf",
+      "url": "https://rustamakhmedov.github.io/green-room/",
+      "status": 200,
+      "observedAt": "2026-12-25",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "选 Surf 后已看到浪壁和冲浪角色。"
+    },
+    {
+      "id": "lowrise-taxi",
+      "url": "https://ghostsysoutnull.github.io/lowrise/play/",
+      "status": 200,
+      "observedAt": "2026-12-25",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已看到出租车与路口，点 Play 开始驾驶。"
+    },
+    {
+      "id": "plan-three-flats",
+      "url": "https://elemarjr.github.io/da-planta-ao-3d/#gpt",
+      "status": 200,
+      "observedAt": "2026-12-25",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "GPT 版已显示可旋转的分室户型和原始图纸。"
+    },
+    {
+      "id": "pixi-fold-town",
+      "url": "https://goodstuff.pixijs.io/fold-town/",
+      "status": 200,
+      "observedAt": "2026-12-25",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已翻开封面，看到可以放置房子的水面。"
+    },
+    {
+      "id": "ricardo-lisbon",
+      "url": "https://lisboa-walk-production.up.railway.app/",
+      "status": 200,
+      "observedAt": "2026-12-25",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击 Start walking 后看到电车、路线与操作菜单。"
+    },
+    {
+      "id": "petra-passport",
+      "url": "https://seven-wonders-mocha.vercel.app",
+      "status": 200,
+      "observedAt": "2026-12-25",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已从地图选择佩特拉，进入场景操作说明。"
     }
   ]
 }
