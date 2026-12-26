@@ -4,6 +4,75 @@
 
 根据 [案例数据](../../data/cases.json) 按收录日期排列。作品首次发布日期可能更早。
 
+## 2026-12-26 · 64 个案例
+
+| 作品 / Example | 作者 | 可用材料 |
+| --- | --- | --- |
+| [把 GitHub 仓库种成一棵圣诞树 / Grow a Christmas Tree from a GitHub Repo](https://carpentry-liu.github.io/awesome-astra-3d/cases/superaligned-repo-tree/) | Roberto Montalti / @rhighs_ · Superaligned | 演示入口 · 完整视频 · Claude Opus 5.6 |
+| [瓶中风暴，同一道题造十艘船 / Ten Ships in a Bottle, One Prompt](https://carpentry-liu.github.io/awesome-astra-3d/cases/bottle-storm/) | liwang2013 | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [雪山镜头背后的三维网格 / Behind a Mountain Simulation](https://carpentry-liu.github.io/awesome-astra-3d/cases/ada-sim-behind/) | Greg Brockman / @gdb | 完整视频 · GPT-Ada |
+| [《下行优先》舰队起飞前的最后一班电梯 / Downlink First, a Fleet Waits for an Elevator](https://carpentry-liu.github.io/awesome-astra-3d/cases/downlink-first/) | AngusPhotograph | 提示词 / 过程 |
+| [拆掉擒纵叉，手表能跑多快？ / What Happens If You Remove the Pallet Fork?](https://carpentry-liu.github.io/awesome-astra-3d/cases/asuma-watch/) | Asuma / @AsumaCodes | 演示入口 · 完整视频 · Claude Opus 5.6 |
+| [从几百个零件拼出三辆拉力赛车 / Three Rally Cars, Part by Part](https://carpentry-liu.github.io/awesome-astra-3d/cases/cad-rally/) | Sunwood-ai-labs | 源码 / 工程 · 演示入口 · Claude Opus 5.6 · 提示词 / 过程 |
+| [和锦鲤一起游过商店街 / Swimming Through a Shopping Arcade with Koi](https://carpentry-liu.github.io/awesome-astra-3d/cases/teddy-koi-street/) | Teddy / @teddyaisi | 完整视频 · Claude Opus 5.6 |
+| [《共振》让 537,600 粒金砂变成蝴蝶 / Resonance in 537,600 Grains of Gold](https://carpentry-liu.github.io/awesome-astra-3d/cases/resonance-grains/) | 恰恰紫苏桃 | 作者展示 |
+| [一滴墨和一台火箭发动机 / A Drop of Ink and a Rocket Nozzle](https://carpentry-liu.github.io/awesome-astra-3d/cases/ink-rocket/) | zitao4588-create | 源码 / 工程 · 提示词 / 过程 |
+| [飞越群山，Fly Pieter 2.0 / Flying Through the Mountains in Fly Pieter 2.0](https://carpentry-liu.github.io/awesome-astra-3d/cases/fly-pieter-two/) | Pieter Levels / @levelsio | 演示入口 · 完整视频 |
+| [飘进一艘想象中的登月舱 / Inside an Imagined Lunar Lander](https://carpentry-liu.github.io/awesome-astra-3d/cases/lunar-cabin/) | qmzpalgh | 源码 / 工程 · Claude Opus 5.6 |
+| [《作品第 5.6 号》从角色模型到 134 秒短片 / Op. 5.6, from Character Rig to Short Film](https://carpentry-liu.github.io/awesome-astra-3d/cases/opus-no56/) | DICE-LAB-SYX / qwerdvd（授权代投） | 源码 / 工程 · Claude Opus 5.6 · 提示词 / 过程 |
+| [用 156 秒走过拙政园 / A 156-Second Walk Through the Humble Administrator’s Garden](https://carpentry-liu.github.io/awesome-astra-3d/cases/zhuozheng-stroll/) | 啥都爱看的森某人 | 作者展示 |
+| [三种编程语言，同一辆红色跑车 / Three Languages, One Red Voxel Coupe](https://carpentry-liu.github.io/awesome-astra-3d/cases/voxel-red-cars/) | bebuu-998 | 源码 / 工程 · 提示词 / 过程 |
+| [当浦东机场变成一台巨型机甲 / What If Pudong Airport Became a Mech?](https://carpentry-liu.github.io/awesome-astra-3d/cases/pudong-mech/) | 碳基生物退役指南 | 作者展示 |
+| [雅加达末班车，乘客数还在增加 / Kereta Malam, Seven Cars on the Last Train](https://carpentry-liu.github.io/awesome-astra-3d/cases/kereta-malam/) | AlleyBoss / @AlleyBo55 | 完整视频 · 提示词 / 过程 |
+| [同一颗星球，五套异世界生成器 / Five Generators for an Alien World](https://carpentry-liu.github.io/awesome-astra-3d/cases/pandora-generator/) | liwang2013 | 源码 / 工程 · 演示入口 · Claude Opus 5.6 · 提示词 / 过程 |
+| [沙发搬得进这扇门吗？ / Will the Sofa Fit Through the Door?](https://carpentry-liu.github.io/awesome-astra-3d/cases/sofa-fit/) | emilyduet | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [把海上碰碰船装进一个 HTML / A Naval Demolition Derby in One HTML File](https://carpentry-liu.github.io/awesome-astra-3d/cases/vib3-naval-derby/) | Vib3Coded / @vib3coded | 完整视频 |
+| [雨夜书房，窗边有只睡着的猫 / A Rainy Study with a Sleeping Cat](https://carpentry-liu.github.io/awesome-astra-3d/cases/rainy-study/) | emilyduet | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [把硬表面工厂缩到桌上 / A Miniature PBR Factory](https://carpentry-liu.github.io/awesome-astra-3d/cases/mini-pbr-factory/) | Deer言君 | 作者展示 |
+| [沿着日落骑过巴黎 / Cycling Across Paris at Sunset](https://carpentry-liu.github.io/awesome-astra-3d/cases/paris-pedals/) | linkoinsight | 源码 / 工程 · 演示入口 · Claude Opus 5.6 · 提示词 / 过程 |
+| [《从这里出发》未来浦东机场的一天 / Departures, a Day at a Future Pudong Airport](https://carpentry-liu.github.io/awesome-astra-3d/cases/pudong-departure/) | VictoriaCity | 作者展示 |
+| [傍晚走进芒格洛尔的一片街区 / Evening in Mangaluru](https://carpentry-liu.github.io/awesome-astra-3d/cases/mangalore-evening/) | mazinxperia | 源码 / 工程 · Claude Opus 5.6 |
+| [洛杉矶日落追车，上下两条赛道 / Two Golden-Hour Runs Through Downtown LA](https://carpentry-liu.github.io/awesome-astra-3d/cases/la-sunset-duel/) | Yinan (Steven) Na / @nyn531 | 完整视频 |
+| [《岛影之下》骑车追上一座会走的山 / Island Shadow, Catching a Walking Giant](https://carpentry-liu.github.io/awesome-astra-3d/cases/island-shadow/) | ammosu | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [一段视频里的寝室，走进虚幻引擎 / A Dorm Room Rebuilt from a Video](https://carpentry-liu.github.io/awesome-astra-3d/cases/dorm-ue/) | Lan无摩 | 作者展示 |
+| [Ligne Morte，巴黎地铁末班车 / Ligne Morte in the Paris Métro](https://carpentry-liu.github.io/awesome-astra-3d/cases/ligne-morte/) | Thomas Ricouard / @Dimillian | 完整视频 |
+| [《草原骑行》驶向悬在天上的岛 / Meadow Ride Under Floating Islands](https://carpentry-liu.github.io/awesome-astra-3d/cases/meadow-ride/) | ammosu | 源码 / 工程 · 演示入口 · Claude Opus 5.6 · 提示词 / 过程 |
+| [用三维动画讲清风扇、行星和日照 / A Fan, the Solar System and Sunlit Rooms](https://carpentry-liu.github.io/awesome-astra-3d/cases/science-trio/) | 静电的AI研习社 | 作者展示 |
+| [在浏览器里组一台发动机 / Build an Engine and Run It on a Dyno](https://carpentry-liu.github.io/awesome-astra-3d/cases/firing-order/) | arminkhaleghirod | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [从阿波罗 8 号舷窗看地出 / Earthrise Through the Window of Apollo 8](https://carpentry-liu.github.io/awesome-astra-3d/cases/apollo-eight-earthrise/) | Cory_Gao | 作者展示 |
+| [骑车穿街，化身鹰俯瞰耶路撒冷 / Jerusalem by Bicycle and by Wing](https://carpentry-liu.github.io/awesome-astra-3d/cases/jerusalem-ride/) | Hod \| Code2Capital / @HodTzdaka | 完整视频 · Claude Opus 5.6 |
+| [All Clear，雾窗旁的六根信号杆 / All Clear, Six Levers in the Fog](https://carpentry-liu.github.io/awesome-astra-3d/cases/signal-fog/) | Justin Baffico | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [从越野摩托的车把看林道 / A Dirt Bike Through the Woods](https://carpentry-liu.github.io/awesome-astra-3d/cases/saroha-world/) | Dhruv Saroha / @DhruvvSaroha | 完整视频 · Claude Opus 5.6 |
+| [《星海渡口》驶向下一站 / Star Ferry](https://carpentry-liu.github.io/awesome-astra-3d/cases/star-ferry/) | SLY-0v0 | 作者展示 |
+| [小船面前，一堵 1.2 公里高的浪 / The Wave, a Ship Below a Wall of Water](https://carpentry-liu.github.io/awesome-astra-3d/cases/tidal-wall/) | anstapnever | 源码 / 工程 · Claude Opus 5.6 · 提示词 / 过程 |
+| [从夜色里的屋顶掠过 / A Night Flight Above the Rooftops](https://carpentry-liu.github.io/awesome-astra-3d/cases/methree-city/) | Me 3.0 / @methreedotzero | 完整视频 |
+| [《坠入后室》走廊尽头还有一条走廊 / Falling into the Backrooms](https://carpentry-liu.github.io/awesome-astra-3d/cases/backrooms-fall/) | 半截出土Official | 提示词 / 过程 |
+| [保龄球道上怎么有一把椅子？ / GutterFunk, Bowling Around a Chair](https://carpentry-liu.github.io/awesome-astra-3d/cases/gutterfunk/) | SuspenseAndSurprise | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [看一座城市从白天亮到深夜 / One Day and Night Across a City](https://carpentry-liu.github.io/awesome-astra-3d/cases/higgsfield-city-cycle/) | Higgsfield AI 🧩 / @higgsfield_ai | 完整视频 · Claude Opus 5.6 |
+| [一栋暑假老屋的室内与庭院 / A Summer House Revisited](https://carpentry-liu.github.io/awesome-astra-3d/cases/summer-house/) | 羞涩の小红豆 | 作者展示 |
+| [霁海都，48 公里见方的程序化城市 / Seikai, a 48 km Square Megacity](https://carpentry-liu.github.io/awesome-astra-3d/cases/seikai/) | plebrother | 源码 / 工程 · Claude Opus 5.6 |
+| [把车开进龙卷风 / Driving Into a Tornado](https://carpentry-liu.github.io/awesome-astra-3d/cases/storm-tornado-run/) | Ekta / @ektelligence | 完整视频 · Claude Opus 5.6 |
+| [协和逐日，飞进月亮的影子 / Concorde Chases an Eclipse](https://carpentry-liu.github.io/awesome-astra-3d/cases/concorde-eclipse/) | 邱会作 | Claude Opus 5.6 |
+| [Lock Up，替人看家的一晚 / Lock Up, a Night of House-Sitting](https://carpentry-liu.github.io/awesome-astra-3d/cases/lock-up-night/) | Justin Baffico | 源码 / 工程 · 演示入口 |
+| [从路沿滑上栏杆 / Street Skating and Rail Grinds](https://carpentry-liu.github.io/awesome-astra-3d/cases/higgsfield-skate/) | Higgsfield AI 🧩 / @higgsfield_ai | 完整视频 · Claude Opus 5.6 |
+| [棋盘也会碎的体素自走棋 / Auto Chess on Destructible Voxels](https://carpentry-liu.github.io/awesome-astra-3d/cases/voxel-auto-chess/) | 咸菜貓 | 作者展示 |
+| [让 34 万个字母长成树针 / A Christmas Tree Made of 340,000 Letters](https://carpentry-liu.github.io/awesome-astra-3d/cases/cursor-tree/) | kemalbuilds | 源码 / 工程 · Claude Opus 5.6 |
+| [把镜头放到小丑鱼眼前 / A Fish’s-Eye View of the Reef](https://carpentry-liu.github.io/awesome-astra-3d/cases/fish-eye-reef/) | ileri 𖣂 / @0xileri | 完整视频 · Claude Opus 5.6 |
+| [《最后的维度》太阳系逐渐变平 / The Last Dimension of the Solar System](https://carpentry-liu.github.io/awesome-astra-3d/cases/last-dimension/) | first_cause | 作者展示 |
+| [一米一个方块，重建曼哈顿 / Manhattan at One Block per Metre](https://carpentry-liu.github.io/awesome-astra-3d/cases/manhattan-blocks/) | malcolmrojensen-design | 源码 / 工程 · Claude Opus 5.6 · 提示词 / 过程 |
+| [彩铅画里的机甲能拆楼 / Colored-Pencil Mechs in a Breakable City](https://carpentry-liu.github.io/awesome-astra-3d/cases/vib3-pencil-mechs/) | Vib3Coded / @vib3coded | 完整视频 · Claude Opus 5.6 |
+| [让山坡上的草随风倒伏 / Wind Moving Across a Hillside](https://carpentry-liu.github.io/awesome-astra-3d/cases/aorother-landscape/) | AoRoTher | Claude Opus 5.6 |
+| [为了飞得更远，先扔一万架纸飞机 / Ten Thousand Simulated Paper Airplanes](https://carpentry-liu.github.io/awesome-astra-3d/cases/plane-throws/) | Sharan Santharam / iKnow24 | 源码 / 工程 · Claude Opus 5.6 |
+| [从建筑参考图到即时战略基地 / From Building References to an RTS Base](https://carpentry-liu.github.io/awesome-astra-3d/cases/orabi-tactics/) | osama orabi / @os_orabi | 完整视频 · Claude Opus 5.6 |
+| [自制三维软件里多了一个建模助手 / A Modeling Assistant Inside a Custom 3D Tool](https://carpentry-liu.github.io/awesome-astra-3d/cases/mcp-design/) | 陆工不折腾 | 作者展示 |
+| [走进下雨的韩国小城海原 / A Rainy Walk Through Haewon](https://carpentry-liu.github.io/awesome-astra-3d/cases/city-haewon/) | ouor | 源码 / 工程 · Claude Opus 5.6 |
+| [雪橇飞过小镇，给屋顶送礼物 / Santa’s Sleigh Above the Rooftops](https://carpentry-liu.github.io/awesome-astra-3d/cases/ninja-santa-simulator/) | NinjaCodex / @N1njaCodex | 完整视频 · Claude Opus 5.6 |
+| [骑自行车逛迷你新加坡 / A Bike Ride Around Miniature Singapore](https://carpentry-liu.github.io/awesome-astra-3d/cases/singapore-ride/) | Rajiv Cheriyan / rajivjc | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [沿着圣诞树一路投篮 / Swish Kringle, Hoops Up a Christmas Tree](https://carpentry-liu.github.io/awesome-astra-3d/cases/swish-kringle/) | databallr / @databallr | 演示入口 · 完整视频 · Claude Opus 5.6 |
+| [Marea，沿海小城的夜间驾驶 / Marea, Driving in a Coastal City](https://carpentry-liu.github.io/awesome-astra-3d/cases/marea-drive/) | naveen672 | 源码 / 工程 · Claude Opus 5.6 |
+| [雨后的时代广场，三种模型拍同一个路口 / Three Views of Times Square After Rain](https://carpentry-liu.github.io/awesome-astra-3d/cases/envol-times-square-rain/) | Tony / @EnvolDev | 完整视频 |
+| [从过山车到产品短片，五类代码动画对照 / Code Animation from Roller Coasters to Product Films](https://carpentry-liu.github.io/awesome-astra-3d/cases/dual-motion/) | AI_Youtuber | 作者展示 |
+
 ## 2026-12-25 · 44 个案例
 
 | 作品 / Example | 作者 | 可用材料 |

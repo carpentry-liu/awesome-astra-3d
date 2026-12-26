@@ -2,9 +2,15 @@
 
 [文档首页](../README.md) · [上手路线](../guide.md) · [按日期浏览](updates.md)
 
-根据 [案例数据](../../data/cases.json) 生成，最近核查于 2026-12-25。作品归属依据公开来源，未逐项独立复现。
+根据 [案例数据](../../data/cases.json) 生成，最近核查于 2026-12-26。作品归属依据公开来源，未逐项独立复现。
 
-## GPT-Ada 案例（7）
+## GPT-Ada 案例（8）
+
+### 程序化场景
+
+| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
+|---|---|---|---|
+| [雪山镜头背后的三维网格](https://x.com/gdb/status/2136195685477486879) | Greg Brockman / @gdb · X | 作者自述 | [视频](https://x.com/gdb/status/2136195685477486879) |
 
 ### 3D 游戏
 
@@ -28,12 +34,136 @@
 |---|---|---|---|
 | [Character Studio · 毛发湿了怎么甩干](https://x.com/OpenAI/status/2135496302599553261) | OpenAI / @OpenAI · X | 官方展示 | [视频](https://x.com/OpenAI/status/2135496302599553261) · [提示词/过程](https://openai.com/index/next-generation-game-development/) |
 
-## Claude Opus 5.6 案例（83）
+## Claude Opus 5.6 案例（119）
+
+### 3D 网页
+
+| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
+|---|---|---|---|
+| [把 GitHub 仓库种成一棵圣诞树](https://x.com/rhighs_/status/2136426431555219679) | Roberto Montalti / @rhighs_ · Superaligned · X | 作者自述 | [在线作品](https://superaligned.to/xmas/carpentry-liu/awesome-astra-3d) · [视频](https://x.com/rhighs_/status/2136426431555219679) |
+| [骑车穿街，化身鹰俯瞰耶路撒冷](https://x.com/HodTzdaka/status/2136441059643146269) | Hod \| Code2Capital / @HodTzdaka · X | 作者自述 | [视频](https://x.com/HodTzdaka/status/2136441059643146269) |
+| [Fold Town · 翻开书，在海上折一座城](https://x.com/PixiJS/status/2135899952169763082) | PixiJS / @PixiJS · X | 作者自述 | [在线作品](https://goodstuff.pixijs.io/fold-town/) · [视频](https://x.com/PixiJS/status/2135899952169763082) |
+| [一朵睡莲的五种材质](https://github.com/UESTC-NAD/water-lily/blob/83a427222e9614459d90585930b79cd9b8074417/README.md) | UESTC-NAD · GitHub | 作者自述 | [在线作品](https://uestc-nad.github.io/water-lily/) · [源码](https://github.com/UESTC-NAD/water-lily) |
+| [看同一条海边街道，换一双眼睛](https://github.com/abdsaed012/see-through-their-eyes/blob/83cc252abf7915ad5dd1a24d7d8a2e6117ac8636/README.md) | abdsaed012 · GitHub | 作者自述 | [在线作品](https://see-through-their-eyes.vercel.app) · [源码](https://github.com/abdsaed012/see-through-their-eyes) |
+| [行星环下，点一下海面](https://github.com/rlschuller/under-the-rings/blob/6d6b1f1704e5aa60efa102e9c8c332a2aeeecb2d/README.md) | rlschuller · GitHub | 作者自述 | [在线作品](https://rlschuller.github.io/under-the-rings/) · [源码](https://github.com/rlschuller/under-the-rings) |
+
+### 拆解与剖面
+
+| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
+|---|---|---|---|
+| [拆掉擒纵叉，手表能跑多快？](https://x.com/AsumaCodes/status/2136199573991481479) | Asuma / @AsumaCodes · X | 作者自述 | [在线作品](https://watch.asumacodes.xyz/) · [视频](https://x.com/AsumaCodes/status/2136199573991481479) |
+| [在浏览器里组一台发动机](https://github.com/arminkhaleghirod/firing-order-3d/blob/4c6b41a53f6782e14618b1aa64117386f33455db/README.md) | arminkhaleghirod · GitHub | 作者自述 | [在线作品](https://arminkhaleghirod.github.io/firing-order-3d/) · [源码](https://github.com/arminkhaleghirod/firing-order-3d) |
+| [让差分机从图纸上转起来](https://github.com/Entract/babbage-difference-engine/blob/02bce153a6290ff1d937fca4982537186e6a8f59/README.md) | Entract · GitHub | 作者自述 | [在线作品](https://guyentract.com/babbage/) · [源码](https://github.com/Entract/babbage-difference-engine) |
+| [Phantom · 拆开机械翼和胸甲](https://github.com/RayanYousef/phantom-3d-kit/blob/5f7df91a0ef3ae1e8c2a7d6d33b9d614e7a2c332/README.md) | RayanYousef · GitHub | 作者自述 | [在线作品](https://rayanyousef.github.io/phantom-3d-kit/phantom/teardown/phantom-teardown.html) · [源码](https://github.com/RayanYousef/phantom-3d-kit) · [提示词/过程](https://github.com/RayanYousef/phantom-3d-kit/blob/5f7df91a0ef3ae1e8c2a7d6d33b9d614e7a2c332/prompts/phantom-prompt.md) |
+| [拨慢一秒，看清怀表的 118 个零件](https://github.com/r1tvic/calibre-56/blob/e327dec4b53652e95a4fad4cb8d459e15e13262e/README.md) | r1tvic · GitHub | 作者自述 | [在线作品](https://calibre-56.vercel.app) · [源码](https://github.com/r1tvic/calibre-56) |
+| [拆开一台正在运转的 V8 发动机](https://github.com/thom-reilly/opus-demos/blob/5516fcb120f15066a8766c8675d1f32fc1fcddc7/README.md) | thom-reilly · GitHub | 作者自述 | [在线作品](https://tomreilly.dev/v8/) · [源码](https://github.com/thom-reilly/opus-demos) · [提示词/过程](https://github.com/thom-reilly/opus-demos/blob/5516fcb120f15066a8766c8675d1f32fc1fcddc7/README.md#live-v8-engine-prompt) |
+| [通过检查的零件，为什么一装就坏？](https://github.com/aryanvvemuri/cadbench/blob/112d5b2402512ae33ed9a898277fd625f360f716/README.md) | aryanvvemuri · GitHub | 作者自述 | [在线作品](https://aryanvvemuri.github.io/cadbench/) · [源码](https://github.com/aryanvvemuri/cadbench) · [提示词/过程](https://github.com/aryanvvemuri/cadbench/blob/112d5b2402512ae33ed9a898277fd625f360f716/tasks/motor_bracket/prompt.md) |
+| [九缸星形发动机 · 看一根曲轴带动全机](https://github.com/Yusufkuscu/radial-engine-blender/blob/014f01df0f3cad06dc7b08eb68131a32c3e64b27/README.md) | Yusufkuscu · GitHub | 作者自述 | [源码](https://github.com/Yusufkuscu/radial-engine-blender) |
+
+### CAD / Blender
+
+| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
+|---|---|---|---|
+| [从几百个零件拼出三辆拉力赛车](https://github.com/Sunwood-ai-labs/ai-rally-cars-cadquery/blob/15e304c236af9204a2b329c738246f364d154743/README.md) | Sunwood-ai-labs · GitHub | 作者自述 | [在线作品](https://sunwood-ai-labs.github.io/ai-rally-cars-cadquery/) · [源码](https://github.com/Sunwood-ai-labs/ai-rally-cars-cadquery) · [提示词/过程](https://github.com/Sunwood-ai-labs/ai-rally-cars-cadquery/blob/15e304c236af9204a2b329c738246f364d154743/prompts/README.md) |
+| [给触控屏背面做一个无螺丝卡扣壳](https://github.com/jaisor/waveshare-esp32-s3-touch-lcd-1.69-enclosure/blob/b0e5827d100a2bebea5bf99156fe815ec98cfdd2/README.md) | jaisor · GitHub | 作者自述 | [源码](https://github.com/jaisor/waveshare-esp32-s3-touch-lcd-1.69-enclosure) |
+
+### Blender 建模
+
+| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
+|---|---|---|---|
+| [和锦鲤一起游过商店街](https://x.com/teddyaisi/status/2136484059702604142) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2136484059702604142) |
+| [把镜头放到小丑鱼眼前](https://x.com/0xileri/status/2136314743379878343) | ileri 𖣂 / @0xileri · X | 作者自述 | [视频](https://x.com/0xileri/status/2136314743379878343) |
+| [把头发拆成一束束曲线](https://www.bilibili.com/video/BV1oVSaz4EGK/) | 死夢めぐり · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1oVSaz4EGK/) |
+| [六张设定图到可编辑角色](https://github.com/cclodty/blender-anime-reconstruction/blob/3fba90c27006680a3264a9ce228ec0091375dcd7/README.md) | cclodty · GitHub | 作者自述 | [源码](https://github.com/cclodty/blender-anime-reconstruction) |
+| [从博物馆照片到逐节履带](https://github.com/alexeyw/renault-ft-by-code/blob/75876a075ab8611687e3a5c1a8a3933ed62dc14e/README.md) | alexeyw · GitHub | 作者自述 | [源码](https://github.com/alexeyw/renault-ft-by-code) |
+
+### 建筑与室内
+
+| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
+|---|---|---|---|
+| [飘进一艘想象中的登月舱](https://github.com/qmzpalgh/lunar-lander-walkthrough/blob/77538a9d32462ee18dc081454cb1a4adea8b6de0/README.md) | qmzpalgh · GitHub | 作者自述 | [源码](https://github.com/qmzpalgh/lunar-lander-walkthrough) |
+| [同一间客厅，悄悄变了 18 次](https://github.com/arakarefilm/same-room/blob/03555cbe839c7619187e8676350ec384136bbea2/README.md) | arakarefilm · GitHub | 作者自述 | [在线作品](https://arakarefilm.github.io/same-room/) · [源码](https://github.com/arakarefilm/same-room) · [提示词/过程](https://github.com/arakarefilm/same-room/blob/03555cbe839c7619187e8676350ec384136bbea2/PROMPT.md) |
+| [江南老家 · 起身去院里看一眼](https://x.com/GaryAIytb/status/2135698097284194445) | Gary曹淦 / @GaryAIytb · X | 作者自述 | [源码](https://github.com/garycaogan/gary-hometown-3d) · [视频](https://x.com/GaryAIytb/status/2135698097284194445) |
+| [夕暮堂 · 从一张木工图纸走进雨夜](https://github.com/Sam1983Aing/yugure-do/blob/5d4519ce667aa18ae55a6218f7484b1dd2c3867d/README.md) | Sam1983Aing · GitHub | 作者自述 | [在线作品](https://sam1983aing.github.io/yugure-do/) · [源码](https://github.com/Sam1983Aing/yugure-do) |
+| [枫树中庭 · 从玄关走进日式住宅](https://github.com/VSrikanth05/japanese-modern-house/blob/2f8382c02eac6337ae1a1b68999dc8d608ea3246/README.md) | VSrikanth05 · GitHub | 作者自述 | [在线作品](https://vsrikanth05.github.io/japanese-modern-house/) · [源码](https://github.com/VSrikanth05/japanese-modern-house) |
+| [柿子树下 · 从堂屋走进江南小院](https://www.bilibili.com/video/BV1abUDzKEhT/) | Gary曹淦- · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1abUDzKEhT/) |
+
+### 角色与动画
+
+| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
+|---|---|---|---|
+| [《作品第 5.6 号》从角色模型到 134 秒短片](https://www.bilibili.com/video/BV1WQSLz4E8B/) | DICE-LAB-SYX / qwerdvd（授权代投） · Bilibili | 作者自述 | [源码](https://github.com/DICE-LAB-SYX/light-equals-one) · [视频](https://www.bilibili.com/video/BV1WQSLz4E8B/) · [提示词/过程](https://github.com/DICE-LAB-SYX/light-equals-one/blob/d7a46819440d111113e67ef27a5b940fa93bf166/README.md#%E6%8F%90%E7%A4%BA%E8%AF%8D) |
+| [协和逐日，飞进月亮的影子](https://www.bilibili.com/video/BV1paSjzFEY2/) | 邱会作 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1paSjzFEY2/) |
+| [让 34 万个字母长成树针](https://github.com/kemalbuilds/claude-video-christmas-tree/blob/08cbe526f800b55613934a06081fb838fa4b4eca/README.md) | kemalbuilds · GitHub | 作者自述 | [源码](https://github.com/kemalbuilds/claude-video-christmas-tree) |
+| [一只蜜蜂眼里的草地](https://github.com/lihi-askapa/bee-view/blob/a0c3c21e90db27b961fdd68282b79e85e8034322/README.md) | lihi-askapa · GitHub | 作者自述 | [源码](https://github.com/lihi-askapa/bee-view) |
+| [光标每闪一次，房间就换一个世界](https://github.com/kemalbuilds/claude-video-the-cursor/blob/600269aca7ee2f238289bb8176d11da9034998b0/README.md) | kemalbuilds · GitHub | 作者自述 | [源码](https://github.com/kemalbuilds/claude-video-the-cursor) |
+| [雨沟里的纸船和落叶赛跑](https://github.com/CodeAndroid1590/claude-3d-shorts/blob/13f87b1a86db862c5e70e9945bb2c1416885df3c/README.md) | CodeAndroid1590 · GitHub | 作者自述 | [源码](https://github.com/CodeAndroid1590/claude-3d-shorts) |
+| [雨停之后，从台北巷猫的眼睛看出去](https://github.com/ammosu/opus56-alley-cat/blob/31f47f8e2f025fb22a4e1afd26ea25a5c15d6f9d/README.md) | ammosu · GitHub | 作者自述 | [源码](https://github.com/ammosu/opus56-alley-cat) · [提示词/过程](https://github.com/ammosu/opus56-alley-cat/blob/31f47f8e2f025fb22a4e1afd26ea25a5c15d6f9d/PROMPT.md) |
+| [夜班 · 集装箱码头的追逐镜头](https://github.com/serhat961/gece-vardiyasi/blob/bc3193b04deb1cdd3eda79f62baa76d35577cb5c/README.md) | serhat961 · GitHub | 作者自述 | [源码](https://github.com/serhat961/gece-vardiyasi) |
+| [窗霜上的猫爪 · 18 秒圣诞短片](https://github.com/NeuN0mad/snowflake-cat-film/blob/0f7c0ee6341ee58481af9fd6d7f4ced3051110e3/README.md) | NeuN0mad · GitHub | 作者自述 | [源码](https://github.com/NeuN0mad/snowflake-cat-film) |
+| [穿过鱼群的长镜头](https://x.com/higgsfield_ai/status/2135905980731035875) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2135905980731035875) |
+| [贴着地面，跟一只蚂蚁进森林](https://x.com/higgsfield_ai/status/2135855214116983245) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2135855214116983245) |
+| [点下发送键，镜头潜进海底](https://github.com/itsalexm/look-behind-you/blob/3aa0c3b87dc9551e82f09ff9b889b80715358933/README.md) | itsalexm · GitHub | 作者自述 | [源码](https://github.com/itsalexm/look-behind-you) |
+| [小骑士的动作实验 · 模型和动作都写进代码](https://github.com/floooh/llm-knight-test/blob/223cbce57816614e21bd5a332a1dc300636b6aab/README.md) | floooh · GitHub | 作者自述 | [在线作品](https://floooh.github.io/llm-knight-test/) · [源码](https://github.com/floooh/llm-knight-test) |
+| [风浪里的帆船，桌上的一杯咖啡](https://x.com/higgsfield_ai/status/2135886720080187459) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2135886720080187459) |
+| [拱廊里的 450 帧循环](https://x.com/higgsfield_ai/status/2135907058419728445) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2135907058419728445) |
+| [后院奇遇 · 割草机和扫地机器人](https://x.com/higgsfield_ai/status/2135833714773139768) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2135833714773139768) |
+| [雨中追车 · 把摄影机架到车上](https://x.com/mattworkman/status/2135437239286915432) | Matt Workman / @mattworkman · X | 作者自述 | [视频](https://x.com/mattworkman/status/2135437239286915432) |
+| [雨夜里的蜗牛 · 用水滴交代尺度](https://x.com/higgsfield_ai/status/2135491458736263184) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2135491458736263184) |
+| [非凡之爱 · 走过莫比乌斯带的两面](https://www.bilibili.com/video/BV1spUSzHEK6/) | 年轻的小丁丁 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1spUSzHEK6/) · [提示词/过程](https://www.bilibili.com/video/BV1spUSzHEK6/) |
+
+### 程序化场景
+
+| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
+|---|---|---|---|
+| [同一颗星球，五套异世界生成器](https://github.com/liwang2013/pandora/blob/0a1e9b6b86d71b7a9bd063a8e2b00545141f2d3d/README.md) | liwang2013 · GitHub | 作者自述 | [在线作品](https://liwang2013.github.io/pandora/claude-opus-5.6.html) · [源码](https://github.com/liwang2013/pandora) · [提示词/过程](https://github.com/liwang2013/pandora/blob/0a1e9b6b86d71b7a9bd063a8e2b00545141f2d3d/prompt.md) |
+| [小船面前，一堵 1.2 公里高的浪](https://github.com/anstapnever/the-wave/blob/cc9e2f29a1e895c664e43a7ec468fb2f9098cf75/README.md) | anstapnever · GitHub | 作者自述 | [源码](https://github.com/anstapnever/the-wave) · [提示词/过程](https://github.com/anstapnever/the-wave/blob/cc9e2f29a1e895c664e43a7ec468fb2f9098cf75/PROMPT.md) |
+| [看一座城市从白天亮到深夜](https://x.com/higgsfield_ai/status/2136527590374494555) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2136527590374494555) |
+| [霁海都，48 公里见方的程序化城市](https://github.com/plebrother/seikai-megacity/blob/a3983cd44ff91a9e24026ab9aaf6189f37c41bfe/README.md) | plebrother · GitHub | 作者自述 | [源码](https://github.com/plebrother/seikai-megacity) |
+| [让山坡上的草随风倒伏](https://www.bilibili.com/video/BV1usSEzkErz/) | AoRoTher · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1usSEzkErz/) |
+| [走进下雨的韩国小城海原](https://github.com/ouor/korean-abandoned-city/blob/dfbced9397619a97ec5dbcbd59dc1d6037f17c67/README.md) | ouor · GitHub | 作者自述 | [源码](https://github.com/ouor/korean-abandoned-city) |
+| [旧金山下坡，握住车把看日落](https://x.com/higgsfield_ai/status/2136187046423155008) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2136187046423155008) |
+| [阿姆斯特丹运河街，一半成片一半工程](https://x.com/higgsfield_ai/status/2136154728925176296) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2136154728925176296) |
+| [贴近车轮看水雾怎样散开](https://x.com/higgsfield_ai/status/2136197384841408871) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2136197384841408871) |
+| [让体积烟雾也能投下影子](https://x.com/sea3dformat/status/2135841553537232896) | Sunag / @sea3dformat · X | 作者自述 | [视频](https://x.com/sea3dformat/status/2135841553537232896) |
+| [同一辆三轮车，两套渲染，四个世界](https://github.com/qualixar/opus-5.6-rickshaw-film/blob/394102b62f5e381e831807bb625151a48b5d21ed/README.md) | qualixar · GitHub | 作者自述 | [在线作品](https://qualixar.github.io/opus-5.6-rickshaw-film/) · [源码](https://github.com/qualixar/opus-5.6-rickshaw-film) |
+| [一页 HTML 的篝火 · 从旺火到余烬](https://x.com/hajimetwi3/status/2135786588621930927) | ついはじめ \| Hajime Tsui / @hajimetwi3 · X | 作者自述 | [视频](https://x.com/hajimetwi3/status/2135786588621930927) |
+| [EIGENGRAU · 没有固定终点的万花筒](https://github.com/ukslim/eigengrau/blob/2e407479147817c6ec8e9847669ab61a22c0fa01/README.md) | ukslim · GitHub | 作者自述 | [在线作品](https://john.hartnup.uk/eigengrau/) · [源码](https://github.com/ukslim/eigengrau) · [提示词/过程](https://github.com/ukslim/eigengrau/blob/2e407479147817c6ec8e9847669ab61a22c0fa01/README.md) |
+| [峡谷晨雾里升起一群热气球](https://x.com/Krongggggg/status/2135639336997834766) | 크롱 / @Krongggggg · X | 作者自述 | [视频](https://x.com/Krongggggg/status/2135639336997834766) · [提示词/过程](https://x.com/Krongggggg/status/2135639336997834766) |
+| [传送带旁的机械臂](https://www.bilibili.com/video/BV18CU1znEC1/) | Steven-Kerman · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV18CU1znEC1/) |
+
+### 交互与工具
+
+| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
+|---|---|---|---|
+| [沙发搬得进这扇门吗？](https://github.com/emilyduet/will-the-sofa-fit/blob/c65f86daac35855f222686ea8c8f2a36eacd3c32/README.md) | emilyduet · GitHub | 作者自述 | [在线作品](https://emilyduet.github.io/will-the-sofa-fit/) · [源码](https://github.com/emilyduet/will-the-sofa-fit) |
+| [镜头跑得比主角快，怎样找回画面？](https://github.com/nurikw3/kinoform/blob/b3f16dc4ee7cfa9b0421030cddf33a2f4ca8fa53/README.md) | nurikw3 · GitHub | 作者自述 | [在线作品](https://nurikw3.github.io/kinoform/) · [源码](https://github.com/nurikw3/kinoform) |
+| [画一条线，让骨牌奏出旋律](https://github.com/emilyduet/rapier-domino-music/blob/779e6906430016ed38cad8f8bb9c735e5df32ae2/README.md) | emilyduet · GitHub | 作者自述 | [在线作品](https://emilyduet.github.io/rapier-domino-music/) · [源码](https://github.com/emilyduet/rapier-domino-music) · [提示词/过程](https://github.com/emilyduet/rapier-domino-music/blob/779e6906430016ed38cad8f8bb9c735e5df32ae2/prompt.txt) |
+
+### 等距与微缩
+
+| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
+|---|---|---|---|
+| [雨夜书房，窗边有只睡着的猫](https://github.com/emilyduet/rainy-study-room/blob/b99eb8b3ff3dadf99ccddac9b639b286f68dd8a5/README.md) | emilyduet · GitHub | 作者自述 | [在线作品](https://emilyduet.github.io/rainy-study-room/) · [源码](https://github.com/emilyduet/rainy-study-room) |
 
 ### 3D 游戏
 
 | 作品 | 作者 / 来源 | 证据 | 产物与过程 |
 |---|---|---|---|
+| [沿着日落骑过巴黎](https://github.com/linkoinsight/paris-at-sunset/blob/ba66b2da3e3188721f390f3eaf888f85d3384d41/README.md) | linkoinsight · GitHub | 作者自述 | [在线作品](https://linkoinsight.github.io/paris-at-sunset/) · [源码](https://github.com/linkoinsight/paris-at-sunset) · [提示词/过程](https://github.com/linkoinsight/paris-at-sunset/blob/ba66b2da3e3188721f390f3eaf888f85d3384d41/README.md#how-it-was-made) |
+| [《岛影之下》骑车追上一座会走的山](https://github.com/ammosu/opus56-island-shadow/blob/d4e073e8f5fa06a780239d060617d2b1f3c14cd9/README.md) | ammosu · GitHub | 作者自述 | [在线作品](https://ammosu.github.io/opus56-island-shadow/) · [源码](https://github.com/ammosu/opus56-island-shadow) |
+| [《草原骑行》驶向悬在天上的岛](https://github.com/ammosu/opus56-meadow-ride/blob/056c54bf5599cf47440c9b988e902da4b1a4a72f/README.md) | ammosu · GitHub | 作者自述 | [在线作品](https://ammosu.github.io/opus56-meadow-ride/) · [源码](https://github.com/ammosu/opus56-meadow-ride) · [提示词/过程](https://github.com/ammosu/opus56-meadow-ride/blob/056c54bf5599cf47440c9b988e902da4b1a4a72f/PROMPT.md) |
+| [All Clear，雾窗旁的六根信号杆](https://github.com/justinbaffico-svg/all-clear/blob/22e70f5036144516592ab3d177a867a8591cda24/README.md) | Justin Baffico · GitHub | 作者自述 | [在线作品](https://allclear.baffico.me) · [源码](https://github.com/justinbaffico-svg/all-clear) |
+| [从越野摩托的车把看林道](https://x.com/DhruvvSaroha/status/2136524324609892565) | Dhruv Saroha / @DhruvvSaroha · X | 作者自述 | [视频](https://x.com/DhruvvSaroha/status/2136524324609892565) |
+| [保龄球道上怎么有一把椅子？](https://github.com/SuspenseAndSurprise/GutterFunk/blob/290dce852c95a874e205b8dd89051bb951120c1f/README.md) | SuspenseAndSurprise · GitHub | 作者自述 | [在线作品](https://suspenseandsurprise.github.io/GutterFunk/) · [源码](https://github.com/SuspenseAndSurprise/GutterFunk) |
+| [把车开进龙卷风](https://x.com/ektelligence/status/2136556570490343688) | Ekta / @ektelligence · X | 作者自述 | [视频](https://x.com/ektelligence/status/2136556570490343688) |
+| [从路沿滑上栏杆](https://x.com/higgsfield_ai/status/2136478641848463818) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2136478641848463818) |
+| [彩铅画里的机甲能拆楼](https://x.com/vib3coded/status/2136428656994009364) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2136428656994009364) |
+| [从建筑参考图到即时战略基地](https://x.com/os_orabi/status/2136503141419876741) | osama orabi / @os_orabi · X | 作者自述 | [视频](https://x.com/os_orabi/status/2136503141419876741) |
+| [雪橇飞过小镇，给屋顶送礼物](https://x.com/N1njaCodex/status/2136509331747319996) | NinjaCodex / @N1njaCodex · X | 作者自述 | [视频](https://x.com/N1njaCodex/status/2136509331747319996) |
+| [骑自行车逛迷你新加坡](https://github.com/rajivjc/singaride/blob/bfbcfc771ffb820e2f6a103e32fcdded9de9284f/README.md) | Rajiv Cheriyan / rajivjc · GitHub | 作者自述 | [在线作品](https://singaride.com) · [源码](https://github.com/rajivjc/singaride) |
+| [沿着圣诞树一路投篮](https://x.com/databallr/status/2136595520772780383) | databallr / @databallr · X | 作者自述 | [在线作品](https://databallr.com/iso/explore/swish-kringle) · [视频](https://x.com/databallr/status/2136595520772780383) |
+| [Marea，沿海小城的夜间驾驶](https://github.com/naveen672/marea/blob/105a991608c9dbb6b113365107a6b43634e900ab/README.md) | naveen672 · GitHub | 作者自述 | [源码](https://github.com/naveen672/marea) |
 | [代班圣诞老人，点亮 110 户人家](https://github.com/ammosu/opus56-substitute-santa/blob/9083d28b4c20166eab86d176e5d1d95ea13bc975/README.md) | ammosu · GitHub | 作者自述 | [在线作品](https://ammosu.github.io/opus56-substitute-santa/) · [源码](https://github.com/ammosu/opus56-substitute-santa) |
 | [Green Room · 和小狗钻进浪管](https://github.com/RustamAkhmedov/green-room/blob/bf4cb0a843ab406c739ba407a389716f7dc44413/README.md) | RustamAkhmedov · GitHub | 作者自述 | [在线作品](https://rustamakhmedov.github.io/green-room/) · [源码](https://github.com/RustamAkhmedov/green-room) |
 | [Lowrise · 开出租车绕城一圈](https://github.com/ghostsysoutnull/lowrise/blob/f42b2e309fb9dfc2319e0e8a2208953d6c50d79c/README.md) | ghostsysoutnull · GitHub | 作者自述 | [在线作品](https://ghostsysoutnull.github.io/lowrise/play/) · [源码](https://github.com/ghostsysoutnull/lowrise) |
@@ -57,31 +187,12 @@
 | [Farlight · 从驾驶舱看行星与碎石带](https://github.com/zeljkokalezic/farlight/blob/040bd78f592fd4a393b681ee037ca19e8fe78b3b/README.md) | zeljkokalezic · GitHub | 作者自述 | [源码](https://github.com/zeljkokalezic/farlight) · [提示词/过程](https://github.com/zeljkokalezic/farlight/blob/040bd78f592fd4a393b681ee037ca19e8fe78b3b/README.md) |
 | [Skywake · 把联机赛道沉入海底](https://www.bilibili.com/video/BV1ihU1zbEXE/) | usecrayonai · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1ihU1zbEXE/) |
 
-### 建筑与室内
-
-| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
-|---|---|---|---|
-| [同一间客厅，悄悄变了 18 次](https://github.com/arakarefilm/same-room/blob/03555cbe839c7619187e8676350ec384136bbea2/README.md) | arakarefilm · GitHub | 作者自述 | [在线作品](https://arakarefilm.github.io/same-room/) · [源码](https://github.com/arakarefilm/same-room) · [提示词/过程](https://github.com/arakarefilm/same-room/blob/03555cbe839c7619187e8676350ec384136bbea2/PROMPT.md) |
-| [江南老家 · 起身去院里看一眼](https://x.com/GaryAIytb/status/2135698097284194445) | Gary曹淦 / @GaryAIytb · X | 作者自述 | [源码](https://github.com/garycaogan/gary-hometown-3d) · [视频](https://x.com/GaryAIytb/status/2135698097284194445) |
-| [夕暮堂 · 从一张木工图纸走进雨夜](https://github.com/Sam1983Aing/yugure-do/blob/5d4519ce667aa18ae55a6218f7484b1dd2c3867d/README.md) | Sam1983Aing · GitHub | 作者自述 | [在线作品](https://sam1983aing.github.io/yugure-do/) · [源码](https://github.com/Sam1983Aing/yugure-do) |
-| [枫树中庭 · 从玄关走进日式住宅](https://github.com/VSrikanth05/japanese-modern-house/blob/2f8382c02eac6337ae1a1b68999dc8d608ea3246/README.md) | VSrikanth05 · GitHub | 作者自述 | [在线作品](https://vsrikanth05.github.io/japanese-modern-house/) · [源码](https://github.com/VSrikanth05/japanese-modern-house) |
-| [柿子树下 · 从堂屋走进江南小院](https://www.bilibili.com/video/BV1abUDzKEhT/) | Gary曹淦- · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1abUDzKEhT/) |
-
-### 拆解与剖面
-
-| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
-|---|---|---|---|
-| [让差分机从图纸上转起来](https://github.com/Entract/babbage-difference-engine/blob/02bce153a6290ff1d937fca4982537186e6a8f59/README.md) | Entract · GitHub | 作者自述 | [在线作品](https://guyentract.com/babbage/) · [源码](https://github.com/Entract/babbage-difference-engine) |
-| [Phantom · 拆开机械翼和胸甲](https://github.com/RayanYousef/phantom-3d-kit/blob/5f7df91a0ef3ae1e8c2a7d6d33b9d614e7a2c332/README.md) | RayanYousef · GitHub | 作者自述 | [在线作品](https://rayanyousef.github.io/phantom-3d-kit/phantom/teardown/phantom-teardown.html) · [源码](https://github.com/RayanYousef/phantom-3d-kit) · [提示词/过程](https://github.com/RayanYousef/phantom-3d-kit/blob/5f7df91a0ef3ae1e8c2a7d6d33b9d614e7a2c332/prompts/phantom-prompt.md) |
-| [拨慢一秒，看清怀表的 118 个零件](https://github.com/r1tvic/calibre-56/blob/e327dec4b53652e95a4fad4cb8d459e15e13262e/README.md) | r1tvic · GitHub | 作者自述 | [在线作品](https://calibre-56.vercel.app) · [源码](https://github.com/r1tvic/calibre-56) |
-| [拆开一台正在运转的 V8 发动机](https://github.com/thom-reilly/opus-demos/blob/5516fcb120f15066a8766c8675d1f32fc1fcddc7/README.md) | thom-reilly · GitHub | 作者自述 | [在线作品](https://tomreilly.dev/v8/) · [源码](https://github.com/thom-reilly/opus-demos) · [提示词/过程](https://github.com/thom-reilly/opus-demos/blob/5516fcb120f15066a8766c8675d1f32fc1fcddc7/README.md#live-v8-engine-prompt) |
-| [通过检查的零件，为什么一装就坏？](https://github.com/aryanvvemuri/cadbench/blob/112d5b2402512ae33ed9a898277fd625f360f716/README.md) | aryanvvemuri · GitHub | 作者自述 | [在线作品](https://aryanvvemuri.github.io/cadbench/) · [源码](https://github.com/aryanvvemuri/cadbench) · [提示词/过程](https://github.com/aryanvvemuri/cadbench/blob/112d5b2402512ae33ed9a898277fd625f360f716/tasks/motor_bracket/prompt.md) |
-| [九缸星形发动机 · 看一根曲轴带动全机](https://github.com/Yusufkuscu/radial-engine-blender/blob/014f01df0f3cad06dc7b08eb68131a32c3e64b27/README.md) | Yusufkuscu · GitHub | 作者自述 | [源码](https://github.com/Yusufkuscu/radial-engine-blender) |
-
 ### 建筑可视化
 
 | 作品 | 作者 / 来源 | 证据 | 产物与过程 |
 |---|---|---|---|
+| [傍晚走进芒格洛尔的一片街区](https://github.com/mazinxperia/Mangalore-Simulator/blob/8d070b00855bb1ff26963ffb7b53797245d10715/README.md) | mazinxperia · GitHub | 作者自述 | [源码](https://github.com/mazinxperia/Mangalore-Simulator) |
+| [一米一个方块，重建曼哈顿](https://github.com/malcolmrojensen-design/manhattan-1to1/blob/dace66e8ee04ad33f482ba7e3ac02f0be6425ca3/README.md) | malcolmrojensen-design · GitHub | 作者自述 | [源码](https://github.com/malcolmrojensen-design/manhattan-1to1) · [提示词/过程](https://github.com/malcolmrojensen-design/manhattan-1to1/blob/dace66e8ee04ad33f482ba7e3ac02f0be6425ca3/README.md#the-prompt) |
 | [跟一头醒狮逛广州](https://www.bilibili.com/video/BV1A5SbzcE11/) | 一麟读书官方版频道 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1A5SbzcE11/) |
 | [两分钟看巴黎圣母院的脚手架搭起又拆下](https://x.com/higgsfield_ai/status/2136191098460528717) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2136191098460528717) |
 | [穿过里斯本的拱门走向河边](https://x.com/R1C4RD098/status/2136041317666808226) | RICARD0 / @R1C4RD098 · X | 作者自述 | [在线作品](https://lisboa-walk-production.up.railway.app/) · [源码](https://github.com/ricardosilva1998/lisboa-walk) · [视频](https://x.com/R1C4RD098/status/2136041317666808226) |
@@ -90,57 +201,16 @@
 | [雨夜利兹 · 橱窗和湿路面的倒影](https://github.com/Sachin-1712/leeds-nightly/blob/b4ca7b68dc11a87c991daaad0404defcc6b67ad0/README.md) | Sachin-1712 · GitHub | 作者自述 | [在线作品](https://briggate.vercel.app) · [源码](https://github.com/Sachin-1712/leeds-nightly) |
 | [奥林匹斯山下 · 八千八百人的黄昏](https://github.com/BadenX/city-under-olympus/blob/aca49bc2424e5f73da64fc1bfd005063a9681fc4/README.md) | BadenX · GitHub | 作者自述 | [源码](https://github.com/BadenX/city-under-olympus) |
 
-### 程序化场景
+### 科学与教育
 
 | 作品 | 作者 / 来源 | 证据 | 产物与过程 |
 |---|---|---|---|
-| [旧金山下坡，握住车把看日落](https://x.com/higgsfield_ai/status/2136187046423155008) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2136187046423155008) |
-| [阿姆斯特丹运河街，一半成片一半工程](https://x.com/higgsfield_ai/status/2136154728925176296) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2136154728925176296) |
-| [贴近车轮看水雾怎样散开](https://x.com/higgsfield_ai/status/2136197384841408871) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2136197384841408871) |
-| [让体积烟雾也能投下影子](https://x.com/sea3dformat/status/2135841553537232896) | Sunag / @sea3dformat · X | 作者自述 | [视频](https://x.com/sea3dformat/status/2135841553537232896) |
-| [同一辆三轮车，两套渲染，四个世界](https://github.com/qualixar/opus-5.6-rickshaw-film/blob/394102b62f5e381e831807bb625151a48b5d21ed/README.md) | qualixar · GitHub | 作者自述 | [在线作品](https://qualixar.github.io/opus-5.6-rickshaw-film/) · [源码](https://github.com/qualixar/opus-5.6-rickshaw-film) |
-| [一页 HTML 的篝火 · 从旺火到余烬](https://x.com/hajimetwi3/status/2135786588621930927) | ついはじめ \| Hajime Tsui / @hajimetwi3 · X | 作者自述 | [视频](https://x.com/hajimetwi3/status/2135786588621930927) |
-| [EIGENGRAU · 没有固定终点的万花筒](https://github.com/ukslim/eigengrau/blob/2e407479147817c6ec8e9847669ab61a22c0fa01/README.md) | ukslim · GitHub | 作者自述 | [在线作品](https://john.hartnup.uk/eigengrau/) · [源码](https://github.com/ukslim/eigengrau) · [提示词/过程](https://github.com/ukslim/eigengrau/blob/2e407479147817c6ec8e9847669ab61a22c0fa01/README.md) |
-| [峡谷晨雾里升起一群热气球](https://x.com/Krongggggg/status/2135639336997834766) | 크롱 / @Krongggggg · X | 作者自述 | [视频](https://x.com/Krongggggg/status/2135639336997834766) · [提示词/过程](https://x.com/Krongggggg/status/2135639336997834766) |
-| [传送带旁的机械臂](https://www.bilibili.com/video/BV18CU1znEC1/) | Steven-Kerman · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV18CU1znEC1/) |
-
-### 角色与动画
-
-| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
-|---|---|---|---|
-| [一只蜜蜂眼里的草地](https://github.com/lihi-askapa/bee-view/blob/a0c3c21e90db27b961fdd68282b79e85e8034322/README.md) | lihi-askapa · GitHub | 作者自述 | [源码](https://github.com/lihi-askapa/bee-view) |
-| [光标每闪一次，房间就换一个世界](https://github.com/kemalbuilds/claude-video-the-cursor/blob/600269aca7ee2f238289bb8176d11da9034998b0/README.md) | kemalbuilds · GitHub | 作者自述 | [源码](https://github.com/kemalbuilds/claude-video-the-cursor) |
-| [雨沟里的纸船和落叶赛跑](https://github.com/CodeAndroid1590/claude-3d-shorts/blob/13f87b1a86db862c5e70e9945bb2c1416885df3c/README.md) | CodeAndroid1590 · GitHub | 作者自述 | [源码](https://github.com/CodeAndroid1590/claude-3d-shorts) |
-| [雨停之后，从台北巷猫的眼睛看出去](https://github.com/ammosu/opus56-alley-cat/blob/31f47f8e2f025fb22a4e1afd26ea25a5c15d6f9d/README.md) | ammosu · GitHub | 作者自述 | [源码](https://github.com/ammosu/opus56-alley-cat) · [提示词/过程](https://github.com/ammosu/opus56-alley-cat/blob/31f47f8e2f025fb22a4e1afd26ea25a5c15d6f9d/PROMPT.md) |
-| [夜班 · 集装箱码头的追逐镜头](https://github.com/serhat961/gece-vardiyasi/blob/bc3193b04deb1cdd3eda79f62baa76d35577cb5c/README.md) | serhat961 · GitHub | 作者自述 | [源码](https://github.com/serhat961/gece-vardiyasi) |
-| [窗霜上的猫爪 · 18 秒圣诞短片](https://github.com/NeuN0mad/snowflake-cat-film/blob/0f7c0ee6341ee58481af9fd6d7f4ced3051110e3/README.md) | NeuN0mad · GitHub | 作者自述 | [源码](https://github.com/NeuN0mad/snowflake-cat-film) |
-| [穿过鱼群的长镜头](https://x.com/higgsfield_ai/status/2135905980731035875) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2135905980731035875) |
-| [贴着地面，跟一只蚂蚁进森林](https://x.com/higgsfield_ai/status/2135855214116983245) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2135855214116983245) |
-| [点下发送键，镜头潜进海底](https://github.com/itsalexm/look-behind-you/blob/3aa0c3b87dc9551e82f09ff9b889b80715358933/README.md) | itsalexm · GitHub | 作者自述 | [源码](https://github.com/itsalexm/look-behind-you) |
-| [小骑士的动作实验 · 模型和动作都写进代码](https://github.com/floooh/llm-knight-test/blob/223cbce57816614e21bd5a332a1dc300636b6aab/README.md) | floooh · GitHub | 作者自述 | [在线作品](https://floooh.github.io/llm-knight-test/) · [源码](https://github.com/floooh/llm-knight-test) |
-| [风浪里的帆船，桌上的一杯咖啡](https://x.com/higgsfield_ai/status/2135886720080187459) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2135886720080187459) |
-| [拱廊里的 450 帧循环](https://x.com/higgsfield_ai/status/2135907058419728445) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2135907058419728445) |
-| [后院奇遇 · 割草机和扫地机器人](https://x.com/higgsfield_ai/status/2135833714773139768) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2135833714773139768) |
-| [雨中追车 · 把摄影机架到车上](https://x.com/mattworkman/status/2135437239286915432) | Matt Workman / @mattworkman · X | 作者自述 | [视频](https://x.com/mattworkman/status/2135437239286915432) |
-| [雨夜里的蜗牛 · 用水滴交代尺度](https://x.com/higgsfield_ai/status/2135491458736263184) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2135491458736263184) |
-| [非凡之爱 · 走过莫比乌斯带的两面](https://www.bilibili.com/video/BV1spUSzHEK6/) | 年轻的小丁丁 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1spUSzHEK6/) · [提示词/过程](https://www.bilibili.com/video/BV1spUSzHEK6/) |
-
-### Blender 建模
-
-| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
-|---|---|---|---|
-| [把头发拆成一束束曲线](https://www.bilibili.com/video/BV1oVSaz4EGK/) | 死夢めぐり · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1oVSaz4EGK/) |
-| [六张设定图到可编辑角色](https://github.com/cclodty/blender-anime-reconstruction/blob/3fba90c27006680a3264a9ce228ec0091375dcd7/README.md) | cclodty · GitHub | 作者自述 | [源码](https://github.com/cclodty/blender-anime-reconstruction) |
-| [从博物馆照片到逐节履带](https://github.com/alexeyw/renault-ft-by-code/blob/75876a075ab8611687e3a5c1a8a3933ed62dc14e/README.md) | alexeyw · GitHub | 作者自述 | [源码](https://github.com/alexeyw/renault-ft-by-code) |
-
-### 3D 网页
-
-| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
-|---|---|---|---|
-| [Fold Town · 翻开书，在海上折一座城](https://x.com/PixiJS/status/2135899952169763082) | PixiJS / @PixiJS · X | 作者自述 | [在线作品](https://goodstuff.pixijs.io/fold-town/) · [视频](https://x.com/PixiJS/status/2135899952169763082) |
-| [一朵睡莲的五种材质](https://github.com/UESTC-NAD/water-lily/blob/83a427222e9614459d90585930b79cd9b8074417/README.md) | UESTC-NAD · GitHub | 作者自述 | [在线作品](https://uestc-nad.github.io/water-lily/) · [源码](https://github.com/UESTC-NAD/water-lily) |
-| [看同一条海边街道，换一双眼睛](https://github.com/abdsaed012/see-through-their-eyes/blob/83cc252abf7915ad5dd1a24d7d8a2e6117ac8636/README.md) | abdsaed012 · GitHub | 作者自述 | [在线作品](https://see-through-their-eyes.vercel.app) · [源码](https://github.com/abdsaed012/see-through-their-eyes) |
-| [行星环下，点一下海面](https://github.com/rlschuller/under-the-rings/blob/6d6b1f1704e5aa60efa102e9c8c332a2aeeecb2d/README.md) | rlschuller · GitHub | 作者自述 | [在线作品](https://rlschuller.github.io/under-the-rings/) · [源码](https://github.com/rlschuller/under-the-rings) |
+| [为了飞得更远，先扔一万架纸飞机](https://github.com/iKnow24/paper-airplanes/blob/811e5b5553635d8972aefc1d590fe69805f560d0/README.md) | Sharan Santharam / iKnow24 · GitHub | 作者自述 | [源码](https://github.com/iKnow24/paper-airplanes) |
+| [进化模拟里长出的长腿动物](https://github.com/Yusufkuscu/nobody-designed-this-animal/blob/93c92d679f66b1bcdcd7bd949ff8e4b6159a49af/README.md) | Yusufkuscu · GitHub | 作者自述 | [源码](https://github.com/Yusufkuscu/nobody-designed-this-animal) · [提示词/过程](https://github.com/Yusufkuscu/nobody-designed-this-animal/blob/93c92d679f66b1bcdcd7bd949ff8e4b6159a49af/PROMPT.md) |
+| [不看盒子，只靠力矩能猜出杯子吗？](https://github.com/TheUndercover01/blind-box-robot/blob/39244295df0a714f3ba031d6c76ffcc019efc8a6/README.md) | TheUndercover01 · GitHub | 作者自述 | [源码](https://github.com/TheUndercover01/blind-box-robot) · [提示词/过程](https://github.com/TheUndercover01/blind-box-robot/blob/39244295df0a714f3ba031d6c76ffcc019efc8a6/experiment/rig/brief.md) |
+| [从一颗质子拉远到宇宙网](https://x.com/higgsfield_ai/status/2135860380081529008) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2135860380081529008) |
+| [如果湖边的天空被黑洞占满](https://github.com/MrFruitDude/ton618-from-earth/blob/9c64fdcb961dd1c13d4df129072ca046716b8586/README.md) | MrFruitDude · GitHub | 作者自述 | [在线作品](https://mrfruitdude.github.io/ton618-from-earth/) · [源码](https://github.com/MrFruitDude/ton618-from-earth) · [提示词/过程](https://github.com/MrFruitDude/ton618-from-earth/blob/9c64fdcb961dd1c13d4df129072ca046716b8586/README.md) |
+| [把蟹状星云的膨胀倒放到 1054 年](https://github.com/astronomer-alkor/crab-nebula/blob/7816068f496d02df0cce0946df64d2d8c1791b4e/README.md) | astronomer-alkor · GitHub | 作者自述 | [在线作品](https://astronomer-alkor.github.io/crab-nebula/) · [源码](https://github.com/astronomer-alkor/crab-nebula) |
 
 ### 产品与角色
 
@@ -149,29 +219,6 @@
 | [从方块到车漆，一辆轿车的四个阶段](https://github.com/M1loexe/blind-build/blob/6918e644f1119d2e1ee180f0124df9ec8d05125a/README.md) | M1loexe · GitHub | 作者自述 | [源码](https://github.com/M1loexe/blind-build) · [提示词/过程](https://github.com/M1loexe/blind-build/blob/6918e644f1119d2e1ee180f0124df9ec8d05125a/prompts/1-eyes.md) |
 | [从灰模到上色 · 一束束搭出角色头发](https://www.bilibili.com/video/BV1JiUQznEfd/) | 克神开播啦 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1JiUQznEfd/) |
 | [跑车发布会 · 用一条轮廓光开场](https://www.bilibili.com/video/BV1qvUSzGExi/) | 甲维斯C · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1qvUSzGExi/) |
-
-### 科学与教育
-
-| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
-|---|---|---|---|
-| [进化模拟里长出的长腿动物](https://github.com/Yusufkuscu/nobody-designed-this-animal/blob/93c92d679f66b1bcdcd7bd949ff8e4b6159a49af/README.md) | Yusufkuscu · GitHub | 作者自述 | [源码](https://github.com/Yusufkuscu/nobody-designed-this-animal) · [提示词/过程](https://github.com/Yusufkuscu/nobody-designed-this-animal/blob/93c92d679f66b1bcdcd7bd949ff8e4b6159a49af/PROMPT.md) |
-| [不看盒子，只靠力矩能猜出杯子吗？](https://github.com/TheUndercover01/blind-box-robot/blob/39244295df0a714f3ba031d6c76ffcc019efc8a6/README.md) | TheUndercover01 · GitHub | 作者自述 | [源码](https://github.com/TheUndercover01/blind-box-robot) · [提示词/过程](https://github.com/TheUndercover01/blind-box-robot/blob/39244295df0a714f3ba031d6c76ffcc019efc8a6/experiment/rig/brief.md) |
-| [从一颗质子拉远到宇宙网](https://x.com/higgsfield_ai/status/2135860380081529008) | Higgsfield AI 🧩 / @higgsfield_ai · X | 作者自述 | [视频](https://x.com/higgsfield_ai/status/2135860380081529008) |
-| [如果湖边的天空被黑洞占满](https://github.com/MrFruitDude/ton618-from-earth/blob/9c64fdcb961dd1c13d4df129072ca046716b8586/README.md) | MrFruitDude · GitHub | 作者自述 | [在线作品](https://mrfruitdude.github.io/ton618-from-earth/) · [源码](https://github.com/MrFruitDude/ton618-from-earth) · [提示词/过程](https://github.com/MrFruitDude/ton618-from-earth/blob/9c64fdcb961dd1c13d4df129072ca046716b8586/README.md) |
-| [把蟹状星云的膨胀倒放到 1054 年](https://github.com/astronomer-alkor/crab-nebula/blob/7816068f496d02df0cce0946df64d2d8c1791b4e/README.md) | astronomer-alkor · GitHub | 作者自述 | [在线作品](https://astronomer-alkor.github.io/crab-nebula/) · [源码](https://github.com/astronomer-alkor/crab-nebula) |
-
-### 交互与工具
-
-| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
-|---|---|---|---|
-| [镜头跑得比主角快，怎样找回画面？](https://github.com/nurikw3/kinoform/blob/b3f16dc4ee7cfa9b0421030cddf33a2f4ca8fa53/README.md) | nurikw3 · GitHub | 作者自述 | [在线作品](https://nurikw3.github.io/kinoform/) · [源码](https://github.com/nurikw3/kinoform) |
-| [画一条线，让骨牌奏出旋律](https://github.com/emilyduet/rapier-domino-music/blob/779e6906430016ed38cad8f8bb9c735e5df32ae2/README.md) | emilyduet · GitHub | 作者自述 | [在线作品](https://emilyduet.github.io/rapier-domino-music/) · [源码](https://github.com/emilyduet/rapier-domino-music) · [提示词/过程](https://github.com/emilyduet/rapier-domino-music/blob/779e6906430016ed38cad8f8bb9c735e5df32ae2/prompt.txt) |
-
-### CAD / Blender
-
-| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
-|---|---|---|---|
-| [给触控屏背面做一个无螺丝卡扣壳](https://github.com/jaisor/waveshare-esp32-s3-touch-lcd-1.69-enclosure/blob/b0e5827d100a2bebea5bf99156fe815ec98cfdd2/README.md) | jaisor · GitHub | 作者自述 | [源码](https://github.com/jaisor/waveshare-esp32-s3-touch-lcd-1.69-enclosure) |
 
 ## Claude Sonnet 5.6 案例（5）
 
@@ -190,13 +237,429 @@
 |---|---|---|---|
 | [同一道圣诞树题，比较树冠和星光](https://x.com/SAN_AI_FACTS/status/2136178665520263269) | şan / @SAN_AI_FACTS · X | 作者自述 | [视频](https://x.com/SAN_AI_FACTS/status/2136178665520263269) · [提示词/过程](https://x.com/SAN_AI_FACTS/status/2136178665520263269) |
 
-## GPT-6 系列 Astra 案例（1145）
+## GPT-6 系列 Astra 案例（1171）
+
+### 3D 网页
+
+| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
+|---|---|---|---|
+| [瓶中风暴，同一道题造十艘船](https://github.com/liwang2013/ship-in-a-bottle/blob/e2f78bea1a7a07f1fbbcca2e34c430f81daf7946/README.md) | liwang2013 · GitHub | 作者自述 | [在线作品](https://liwang2013.github.io/ship-in-a-bottle/gpt-6.3-astra.html) · [源码](https://github.com/liwang2013/ship-in-a-bottle) · [提示词/过程](https://github.com/liwang2013/ship-in-a-bottle/blob/e2f78bea1a7a07f1fbbcca2e34c430f81daf7946/prompt.md) |
+| [同一场雪，三封能打开的圣诞贺卡](https://github.com/freeman5860/Christmas2026/blob/6ca126690e26d2e3c8b1de081ed13548f6a89dc3/README.md) | freeman5860 · GitHub | 作者自述 | [在线作品](https://freeman5860.github.io/Christmas2026/gpt/) · [源码](https://github.com/freeman5860/Christmas2026) |
+| [从蜂鸟到蚂蚁，换个身高看同一座花园](https://github.com/AlanJLJ2202/world_within/blob/fb5e36e294fce8b6bcca9d858a90457d775791dc/README.md) | Alan J. López Jacinto / AlanJLJ2202 · GitHub | 作者自述 | [在线作品](https://alanjlj2202.github.io/world_within/) · [源码](https://github.com/AlanJLJ2202/world_within) |
+| [拨开 6,144 只椋鸟，光从鸟群中穿过](https://github.com/will-decker/a-hole-in-the-sun/blob/079efbda75a52514aa3cff4aeee85cd2c7c3936c/README.md) | Will Decker / will-decker · GitHub | 作者自述 | [在线作品](https://a-hole-in-the-sun.vercel.app/) · [源码](https://github.com/will-decker/a-hole-in-the-sun) |
+| [下潜四千米，在舷窗外点亮水母](https://x.com/superalesha/status/2134822690771075421) | Alexey Fateev / @superalesha · X | 作者自述 | [在线作品](https://bench-portal.pages.dev/games/bioluminescent-abyss-bathysphere/) · [视频](https://x.com/superalesha/status/2134822690771075421) |
+| [Undertow，一架记得上个乐句的钢琴](https://github.com/thatsavant/undertow-piano/blob/708f632d8d14e21eb1c325bc4c50eccc7c110720/README.md) | thatsavant · GitHub | 作者自述 | [在线作品](https://undertow-piano.vercel.app/) · [源码](https://github.com/thatsavant/undertow-piano) |
+| [水漫大教堂，烛火熄灭后看倒影](https://x.com/askKlaus/status/2134611629635485878) | Klaus / @askKlaus · X | 作者自述 | [视频](https://x.com/askKlaus/status/2134611629635485878) |
+| [墙毯翻面，客厅里长出一座分形城](https://x.com/superalesha/status/2134489159956124086) | Alexey Fateev / @superalesha · X | 作者自述 | [在线作品](https://bench-portal.pages.dev/games/astra-08-carpet-underside/) · [视频](https://x.com/superalesha/status/2134489159956124086) |
+| [彩窗把光投在大理石和水面上](https://x.com/neviannn/status/2134343726776430864) | nevian / @neviannn · X | 作者自述 | [视频](https://x.com/neviannn/status/2134343726776430864) |
+| [1994 年的午夜剪辑台，六台显像管同时亮起](https://x.com/superalesha/status/2134464253281321205) | Alexey Fateev / @superalesha · X | 作者自述 | [在线作品](https://bench-portal.pages.dev/games/vhs-crt-arcade-corner-90s/) · [视频](https://x.com/superalesha/status/2134464253281321205) |
+| [一页 HTML 里的丛林汽船，白天开到夜里](https://x.com/srikanthvaluri/status/2134357542860149005) | Sree / @srikanthvaluri · X | 作者自述 | [视频](https://x.com/srikanthvaluri/status/2134357542860149005) |
+| [水族箱里开跑车，隔着隧道看鱼群](https://x.com/pr0mptcat/status/2134411069082964276) | PromptCat / @pr0mptcat · X | 作者自述 | [视频](https://x.com/pr0mptcat/status/2134411069082964276) |
+| [云端之城，从飞艇港望向星轨钟楼](https://github.com/LakenYao/cloud-city-3d-benchmark/blob/677e55f6bd0469934964f9fce699460f94182e9a/README.md) | LakenYao · GitHub | 作者自述 | [在线作品](https://lakenyao.github.io/cloud-city-3d-benchmark/) · [源码](https://github.com/LakenYao/cloud-city-3d-benchmark) · [提示词/过程](https://github.com/LakenYao/cloud-city-3d-benchmark/blob/677e55f6bd0469934964f9fce699460f94182e9a/PROMPT.md) |
+| [雨落牢狱，从水渠走到浮空城的琴声里](https://www.bilibili.com/video/BV1mQUVzREqQ/) | Ogiso幻月 · Bilibili | 作者自述 | [在线作品](https://zippy-island-t4kj.here.now/) · [视频](https://www.bilibili.com/video/BV1mQUVzREqQ/) |
+| [酒标上的葡萄园，滚动后成了山坡](https://github.com/Sam1983Aing/clos-ardelle/blob/b9889835b2b5e85784e953df69b0a319048e4f6e/README.md) | Sam1983Aing · GitHub | 作者自述 | [在线作品](https://sam1983aing.github.io/clos-ardelle/) · [源码](https://github.com/Sam1983Aing/clos-ardelle) · [提示词/过程](https://github.com/Sam1983Aing/clos-ardelle/blob/b9889835b2b5e85784e953df69b0a319048e4f6e/starter-prompt.md) |
+| [Tailfin，风暴里的驾驶舱](https://x.com/gofelixpy/status/2134137455490351269) | Felix Yang / @gofelixpy · X | 作者自述 | [视频](https://x.com/gofelixpy/status/2134137455490351269) |
+| [把一架三角钢琴放到水下洞穴](https://x.com/superalesha/status/2134098361578090581) | Alexey Fateev / @superalesha · X | 作者自述 | [视频](https://x.com/superalesha/status/2134098361578090581) |
+| [从喷泉到发光巨树，逛一座奇幻主题乐园](https://x.com/MengTo/status/2133606403705393402) | Meng To / @MengTo · X | 作者自述 | [视频](https://x.com/MengTo/status/2133606403705393402) |
+| [从俯瞰地图走进雾里的库多瓦](https://github.com/bkotrys/advent-of-slop-16-interactive-map/blob/8e2908e3be7f5aeffeb246fcb6265be07ca65d18/README.md) | bkotrys · GitHub | 作者自述 | [在线作品](https://bkotrys.github.io/advent-of-slop-16-interactive-map/) · [源码](https://github.com/bkotrys/advent-of-slop-16-interactive-map) · [提示词/过程](https://github.com/bkotrys/advent-of-slop-16-interactive-map/blob/8e2908e3be7f5aeffeb246fcb6265be07ca65d18/artwork.txt) |
+| [江枫夜渡，乘船赴一场茶叙](https://github.com/jeffslowisfast-tech/jiangfeng-night-ferry/blob/8daba09500bc337918dd69a37e9fc92ca1efb9ee/README.md) | 胡江枫 / Jeff Hu · GitHub | 作者自述 | [源码](https://github.com/jeffslowisfast-tech/jiangfeng-night-ferry) |
+| [雨滴从 Exuvia 的玻璃按钮滑落](https://x.com/MengTo/status/2129137723466539450) | Meng To / @MengTo · X | 作者自述 | [视频](https://x.com/MengTo/status/2129137723466539450) · [提示词/过程](https://github.com/MengTo/Skills#exuvia-interaction-skills) |
+| [Felix 的三维工作室：能拿起相机和打开电脑](https://x.com/gofelixpy/status/2126133038300238290) | Felix Yang / @gofelixpy · X | 作者自述 | [在线作品](https://felixpy.com/) · [视频](https://x.com/gofelixpy/status/2126133038300238290) |
+| [VIBEVILLE 海边小镇：开源复刻与昼夜切换](https://www.bilibili.com/video/BV1Pq1tzDEaS/) | MakerJackie · Bilibili | 作者自述 | [在线作品](https://vibeville.ynot.games/) · [源码](https://github.com/makerjackie/vibeville-remake) · [视频](https://www.bilibili.com/video/BV1Pq1tzDEaS/) · [提示词/过程](https://github.com/makerjackie/vibeville-remake) |
+| [Cloud Pass：骑摩托穿过云间山道](https://x.com/MengTo/status/2125995984400654658) | Meng To / @MengTo · X | 作者自述 | [在线作品](https://threeui.com/cloud-pass) · [源码](https://github.com/MengTo/Skills/tree/main/agent-skills/3d/endless-riding-parallax) · [视频](https://x.com/MengTo/status/2125995984400654658) |
+| [Saltmere：把潮汐和海岸做成互动界面](https://x.com/MengTo/status/2125125308991090749) | Meng To / @MengTo · X | 作者自述 | [在线作品](https://threeui.com/saltmere) · [视频](https://x.com/MengTo/status/2125125308991090749) |
+| [掌机同题对比：三套机壳与屏幕游戏](https://x.com/aijoey/status/2124853490165960815) | Joey / @aijoey · X | 作者自述 | [视频](https://x.com/aijoey/status/2124853490165960815) · [提示词/过程](https://x.com/aijoey/status/2124853490165960815) |
+| [Studio Glass：一张能调光的书桌](https://x.com/MengTo/status/2124431846859813234) | Meng To / @MengTo · X | 作者自述 | [在线作品](https://threeui.com/studio-glass) · [视频](https://x.com/MengTo/status/2124431846859813234) |
+| [Brain Jelly 会回弹的果冻脑](https://x.com/vib3coded/status/2116632234916749597) | Vib3Coded / @vib3coded · X | 作者自述 | [在线作品](https://brain-jelly.vercel.app/) · [视频](https://x.com/vib3coded/status/2116632234916749597) · [提示词/过程](https://x.com/vib3coded/status/2116632336494190710) |
+| [同一句话，两座锦鲤池：Astra 与 Opus 对照](https://x.com/keydol123/status/2111817735181332826) | Harry Jackson / @keydol123 · X | 作者自述 | [视频](https://x.com/keydol123/status/2111817735181332826) · [提示词/过程](https://x.com/keydol123/status/2111817735181332826) |
+| [Object Lab：十五个滚动驱动三维故事](https://github.com/SafaElmali/interactive-3d-lab) | SafaElmali · GitHub | 作者自述 | [在线作品](https://object-lab-3d.netlify.app) · [源码](https://github.com/SafaElmali/interactive-3d-lab) |
+
+### 角色与动画
+
+| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
+|---|---|---|---|
+| [《下行优先》舰队起飞前的最后一班电梯](https://www.bilibili.com/video/BV1R2SjzUERR/) | AngusPhotograph · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1R2SjzUERR/) · [提示词/过程](https://www.bilibili.com/video/BV1R2SjzUERR/) |
+| [当浦东机场变成一台巨型机甲](https://www.bilibili.com/video/BV12US7zTEBo/) | 碳基生物退役指南 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV12US7zTEBo/) |
+| [洛杉矶日落追车，上下两条赛道](https://x.com/nyn531/status/2136285784617701554) | Yinan (Steven) Na / @nyn531 · X | 作者自述 | [视频](https://x.com/nyn531/status/2136285784617701554) |
+| [四国水族馆，抬头看鱼群穿过光束](https://www.bilibili.com/video/BV1RVS8zUEe4/) | ShIrOsEcho · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1RVS8zUEe4/) |
+| [瀑布与空中楼阁 · 一万五千帧的旅程](https://www.bilibili.com/video/BV1uiSszbEfw/) | 岩岩不会微分几何 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1uiSszbEfw/) |
+| [钟楼倾覆 · 从逃生镜头回看 UE5 特效](https://www.bilibili.com/video/BV1sNUXz8E9m/) | 汤姆拍个片 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1sNUXz8E9m/) |
+| [海边的合影 · 小鸟按下快门前](https://www.bilibili.com/video/BV1DQUSzhEtX/) | 念头编译中 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1DQUSzhEtX/) |
+| [鲨鱼帽下的小肥鱼，从头部布线到抬手跳舞](https://www.bilibili.com/video/BV18LSAzYEq8/) | 风屿初 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV18LSAzYEq8/) |
+| [雨后的高架桥，从远景切进两人对话](https://www.bilibili.com/video/BV19tSPzVEMb/) | 薄情寡义顽皮猫 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV19tSPzVEMb/) |
+| [滑板车和麦克风，Blender 怎样拍出平面感](https://www.bilibili.com/video/BV15ySAzCEew/) | FLOTHING · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV15ySAzCEew/) |
+| [从线条分镜到 Maya 角色，肩膀先往哪边转](https://www.bilibili.com/video/BV11ySwz9EN1/) | 为无维 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV11ySwz9EN1/) |
+| [一张全息面罩，怎样切换三种表情](https://www.bilibili.com/video/BV11HSAzbEaY/) | bili_12798605920 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV11HSAzbEaY/) |
+| [把冰晶定在挥手的一刻](https://www.bilibili.com/video/BV1b7SAzAEvn/) | 黑嘴酱 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1b7SAzAEvn/) |
+| [智子，三分钟里把粒子展开成一颗星球](https://www.bilibili.com/video/BV161UZzqE3L/) | 机智の小尼玛 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV161UZzqE3L/) |
+| [虚拟头像转到侧面，张嘴时哪里会变形](https://x.com/hajimetwi3/status/2134752247120867413) | ついはじめ \| Hajime Tsui / @hajimetwi3 · X | 作者自述 | [视频](https://x.com/hajimetwi3/status/2134752247120867413) |
+| [掌心里的星球长出第一艘飞船](https://x.com/keydol123/status/2134714408941338716) | Harry Jackson / @keydol123 · X | 作者自述 | [视频](https://x.com/keydol123/status/2134714408941338716) |
+| [奔跑的老虎，四肢什么时候离地](https://x.com/AI_Screening/status/2134694062942998667) | Pranav Reddy / @AI_Screening · X | 作者自述 | [视频](https://x.com/AI_Screening/status/2134694062942998667) |
+| [尘与星，从双翼机飞到深空望远镜](https://www.bilibili.com/video/BV1BUUZzvEW8/) | 车尼斯 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1BUUZzvEW8/) |
+| [一支舞拍两遍，第二遍换了 69 个镜头](https://www.bilibili.com/video/BV18oU9zCEej/) | 予你の安好 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV18oU9zCEej/) |
+| [换装镜头重做一遍，布料和表情怎么接](https://www.bilibili.com/video/BV1zmUZzKEb5/) | 藍羽浅葱Asagi · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1zmUZzKEb5/) |
+| [大肥鱼角色，两套骨骼和一组可调表情](https://www.bilibili.com/video/BV1XjUdzUESV/) | 星玄Sivan · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1XjUdzUESV/) |
+| [从角色预览到持琴动作，二十五分钟建模记录](https://www.bilibili.com/video/BV1z4UszrECn/) | _Feast · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1z4UszrECn/) |
+| [萨姆沙，白色兽人角色的表情测试](https://www.bilibili.com/video/BV1twURzgExj/) | 爱干饭的马喽 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1twURzgExj/) |
+| [世界全剧终，屋顶上的新艾利都](https://www.bilibili.com/video/BV1TAURz6EWE/) | 小乔她妹的 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1TAURz6EWE/) |
+| [艾米莉亚，从第一版上色到第六版](https://www.bilibili.com/video/BV1VeURzEE2B/) | CKssss · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1VeURzEE2B/) |
+| [两个人怎么接上一个动作](https://x.com/kevin_t_ngo/status/2134521729766887537) | Kevin Ngo / @kevin_t_ngo · X | 作者自述 | [源码](https://github.com/kevintngo/emotes) · [视频](https://x.com/kevin_t_ngo/status/2134521729766887537) |
+| [一滴鲸 · 洄声，从琴键潜入深海](https://www.bilibili.com/video/BV11vUWzjE7Q/) | 风u初客 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV11vUWzjE7Q/) |
+| [十二秒，从 22 岁笑到 80 岁](https://x.com/keydol123/status/2134405935875371452) | Harry Jackson / @keydol123 · X | 作者自述 | [视频](https://x.com/keydol123/status/2134405935875371452) |
+| [蓝发角色的九种表情，线框与成片同步看](https://x.com/keydol123/status/2134575323937460709) | Harry Jackson / @keydol123 · X | 作者自述 | [视频](https://x.com/keydol123/status/2134575323937460709) |
+| [坐进太空电梯，向上看发射基地](https://www.bilibili.com/video/BV19LUWzFERu/) | 伟叔Jack · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV19LUWzFERu/) |
+| [归途，对接之后穿过大气层](https://www.bilibili.com/video/BV11YUWzmEfJ/) | middle_jason · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV11YUWzmEfJ/) |
+| [息壤产线值班，机器忙着人歇着](https://www.bilibili.com/video/BV1ZmUWzMEbH/) | 川冥owo · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1ZmUWzMEbH/) |
+| [岑响，从素模表情到街头出拳](https://www.bilibili.com/video/BV1CvUWzjEbd/) | 抽刀断水水水仙 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1CvUWzjEbd/) |
+| [普拉娜，虚拟形象从建模到实时表演](https://www.bilibili.com/video/BV1KxUHz1E1Q/) | NekoTacom · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1KxUHz1E1Q/) |
+| [长发冰之女皇，转身时发梢慢了半拍](https://www.bilibili.com/video/BV19VUWzhEYo/) | Keqing-Ring0 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV19VUWzhEYo/) |
+| [噩梦续篇，废墟外站着什么](https://www.bilibili.com/video/BV1EsUpzNEYx/) | 高小晟_ · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1EsUpzNEYx/) |
+| [钢厂废墟，一段虚构的工业遗址短片](https://www.bilibili.com/video/BV1aBUpzxEci/) | 人间小屑 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1aBUpzxEci/) |
+| [《Welcome Home》，小企鹅的翅尖该停在哪儿](https://github.com/randallvollen-boop/welcome-home-ai-cartoon/blob/297bb5d6ff37f3518cc0ce85dba2709de2edf861/README.md) | Randall Vollen / randallvollen-boop · GitHub | 作者自述 | [源码](https://github.com/randallvollen-boop/welcome-home-ai-cartoon) · [视频](https://cdn.jsdelivr.net/gh/randallvollen-boop/welcome-home-ai-cartoon@297bb5d6ff37f3518cc0ce85dba2709de2edf861/media/polish.mp4) · [提示词/过程](https://github.com/randallvollen-boop/welcome-home-ai-cartoon/blob/297bb5d6ff37f3518cc0ce85dba2709de2edf861/briefs/README.md) |
+| [拖动灰色面罩，粉发角色做出同一张表情](https://x.com/0xOrionVega/status/2134414052013265247) | Orion / @0xOrionVega · X | 作者自述 | [视频](https://x.com/0xOrionVega/status/2134414052013265247) |
+| [翻墙、搬物、拥抱，动作从哪里开始发力](https://x.com/kevin_t_ngo/status/2134319204795031878) | Kevin Ngo / @kevin_t_ngo · X | 作者自述 | [视频](https://x.com/kevin_t_ngo/status/2134319204795031878) |
+| [转台上的格斗练习，从扫腿接到升龙拳](https://x.com/fishing_kiyogon/status/2134431307283472391) | きよごん / @fishing_kiyogon · X | 作者自述 | [视频](https://x.com/fishing_kiyogon/status/2134431307283472391) |
+| [熔岩角色从头像框里走出来](https://www.bilibili.com/video/BV1D5UJz5EyP/) | 热血-AIGC · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1D5UJz5EyP/) |
+| [《双人存档》，把两个人的回忆装进游戏界面](https://www.bilibili.com/video/BV1PWU7zhEGL/) | 死亡杀逆 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1PWU7zhEGL/) |
+| [《Yoyo2》镜头外，飞椅是怎么落下的](https://www.bilibili.com/video/BV1GpU5zeEU8/) | 7wgnF0tp · Bilibili | 作者自述 | [源码](https://github.com/xiaoiecc/Yoyo2-Blender) · [视频](https://www.bilibili.com/video/BV1GpU5zeEU8/) |
+| [《维斯珀 / 09》比发送早九秒的回信](https://www.bilibili.com/video/BV11ZUBzoEqF/) | 今夜寒冷不宜裸奔 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV11ZUBzoEqF/) |
+| [蛛后的八条腿，怎样分开控制](https://x.com/MengTo/status/2133991809546346559) | Meng To / @MengTo · X | 作者自述 | [视频](https://x.com/MengTo/status/2133991809546346559) |
+| [《回声入巷》坐索道去龙骨村看电影](https://www.bilibili.com/video/BV1PJUBz9ErP/) | LGO赵哥 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1PJUBz9ErP/) |
+| [《看得见声音的机器》拨杆推开一团粒子](https://www.bilibili.com/video/BV1VpUzzrEdx/) | 夏夏的AI灵感 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1VpUzzrEdx/) |
+| [把一段参考视频拆成 3ds Max 关键帧](https://www.bilibili.com/video/BV18tUqzbENj/) | 梦之仙神 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV18tUqzbENj/) |
+| [《Hopeful Dreamer》从琴键切到黄色舞台](https://www.bilibili.com/video/BV1X6UizhESR/) | 猪星糖 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1X6UizhESR/) |
+| [音葵，近景里的一次眨眼](https://www.bilibili.com/video/BV1iGU5z3E19/) | Shiroko白子酱qwq · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1iGU5z3E19/) |
+| [《题金山寺》，倒放时月亮钓起了船](https://www.bilibili.com/video/BV1S8UtzKEqw/) | 星尘豆豉 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1S8UtzKEqw/) |
+| [永恒圣龙，方块巨龙展开双翼时](https://www.bilibili.com/video/BV1B9UtzSExv/) | 奶龙大皇帝深蓝鲸 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1B9UtzSExv/) |
+| [雾中人物转身，两个镜头上下对照](https://www.bilibili.com/video/BV19fUxzBEZB/) | Mnx_x · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV19fUxzBEZB/) |
+| [《紫袍之下》安西唐卫的盔甲与衣褶](https://www.bilibili.com/video/BV1dTmSzqEQA/) | Joel0608 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1dTmSzqEQA/) |
+| [同一条果冻锦鲤，Astra 6.2 和 6.3 怎么游](https://x.com/vib3coded/status/2133288173530964159) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2133288173530964159) · [提示词/过程](https://x.com/vib3coded/status/2133288173530964159) |
+| [莱诺排字机，按下一颗键之后](https://www.bilibili.com/video/BV1fUmQz7Ew6/) | HYZ包子 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1fUmQz7Ew6/) |
+| [杏桃小猪，草地上的三渲二动画](https://www.bilibili.com/video/BV1Vbm2zdEMy/) | A_CONSTANT · Bilibili | 作者自述 | [源码](https://github.com/A-C0NSTANT/Apricot-Piglet) · [视频](https://www.bilibili.com/video/BV1Vbm2zdEMy/) |
+| [多转几个角度，检查角色脸型](https://github.com/JasChiang/vrm-portrait-fit/blob/0506e49934e7f86489d32c259dc3c6b97049f7a9/README.md) | JasChiang · GitHub | 作者自述 | [源码](https://github.com/JasChiang/vrm-portrait-fit) |
+| [角色绑好骨骼后，先试一段待机动画](https://www.bilibili.com/video/BV1Lsm2zbEjh/) | 佩奇的玛玛哈哈 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1Lsm2zbEjh/) |
+| [当奶蛙决定不再正常](https://www.bilibili.com/video/BV18YUTzCEnP/) | 绘梨衣SakuraQwQ · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV18YUTzCEnP/) |
+| [《桃花源记》走进四种实时三维画面](https://x.com/dotey/status/2131909617349480880) | 宝玉 / @dotey · X | 作者自述 | [在线作品](https://jimliu.github.io/taohuayuan/film/3d.html?style=petal) · [源码](https://github.com/JimLiu/taohuayuan) · [视频](https://x.com/dotey/status/2131909617349480880) · [提示词/过程](https://github.com/JimLiu/taohuayuan/blob/main/blender/notes/iterations.md) |
+| [《星河渡》：从白模走到星鲸](https://www.bilibili.com/video/BV1zWC2zsEsL/) | Misaka_Ai · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1zWC2zsEsL/) |
+| [DeepSeek-chan：三视图角色建模与绑定](https://banipest.com/posts/deepseek-chan-3d/en/) | Banipest · 作者网站 | 作者自述 | [在线作品](https://banipest.github.io/deepseek-chan-3d/) · [源码](https://github.com/banipest/deepseek-chan-3d) · [提示词/过程](https://banipest.com/posts/deepseek-chan-3d/en/) |
+| [在云海上荡一次日出秋千](https://x.com/0X_Vetra/status/2132130748630995250) | VETRA / @0X_Vetra · X | 作者自述 | [视频](https://x.com/0X_Vetra/status/2132130748630995250) |
+| [《小门》与珊瑚礁里的黄鱼](https://x.com/pvncher/status/2131468714155622405) | eric provencher / @pvncher · X | 官方展示 | [视频](https://x.com/pvncher/status/2131468714155622405) · [提示词/过程](https://developers.openai.com/showcase/the-little-door) |
+| [让 4,021 条金鱼变成水下波纹](https://www.bilibili.com/video/BV1jYyFzdE3A/) | 玩游戏就像开盲盒 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1jYyFzdE3A/) |
+| [钻过烟囱的圣诞老人黏土动画](https://x.com/ChrisGPT/status/2131497771006046484) | Chris / @ChrisGPT · X | 作者自述 | [视频](https://x.com/ChrisGPT/status/2131497771006046484) |
+| [从伞体到微丝，拆看绮缘水母](https://x.com/FiniYang/status/2129754671460016167) | Fini.Yang / @FiniYang · X | 作者自述 | [视频](https://x.com/FiniYang/status/2129754671460016167) |
+| [戳一戳，果冻河豚鼓起来](https://x.com/FiniYang/status/2129611977307643910) | Fini.Yang / @FiniYang · X | 作者自述 | [在线作品](https://lab.finiyang.com/play/puffer-jelly-astra/) · [源码](https://lab.finiyang.com/play/puffer-jelly-astra/source.zip) · [视频](https://x.com/FiniYang/status/2129611977307643910) · [提示词/过程](https://lab.finiyang.com/demos.json) |
+| [佩丽卡在雨夜骑行](https://www.bilibili.com/video/BV1xSCGzzEkW/) | supercoko · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1xSCGzzEkW/) |
+| [给 GPT 做一个紫发三维虚拟形象](https://www.bilibili.com/video/BV1VtCMzuEsm/) | nbd假的大会员 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1VtCMzuEsm/) |
+| [黄色角色在海岸圆台骑车](https://www.bilibili.com/video/BV1YECPzZErj/) | 璃橴 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1YECPzZErj/) |
+| [四个模型拍小马过溪](https://x.com/EnvolDev/status/2129261414904922309) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2129261414904922309) |
+| [果冻鱿鱼的拖拽和变色](https://x.com/vib3coded/status/2129359644329910463) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2129359644329910463) |
+| [用三维动效讲维生素 C](https://www.bilibili.com/video/BV1WnkHz4Ehb/) | 某有机物C6H8O6 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1WnkHz4Ehb/) |
+| [红斗篷科莫多巨蜥走过宫殿](https://x.com/0xKenny1st/status/2128243202062770182) | Kenny1st / @0xKenny1st · X | 作者自述 | [视频](https://x.com/0xKenny1st/status/2128243202062770182) |
+| [蛾子和萤火虫的森林短片](https://x.com/VraserX/status/2127841355020046354) | VraserX e/acc / @VraserX · X | 作者自述 | [视频](https://x.com/VraserX/status/2127841355020046354) |
+| [同一台四足机甲，用两套工具走雪地](https://x.com/vib3coded/status/2127855105407877586) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2127855105407877586) |
+| [《夜纺》把歌词织进三维线框](https://www.bilibili.com/video/BV1WE16zHEUD/) | 拨无因果_ · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1WE16zHEUD/) |
+| [同一片浪，Astra 四档推理怎么拍](https://x.com/EnvolDev/status/2127801899961172076) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2127801899961172076) |
+| [1928 年天文台醒来，彗星掠过马特洪峰](https://x.com/teddyaisi/status/2127278953970712981) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2127278953970712981) |
+| [同一个龙故事，两种 Blender 立体书](https://x.com/Hordak0x/status/2127009279479574719) | Hordak / @Hordak0x · X | 作者自述 | [视频](https://x.com/Hordak0x/status/2127009279479574719) |
+| [骑狐人穿过森林的四种版本](https://x.com/srikanthvaluri/status/2127258575152251352) | Sree / @srikanthvaluri · X | 作者自述 | [视频](https://x.com/srikanthvaluri/status/2127258575152251352) |
+| [码头吊车长出翅膀的程序动画](https://x.com/chetaslua/status/2126972154621440211) | Chetaslua / @chetaslua · X | 作者自述 | [视频](https://x.com/chetaslua/status/2126972154621440211) · [提示词/过程](https://x.com/chetaslua/status/2126972154621440211) |
+| [午夜钟声后，灰姑娘的马车变回南瓜](https://x.com/EnvolDev/status/2126775134241354094) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2126775134241354094) |
+| [《魔动王》召唤阵与机体变形短片](https://www.bilibili.com/video/BV1iM15zAEiz/) | 魔猿少主 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1iM15zAEiz/) |
+| [《魔鱼之旅》：骑扫帚飞过海边小镇](https://www.bilibili.com/video/BV1Gr1KzBEL1/) | DeepSeek大肥鱼摸鱼中 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1Gr1KzBEL1/) |
+| [凌晨 1:17 的末班车：23 轮 Three.js 视觉迭代](https://x.com/teddyaisi/status/2126184852148138338) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2126184852148138338) · [提示词/过程](https://x.com/teddyaisi/status/2126185557814645186) |
+| [《白龙骑行》：从龙背俯瞰屋顶和塔楼](https://www.bilibili.com/video/BV15q1Kz3EMM/) | 普普通通的异邦人 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV15q1Kz3EMM/) |
+| [66 号公路餐馆：用 Three.js 拍一段第一视角悬疑](https://x.com/kloss_xyz/status/2126358067759698115) | klöss / @kloss_xyz · X | 作者自述 | [视频](https://x.com/kloss_xyz/status/2126358067759698115) |
+| [Gate Air Race：两架小飞机贴湖穿门](https://x.com/EnvolDev/status/2126412746493227032) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2126412746493227032) |
+| [蜂鸟眼里的高山湖：两份 Blender 脚本，同一条航线](https://www.reddit.com/r/ChatGPT/comments/1y63f9y/zero_generated_assets_100_code_claude_fable_52/) | u/Fun_Walk_4965 · Reddit | 作者自述 | [视频](https://v.redd.it/8ql4kbew2z3i1/CMAF_480.mp4?source=fallback) · [提示词/过程](https://www.reddit.com/r/ChatGPT/comments/1y63f9y/zero_generated_assets_100_code_claude_fable_52/) |
+| [First Tracks Above：同一条雪坡上的两位滑雪者](https://x.com/EnvolDev/status/2126051891805295088) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2126051891805295088) |
+| [Belugas：冰墙下的三版白鲸动画](https://x.com/EnvolDev/status/2125989960662802928) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2125989960662802928) |
+| [四足货运机甲：同一个 Astra 分别写 Three.js 和 Blender](https://www.reddit.com/r/ArtificialInteligence/comments/1y4unti/same_model_same_prompt_two_pipelines_gpt62_astra/) | u/Fresh-Resolution182 · Reddit | 作者自述 | [视频](https://v.redd.it/3m0fad6dvn3i1/CMAF_480.mp4?source=fallback) · [提示词/过程](https://www.reddit.com/r/ArtificialInteligence/comments/1y4unti/same_model_same_prompt_two_pipelines_gpt62_astra/) |
+| [博物馆夜场：用 Blender 拍活恐龙骨架](https://www.reddit.com/r/TopologyAI/comments/1y5ihd4/i_directed_a_blender_short_with_gpt_astra_62/) | u/Minute_Razzmatazz914 · Reddit | 作者自述 | [视频](https://v.redd.it/37p2gurnnt3i1/CMAF_1080.mp4?source=fallback) |
+| [从角色图到 VRM：转身、动作与表情测试](https://x.com/hajimetwi3/status/2125505899523649966) | ついはじめ \| Hajime Tsui / @hajimetwi3 · X | 作者自述 | [视频](https://x.com/hajimetwi3/status/2125505899523649966) |
+| [Saffron Canopy：三次从海岛上空下降](https://x.com/EnvolDev/status/2125325740321460454) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2125325740321460454) |
+| [EVA 场景制作：同一机械参考的两版短片](https://x.com/PhotoGarrido/status/2125212057108688979) | David Garrido / @PhotoGarrido · X | 作者自述 | [视频](https://x.com/PhotoGarrido/status/2125212057108688979) |
+| [同一个步行机任务，两种 3D 工作流](https://x.com/vib3coded/status/2124899286739816771) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2124899286739816771) · [提示词/过程](https://x.com/vib3coded/status/2124899286739816771) |
+| [平安夜雪橇：同一分镜的三份 3D 动画](https://x.com/EnvolDev/status/2124916325051166884) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2124916325051166884) |
+| [擎天柱初次变形：在线旋转与拆解](https://x.com/FiniYang/status/2124839248679637440) | Fini.Yang / @FiniYang · X | 作者自述 | [在线作品](https://optimus.finiyang.com/) · [视频](https://x.com/FiniYang/status/2124839248679637440) |
+| [Heron-K7：把一张概念图拍成 Blender 机甲短片](https://x.com/apekshik/status/2124654375801159919) | apek / @apekshik · X | 作者自述 | [视频](https://x.com/apekshik/status/2124654375801159919) |
+| [《流浪地球 2》太空电梯：用 Blender 从港区升到云上](https://www.bilibili.com/video/BV1p1yGzKEv3/) | 花茶AI · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1p1yGzKEv3/) |
+| [骑行动作对照：站姿冲刺时车和人怎么摆](https://x.com/qingzhoucloud/status/2124657592295367098) | 产品晓东 / @qingzhoucloud · X | 作者自述 | [视频](https://x.com/qingzhoucloud/status/2124657592295367098) |
+| [城市自动售货机：条带堆叠和 Three.js 两版短片](https://x.com/puno7ray/status/2124665842629746738) | プノ / @puno7ray · X | 作者自述 | [视频](https://x.com/puno7ray/status/2124665842629746738) |
+| [从图到迷你角色：在预览里切换表情与动作](https://x.com/fishing_kiyogon/status/2124713415113572447) | きよごん / @fishing_kiyogon · X | 作者自述 | [视频](https://x.com/fishing_kiyogon/status/2124713415113572447) |
+| [《汐见台》：用 Blender 重建一个车站镜头](https://www.bilibili.com/video/BV1MCytzXE7Y/) | kidd同学 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1MCytzXE7Y/) |
+| [租屋小猫：镜头贴着地板拍一场冒险](https://x.com/rockeymen/status/2123605250825486383) | Rockeymen / @rockeymen · X | 作者自述 | [源码](https://github.com/rockeymen/rental-cat-pov) · [视频](https://x.com/rockeymen/status/2123605250825486383) |
+| [从概念图到浏览器里的绿色机器人](https://x.com/ouchi/status/2123707803932274901) | ノウチ / @ouchi · X | 作者自述 | [视频](https://x.com/ouchi/status/2123707803932274901) |
+| [森林小探险家：用 Blender Python 推进一段小故事](https://x.com/dingchilling/status/2124166516476461488) | @dingchilling / @dingchilling · X | 作者自述 | [视频](https://x.com/dingchilling/status/2124166516476461488) |
+| [走动和停下时，头发怎么跟随角色](https://x.com/ryanflorence/status/2123521045105975357) | Ryan Florence / @ryanflorence · X | 作者自述 | [视频](https://x.com/ryanflorence/status/2123521045105975357) · [提示词/过程](https://x.com/ryanflorence/status/2123521045105975357) |
+| [村落资产的分工：Sol 做网格，Astra 做细化和动画](https://x.com/TokenGremlin/status/2124186601118990667) | Token Gremlin / @TokenGremlin · X | 作者自述 | [视频](https://x.com/TokenGremlin/status/2124186601118990667) |
+| [从机甲模型到 Unreal 过场：GLB 如何接进场景](https://www.reddit.com/r/codex/comments/1y0c800/ingame_cutscene_with_astra_62/) | u/blendgame · Reddit | 作者自述 | [视频](https://v.redd.it/kjulihak8l2i1/CMAF_720.mp4?source=fallback) |
+| [冰岛座头鲸跃出海面：同一 Three.js 任务的四种演绎](https://x.com/teddyaisi/status/2122544449968373997) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2122544449968373997) · [提示词/过程](https://x.com/teddyaisi/status/2122544449968373997) |
+| [银色机械天鹅：展开金属翼再俯向水面](https://x.com/teddyaisi/status/2121320945570984394) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2121320945570984394) · [提示词/过程](https://x.com/teddyaisi/status/2121320945570984394) |
+| [毛绒小龙：在程序化角色里切换材质与配色](https://x.com/Andr1ycp/status/2120987887516909855) | AndrIy / @Andr1ycp · X | 作者自述 | [视频](https://x.com/Andr1ycp/status/2120987887516909855) · [提示词/过程](https://x.com/Andr1ycp/status/2120987887516909855) |
+| [狐狸扑雪：听声、起跳与扎进雪堆的动作对照](https://x.com/HavisT83099/status/2120851970588061822) | Havis \| Claude Code / @HavisT83099 · X | 作者自述 | [视频](https://x.com/HavisT83099/status/2120851970588061822) · [提示词/过程](https://x.com/HavisT83099/status/2120851970588061822) |
+| [刺猬野餐事故：从苹果旁滚向野餐篮](https://x.com/HavisT83099/status/2120489591811576166) | Havis \| Claude Code / @HavisT83099 · X | 作者自述 | [视频](https://x.com/HavisT83099/status/2120489591811576166) · [提示词/过程](https://x.com/HavisT83099/status/2120489591811576166) |
+| [柯基码头接飞盘：跳跃与入水动作](https://x.com/HavisT83099/status/2119554699888058378) | Havis \| Claude Code / @HavisT83099 · X | 作者自述 | [视频](https://x.com/HavisT83099/status/2119554699888058378) · [提示词/过程](https://x.com/HavisT83099/status/2119554699888058378) |
+| [骑电动车送外卖的熊猫](https://x.com/maker_jackie/status/2116756290383081763) | Maker Jackie / @maker_jackie · X | 作者自述 | [视频](https://x.com/maker_jackie/status/2116756290383081763) · [提示词/过程](https://x.com/maker_jackie/status/2116756290383081763) |
+| [沙漠机械蜈蚣：双模型的装甲与关节对照](https://x.com/0x_kaero/status/2115035244562636873) | Kaero / @0x_kaero · X | 作者自述 | [视频](https://x.com/0x_kaero/status/2115035244562636873) · [提示词/过程](https://x.com/0x_kaero/status/2115035244562636873) |
+| [袋鼠百米跑：三维角色与赛道动画](https://x.com/0xGull/status/2114739834568794292) | Gull / @0xGull · X | 作者自述 | [视频](https://x.com/0xGull/status/2114739834568794292) · [提示词/过程](https://x.com/0xGull/status/2114739834568794292) |
+| [Jelly Skeleton：两种果冻骷髅的交互实验](https://x.com/0xRhinoX/status/2112224962903683435) | Rhino / @0xRhinoX · X | 作者自述 | [视频](https://x.com/0xRhinoX/status/2112224962903683435) · [提示词/过程](https://x.com/0xRhinoX/status/2112224962903683435) |
+| [Jelly Ghost：桌面幽灵的双模型实验](https://x.com/0xRhinoX/status/2111879242812465174) | Rhino / @0xRhinoX · X | 作者自述 | [视频](https://x.com/0xRhinoX/status/2111879242812465174) · [提示词/过程](https://x.com/0xRhinoX/status/2111879242812465174) |
+| [五个食人魔：Blender 建模与步行对照](https://x.com/CongLe/status/2110139804805693469) | Cong Le / @CongLe · X | 作者自述 | [视频](https://x.com/CongLe/status/2110139804805693469) |
+| [Morrow：月光毛绒幽灵与可交互软体展厅](https://github.com/Kayou-31/moonlit-plush-gallery) | 作品提供者（未公开姓名）/ Kayou-31（整理发布） · GitHub | 转引待复核 | [在线作品](https://kayou-31.github.io/moonlit-plush-gallery/morrow.html) · [源码](https://github.com/Kayou-31/moonlit-plush-gallery/blob/main/morrow.html) |
+| [Moss & Moon：程序赤狐、林地生态与三模型对照](https://github.com/hdnng/ai-3d-animal-astra-vs-argon-vs-opus) | hdnng · GitHub | 作者自述 | [源码](https://github.com/hdnng/ai-3d-animal-astra-vs-argon-vs-opus/tree/main/astra) · [提示词/过程](https://github.com/hdnng/ai-3d-animal-astra-vs-argon-vs-opus/blob/main/PROMPT.md) |
+| [同一哥布林任务：Blender 六模型外形与走路对照](https://x.com/CongLe/status/2109268147068862675) | Cong Le / @CongLe · X | 作者自述 | [视频](https://x.com/CongLe/status/2109268147068862675) · [提示词/过程](https://x.com/CongLe/status/2109268147068862675) |
+| [护目镜小角色：素体、关节与衣装的多轮修正](https://note.com/limber_newt6087/n/n9aa3f59656cd) | ハヤシモン / Hayashimon · note | 作者自述 | [提示词/过程](https://note.com/limber_newt6087/n/n9aa3f59656cd) |
+| [黑外套低模角色：两轮建模失败与分工反思](https://note.com/takosumisann/n/n0dd12bcbbce0) | たこすみ / Takosumi · note | 作者自述 | [提示词/过程](https://note.com/takosumisann/n/n0dd12bcbbce0) |
+| [Leave a Way：折尺变桥的两分钟 Blender 音乐短片](https://www.reddit.com/r/AgentsOfAI/comments/1x19gzq/one_3kword_prompt_no_steering_gpt6_astra_ultra/) | Mika / u/mika314 / @mika314 · Reddit | 作者自述 | [视频](https://www.youtube.com/watch?v=WUztyIXQpik) · [提示词/过程](https://www.reddit.com/r/AgentsOfAI/comments/1x19gzq/one_3kword_prompt_no_steering_gpt6_astra_ultra/) |
+| [Shion 紫苑：Tripo 角色到 Blender 表情、绑定与摇动物](https://note.com/osushi_san/n/n0c2a7b88276f) | お寿司職人 / @SushiNFTart · note | 作者自述 | [提示词/过程](https://note.com/osushi_san/n/n0c2a7b88276f) |
+| [Heine 新衣装：猫耳外套、分层内搭与穿插修正](https://note.com/kentalife/n/nde5de7dc87ff) | kenta / テセウス・ノ・ハイネ开发者 / @kenta_shoko · note | 作者自述 | [提示词/过程](https://note.com/kentalife/n/nde5de7dc87ff) |
+| [Sonic 三维角色：同句提示的四模型对照](https://x.com/luckeyfaraday/status/2107877177303699584) | Luckey Faraday / @luckeyfaraday · X | 转引待复核 | [视频](https://x.com/luckeyfaraday/status/2107877177303699584) · [提示词/过程](https://x.com/luckeyfaraday/status/2107877177303699584) |
+| [混合順 Charakuru：Tripo 部件分类、朝向修正与 VRM 动作](https://note.com/kongo_jun/n/n0d90791ef6db) | 混合順 / @jun_kongo · note | 作者自述 | [提示词/过程](https://note.com/kongo_jun/n/n0d90791ef6db) |
+| [きょん Tripo 角色：从黏土感到动漫材质的反复修正](https://note.com/kyownruby/n/n57dc345801cc) | きょん(るびぃ) / kyownruby · note | 作者自述 | [提示词/过程](https://note.com/kyownruby/n/n57dc345801cc) |
+| [マツダ兔角色：Tripo 分件到 Astra 修复与 VRM](https://note.com/mina0805/n/nc1d8c8f20859) | マツダ / @Matuda_Familiar · note | 作者自述 | [提示词/过程](https://note.com/mina0805/n/nc1d8c8f20859) |
+| [Jill 角色：Tripo 分件、Astra 修复与 Opus 动作](https://note.com/852wa/n/nb681ba09e336) | 852話 / hakoniwa / @8co28 · note | 作者自述 | [视频](https://x.com/8co28/status/2107273573085872531) · [提示词/过程](https://note.com/852wa/n/nb681ba09e336) |
+| [Guan’s Fencing Club：击剑录像、三维回放与剑尖轨迹](https://github.com/samguan2020/guans-fencing-club) | samguan2020 · GitHub | 作者自述 | [源码](https://github.com/samguan2020/guans-fencing-club) |
+| [よぞねこ：单张猫插画到可修正的 Blender 静态模型](https://note.com/yakumo808/n/n7ba490ff95ee) | 八雲 / yakumo808 · note | 作者自述 | [提示词/过程](https://note.com/yakumo808/n/n7ba490ff95ee) |
+| [Moonlit Pajamas：程序化 Blender 睡衣人物与修正记录](https://github.com/ecooxai/gpt6-astra-pro-colabdev-blender-moonlit-pajamas) | ecooxai · GitHub | 作者自述 | [源码](https://github.com/ecooxai/gpt6-astra-pro-colabdev-blender-moonlit-pajamas) · [提示词/过程](https://github.com/ecooxai/gpt6-astra-pro-colabdev-blender-moonlit-pajamas/blob/gpt6-astra-pro_mcp-colabdev_refinement95/Agents.md) |
+| [Tuxedo / MONO：Blender 与 Three.js 程序化折耳猫](https://github.com/ecooxai/gpt6-astra-pro-blender-tuxedo-cat) | ecooxai · GitHub | 作者自述 | [在线作品](https://ecooxai.github.io/gpt6-astra-pro-colabdev-web-bwcat/) · [源码](https://github.com/ecooxai/gpt6-astra-pro-blender-tuxedo-cat) · [提示词/过程](https://github.com/ecooxai/gpt6-astra-pro-blender-tuxedo-cat/blob/GPT-6-Astra-Pro_mcp-colabdev_blender-cat/Agents.md) |
+| [FORM / 001：照片参考到程序化三维人物与 GLB](https://github.com/ecooxai/gpt6-astra-pro-colabdev-web-rgirljk) | ecooxai · GitHub | 作者自述 | [在线作品](https://ecooxai.github.io/gpt6-astra-pro-colabdev-web-rgirljk/) · [源码](https://github.com/ecooxai/gpt6-astra-pro-colabdev-web-rgirljk) · [提示词/过程](https://github.com/ecooxai/gpt6-astra-pro-colabdev-web-rgirljk/blob/f5779cff2d13ee71f42ec4b499ae1d3ed0548738/README.md) |
+| [毛绒 Agent Dot：Blender 到 Gaussian Splat](https://superspl.at/scene/ca6a4c9b) | abstrakt / u/OkTechnician7827 · 作者网站 | 作者自述 | [在线作品](https://superspl.at/scene/ca6a4c9b) · [提示词/过程](https://www.reddit.com/r/OpenAI/comments/1wvfapq/used_gpt6_astra_to_recreate_an_agent_dot_as_a_3d/) |
+| [粉发头像：Astra 建模与 Tripo 混合改进](https://qiita.com/Nob_Hi/items/17d9703c460122c15612) | Nob_Hi · Qiita | 作者自述 | [提示词/过程](https://qiita.com/Nob_Hi/items/17d9703c460122c15612) |
+
+### 程序化场景
+
+| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
+|---|---|---|---|
+| [《共振》让 537,600 粒金砂变成蝴蝶](https://www.bilibili.com/video/BV1CMSLzdExg/) | 恰恰紫苏桃 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1CMSLzdExg/) |
+| [一滴墨和一台火箭发动机](https://github.com/zitao4588-create/astra-code-cinema/blob/69e1fe64f73ab700488e67cf3ef246ba5d56da6e/README.md) | zitao4588-create · GitHub | 作者自述 | [源码](https://github.com/zitao4588-create/astra-code-cinema) · [提示词/过程](https://github.com/zitao4588-create/astra-code-cinema/blob/69e1fe64f73ab700488e67cf3ef246ba5d56da6e/ink-and-sand-cuda/PROMPTS.md) |
+| [从夜色里的屋顶掠过](https://x.com/methreedotzero/status/2136544036773396580) | Me 3.0 / @methreedotzero · X | 作者自述 | [视频](https://x.com/methreedotzero/status/2136544036773396580) |
+| [《最后的维度》太阳系逐渐变平](https://www.bilibili.com/video/BV1ZnSLzmE9H/) | first_cause · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1ZnSLzmE9H/) |
+| [雨庭，过桥还是回亭子等雨停](https://www.bilibili.com/video/BV12hS8zTEwU/) | 英才科创大肥鱼 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV12hS8zTEwU/) |
+| [黑沙海岸的灯塔 · 拖动分界线看两版日落](https://github.com/Phosphenq/volcanic-lighthouse-3d/blob/4dd5033d3b8f142e40019404db6e49013d566881/README.md) | Phosphenq · GitHub | 作者自述 | [在线作品](https://phoscult.ai/3d) · [源码](https://github.com/Phosphenq/volcanic-lighthouse-3d) · [提示词/过程](https://github.com/Phosphenq/volcanic-lighthouse-3d/blob/4dd5033d3b8f142e40019404db6e49013d566881/prompts/01-world-declare-and-build-order.md) |
+| [阿波罗登月 · 从点火到月面](https://www.bilibili.com/video/BV1akSHzoE4f/) | horosde · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1akSHzoE4f/) |
+| [从一片叶子到整墙藤蔓](https://www.bilibili.com/video/BV11LSHzLE7A/) | 城iy · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV11LSHzLE7A/) |
+| [雨夜水族站 · 列车驶过蝠鲼身边](https://x.com/teddyaisi/status/2135676165377728598) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2135676165377728598) |
+| [街角裸眼 3D 屏 · 把转角藏在画面里](https://www.bilibili.com/video/BV1k4USzUEhJ/) | FindExistence · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1k4USzUEhJ/) |
+| [雪原追逐，同一句话跑出两支狼群](https://x.com/SAN_AI_FACTS/status/2135113804870770850) | şan / @SAN_AI_FACTS · X | 作者自述 | [视频](https://x.com/SAN_AI_FACTS/status/2135113804870770850) · [提示词/过程](https://x.com/SAN_AI_FACTS/status/2135113804870770850) |
+| [魔法密林，沿着木栈道走进树屋村](https://www.bilibili.com/video/BV1KHSAz8EEt/) | 童话岛冒险 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1KHSAz8EEt/) |
+| [从舷窗往外看，僚机何时脱离编队](https://www.bilibili.com/video/BV1LrSAz1E9E/) | Yryyy319 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1LrSAz1E9E/) |
+| [穿过加拉塔塔的拱窗，飞向金角湾](https://github.com/ogulcanodemis/galata-drone-threejs/blob/fdd90c8746f8097d8499cfa107ccf535212fa27c/README.md) | ogulcanodemis · GitHub | 作者自述 | [源码](https://github.com/ogulcanodemis/galata-drone-threejs) · [提示词/过程](https://github.com/ogulcanodemis/galata-drone-threejs/tree/fdd90c8746f8097d8499cfa107ccf535212fa27c/gorevler) |
+| [从雪地小区拉远，楼群弯成一圈太空城](https://x.com/superalesha/status/2134738177097417160) | Alexey Fateev / @superalesha · X | 作者自述 | [在线作品](https://bench-portal.pages.dev/games/astra-01-panelki-ring/) · [视频](https://x.com/superalesha/status/2134738177097417160) |
+| [冰面上的狼群，贴着倒影追过去](https://x.com/camperaigg/status/2134707572410351933) | camper 🦎🎣 / @camperaigg · X | 作者自述 | [视频](https://x.com/camperaigg/status/2134707572410351933) |
+| [同一块冰，两种雕刻过程](https://x.com/N1njaCodex/status/2134773050856137119) | NinjaCodex / @N1njaCodex · X | 作者自述 | [视频](https://x.com/N1njaCodex/status/2134773050856137119) |
+| [粉色水鸟起飞，三版滩涂并排看](https://x.com/EnvolDev/status/2134788657492144450) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2134788657492144450) |
+| [跑车冲出云层，两场空中追逐](https://x.com/pr0mptcat/status/2134765893880017105) | PromptCat / @pr0mptcat · X | 作者自述 | [视频](https://x.com/pr0mptcat/status/2134765893880017105) |
+| [走进山村，屋檐下的石磨也能转](https://www.bilibili.com/video/BV17pURzdESS/) | Bryce101 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV17pURzdESS/) |
+| [从麦田一路拉高，看看 6,480 人怎样同屏](https://www.bilibili.com/video/BV1qyU9zQEj3/) | 马罗 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1qyU9zQEj3/) |
+| [天阙，行星边缘亮起一座金色巨城](https://www.bilibili.com/video/BV1R5UZzZErT/) | 明北军 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1R5UZzZErT/) |
+| [无限剑制，齿轮下方的金色杯盏](https://www.bilibili.com/video/BV1RjUZz4Eq7/) | 烧猫定食 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1RjUZz4Eq7/) |
+| [Blurring，金属曲面怎样接住歌词](https://www.bilibili.com/video/BV1j8UszzErP/) | RandomType · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1j8UszzErP/) |
+| [Runaway，走廊尽头的水正在涨](https://www.bilibili.com/video/BV1tNURzMEb6/) | 无敌火枪鸡腿 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1tNURzMEb6/) |
+| [立体水墨长卷，纸上的桥能过船](https://x.com/Densitylucky/status/2134576785488793677) | Density \| AI 魔法师 / @Densitylucky · X | 作者自述 | [源码](https://github.com/EVEDensity/Density-List) · [视频](https://x.com/Densitylucky/status/2134576785488793677) · [提示词/过程](https://github.com/EVEDensity/Density-List/blob/9162bdd8496934058d02dac98841cfa41884ca08/reels/12/prompt.txt) |
+| [九龙城寨 1989，从雨巷倒回村落](https://github.com/danyiimp/astra-worlds-2026-kowloon-1989/blob/bdadec1e01311b8b2f71ef8aba7d8794f70856b6/README.md) | danyiimp · GitHub | 作者自述 | [在线作品](https://danyiimp.github.io/astra-worlds-2026-kowloon-1989/r3/?walk) · [源码](https://github.com/danyiimp/astra-worlds-2026-kowloon-1989) |
+| [Porto Sole，地震发生前后的小镇](https://github.com/UESTC-NAD/aihubmix-disaster-town/blob/0eda47be59c77d9ce680c55dae4a97a0635999e6/README.md) | UESTC-NAD · GitHub | 作者自述 | [在线作品](https://uestc-nad.github.io/aihubmix-disaster-town/towns/GPT-astra-6.3/) · [源码](https://github.com/UESTC-NAD/aihubmix-disaster-town) · [提示词/过程](https://github.com/UESTC-NAD/aihubmix-disaster-town/blob/0eda47be59c77d9ce680c55dae4a97a0635999e6/prompt.txt) |
+| [一辆绿车追火车，两版桥上追逐戏](https://x.com/pr0mptcat/status/2134606317230731374) | PromptCat / @pr0mptcat · X | 作者自述 | [视频](https://x.com/pr0mptcat/status/2134606317230731374) |
+| [魔法阵点亮后，红光横扫过场](https://x.com/That1AiGuy/status/2134383709994238379) | That1AiGuy / @That1AiGuy · X | 作者自述 | [视频](https://x.com/That1AiGuy/status/2134383709994238379) |
+| [人说，我们要照着自己的形象造神](https://www.bilibili.com/video/BV1UxUWzpEev/) | B1ues-_- · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1UxUWzpEev/) |
+| [五段武侠路，从夜桥走到金色江面](https://www.bilibili.com/video/BV1v9UWzPEHT/) | Lazyqueen_ · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1v9UWzPEHT/) |
+| [行星发动机，从核心蓝光看到地球全景](https://www.bilibili.com/video/BV1DKULzPEeo/) | debug567 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1DKULzPEeo/) |
+| [东京雨巷，同一个模型的第一稿与定稿](https://x.com/semichenkko/status/2134451442706497834) | Semichenko / @semichenkko · X | 作者自述 | [视频](https://x.com/semichenkko/status/2134451442706497834) · [提示词/过程](https://x.com/semichenkko/status/2134451644112728130) |
+| [从登月舱往下看，月面阴影越来越近](https://www.bilibili.com/video/BV1LHUEzDEfx/) | 言零Channel · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1LHUEzDEfx/) |
+| [三座空中花园，沿瀑布找玻璃穹顶](https://x.com/EnvolDev/status/2134410330956877938) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2134410330956877938) |
+| [《Bad Apple》，把演奏机构竖在水上](https://www.bilibili.com/video/BV1MvUjzPEHe/) | Hansimov · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1MvUjzPEHe/) |
+| [《亲吻太阳》，从隔热盾背后靠近恒星](https://www.bilibili.com/video/BV1ziUJzFEf9/) | 高人小孩姐 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1ziUJzFEf9/) |
+| [月纹沙地、发光花丛和蓝色瀑布](https://www.bilibili.com/video/BV1KkUEzTEXR/) | Natsunoshio · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1KkUEzTEXR/) |
+| [从院子走进厂区，第一人称看十多小时的场景调整](https://www.bilibili.com/video/BV14fU7ziESH/) | Anonymous872 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV14fU7ziESH/) |
+| [太刀挥过，冰晶在刀锋前展开](https://www.bilibili.com/video/BV1F9UEzfEnv/) | -F4N- · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1F9UEzfEnv/) |
+| [跑车从飞机落向雪地，降落伞何时打开](https://x.com/pr0mptcat/status/2134320353962778698) | PromptCat / @pr0mptcat · X | 作者自述 | [视频](https://x.com/pr0mptcat/status/2134320353962778698) |
+| [马林梵多港，沿船头看海湾防线](https://www.bilibili.com/video/BV1pjUpz6EGo/) | 碎语碎念 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1pjUpz6EGo/) |
+| [用游戏内录像重搭后室地下层](https://www.bilibili.com/video/BV1cdUnzKEgo/) | 小奇kin · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1cdUnzKEgo/) |
+| [岁岁长安，按下 W 走进雪夜](https://www.bilibili.com/video/BV1wpUBzQE9q/) | 最爱椰子水的胖虎 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1wpUBzQE9q/) |
+| [在《天球》的金色雨里换一个座位](https://www.bilibili.com/video/BV1eHU5zNEFs/) | 离久离久 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1eHU5zNEFs/) |
+| [掠过红屋顶，沿着电车找海港](https://www.bilibili.com/video/BV17oUzz7E7r/) | 欧洲大佬鼠 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV17oUzz7E7r/) |
+| [同一间车库，传送门亮起来时看哪里](https://x.com/maxt3chno/status/2134028034982211745) | Max / @maxt3chno · X | 作者自述 | [视频](https://x.com/maxt3chno/status/2134028034982211745) |
+| [150 米巨浪冲入曼哈顿的三种拍法](https://x.com/EnvolDev/status/2133962493890269449) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2133962493890269449) |
+| [《自然选择，前进四》从巨行星前掠过](https://www.bilibili.com/video/BV1fhUBzLEs8/) | 前进四点一 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1fhUBzLEs8/) |
+| [Afterlight 倒悬泳池，水面爬上了天花板](https://x.com/Dimillian/status/2133604243168797093) | Thomas Ricouard / @Dimillian · X | 作者自述 | [在线作品](https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=renverse) · [视频](https://x.com/Dimillian/status/2133604243168797093) |
+| [Last Ferry，牵着小狗走过黑白雨街](https://github.com/SomeNewKid/LastFerry/blob/d970aacb7df98e4b1e78bea6b8cf0618cab4420d/README.md) | SomeNewKid · GitHub | 作者自述 | [源码](https://github.com/SomeNewKid/LastFerry) |
+| [大航海，从月下锚地驶进晨光](https://www.bilibili.com/video/BV1E5Utz7EPV/) | 草文木 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1E5Utz7EPV/) |
+| [Mamama，把鼓点变成穿过球群的光环](https://github.com/jmtdev0/mamama-visualizer/blob/2a7d45c71ad84d20a925a9b3ab2d67b3129cc412/README.md) | jmtdev0 · GitHub | 作者自述 | [源码](https://github.com/jmtdev0/mamama-visualizer) · [提示词/过程](https://github.com/jmtdev0/mamama-visualizer/blob/2a7d45c71ad84d20a925a9b3ab2d67b3129cc412/docs/astra.md) |
+| [平潭长江澳，潮水把脚印抹平](https://www.bilibili.com/video/BV1FMm9zWEPT/) | 牛魔程序员 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1FMm9zWEPT/) |
+| [大雪里的温泉小镇，沿灯火走过红桥](https://www.bilibili.com/video/BV1PZmDzpEcs/) | 像素好奇心 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1PZmDzpEcs/) |
+| [从水下光影切到版画的音乐短片](https://www.bilibili.com/video/BV1C6mQzXEbD/) | donkyi · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1C6mQzXEbD/) |
+| [倒悬双城，跟着红色列车翻转 180°](https://x.com/teddyaisi/status/2133053252266611031) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2133053252266611031) |
+| [《回水》让断桥从湖里重新升起](https://www.bilibili.com/video/BV1HGm2zqE9i/) | 无业艺术家 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1HGm2zqE9i/) |
+| [雪山石桥尽头的云顶天宫](https://www.bilibili.com/video/BV1QvU3zZE8a/) | 连接实验室 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1QvU3zZE8a/) |
+| [绿皮列车停在长满草的站台](https://www.bilibili.com/video/BV1jHm2zhEoK/) | 展展狂暴版 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1jHm2zhEoK/) |
+| [同一颗死星，左右分屏看两种建模](https://www.bilibili.com/video/BV1e8U3zwE9Z/) | 管理员爽哥 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1e8U3zwE9Z/) |
+| [镰仓道口，海面升起一艘飞船](https://x.com/norio/status/2132530014067609654) | norio / @norio · X | 作者自述 | [视频](https://x.com/norio/status/2132530014067609654) · [提示词/过程](https://x.com/norio/status/2132485780388073814) |
+| [珠峰东南山脊一镜速降](https://www.bilibili.com/video/BV1f4UwzGEGh/) | 椒盐面包蟹 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1f4UwzGEGh/) |
+| [赛博山西，霓虹下的古街](https://www.bilibili.com/video/BV1aaUTz5EwT/) | 厚深AI · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1aaUTz5EwT/) |
+| [《山海经》扶桑神树与十日](https://lab.finiyang.com/#fusang-ten-suns:astra) | Fini.Yang / @FiniYang · 作者网站 | 作者自述 | [在线作品](https://lab.finiyang.com/play/fusang-ten-suns-astra/) · [源码](https://lab.finiyang.com/play/fusang-ten-suns-astra/source.zip) · [视频](https://lab.finiyang.com/play/fusang-ten-suns-astra/showcase.mp4) · [提示词/过程](https://lab.finiyang.com/demos.json) |
+| [A Year in Blossom：一座花园的四季](https://x.com/victornunez/status/2132140748183109859) | Victor E. Nunez / @victornunez · X | 作者自述 | [视频](https://x.com/victornunez/status/2132140748183109859) |
+| [Afterlight：废弃泳池里的实时全局光照](https://x.com/Dimillian/status/2131676819099361417) | Thomas Ricouard / @Dimillian · X | 作者自述 | [视频](https://x.com/Dimillian/status/2131676819099361417) |
+| [雨夜重庆、黑洞和赛车的五题实测](https://www.bilibili.com/video/BV1rWCUzAENe/) | AI上车指南 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1rWCUzAENe/) |
+| [用 WebGPU 做一段湖面快艇演示](https://x.com/chetanankola/status/2132068458120847505) | Chetan Ankola / @chetanankola · X | 作者自述 | [视频](https://x.com/chetanankola/status/2132068458120847505) |
+| [在现在和废弃未来之间切换高圆寺站](https://x.com/norio/status/2131761656107839488) | norio / @norio · X | 作者自述 | [视频](https://x.com/norio/status/2131761656107839488) |
+| [马里亚纳海沟下的玻璃穹顶城](https://x.com/FiniYang/status/2131626907305431518) | Fini.Yang / @FiniYang · X | 作者自述 | [视频](https://x.com/FiniYang/status/2131626907305431518) |
+| [潘多拉悬浮山与云海飞瀑](https://lab.finiyang.com/#hallelujah-floating-mountains:split) | Fini.Yang / @FiniYang · 作者网站 | 作者自述 | [在线作品](https://lab.finiyang.com/play/hallelujah-floating-mountains-astra/) · [源码](https://lab.finiyang.com/play/hallelujah-floating-mountains-astra/source.zip) · [视频](https://lab.finiyang.com/play/hallelujah-floating-mountains-astra/showcase.mp4) · [提示词/过程](https://lab.finiyang.com/demos.json) |
+| [从轨道空间站到再入的科幻短片](https://x.com/davis7/status/2131482130106773628) | Ben Davis / @davis7 · X | 作者自述 | [视频](https://x.com/davis7/status/2131482130106773628) |
+| [暮色里发光的树与蓝色河流](https://x.com/thtbee_/status/2131487743868051797) | Bee / @thtbee_ · X | 作者自述 | [视频](https://x.com/thtbee_/status/2131487743868051797) |
+| [用同一套 Blender 流程渲染四个世界](https://x.com/startvoyager/status/2131502380827164701) | Voyager / @startvoyager · X | 作者自述 | [视频](https://x.com/startvoyager/status/2131502380827164701) |
+| [三体第一舰队穿过星际尘埃云](https://lab.finiyang.com/#trisolaris-first-fleet:split) | Fini.Yang / @FiniYang · 作者网站 | 作者自述 | [在线作品](https://lab.finiyang.com/play/trisolaris-first-fleet-astra/) · [源码](https://lab.finiyang.com/play/trisolaris-first-fleet-astra/source.zip) · [视频](https://lab.finiyang.com/play/trisolaris-first-fleet-astra/showcase.mp4) · [提示词/过程](https://lab.finiyang.com/demos.json) |
+| [《天环》里的环形轨道站](https://www.bilibili.com/video/BV1MbCfz6EkN/) | 倒悬山QAQ · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1MbCfz6EkN/) |
+| [同题生成的两座北极世界](https://x.com/aimorebou/status/2130626627822350390) | Aimore / @aimorebou · X | 作者自述 | [视频](https://x.com/aimorebou/status/2130626627822350390) |
+| [从岸上到水下的海啸短片](https://www.bilibili.com/video/BV1CMCgzfEvc/) | Pancake_Reserve · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1CMCgzfEvc/) |
+| [飞进《星际穿越》的库珀空间站](https://x.com/FiniYang/status/2129293127714324836) | Fini.Yang / @FiniYang · X | 作者自述 | [视频](https://x.com/FiniYang/status/2129293127714324836) |
+| [穿越树林与瓦顶的 FPV 镜头](https://www.bilibili.com/video/BV1CZCAzGEZG/) | 断肠人在刷牙z · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1CZCAzGEZG/) |
+| [月夜城堡的两次龙降落](https://x.com/Spinzu/status/2128937804100944289) | Spinzu / @Spinzu · X | 作者自述 | [视频](https://x.com/Spinzu/status/2128937804100944289) |
+| [把《神奈川冲浪里》翻成三维浪涌](https://x.com/superalesha/status/2128290690601775274) | Alexey Fateev / @superalesha · X | 作者自述 | [视频](https://x.com/superalesha/status/2128290690601775274) |
+| [坐着热气球升上卡帕多奇亚](https://x.com/diegocabezas01/status/2128473827659448439) | Diego \| AI 🚀 - e/acc / @diegocabezas01 · X | 作者自述 | [视频](https://x.com/diegocabezas01/status/2128473827659448439) · [提示词/过程](https://x.com/diegocabezas01/status/2128473827659448439) |
+| [《B4 Passage》的 MiniDV 走廊](https://x.com/teddyaisi/status/2128496526779728055) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2128496526779728055) |
+| [在浏览器里俯瞰三维水族馆](https://x.com/hajimetwi3/status/2128175815607394556) | ついはじめ \| Hajime Tsui / @hajimetwi3 · X | 作者自述 | [视频](https://x.com/hajimetwi3/status/2128175815607394556) |
+| [旋转除雪车沿雪山铁路清出通道](https://x.com/EnvolDev/status/2128225947094806840) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2128225947094806840) |
+| [从里约云海上空看四种布景](https://x.com/EnvolDev/status/2128164287726469589) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2128164287726469589) |
+| [红车登上渡轮，三模型做水面](https://x.com/kaji0x/status/2128163524979405177) | Kaji / @kaji0x · X | 作者自述 | [视频](https://x.com/kaji0x/status/2128163524979405177) |
+| [极光下飞艇穿过冰封玄武岩](https://x.com/teddyaisi/status/2128067494682468459) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2128067494682468459) |
+| [水晶矿车过桥，三模型同题](https://x.com/EnvolDev/status/2127862298006245733) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2127862298006245733) |
+| [一辆雪橇飞过两种雪夜](https://x.com/Spinzu/status/2127813597413740703) | Spinzu / @Spinzu · X | 作者自述 | [视频](https://x.com/Spinzu/status/2127813597413740703) |
+| [龙卷风掠过堪萨斯，两版纯代码风暴](https://x.com/diegocabezas01/status/2127534194242793591) | Diego \| AI 🚀 - e/acc / @diegocabezas01 · X | 作者自述 | [视频](https://x.com/diegocabezas01/status/2127534194242793591) · [提示词/过程](https://x.com/diegocabezas01/status/2127534194242793591) |
+| [在时代广场让三组程序人群走起来](https://x.com/EnvolDev/status/2127499910039601195) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2127499910039601195) |
+| [重庆山城夜游与《山城飞线》公路原型](https://www.bilibili.com/video/BV11211zqEuV/?t=285) | AI设计师Lena · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV11211zqEuV/?t=285) |
+| [蒸汽机车穿过雾中的高架桥](https://x.com/EnvolDev/status/2126714736288927991) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2126714736288927991) |
+| [红色水上飞机从高山湖泊起飞](https://x.com/EnvolDev/status/2127077124385185984) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2127077124385185984) |
+| [一殿藏千里：从祈年殿飞进《千里江山图》](https://x.com/FiniYang/status/2126146043687686175) | Fini.Yang / @FiniYang · X | 作者自述 | [视频](https://x.com/FiniYang/status/2126146043687686175) |
+| [11,588 张多米诺骨牌：从一颗滚珠开始的连锁动画](https://x.com/itssotsot/status/2126372122050142567) | Sotiris Kaniras / @itssotsot · X | 作者自述 | [视频](https://x.com/itssotsot/status/2126372122050142567) |
+| [夜航风暴：从船头甲板看浪墙扑近](https://x.com/diegocabezas01/status/2126324927892537535) | Diego \| AI 🚀 - e/acc / @diegocabezas01 · X | 作者自述 | [视频](https://x.com/diegocabezas01/status/2126324927892537535) · [提示词/过程](https://x.com/diegocabezas01/status/2126324927892537535) |
+| [夜海直升机：两束探照灯穿过暴雨](https://x.com/askKlaus/status/2126181134178349400) | Klaus / @askKlaus · X | 作者自述 | [视频](https://x.com/askKlaus/status/2126181134178349400) · [提示词/过程](https://x.com/askKlaus/status/2126181134178349400) |
+| [桂林漓江：把家乡照片做成可切天气的三维场景](https://www.reddit.com/r/codex/comments/1y50ubv/my_favorite_3d_vibecoding_project/) | u/Young_Russell · Reddit | 作者自述 | [视频](https://v.redd.it/8j7c1giyip3i1/CMAF_720.mp4?source=fallback) |
+| [玄武岩海洞：两版日落运镜](https://x.com/teddyaisi/status/2126011573177307352) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2126011573177307352) · [提示词/过程](https://x.com/teddyaisi/status/2126011573177307352) |
+| [雨夜之城：让湿柏油与积水映出不同的霓虹](https://www.bilibili.com/video/BV1ZVyyz7EYe/) | unnone-studio · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1ZVyyz7EYe/) · [提示词/过程](https://www.bilibili.com/video/BV1ZVyyz7EYe/) |
+| [雾海到螺旋深渊：四座离线 Three.js 奇幻城](https://www.bilibili.com/video/BV1ZByfz4ESL/) | 变成红潮守护贝拉小姐 · Bilibili | 作者自述 | [源码](https://github.com/P40-traveler/concept-to-threejs) · [视频](https://www.bilibili.com/video/BV1ZByfz4ESL/) · [提示词/过程](https://www.bilibili.com/video/BV1ZByfz4ESL/) |
+| [亚特兰蒂斯鳐鱼：同题对照游动与水下光](https://x.com/EnvolDev/status/2125687970867154949) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2125687970867154949) |
+| [海岸列车遇上巨浪：三版场景运镜](https://x.com/rubenssoto_ai/status/2125630819251147181) | Rubens Soto \| AI & SaaS / @rubenssoto_ai · X | 作者自述 | [视频](https://x.com/rubenssoto_ai/status/2125630819251147181) |
+| [雾中轨道：把灯光、林地与音效放进浏览器](https://x.com/chetanankola/status/2125525605907309008) | Chetan Ankola / @chetanankola · X | 作者自述 | [视频](https://x.com/chetanankola/status/2125525605907309008) |
+| [Slipstream：同一辆概念赛车的两种风洞演示](https://x.com/diegocabezas01/status/2125214350843498981) | Diego \| AI 🚀 - e/acc / @diegocabezas01 · X | 作者自述 | [视频](https://x.com/diegocabezas01/status/2125214350843498981) · [提示词/过程](https://x.com/diegocabezas01/status/2125214350843498981) |
+| [Momiji Creek：沿着秋日溪流追拍鹡鸰](https://x.com/MengTo/status/2124548934270161077) | Meng To / @MengTo · X | 作者自述 | [在线作品](https://threeui.com/landing-pages/momiji-creek.html) · [视频](https://x.com/MengTo/status/2124548934270161077) |
+| [同一句铁路场景任务，三个模型怎么运镜](https://x.com/PlanSmit/status/2124664847480803504) | Atif / @PlanSmit · X | 作者自述 | [视频](https://x.com/PlanSmit/status/2124664847480803504) |
+| [沉没神殿：20 秒的水下 Three.js 镜头](https://x.com/teddyaisi/status/2124535879041761737) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2124535879041761737) |
+| [太空列车：同题比较三组舱内和外景镜头](https://x.com/EnvolDev/status/2124600807123288538) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2124600807123288538) |
+| [GaleWatch Atlántico：站上风暴中的货轮](https://x.com/TokenGremlin/status/2124154102661722370) | Token Gremlin / @TokenGremlin · X | 作者自述 | [视频](https://x.com/TokenGremlin/status/2124154102661722370) |
+| [Godot 手绘场景教程：把爱琴海概念图变成可走动的场景](https://x.com/thomas_guilcher/status/2123774006683709684) | Thomas Guilcher-Trouche / @thomas_guilcher · X | 作者自述 | [源码](https://github.com/Thmsglchr/godot-2-5d-environments) · [视频](https://x.com/thomas_guilcher/status/2123774006683709684) · [提示词/过程](https://x.com/thomas_guilcher/status/2123774006683709684) |
+| [同一条运镜指令：Three.js 三维场景与 Seedance 视频](https://x.com/ArtificialAnlys/status/2123581865965855205) | Artificial Analysis / @ArtificialAnlys · X | 官方展示 | [视频](https://x.com/ArtificialAnlys/status/2123581865965855205) |
+| [纽约体素微缩城：从雕像长到整座城市](https://x.com/semichenkko/status/2123837890182414567) | Semichenko / @semichenkko · X | 作者自述 | [视频](https://x.com/semichenkko/status/2123837890182414567) |
+| [Meridian Observatory：沿雪山盘道走到天文台](https://x.com/givros/status/2123763298839806347) | Givros / @givros · X | 作者自述 | [视频](https://x.com/givros/status/2123763298839806347) |
+| [Black Coast Burns：对比两个模型的熔岩海岸](https://x.com/EnvolDev/status/2124178021154431319) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2124178021154431319) |
+| [Alpine Gold：四个模型做同一段高山水上飞机镜头](https://x.com/EnvolDev/status/2124238419140444661) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2124238419140444661) |
+| [月下村落：粉色天际线与水面倒影](https://x.com/vib3coded/status/2123907432334217548) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2123907432334217548) |
+| [京都清晨穿过鸟居：同题看两条 Three.js 镜头](https://x.com/teddyaisi/status/2123627618146959641) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2123627618146959641) |
+| [木船遇上风暴：六轮调整后，巨浪遮住地平线](https://x.com/camperaigg/status/2123861437621662088) | camper 🦎🎣 / @camperaigg · X | 作者自述 | [视频](https://x.com/camperaigg/status/2123861437621662088) |
+| [雪中城堡：从高窗里看见暖光与室内](https://x.com/EnvolDev/status/2123815633347543159) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2123815633347543159) |
+| [Sylva 林地：滚动穿过雨后树林](https://x.com/MengTo/status/2123794210721804750) | Meng To / @MengTo · X | 作者自述 | [视频](https://x.com/MengTo/status/2123794210721804750) |
+| [Gullwatch Isle：从海港走上山顶城堡](https://x.com/givros/status/2123133158124036295) | Givros / @givros · X | 作者自述 | [视频](https://x.com/givros/status/2123133158124036295) · [提示词/过程](https://x.com/givros/status/2123133158124036295) |
+| [优胜美地火瀑：落日让瀑布像熔岩一样发亮](https://x.com/LexnLin/status/2123156510339465525) | Leon Lin / @LexnLin · X | 作者自述 | [视频](https://x.com/LexnLin/status/2123156510339465525) |
+| [同题造帆船：Astra 与 Opus 怎样处理木纹和浪](https://x.com/marcthecreatorr/status/2123135975308038590) | Marcel / @marcthecreatorr · X | 作者自述 | [视频](https://x.com/marcthecreatorr/status/2123135975308038590) · [提示词/过程](https://x.com/marcthecreatorr/status/2123135975308038590) |
+| [Kasane Valley：在日式山谷里从地面走到空中](https://x.com/givros/status/2122816304071803109) | Givros / @givros · X | 作者自述 | [源码](https://github.com/givros/kasane-valley/tree/main/artifacts/kasane_valley) · [视频](https://x.com/givros/status/2122816304071803109) · [提示词/过程](https://x.com/givros/status/2122816304071803109) |
+| [两个模型造迈阿密：海湾、酒店和水路](https://x.com/ArtificialAnlys/status/2122904331276177768) | Artificial Analysis / @ArtificialAnlys · X | 作者自述 | [视频](https://x.com/ArtificialAnlys/status/2122904331276177768) · [提示词/过程](https://x.com/ArtificialAnlys/status/2122904331276177768) |
+| [沙漠绿洲：把棕榈树、风沙和水面做成三维场景](https://x.com/chetanankola/status/2122276006690013225) | Chetan Ankola / @chetanankola · X | 作者自述 | [视频](https://x.com/chetanankola/status/2122276006690013225) · [提示词/过程](https://www.reddit.com/r/vibecoding/comments/1xxm17x/oasis_dunes_in_threejs/) |
+| [高山列车：从花田、河谷到石拱桥的三维镜头](https://x.com/rubenssoto_ai/status/2122389082114490781) | Rubens Soto \| AI & SaaS / @rubenssoto_ai · X | 作者自述 | [视频](https://x.com/rubenssoto_ai/status/2122389082114490781) |
+| [街角的复古电车：同一主题的四种三维实现](https://x.com/Lummox_eth/status/2121920575517962425) | Lummox / @Lummox_eth · X | 作者自述 | [视频](https://x.com/Lummox_eth/status/2121920575517962425) · [提示词/过程](https://x.com/Lummox_eth/status/2121920575517962425) |
+| [晶矿列车：矿石车驶出发光洞口](https://x.com/Lummox_eth/status/2121686941464760464) | Lummox / @Lummox_eth · X | 作者自述 | [视频](https://x.com/Lummox_eth/status/2121686941464760464) · [提示词/过程](https://x.com/Lummox_eth/status/2121686941464760464) |
+| [深海巨蚌：贝壳打开，露出一颗珍珠](https://x.com/teddyaisi/status/2121533596854825094) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2121533596854825094) · [提示词/过程](https://x.com/teddyaisi/status/2121533596854825094) |
+| [白瓷壶倒茶：细水流落进杯中](https://x.com/teddyaisi/status/2121382349690798262) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2121382349690798262) · [提示词/过程](https://x.com/teddyaisi/status/2121382349690798262) |
+| [雪山缆车：红色车厢沿高架轨道爬坡](https://x.com/teddyaisi/status/2121063324364497321) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2121063324364497321) · [提示词/过程](https://x.com/teddyaisi/status/2121063324364497321) |
+| [锻锤落下：高温钢坯与火星的机械动画](https://x.com/teddyaisi/status/2120931951142162944) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2120931951142162944) · [提示词/过程](https://x.com/teddyaisi/status/2120931951142162944) |
+| [冰峡航船：冰壁、海面与极光的四模型对照](https://x.com/EnvolDev/status/2120584341524742481) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2120584341524742481) · [提示词/过程](https://x.com/EnvolDev/status/2120584341524742481) |
+| [雪夜除雪车：沿阿尔卑斯木屋车道前行](https://x.com/teddyaisi/status/2120554236899737947) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2120554236899737947) · [提示词/过程](https://x.com/teddyaisi/status/2120554236899737947) |
+| [鼓楼灯车：木车驶过，长街灯笼依次亮起](https://x.com/teddyaisi/status/2120482204799381869) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2120482204799381869) · [提示词/过程](https://x.com/teddyaisi/status/2120482204799381869) |
+| [珊瑚色弹珠轨道与配重翻板桥](https://x.com/teddyaisi/status/2119302049234084047) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2119302049234084047) · [提示词/过程](https://x.com/teddyaisi/status/2119302049234084047) |
+| [山谷滑轮塔与黄色摆动吊舱](https://x.com/teddyaisi/status/2119289934351946228) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2119289934351946228) · [提示词/过程](https://x.com/teddyaisi/status/2119289934351946228) |
+| [Lumière Park：一页 HTML 的三维游乐园](https://github.com/satsuki-c6s/ai-3d-amusement-park) | さつき / satsuki-c6s · GitHub | 作者自述 | [在线作品](https://satsuki-c6s.github.io/ai-3d-amusement-park/astra-1.html) · [源码](https://github.com/satsuki-c6s/ai-3d-amusement-park) · [提示词/过程](https://github.com/satsuki-c6s/ai-3d-amusement-park/blob/aa9ffcb9ec054db631be5848b4b067468c0f63a8/prompt.txt) |
+| [掠过云上浮城的象牙白飞艇](https://x.com/teddyaisi/status/2118960786353836161) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2118960786353836161) · [提示词/过程](https://x.com/teddyaisi/status/2118960786353836161) |
+| [石灯塔里的旋转菲涅耳透镜](https://x.com/teddyaisi/status/2118812488032715126) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2118812488032715126) · [提示词/过程](https://x.com/teddyaisi/status/2118812488032715126) |
+| [单页 Three.js 埃菲尔铁塔导览](https://x.com/cfenghub/status/2119040166744527184) | CF长风 / @cfenghub · X | 作者自述 | [视频](https://x.com/cfenghub/status/2119040166744527184) · [提示词/过程](https://x.com/cfenghub/status/2119040166744527184) |
+| [雨夜霓虹城的高架电车](https://x.com/teddyaisi/status/2118636567648715060) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2118636567648715060) · [提示词/过程](https://x.com/teddyaisi/status/2118636567648715060) |
+| [开顶天文台里的黄铜望远镜](https://x.com/teddyaisi/status/2118527878942106036) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2118527878942106036) · [提示词/过程](https://x.com/teddyaisi/status/2118527878942106036) |
+| [海边观测台的发光浑天仪](https://x.com/teddyaisi/status/2118259327106687253) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2118259327106687253) · [提示词/过程](https://x.com/teddyaisi/status/2118259327106687253) |
+| [接住山村水流的木制水车](https://x.com/teddyaisi/status/2118190769463038119) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2118190769463038119) · [提示词/过程](https://x.com/teddyaisi/status/2118190769463038119) |
+| [怪兽卡车的三维碾压表演](https://x.com/olo_polo13/status/2118072310183887069) | Olo Polo / @olo_polo13 · X | 作者自述 | [视频](https://x.com/olo_polo13/status/2118072310183887069) · [提示词/过程](https://x.com/olo_polo13/status/2118072310183887069) |
+| [海湾里舒展的透明水母](https://x.com/teddyaisi/status/2117942156472308140) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2117942156472308140) · [提示词/过程](https://x.com/teddyaisi/status/2117942156472308140) |
+| [阳光钟楼里的摇摆铜钟](https://x.com/teddyaisi/status/2117896308472385787) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2117896308472385787) · [提示词/过程](https://x.com/teddyaisi/status/2117896308472385787) |
+| [Ruby Ascent 海岸火箭发射](https://x.com/EnvolDev/status/2117294843877888303) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2117294843877888303) · [提示词/过程](https://x.com/EnvolDev/status/2117294843877888303) |
+| [石渠里的升降木水闸](https://x.com/teddyaisi/status/2117620010420187178) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2117620010420187178) · [提示词/过程](https://x.com/teddyaisi/status/2117620010420187178) |
+| [强风中的布棚与草地](https://x.com/teddyaisi/status/2117565403325170175) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2117565403325170175) · [提示词/过程](https://x.com/teddyaisi/status/2117565403325170175) |
+| [连接海天的水龙卷](https://x.com/teddyaisi/status/2117475117525831982) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2117475117525831982) · [提示词/过程](https://x.com/teddyaisi/status/2117475117525831982) |
+| [追车镜头下的三维赛道](https://x.com/Andr1ycp/status/2116931399286452661) | AndrIy / @Andr1ycp · X | 作者自述 | [视频](https://x.com/Andr1ycp/status/2116931399286452661) |
+| [水流里的海带森林](https://x.com/teddyaisi/status/2116847177800798575) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2116847177800798575) |
+| [风吹过晾衣天台](https://x.com/teddyaisi/status/2116346545272770844) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2116346545272770844) |
+| [驶过暮色涌浪的渔船](https://x.com/teddyaisi/status/2116188637364920450) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2116188637364920450) |
+| [冰湖极光：可直接打开的 Three.js 场景](https://aibattles.dev/battles/aurora-borealis-over-a-frozen-lake-2026-10-27) | AI Battle（公开对照平台） · Website | 作者自述 | [在线作品](https://aibattles.dev/play/a1fd0a9f-4928-4e70-a3e3-3d9424f11e47) · [提示词/过程](https://aibattles.dev/battles/aurora-borealis-over-a-frozen-lake-2026-10-27) |
+| [自行车、奶牛与滑板：两模型三维叠骑](https://x.com/TimJayas/status/2115074545166287075) | Tim Jayas / @TimJayas · X | 作者自述 | [视频](https://x.com/TimJayas/status/2115074545166287075) · [提示词/过程](https://x.com/TimJayas/status/2115074545166287075) |
+| [入画 WITHIN：十八景三维漫游画馆](https://github.com/fatasia/within) | fatasia · GitHub | 作者自述 | [在线作品](https://fatasia.github.io/within/) · [源码](https://github.com/fatasia/within) · [提示词/过程](https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/126) |
+| [火箭发射与回收：三模型浏览器场景](https://x.com/Quaxguy/status/2115065795319669224) | Siddharth Jain / @Quaxguy · X | 作者自述 | [视频](https://x.com/Quaxguy/status/2115065795319669224) · [提示词/过程](https://x.com/Quaxguy/status/2115065795319669224) |
+| [机械沙虫：沙丘中的双模型连续动画](https://x.com/ivanainai/status/2114702817831338182) | Ivana / @ivanainai · X | 作者自述 | [视频](https://x.com/ivanainai/status/2114702817831338182) · [提示词/过程](https://x.com/ivanainai/status/2114702817831338182) |
+| [Stillwater：月光下的 Three.js 沼泽](https://x.com/chetanankola/status/2113909026253877485) | Chetan Ankola / @chetanankola · X | 作者自述 | [视频](https://x.com/chetanankola/status/2113909026253877485) · [提示词/过程](https://x.com/chetanankola/status/2113909026253877485) |
+| [奔马同题：三种模型的 Three.js 动画对照](https://x.com/AI_Screening/status/2113688082474221830) | Pranav Reddy / @AI_Screening · X | 作者自述 | [视频](https://x.com/AI_Screening/status/2113688082474221830) · [提示词/过程](https://x.com/AI_Screening/status/2113688082474221830) |
+| [Launch Jelly：果冻海块中的火箭太空港](https://x.com/vib3coded/status/2114132632166347208) | Vib3Coded / @vib3coded · X | 作者自述 | [在线作品](https://launch-jelly-vibecoded1.vercel.app/) · [视频](https://x.com/vib3coded/status/2114132632166347208) · [提示词/过程](https://x.com/vib3coded/status/2114132746645688569) |
+| [Grand Canyon：纯代码峡谷的连续飞行](https://x.com/diegocabezas01/status/2114033292999630853) | Diego \| AI 🚀 - e/acc / @diegocabezas01 · X | 作者自述 | [视频](https://x.com/diegocabezas01/status/2114033292999630853) · [提示词/过程](https://x.com/diegocabezas01/status/2114033292999630853) |
+| [Offshore Jelly：透明海块中的平台与风机](https://x.com/vib3coded/status/2113401221910253853) | Vib3Coded / @vib3coded · X | 作者自述 | [在线作品](https://offshore-jelly.vercel.app/) · [视频](https://x.com/vib3coded/status/2113401221910253853) · [提示词/过程](https://x.com/vib3coded/status/2113401353196466400) |
+| [自由泳：三种模型的泳姿与池水对照](https://x.com/AI_Screening/status/2113184121883435047) | Pranav Reddy / @AI_Screening · X | 作者自述 | [视频](https://x.com/AI_Screening/status/2113184121883435047) · [提示词/过程](https://x.com/AI_Screening/status/2113184121883435047) |
+| [瓶中风暴：Blender 帆船、海浪与闪电](https://x.com/MrTacticalX/status/2112184796419883354) | Mr Tactical / @MrTacticalX · X | 作者自述 | [视频](https://x.com/MrTacticalX/status/2112184796419883354) · [提示词/过程](https://x.com/MrTacticalX/status/2112184796419883354) |
+| [雨林缸：瀑布、薄雾与水下小鱼](https://x.com/Ananth7e/status/2111716745035821112) | Ananth / @Ananth7e · X | 作者自述 | [视频](https://x.com/Ananth7e/status/2111716745035821112) · [提示词/过程](https://x.com/Ananth7e/status/2111716745035821112) |
+| [LUNA PARK：摩天轮与过山车的三时段微缩乐园](https://github.com/umutseve4/astra-lunapark) | Umut Sever / umutseve4 · GitHub | 作者自述 | [源码](https://github.com/umutseve4/astra-lunapark) |
+| [Reef Lagoon：鲸鱼、鲨鱼与旋涡的四模型对照](https://x.com/vib3coded/status/2111888587360792982) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2111888587360792982) · [提示词/过程](https://x.com/vib3coded/status/2111888587360792982) |
+| [午夜钟楼：Astra、Fable 与 DeepSeek 的 Three.js 对照](https://x.com/agentsky_dev/status/2112137926922686800) | AgentSky / @agentsky_dev · X | 作者自述 | [视频](https://x.com/agentsky_dev/status/2112137926922686800) · [提示词/过程](https://x.com/agentsky_dev/status/2112137931498688982) |
+| [Ocean Shallows：浅海鳐鱼与水母场景对照](https://x.com/vib3coded/status/2111169828958449863) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2111169828958449863) |
+| [Iceberg Jelly：冰山与企鹅的软体微缩海湾](https://x.com/vib3coded/status/2110517313413796092) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2110517313413796092) |
+| [North Point：黄昏灯塔与单次生成对照](https://x.com/JeurgenHubatsch/status/2110054195734982817) | JOH / @JeurgenHubatsch · X | 作者自述 | [视频](https://x.com/JeurgenHubatsch/status/2110054195734982817) · [提示词/过程](https://x.com/JeurgenHubatsch/status/2110054584769302982) |
+| [Torii at High Tide：海中鸟居、神社微缩岛与双模型对照](https://x.com/vib3coded/status/2110014604524896392) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2110014604524896392) · [提示词/过程](https://x.com/vib3coded/status/2110014758548078979) |
+| [Tropical Cove：石灰岩湾、水体切片与双模型对照](https://x.com/vib3coded/status/2109345073703862419) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2109345073703862419) · [提示词/过程](https://x.com/vib3coded/status/2109345365761696119) |
+| [Cozy Creek / Hiroshi’s Island：林间溪流与网页漫游](https://x.com/chetanankola/status/2107996576228753545) | Chetan Ankola / @chetanankola · X | 作者自述 | [视频](https://x.com/chetanankola/status/2107996576228753545) |
+| [高速公路：红色跑车、摄像机与双模型网页场景](https://x.com/sgarlen01/status/2108981890493358527) | sgarlen / @sgarlen01 · X | 作者自述 | [视频](https://x.com/sgarlen01/status/2108981890493358527) · [提示词/过程](https://x.com/sgarlen01/status/2108981890493358527) |
+| [Junya 日本城市生成器：JSON 路网到 Blender 与 Unreal 渲染](https://note.com/j_t0310/n/ne60283c638ec) | Junya Tashiro / junya-tashiro · note | 作者自述 | [源码](https://github.com/junya-tashiro/agent-jp-citygen) · [提示词/过程](https://github.com/junya-tashiro/agent-jp-citygen/blob/main/README.md) |
+| [Coastal Jungle：可编辑丛林与 Three.js 植被世界](https://github.com/danielsobrado/Codex-and-Blender) | danielsobrado · GitHub | 作者自述 | [在线作品](https://danielsobrado.github.io/Codex-and-Blender/) · [源码](https://github.com/danielsobrado/Codex-and-Blender) · [提示词/过程](https://github.com/danielsobrado/Codex-and-Blender/blob/main/docs/TROPICAL_KIT.md) |
+| [Forn AI：Blender 与 Three.js 同题工程对照](https://github.com/fornhere/sonnet-vs-astra-benchmark) | Forn AI / fornhere · GitHub | 作者自述 | [源码](https://github.com/fornhere/sonnet-vs-astra-benchmark/tree/main/testler/t6-kapadokya/astra) · [提示词/过程](https://github.com/fornhere/sonnet-vs-astra-benchmark/blob/main/testler/t6-kapadokya/GOREV.md) |
+| [Astra Refined Animations：五个二十秒三维故事](https://github.com/az9713/gpt-6-astra-builds) | az9713 · GitHub | 作者自述 | [在线作品](https://az9713.github.io/gpt-6-astra-builds/latest/) · [源码](https://github.com/az9713/gpt-6-astra-builds) · [提示词/过程](https://github.com/az9713/gpt-6-astra-builds) |
+| [金色金字塔：Astra 与 Fable 的三维对照](https://x.com/demonugc/status/2105412081692352654) | demon / @demonugc · X | 转引待复核 | [视频](https://x.com/demonugc/status/2105412081692352654) · [提示词/过程](https://x.com/demonugc/status/2105412081692352654) |
+| [Pelagic：程序化海洋与帆船探索](https://github.com/az9713/gpt-6-astra-3D-ocean) | az9713 · GitHub | 作者自述 | [在线作品](https://az9713.github.io/gpt-6-astra-3D-ocean/) · [源码](https://github.com/az9713/gpt-6-astra-3D-ocean) · [提示词/过程](https://github.com/az9713/gpt-6-astra-3D-ocean/blob/main/README.txt) |
+| [Code4Scene：城镇构建与场景修复](https://arxiv.org/abs/2609.36777) | Xiaokang Ye 等 / Code4Scene · arXiv | 作者自述 | [提示词/过程](https://arxiv.org/html/2609.36777v1) |
+| [Rocket Launch：三个模型的发射场景对照](https://x.com/MatthewLebo_/status/2105047166733746209) | Matthew Lebo / @MatthewLebo_ · X | 转引待复核 | [提示词/过程](https://x.com/MatthewLebo_/status/2105047166733746209) |
+| [Clairval：森林湖泊与法式村庄](https://x.com/givros/status/2103860776419111285) | Givros / @givros · X | 转引待复核 | [提示词/过程](https://x.com/givros/status/2103860776419111285) |
+| [Super Heavy：Blender 火箭捕获对照](https://x.com/Vortlyn/status/2103966922127630820) | Vortlyn / @Vortlyn · X | 转引待复核 | [提示词/过程](https://x.com/Vortlyn/status/2103966922127630820) |
+| [LANTERN S-4：有源码与生成记录的深海探测器](https://github.com/matthew-kissinger/kiln/blob/main/examples/abyssal-surveyor.provenance.json) | Matthew Kissinger / Kiln · GitHub | 作者自述 | [在线作品](https://kilnstudio.tools/#/abyssal-surveyor) · [源码](https://github.com/matthew-kissinger/kiln) · [提示词/过程](https://github.com/matthew-kissinger/kiln/blob/main/examples/abyssal-surveyor.provenance.json) |
+| [鱿鱼群：用方程驱动身体和触手](https://x.com/vib3coded/status/2098043033446912315) | Vib3Coded / @vib3coded · X | 转引待复核 | [视频](https://x.com/vib3coded/status/2098043033446912315) |
+| [微缩寺庙：拆件、细化与重新组装](https://x.com/rionaifantasy/status/2098403061463224543) | Rion Wu / @rionaifantasy · X | 转引待复核 | [视频](https://x.com/rionaifantasy/status/2098403061463224543) |
+| [森林峡谷：用 Megascans 资产搭建 Blender 场景](https://x.com/onihachi/status/2096778157999391060) | Michiyoshi Shirota / @onihachi · X | 转引待复核 | [视频](https://x.com/onihachi/status/2096778157999391060) |
+| [像素湖畔：Minecraft 风格地图效果](https://x.com/pcstyle53/status/2096404170022522940) | pcstyle / @pcstyle53 · X | 转引待复核 | 原帖展示 |
+| [Houdini 飞机：把模型做成可调工具](https://community.openai.com/t/astra-in-action-share-your-builds-breakthroughs-aha-moments/1394945/45) | sokun · 开发者社区 | 作者自述 | 原帖展示 |
+| [OP-1 Field：Houdini 产品建模练习](https://x.com/_nscr/status/2097744564073218443) | Nick Scarcella / @_nscr · X | 转引待复核 | 原帖展示 |
+| [关节化头像：在手指间滚动硬币](https://x.com/yuntiandeng/status/2097805500859519088) | Yuntian Deng / @yuntiandeng · X | 转引待复核 | [视频](https://x.com/yuntiandeng/status/2097805500859519088) |
+| [Houdini：程序化建模、灯光与动画](https://x.com/Yokohara_h/status/2097666997719089337) | Hirokazu Yokohara / @Yokohara_h · X | 转引待复核 | [视频](https://x.com/Yokohara_h/status/2097666997719089337) |
+| [湿地湖畔：小屋、芦苇与野生动物](https://x.com/givros/status/2097343467026289039) | Givros / @givros · X | 转引待复核 | [视频](https://x.com/givros/status/2097343467026289039) · [提示词/过程](https://x.com/givros/status/2097343467026289039) |
+| [Verdant Forest：实时森林与自定义着色器](https://x.com/LexnLin/status/2096263046918197609) | Leon Lin / @LexnLin · X | 转引待复核 | [在线作品](https://verdant-forest.lexn8.chatgpt.site) · [视频](https://x.com/LexnLin/status/2096263046918197609) |
+| [雨夜机器人：天气、灯光与场景迭代](https://x.com/anshuc/status/2096584624432374151) | Anshu / @anshuc · X | 转引待复核 | [视频](https://x.com/anshuc/status/2096584624432374151) |
+| [Clouds in Motion：浏览器实时云层](https://x.com/shinboson/status/2096568055413231902) | 𝞍 Shin Megami Boson 𝞍 / @shinboson · X | 转引待复核 | [在线作品](https://clouds-in-motion.pages.dev) · [视频](https://x.com/shinboson/status/2096568055413231902) |
+| [SpeedTree：印度芒果树与树皮材质](https://x.com/waitin4agi_/status/2096572429066006845) | Varun Mayya / @waitin4agi_ · X | 转引待复核 | 原帖展示 |
+| [入画·汴京：走进清明上河图的虹桥与市井](https://github.com/Rising1234Sun/qingmingshanghetu) | Rising1234Sun · GitHub | 作者自述 | [在线作品](https://rising1234sun.github.io/qingmingshanghetu/) · [源码](https://github.com/Rising1234Sun/qingmingshanghetu) · [提示词/过程](https://github.com/Rising1234Sun/qingmingshanghetu/blob/main/docs/%E6%8F%90%E7%A4%BA%E8%AF%8D%E4%B8%8E%E8%BF%AD%E4%BB%A3%E6%B5%81%E7%A8%8B.md) |
+| [Abyssal：生物发光的深海生态](https://developers.openai.com/showcase/abyssal-bioluminescent-ecosystem) | VB Srivastav, OpenAI · OpenAI | 官方展示 | [在线作品](https://abyssal-ecosystem-astra-20260901.openai.chatgpt.site/) · [提示词/过程](https://developers.openai.com/showcase/abyssal-bioluminescent-ecosystem) |
+| [走进梵高画作：可连续漫步的 Three.js 小镇](https://x.com/petergostev/status/2095776685807346105) | Peter Gostev (@petergostev) · X | 转引待复核 | [在线作品](https://van-goghs-town.surge.sh/) · [源码](https://github.com/petergpt/gogh-strike/blob/main/reference/van-goghs-town.original.html) · [视频](https://x.com/petergostev/status/2095776685807346105) · [提示词/过程](https://x.com/petergostev/status/2095778829738393889) |
+| [瓶中船：17 世纪体素帆船与海浪](https://x.com/DeryaTR_/status/2095699049722581065) | Derya Unutmaz (@DeryaTR_) · X | 转引待复核 | [视频](https://x.com/DeryaTR_/status/2095699049722581065) |
+| [Living Deep：海面风暴与海底生态](https://x.com/emollick/status/2095673885605630429) | Ethan Mollick · X | 转引待复核 | [在线作品](https://abyssal-living-deep.netlify.app/) · [源码](https://github.com/emollick/abyssal-living-deep) · [视频](https://x.com/emollick/status/2095673885605630429) |
+| [Cluj-Napoca 联合广场：同题体素场景对照](https://x.com/danmana/status/2096262733259837681) | Dan Manastireanu · X | 作者自述 | [在线作品](https://piata-unirii.vercel.app/runs/gpt-astra-xhigh-01/index.html) · [源码](https://github.com/danmana/piata-unirii/tree/main/runs/gpt-astra-xhigh-01) · [视频](https://x.com/danmana/status/2096262733259837681) · [提示词/过程](https://github.com/danmana/piata-unirii/blob/main/prompt.md) |
+| [贴附表面行走的程序化多足虫](https://x.com/leo_xiaolei/status/2096460081982304546) | leo / 小磊 (@leo_xiaolei) · X | 转引待复核 | [在线作品](https://threerocks.github.io/web-3d-pages/) · [视频](https://x.com/leo_xiaolei/status/2096460081982304546) |
+| [首尔 3D Atlas：从地图数据搭建城市微缩景观](https://x.com/synabreu/status/2096557555086725159) | synabreu / @synabreu · X | 转引待复核 | [在线作品](https://seoul-3d-atlas.synabreu.chatgpt.site/) · [视频](https://x.com/synabreu/status/2096557555086725159) |
 
 ### 3D 游戏
 
 | 作品 | 作者 / 来源 | 证据 | 产物与过程 |
 |---|---|---|---|
 | [云上活字局，跟小墨狸印一封信](https://github.com/cnedwin/PortedGamesEgret/blob/3ca05a741918763b334c50891147ed10ba3b1a39/SkyboundPress/docs/ART.md#L3) | Edwin Chen / @cnedwin · GitHub | 作者自述 | [在线作品](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) · [源码](https://github.com/cnedwin/PortedGamesEgret/tree/main/SkyboundPress) |
+| [飞越群山，Fly Pieter 2.0](https://x.com/levelsio/status/2136749025026326593) | Pieter Levels / @levelsio · X | 作者自述 | [在线作品](https://fly.pieter.com/) · [视频](https://x.com/levelsio/status/2136749025026326593) |
+| [雅加达末班车，乘客数还在增加](https://x.com/AlleyBo55/status/2136683494806065374) | AlleyBoss / @AlleyBo55 · X | 作者自述 | [视频](https://x.com/AlleyBo55/status/2136683494806065374) · [提示词/过程](https://astra-games.ycombinator.com/g/kereta-malam-1xx) |
+| [把海上碰碰船装进一个 HTML](https://x.com/vib3coded/status/2136579445209055630) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2136579445209055630) |
+| [Ligne Morte，巴黎地铁末班车](https://x.com/Dimillian/status/2136350266886619543) | Thomas Ricouard / @Dimillian · X | 作者自述 | [视频](https://x.com/Dimillian/status/2136350266886619543) |
+| [Lock Up，替人看家的一晚](https://github.com/justinbaffico-svg/lock-up/blob/bc185a66fd29cb6afe0c79d99809bf3952846e66/README.md) | Justin Baffico · GitHub | 作者自述 | [在线作品](https://lockup.baffico.me) · [源码](https://github.com/justinbaffico-svg/lock-up) |
+| [棋盘也会碎的体素自走棋](https://www.bilibili.com/video/BV1JfSLzQEYh/) | 咸菜貓 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1JfSLzQEYh/) |
 | [同一句话，四款能玩的 3D 游戏](https://github.com/thetokendesk/3d-games/blob/46263c94a0a45470f86a8e7efcfae22ee685bd81/README.md) | The Token Desk / thetokendesk · GitHub | 作者自述 | [在线作品](https://thetokendesk.github.io/3d-games/) · [源码](https://github.com/thetokendesk/3d-games) · [提示词/过程](https://github.com/thetokendesk/3d-games/blob/46263c94a0a45470f86a8e7efcfae22ee685bd81/README.md#the-prompt) |
 | [雨中方程式，跟着尾流进弯](https://x.com/vib3coded/status/2136213618257732054) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2136213618257732054) |
 | [一锤超人，先拆哪根柱子](https://www.bilibili.com/video/BV14GShzuEiW/) | 明天就发布 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV14GShzuEiW/) |
@@ -424,6 +887,9 @@
 | 作品 | 作者 / 来源 | 证据 | 产物与过程 |
 |---|---|---|---|
 | [亚洲一号：圆筒太空城全景](https://www.bilibili.com/video/BV1YtyZzLEpY/) | w1379 · Bilibili | 作者自述 | [在线作品](https://w1379.com/asia-one/) · [源码](https://github.com/w1379/Asia-One) · [视频](https://www.bilibili.com/video/BV1YtyZzLEpY/) · [提示词/过程](https://github.com/w1379/Asia-One/blob/main/PROMPTS.md) |
+| [用 156 秒走过拙政园](https://www.bilibili.com/video/BV1XmS5zgE9D/) | 啥都爱看的森某人 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1XmS5zgE9D/) |
+| [《从这里出发》未来浦东机场的一天](https://www.bilibili.com/video/BV1MjS5zaEsv/) | VictoriaCity · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1MjS5zaEsv/) |
+| [雨后的时代广场，三种模型拍同一个路口](https://x.com/EnvolDev/status/2136499208802996242) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2136499208802996242) |
 | [从杨春湖飞进武汉站 11 站台](https://www.bilibili.com/video/BV1RVS8zUERg/) | Distorted_W · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1RVS8zUERg/) |
 | [从高处拼回圆明园的水系](https://www.bilibili.com/video/BV1M2SbzMEWv/) | 鸿博05 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1M2SbzMEWv/) |
 | [让机场大屏里的第一架飞机滑起来](https://www.bilibili.com/video/BV1GeS4zBErx/) | Notowe · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1GeS4zBErx/) |
@@ -517,412 +983,112 @@
 | [云海中的里约基督像：Three.js 环绕镜头](https://x.com/EnvolDev/status/2119527377109672111) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2119527377109672111) |
 | [PKU-3D，未名湖畔的燕园四季](https://github.com/sldyns/PKU-3D) | Kun Qian / sldyns · GitHub | 作者自述 | [在线作品](https://sldyns.github.io/PKU-3D/) |
 
-### 3D 网页
+### 产品与角色
 
 | 作品 | 作者 / 来源 | 证据 | 产物与过程 |
 |---|---|---|---|
-| [同一场雪，三封能打开的圣诞贺卡](https://github.com/freeman5860/Christmas2026/blob/6ca126690e26d2e3c8b1de081ed13548f6a89dc3/README.md) | freeman5860 · GitHub | 作者自述 | [在线作品](https://freeman5860.github.io/Christmas2026/gpt/) · [源码](https://github.com/freeman5860/Christmas2026) |
-| [从蜂鸟到蚂蚁，换个身高看同一座花园](https://github.com/AlanJLJ2202/world_within/blob/fb5e36e294fce8b6bcca9d858a90457d775791dc/README.md) | Alan J. López Jacinto / AlanJLJ2202 · GitHub | 作者自述 | [在线作品](https://alanjlj2202.github.io/world_within/) · [源码](https://github.com/AlanJLJ2202/world_within) |
-| [拨开 6,144 只椋鸟，光从鸟群中穿过](https://github.com/will-decker/a-hole-in-the-sun/blob/079efbda75a52514aa3cff4aeee85cd2c7c3936c/README.md) | Will Decker / will-decker · GitHub | 作者自述 | [在线作品](https://a-hole-in-the-sun.vercel.app/) · [源码](https://github.com/will-decker/a-hole-in-the-sun) |
-| [下潜四千米，在舷窗外点亮水母](https://x.com/superalesha/status/2134822690771075421) | Alexey Fateev / @superalesha · X | 作者自述 | [在线作品](https://bench-portal.pages.dev/games/bioluminescent-abyss-bathysphere/) · [视频](https://x.com/superalesha/status/2134822690771075421) |
-| [Undertow，一架记得上个乐句的钢琴](https://github.com/thatsavant/undertow-piano/blob/708f632d8d14e21eb1c325bc4c50eccc7c110720/README.md) | thatsavant · GitHub | 作者自述 | [在线作品](https://undertow-piano.vercel.app/) · [源码](https://github.com/thatsavant/undertow-piano) |
-| [水漫大教堂，烛火熄灭后看倒影](https://x.com/askKlaus/status/2134611629635485878) | Klaus / @askKlaus · X | 作者自述 | [视频](https://x.com/askKlaus/status/2134611629635485878) |
-| [墙毯翻面，客厅里长出一座分形城](https://x.com/superalesha/status/2134489159956124086) | Alexey Fateev / @superalesha · X | 作者自述 | [在线作品](https://bench-portal.pages.dev/games/astra-08-carpet-underside/) · [视频](https://x.com/superalesha/status/2134489159956124086) |
-| [彩窗把光投在大理石和水面上](https://x.com/neviannn/status/2134343726776430864) | nevian / @neviannn · X | 作者自述 | [视频](https://x.com/neviannn/status/2134343726776430864) |
-| [1994 年的午夜剪辑台，六台显像管同时亮起](https://x.com/superalesha/status/2134464253281321205) | Alexey Fateev / @superalesha · X | 作者自述 | [在线作品](https://bench-portal.pages.dev/games/vhs-crt-arcade-corner-90s/) · [视频](https://x.com/superalesha/status/2134464253281321205) |
-| [一页 HTML 里的丛林汽船，白天开到夜里](https://x.com/srikanthvaluri/status/2134357542860149005) | Sree / @srikanthvaluri · X | 作者自述 | [视频](https://x.com/srikanthvaluri/status/2134357542860149005) |
-| [水族箱里开跑车，隔着隧道看鱼群](https://x.com/pr0mptcat/status/2134411069082964276) | PromptCat / @pr0mptcat · X | 作者自述 | [视频](https://x.com/pr0mptcat/status/2134411069082964276) |
-| [云端之城，从飞艇港望向星轨钟楼](https://github.com/LakenYao/cloud-city-3d-benchmark/blob/677e55f6bd0469934964f9fce699460f94182e9a/README.md) | LakenYao · GitHub | 作者自述 | [在线作品](https://lakenyao.github.io/cloud-city-3d-benchmark/) · [源码](https://github.com/LakenYao/cloud-city-3d-benchmark) · [提示词/过程](https://github.com/LakenYao/cloud-city-3d-benchmark/blob/677e55f6bd0469934964f9fce699460f94182e9a/PROMPT.md) |
-| [雨落牢狱，从水渠走到浮空城的琴声里](https://www.bilibili.com/video/BV1mQUVzREqQ/) | Ogiso幻月 · Bilibili | 作者自述 | [在线作品](https://zippy-island-t4kj.here.now/) · [视频](https://www.bilibili.com/video/BV1mQUVzREqQ/) |
-| [酒标上的葡萄园，滚动后成了山坡](https://github.com/Sam1983Aing/clos-ardelle/blob/b9889835b2b5e85784e953df69b0a319048e4f6e/README.md) | Sam1983Aing · GitHub | 作者自述 | [在线作品](https://sam1983aing.github.io/clos-ardelle/) · [源码](https://github.com/Sam1983Aing/clos-ardelle) · [提示词/过程](https://github.com/Sam1983Aing/clos-ardelle/blob/b9889835b2b5e85784e953df69b0a319048e4f6e/starter-prompt.md) |
-| [Tailfin，风暴里的驾驶舱](https://x.com/gofelixpy/status/2134137455490351269) | Felix Yang / @gofelixpy · X | 作者自述 | [视频](https://x.com/gofelixpy/status/2134137455490351269) |
-| [把一架三角钢琴放到水下洞穴](https://x.com/superalesha/status/2134098361578090581) | Alexey Fateev / @superalesha · X | 作者自述 | [视频](https://x.com/superalesha/status/2134098361578090581) |
-| [从喷泉到发光巨树，逛一座奇幻主题乐园](https://x.com/MengTo/status/2133606403705393402) | Meng To / @MengTo · X | 作者自述 | [视频](https://x.com/MengTo/status/2133606403705393402) |
-| [从俯瞰地图走进雾里的库多瓦](https://github.com/bkotrys/advent-of-slop-16-interactive-map/blob/8e2908e3be7f5aeffeb246fcb6265be07ca65d18/README.md) | bkotrys · GitHub | 作者自述 | [在线作品](https://bkotrys.github.io/advent-of-slop-16-interactive-map/) · [源码](https://github.com/bkotrys/advent-of-slop-16-interactive-map) · [提示词/过程](https://github.com/bkotrys/advent-of-slop-16-interactive-map/blob/8e2908e3be7f5aeffeb246fcb6265be07ca65d18/artwork.txt) |
-| [江枫夜渡，乘船赴一场茶叙](https://github.com/jeffslowisfast-tech/jiangfeng-night-ferry/blob/8daba09500bc337918dd69a37e9fc92ca1efb9ee/README.md) | 胡江枫 / Jeff Hu · GitHub | 作者自述 | [源码](https://github.com/jeffslowisfast-tech/jiangfeng-night-ferry) |
-| [雨滴从 Exuvia 的玻璃按钮滑落](https://x.com/MengTo/status/2129137723466539450) | Meng To / @MengTo · X | 作者自述 | [视频](https://x.com/MengTo/status/2129137723466539450) · [提示词/过程](https://github.com/MengTo/Skills#exuvia-interaction-skills) |
-| [Felix 的三维工作室：能拿起相机和打开电脑](https://x.com/gofelixpy/status/2126133038300238290) | Felix Yang / @gofelixpy · X | 作者自述 | [在线作品](https://felixpy.com/) · [视频](https://x.com/gofelixpy/status/2126133038300238290) |
-| [VIBEVILLE 海边小镇：开源复刻与昼夜切换](https://www.bilibili.com/video/BV1Pq1tzDEaS/) | MakerJackie · Bilibili | 作者自述 | [在线作品](https://vibeville.ynot.games/) · [源码](https://github.com/makerjackie/vibeville-remake) · [视频](https://www.bilibili.com/video/BV1Pq1tzDEaS/) · [提示词/过程](https://github.com/makerjackie/vibeville-remake) |
-| [Cloud Pass：骑摩托穿过云间山道](https://x.com/MengTo/status/2125995984400654658) | Meng To / @MengTo · X | 作者自述 | [在线作品](https://threeui.com/cloud-pass) · [源码](https://github.com/MengTo/Skills/tree/main/agent-skills/3d/endless-riding-parallax) · [视频](https://x.com/MengTo/status/2125995984400654658) |
-| [Saltmere：把潮汐和海岸做成互动界面](https://x.com/MengTo/status/2125125308991090749) | Meng To / @MengTo · X | 作者自述 | [在线作品](https://threeui.com/saltmere) · [视频](https://x.com/MengTo/status/2125125308991090749) |
-| [掌机同题对比：三套机壳与屏幕游戏](https://x.com/aijoey/status/2124853490165960815) | Joey / @aijoey · X | 作者自述 | [视频](https://x.com/aijoey/status/2124853490165960815) · [提示词/过程](https://x.com/aijoey/status/2124853490165960815) |
-| [Studio Glass：一张能调光的书桌](https://x.com/MengTo/status/2124431846859813234) | Meng To / @MengTo · X | 作者自述 | [在线作品](https://threeui.com/studio-glass) · [视频](https://x.com/MengTo/status/2124431846859813234) |
-| [Brain Jelly 会回弹的果冻脑](https://x.com/vib3coded/status/2116632234916749597) | Vib3Coded / @vib3coded · X | 作者自述 | [在线作品](https://brain-jelly.vercel.app/) · [视频](https://x.com/vib3coded/status/2116632234916749597) · [提示词/过程](https://x.com/vib3coded/status/2116632336494190710) |
-| [同一句话，两座锦鲤池：Astra 与 Opus 对照](https://x.com/keydol123/status/2111817735181332826) | Harry Jackson / @keydol123 · X | 作者自述 | [视频](https://x.com/keydol123/status/2111817735181332826) · [提示词/过程](https://x.com/keydol123/status/2111817735181332826) |
-| [Object Lab：十五个滚动驱动三维故事](https://github.com/SafaElmali/interactive-3d-lab) | SafaElmali · GitHub | 作者自述 | [在线作品](https://object-lab-3d.netlify.app) · [源码](https://github.com/SafaElmali/interactive-3d-lab) |
+| [三种编程语言，同一辆红色跑车](https://github.com/bebuu-998/voxel-garage/blob/526f9ea281ed44e12dbbc351dde8753015abfa42/README.md) | bebuu-998 · GitHub | 作者自述 | [源码](https://github.com/bebuu-998/voxel-garage) · [提示词/过程](https://github.com/bebuu-998/voxel-garage/blob/526f9ea281ed44e12dbbc351dde8753015abfa42/brief.txt) |
+| [同一罐冷萃，两台自动售货机](https://github.com/poyrazavsever/opus-5-6-vs-astra-6-3/blob/1040ebcb26aa91b6ef25f2fa3afe6ccf5dbc0097/README.md) | poyrazavsever · GitHub | 作者自述 | [源码](https://github.com/poyrazavsever/opus-5-6-vs-astra-6-3) · [提示词/过程](https://github.com/poyrazavsever/opus-5-6-vs-astra-6-3/blob/1040ebcb26aa91b6ef25f2fa3afe6ccf5dbc0097/promptlar/1-otomat.md) |
+| [同一张四视图，四种蒸汽朋克道具](https://github.com/n0bl3z/bob-3d-test/blob/627053d3c6d4aee2804a0954fe885756155bc24f/README.md) | n0bl3z · GitHub | 作者自述 | [在线作品](https://n0bl3z.github.io/bob-3d-test/) · [源码](https://github.com/n0bl3z/bob-3d-test) |
+| [同一名飞行员，Blender 和 Three.js 各做一次](https://x.com/shmopixbzn/status/2134781785313583589) | shmopix / @shmopixbzn · X | 作者自述 | [视频](https://x.com/shmopixbzn/status/2134781785313583589) |
+| [一条红色波纹串起四件产品](https://www.bilibili.com/video/BV1WGURzYEoe/) | 蛋挞2890 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1WGURzYEoe/) |
+| [给渡鸦穿上外骨骼，再单独看胸挂](https://www.bilibili.com/video/BV1JJURzZEYz/) | Mitisan · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1JJURzZEYz/) |
+| [梦之翼，安 225 从雾里出现](https://www.bilibili.com/video/BV1VYUpzfEXk/) | 走地乌鸡 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1VYUpzfEXk/) |
+| [让参赛机器人拍一支出场片](https://www.bilibili.com/video/BV1HFUWz3E16/) | 中南大学FYT机器人战队 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1HFUWz3E16/) |
+| [美杜莎，绕着金黑头冠看一圈](https://www.bilibili.com/video/BV1gpUWzxER4/) | SakuraiYayoi · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1gpUWzxER4/) |
+| [龙爪护手弯刀，火光和闪电下的两种材质](https://x.com/shmopixbzn/status/2134457328019677654) | shmopix / @shmopixbzn · X | 作者自述 | [视频](https://x.com/shmopixbzn/status/2134457328019677654) |
+| [把太空载具拍成一支企业宣传片](https://www.bilibili.com/video/BV1nEUnzhENk/) | Loyeskii哲开 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1nEUnzhENk/) |
+| [「蜃炎梦火」只改面甲和上吻，侧影变了多少](https://www.bilibili.com/video/BV1PXUnzME8h/) | MakerMark · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1PXUnzME8h/) |
+| [紫色猫耳小人，从全身看到头饰细节](https://www.bilibili.com/video/BV1irUJzdEkq/) | 面板Iceegg · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1irUJzdEkq/) |
+| [合上 PSP Go，掌机就变成了桌钟](https://github.com/sabraman/psp-go/blob/b6e41b304b1eb5607a3e8f3a97460aa2875a5a3c/README.md) | sabraman · GitHub | 作者自述 | [在线作品](https://pspgo.sabraman.art/) · [源码](https://github.com/sabraman/psp-go) |
+| [从黄铜鸟嘴到皮靴，两套瘟疫医生模型](https://x.com/shmopixbzn/status/2134090615554019378) | shmopix / @shmopixbzn · X | 作者自述 | [视频](https://x.com/shmopixbzn/status/2134090615554019378) |
+| [沙扎比转身时，看看背后的喷口](https://www.bilibili.com/video/BV1asUqzhEVJ/) | 鲁路修大王 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1asUqzhEVJ/) |
+| [三张图怎样贴上同一辆车](https://www.bilibili.com/video/BV1ZeUBzVEm4/) | 韭菜囤囤鼠 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1ZeUBzVEm4/) |
+| [同一把绯红弯刀，白模和火焰分开看](https://x.com/shmopixbzn/status/2133957859482230979) | shmopix / @shmopixbzn · X | 作者自述 | [视频](https://x.com/shmopixbzn/status/2133957859482230979) |
+| [同一名角色，两组灰模转台](https://www.bilibili.com/video/BV1aPU4zNEe1/) | Shiroko白子酱qwq · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1aPU4zNEe1/) |
+| [大黄蜂表情包，从屏幕造型到打印托盘](https://www.bilibili.com/video/BV1TdU4z8Eaz/) | Rumi一号 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1TdU4z8Eaz/) |
+| [大肥鱼 3D v2，把蓝发角色带到海岛上](https://www.bilibili.com/video/BV1LYmDzzEsy/) | 不想待在银河系 · Bilibili | 作者自述 | [在线作品](https://tianhang-cheng.github.io/DeepFish3D/) · [源码](https://github.com/Tianhang-Cheng/DeepFish3D) · [视频](https://www.bilibili.com/video/BV1LYmDzzEsy/) |
+| [草地上的大耳朵三战角色](https://www.bilibili.com/video/BV15GmSzNEyn/) | 友谊满溢 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV15GmSzNEyn/) |
+| [把冲锋衣拆到一根缝线](https://x.com/SashaSawX/status/2132910019368636506) | Sasha Saw / @SashaSawX · X | 作者自述 | [在线作品](https://sashasaw.github.io/beta-ar-studio/) · [源码](https://github.com/SashaSaw/beta-ar-studio) · [视频](https://x.com/SashaSawX/status/2132910019368636506) · [提示词/过程](https://github.com/SashaSaw/beta-ar-studio/blob/main/docs/lessons.md) |
+| [初代随身听的孔位、按键和边角](https://www.bilibili.com/video/BV19TmmzfEhx/) | 狗牙儿er · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV19TmmzfEhx/) |
+| [JinYu 01 镂空腕表与幕后拆解](https://www.bilibili.com/video/BV1RBUPzkEM9/) | JinYu_emm · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1RBUPzkEM9/) |
+| [极地队员的两套建模路线](https://x.com/shmopixbzn/status/2132580779712557136) | shmopix / @shmopixbzn · X | 作者自述 | [视频](https://x.com/shmopixbzn/status/2132580779712557136) |
+| [两只果冻抹香鲸怎么晃](https://x.com/vib3coded/status/2128629865507082687) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2128629865507082687) |
+| [两张 VTuber 设定图变成三维角色](https://x.com/hajimetwi3/status/2128342229815292409) | ついはじめ \| Hajime Tsui / @hajimetwi3 · X | 作者自述 | [视频](https://x.com/hajimetwi3/status/2128342229815292409) |
+| [果冻螃蟹的高光、半透明和换色](https://x.com/vib3coded/status/2127345206743732571) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2127345206743732571) |
+| [给草莓浇巧克力的代码微距镜头](https://x.com/diegocabezas01/status/2126749113895064011) | Diego \| AI 🚀 - e/acc / @diegocabezas01 · X | 作者自述 | [视频](https://x.com/diegocabezas01/status/2126749113895064011) · [提示词/过程](https://x.com/diegocabezas01/status/2126749113895064011) |
+| [一杯威士忌：单文件 HTML 里的玻璃、冰和焦散](https://x.com/diegocabezas01/status/2125947575605821601) | Diego \| AI 🚀 - e/acc / @diegocabezas01 · X | 作者自述 | [视频](https://x.com/diegocabezas01/status/2125947575605821601) · [提示词/过程](https://x.com/diegocabezas01/status/2125947575605821601) |
+| [竞速无人机：机架与摄像头的三维装配演示](https://x.com/HavisT83099/status/2122110265499988342) | Havis \| Claude Code / @HavisT83099 · X | 作者自述 | [视频](https://x.com/HavisT83099/status/2122110265499988342) · [提示词/过程](https://x.com/HavisT83099/status/2122110265499988342) |
+| [游戏电脑装机：主板、显卡与 RGB 灯效的三维对照](https://x.com/HavisT83099/status/2121747908588380589) | Havis \| Claude Code / @HavisT83099 · X | 作者自述 | [视频](https://x.com/HavisT83099/status/2121747908588380589) · [提示词/过程](https://x.com/HavisT83099/status/2121747908588380589) |
+| [Codex 对话设备的外壳设计](https://openai.com/index/accelerating-engineering-for-the-physical-world/) | OpenAI · OpenAI | 官方展示 | 原帖展示 |
+| [液态金属包裹的未来球鞋](https://x.com/ESC__AI/status/2117365050138567112) | ESC AI / @ESC__AI · X | 作者自述 | [视频](https://x.com/ESC__AI/status/2117365050138567112) · [提示词/过程](https://x.com/ESC__AI/status/2117365050138567112) |
+| [火焰骷髅：四个模型的动态视觉对照](https://x.com/TypingMindApp/status/2115050582465806741) | TypingMind / @TypingMindApp · X | 作者自述 | [视频](https://x.com/TypingMindApp/status/2115050582465806741) · [提示词/过程](https://x.com/TypingMindApp/status/2115050582465806741) |
+| [Plush Spider：毛绒蜘蛛的双模型材质对照](https://x.com/darshal_/status/2112553636761043269) | Darshal Jaitwar / @darshal_ · X | 作者自述 | [视频](https://x.com/darshal_/status/2112553636761043269) · [提示词/过程](https://x.com/darshal_/status/2112553636761043269) |
+| [掌控每一面：照片重建的三维手柄](https://x.com/leo114119/status/2113878845426110685) | Leo · Building w/ AI / @leo114119 · X | 作者自述 | [视频](https://x.com/leo114119/status/2113878845426110685) · [提示词/过程](https://x.com/leo114119/status/2113878845426110685) |
+| [Pink Hour：四种模型的杯中液面实验](https://x.com/ann_nnng/status/2110234900616126769) | Ann Nguyen / @ann_nnng · X | 作者自述 | [视频](https://x.com/ann_nnng/status/2110234900616126769) · [提示词/过程](https://x.com/ann_nnng/status/2110234900616126769) |
+| [Adizero三维产品页：五模型同题重建对照](https://x.com/cedric_chee/status/2111559444207456366) | cedric / @cedric_chee · X | 作者自述 | [提示词/过程](https://x.com/cedric_chee/status/2111559444207456366) |
+| [Hina：撑伞角色的程序建模与四面检查](https://github.com/ecooxai/hina-gpt6-astra-pro-chatgpt-threejs) | ecooxai · GitHub | 作者自述 | [在线作品](https://ecooxai.github.io/hina-gpt6-astra-pro-chatgpt-threejs/) · [源码](https://github.com/ecooxai/hina-gpt6-astra-pro-chatgpt-threejs) |
+| [办公室增高件：Astra 辅助设计的一件实物打印](https://note.com/amasuki/n/n4895f6bc6fb9) | amazon大好きさん / amasuki · note | 作者自述 | 原帖展示 |
+| [单图巡洋舰：Astra 三档推理与不同工具环境对照](https://ohmyunicorn.com/labs/dream-loop/blender-cruiser-astra-vs-gemini4/) | OhMyUnicorn · 开发者博客 | 作者自述 | [在线作品](https://ohmyunicorn.com/labs/dream-loop/blender-cruiser-astra-vs-gemini4/) · [提示词/过程](https://ohmyunicorn.com/labs/dream-loop/blender-cruiser-astra-vs-gemini4/) |
+| [恐龙博士：照片到可换色 GLB 商品展示](https://note.com/sfp_note/n/naa76041df57b) | sfp / 清水あかり / South Field Planning · note | 作者自述 | [在线作品](https://estimator.jp/sample/fukui-dino-professor/) · [提示词/过程](https://note.com/sfp_note/n/naa76041df57b) |
+| [Plush Octopus：绒面章鱼、触腕弯折与软体翻倒](https://x.com/shmopixbzn/status/2109323102912156142) | shmopix / @shmopixbzn · X | 作者自述 | [视频](https://x.com/shmopixbzn/status/2109323102912156142) · [提示词/过程](https://x.com/shmopixbzn/status/2109323105617281235) |
+| [Plush Hammerhead：大眼锤头鲨与双模型软体对照](https://x.com/vib3coded/status/2108486895344767283) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2108486895344767283) · [提示词/过程](https://x.com/vib3coded/status/2108487206155194794) |
+| [NOA BOT：Blender 机器人到 VRM 与 CODE27 显示](https://note.com/jinken777/n/n8bdf2c2e1dfa) | カワちゃん / Kawa-chan / NOA工房 · note | 作者自述 | [提示词/过程](https://note.com/jinken777/n/n8bdf2c2e1dfa) |
+| [Mika 换脚姿态：初模、IK 与放弃的制作路线](https://note.com/kinshikou_lab/n/n22880f781568) | キンシコウ研究所 / Kinshikou Lab · note | 作者自述 | [提示词/过程](https://note.com/kinshikou_lab/n/n22880f781568) |
+| [四张陶龙照片到近似几何：Astra 初模与 Sol 接手](https://note.com/glad_frog1869/n/ncf626de0c303) | 高垣うずら / Takagaki Uzura · note | 作者自述 | [提示词/过程](https://note.com/glad_frog1869/n/ncf626de0c303) |
+| [Plush Marlin：毛绒旗鱼与夸张软体变形对照](https://x.com/vib3coded/status/2108850731750940711) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2108850731750940711) · [提示词/过程](https://x.com/vib3coded/status/2108852066655351202) |
+| [分体键盘 v3.2：白模外观、内部结构与干涉检查](https://note.com/compoundworksjp/n/ndcba7effd5b7) | Hiroyasu / compoundworksjp · note | 作者自述 | [提示词/过程](https://note.com/compoundworksjp/n/ndcba7effd5b7) |
+| [Honey Laptop：蜂蜜果冻笔记本与部件切开对照](https://x.com/keydol123/status/2108822897561399764) | Harry Jackson / @keydol123 · X | 作者自述 | [视频](https://x.com/keydol123/status/2108822897561399764) · [提示词/过程](https://x.com/keydol123/status/2108822897561399764) |
+| [Plush Penguin：毛绒企鹅、翻倒与双模型材质对照](https://x.com/vib3coded/status/2109288662319919127) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2109288662319919127) · [提示词/过程](https://x.com/vib3coded/status/2109288858701455535) |
+| [ORBIT：三维智能手表产品片的四模型对照](https://x.com/maker_evan/status/2108438685184401904) | chacha / @maker_evan · X | 作者自述 | [视频](https://x.com/maker_evan/status/2108438685184401904) · [提示词/过程](https://x.com/maker_evan/status/2108438685184401904) |
+| [AH-64E Apache：旋翼、机体与多视角三维展示](https://x.com/maker_evan/status/2108475056082850278) | chacha / @maker_evan · X | 作者自述 | [视频](https://x.com/maker_evan/status/2108475056082850278) · [提示词/过程](https://evals.ag/runs/run_465HH8G9H2ZM3N20M38A83BH3A) |
 
-### 程序化场景
-
-| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
-|---|---|---|---|
-| [雨庭，过桥还是回亭子等雨停](https://www.bilibili.com/video/BV12hS8zTEwU/) | 英才科创大肥鱼 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV12hS8zTEwU/) |
-| [黑沙海岸的灯塔 · 拖动分界线看两版日落](https://github.com/Phosphenq/volcanic-lighthouse-3d/blob/4dd5033d3b8f142e40019404db6e49013d566881/README.md) | Phosphenq · GitHub | 作者自述 | [在线作品](https://phoscult.ai/3d) · [源码](https://github.com/Phosphenq/volcanic-lighthouse-3d) · [提示词/过程](https://github.com/Phosphenq/volcanic-lighthouse-3d/blob/4dd5033d3b8f142e40019404db6e49013d566881/prompts/01-world-declare-and-build-order.md) |
-| [阿波罗登月 · 从点火到月面](https://www.bilibili.com/video/BV1akSHzoE4f/) | horosde · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1akSHzoE4f/) |
-| [从一片叶子到整墙藤蔓](https://www.bilibili.com/video/BV11LSHzLE7A/) | 城iy · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV11LSHzLE7A/) |
-| [雨夜水族站 · 列车驶过蝠鲼身边](https://x.com/teddyaisi/status/2135676165377728598) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2135676165377728598) |
-| [街角裸眼 3D 屏 · 把转角藏在画面里](https://www.bilibili.com/video/BV1k4USzUEhJ/) | FindExistence · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1k4USzUEhJ/) |
-| [雪原追逐，同一句话跑出两支狼群](https://x.com/SAN_AI_FACTS/status/2135113804870770850) | şan / @SAN_AI_FACTS · X | 作者自述 | [视频](https://x.com/SAN_AI_FACTS/status/2135113804870770850) · [提示词/过程](https://x.com/SAN_AI_FACTS/status/2135113804870770850) |
-| [魔法密林，沿着木栈道走进树屋村](https://www.bilibili.com/video/BV1KHSAz8EEt/) | 童话岛冒险 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1KHSAz8EEt/) |
-| [从舷窗往外看，僚机何时脱离编队](https://www.bilibili.com/video/BV1LrSAz1E9E/) | Yryyy319 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1LrSAz1E9E/) |
-| [穿过加拉塔塔的拱窗，飞向金角湾](https://github.com/ogulcanodemis/galata-drone-threejs/blob/fdd90c8746f8097d8499cfa107ccf535212fa27c/README.md) | ogulcanodemis · GitHub | 作者自述 | [源码](https://github.com/ogulcanodemis/galata-drone-threejs) · [提示词/过程](https://github.com/ogulcanodemis/galata-drone-threejs/tree/fdd90c8746f8097d8499cfa107ccf535212fa27c/gorevler) |
-| [从雪地小区拉远，楼群弯成一圈太空城](https://x.com/superalesha/status/2134738177097417160) | Alexey Fateev / @superalesha · X | 作者自述 | [在线作品](https://bench-portal.pages.dev/games/astra-01-panelki-ring/) · [视频](https://x.com/superalesha/status/2134738177097417160) |
-| [冰面上的狼群，贴着倒影追过去](https://x.com/camperaigg/status/2134707572410351933) | camper 🦎🎣 / @camperaigg · X | 作者自述 | [视频](https://x.com/camperaigg/status/2134707572410351933) |
-| [同一块冰，两种雕刻过程](https://x.com/N1njaCodex/status/2134773050856137119) | NinjaCodex / @N1njaCodex · X | 作者自述 | [视频](https://x.com/N1njaCodex/status/2134773050856137119) |
-| [粉色水鸟起飞，三版滩涂并排看](https://x.com/EnvolDev/status/2134788657492144450) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2134788657492144450) |
-| [跑车冲出云层，两场空中追逐](https://x.com/pr0mptcat/status/2134765893880017105) | PromptCat / @pr0mptcat · X | 作者自述 | [视频](https://x.com/pr0mptcat/status/2134765893880017105) |
-| [走进山村，屋檐下的石磨也能转](https://www.bilibili.com/video/BV17pURzdESS/) | Bryce101 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV17pURzdESS/) |
-| [从麦田一路拉高，看看 6,480 人怎样同屏](https://www.bilibili.com/video/BV1qyU9zQEj3/) | 马罗 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1qyU9zQEj3/) |
-| [天阙，行星边缘亮起一座金色巨城](https://www.bilibili.com/video/BV1R5UZzZErT/) | 明北军 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1R5UZzZErT/) |
-| [无限剑制，齿轮下方的金色杯盏](https://www.bilibili.com/video/BV1RjUZz4Eq7/) | 烧猫定食 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1RjUZz4Eq7/) |
-| [Blurring，金属曲面怎样接住歌词](https://www.bilibili.com/video/BV1j8UszzErP/) | RandomType · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1j8UszzErP/) |
-| [Runaway，走廊尽头的水正在涨](https://www.bilibili.com/video/BV1tNURzMEb6/) | 无敌火枪鸡腿 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1tNURzMEb6/) |
-| [立体水墨长卷，纸上的桥能过船](https://x.com/Densitylucky/status/2134576785488793677) | Density \| AI 魔法师 / @Densitylucky · X | 作者自述 | [源码](https://github.com/EVEDensity/Density-List) · [视频](https://x.com/Densitylucky/status/2134576785488793677) · [提示词/过程](https://github.com/EVEDensity/Density-List/blob/9162bdd8496934058d02dac98841cfa41884ca08/reels/12/prompt.txt) |
-| [九龙城寨 1989，从雨巷倒回村落](https://github.com/danyiimp/astra-worlds-2026-kowloon-1989/blob/bdadec1e01311b8b2f71ef8aba7d8794f70856b6/README.md) | danyiimp · GitHub | 作者自述 | [在线作品](https://danyiimp.github.io/astra-worlds-2026-kowloon-1989/r3/?walk) · [源码](https://github.com/danyiimp/astra-worlds-2026-kowloon-1989) |
-| [Porto Sole，地震发生前后的小镇](https://github.com/UESTC-NAD/aihubmix-disaster-town/blob/0eda47be59c77d9ce680c55dae4a97a0635999e6/README.md) | UESTC-NAD · GitHub | 作者自述 | [在线作品](https://uestc-nad.github.io/aihubmix-disaster-town/towns/GPT-astra-6.3/) · [源码](https://github.com/UESTC-NAD/aihubmix-disaster-town) · [提示词/过程](https://github.com/UESTC-NAD/aihubmix-disaster-town/blob/0eda47be59c77d9ce680c55dae4a97a0635999e6/prompt.txt) |
-| [一辆绿车追火车，两版桥上追逐戏](https://x.com/pr0mptcat/status/2134606317230731374) | PromptCat / @pr0mptcat · X | 作者自述 | [视频](https://x.com/pr0mptcat/status/2134606317230731374) |
-| [魔法阵点亮后，红光横扫过场](https://x.com/That1AiGuy/status/2134383709994238379) | That1AiGuy / @That1AiGuy · X | 作者自述 | [视频](https://x.com/That1AiGuy/status/2134383709994238379) |
-| [人说，我们要照着自己的形象造神](https://www.bilibili.com/video/BV1UxUWzpEev/) | B1ues-_- · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1UxUWzpEev/) |
-| [五段武侠路，从夜桥走到金色江面](https://www.bilibili.com/video/BV1v9UWzPEHT/) | Lazyqueen_ · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1v9UWzPEHT/) |
-| [行星发动机，从核心蓝光看到地球全景](https://www.bilibili.com/video/BV1DKULzPEeo/) | debug567 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1DKULzPEeo/) |
-| [东京雨巷，同一个模型的第一稿与定稿](https://x.com/semichenkko/status/2134451442706497834) | Semichenko / @semichenkko · X | 作者自述 | [视频](https://x.com/semichenkko/status/2134451442706497834) · [提示词/过程](https://x.com/semichenkko/status/2134451644112728130) |
-| [从登月舱往下看，月面阴影越来越近](https://www.bilibili.com/video/BV1LHUEzDEfx/) | 言零Channel · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1LHUEzDEfx/) |
-| [三座空中花园，沿瀑布找玻璃穹顶](https://x.com/EnvolDev/status/2134410330956877938) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2134410330956877938) |
-| [《Bad Apple》，把演奏机构竖在水上](https://www.bilibili.com/video/BV1MvUjzPEHe/) | Hansimov · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1MvUjzPEHe/) |
-| [《亲吻太阳》，从隔热盾背后靠近恒星](https://www.bilibili.com/video/BV1ziUJzFEf9/) | 高人小孩姐 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1ziUJzFEf9/) |
-| [月纹沙地、发光花丛和蓝色瀑布](https://www.bilibili.com/video/BV1KkUEzTEXR/) | Natsunoshio · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1KkUEzTEXR/) |
-| [从院子走进厂区，第一人称看十多小时的场景调整](https://www.bilibili.com/video/BV14fU7ziESH/) | Anonymous872 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV14fU7ziESH/) |
-| [太刀挥过，冰晶在刀锋前展开](https://www.bilibili.com/video/BV1F9UEzfEnv/) | -F4N- · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1F9UEzfEnv/) |
-| [跑车从飞机落向雪地，降落伞何时打开](https://x.com/pr0mptcat/status/2134320353962778698) | PromptCat / @pr0mptcat · X | 作者自述 | [视频](https://x.com/pr0mptcat/status/2134320353962778698) |
-| [马林梵多港，沿船头看海湾防线](https://www.bilibili.com/video/BV1pjUpz6EGo/) | 碎语碎念 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1pjUpz6EGo/) |
-| [用游戏内录像重搭后室地下层](https://www.bilibili.com/video/BV1cdUnzKEgo/) | 小奇kin · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1cdUnzKEgo/) |
-| [岁岁长安，按下 W 走进雪夜](https://www.bilibili.com/video/BV1wpUBzQE9q/) | 最爱椰子水的胖虎 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1wpUBzQE9q/) |
-| [在《天球》的金色雨里换一个座位](https://www.bilibili.com/video/BV1eHU5zNEFs/) | 离久离久 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1eHU5zNEFs/) |
-| [掠过红屋顶，沿着电车找海港](https://www.bilibili.com/video/BV17oUzz7E7r/) | 欧洲大佬鼠 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV17oUzz7E7r/) |
-| [同一间车库，传送门亮起来时看哪里](https://x.com/maxt3chno/status/2134028034982211745) | Max / @maxt3chno · X | 作者自述 | [视频](https://x.com/maxt3chno/status/2134028034982211745) |
-| [150 米巨浪冲入曼哈顿的三种拍法](https://x.com/EnvolDev/status/2133962493890269449) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2133962493890269449) |
-| [《自然选择，前进四》从巨行星前掠过](https://www.bilibili.com/video/BV1fhUBzLEs8/) | 前进四点一 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1fhUBzLEs8/) |
-| [Afterlight 倒悬泳池，水面爬上了天花板](https://x.com/Dimillian/status/2133604243168797093) | Thomas Ricouard / @Dimillian · X | 作者自述 | [在线作品](https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=renverse) · [视频](https://x.com/Dimillian/status/2133604243168797093) |
-| [Last Ferry，牵着小狗走过黑白雨街](https://github.com/SomeNewKid/LastFerry/blob/d970aacb7df98e4b1e78bea6b8cf0618cab4420d/README.md) | SomeNewKid · GitHub | 作者自述 | [源码](https://github.com/SomeNewKid/LastFerry) |
-| [大航海，从月下锚地驶进晨光](https://www.bilibili.com/video/BV1E5Utz7EPV/) | 草文木 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1E5Utz7EPV/) |
-| [Mamama，把鼓点变成穿过球群的光环](https://github.com/jmtdev0/mamama-visualizer/blob/2a7d45c71ad84d20a925a9b3ab2d67b3129cc412/README.md) | jmtdev0 · GitHub | 作者自述 | [源码](https://github.com/jmtdev0/mamama-visualizer) · [提示词/过程](https://github.com/jmtdev0/mamama-visualizer/blob/2a7d45c71ad84d20a925a9b3ab2d67b3129cc412/docs/astra.md) |
-| [平潭长江澳，潮水把脚印抹平](https://www.bilibili.com/video/BV1FMm9zWEPT/) | 牛魔程序员 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1FMm9zWEPT/) |
-| [大雪里的温泉小镇，沿灯火走过红桥](https://www.bilibili.com/video/BV1PZmDzpEcs/) | 像素好奇心 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1PZmDzpEcs/) |
-| [从水下光影切到版画的音乐短片](https://www.bilibili.com/video/BV1C6mQzXEbD/) | donkyi · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1C6mQzXEbD/) |
-| [倒悬双城，跟着红色列车翻转 180°](https://x.com/teddyaisi/status/2133053252266611031) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2133053252266611031) |
-| [《回水》让断桥从湖里重新升起](https://www.bilibili.com/video/BV1HGm2zqE9i/) | 无业艺术家 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1HGm2zqE9i/) |
-| [雪山石桥尽头的云顶天宫](https://www.bilibili.com/video/BV1QvU3zZE8a/) | 连接实验室 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1QvU3zZE8a/) |
-| [绿皮列车停在长满草的站台](https://www.bilibili.com/video/BV1jHm2zhEoK/) | 展展狂暴版 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1jHm2zhEoK/) |
-| [同一颗死星，左右分屏看两种建模](https://www.bilibili.com/video/BV1e8U3zwE9Z/) | 管理员爽哥 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1e8U3zwE9Z/) |
-| [镰仓道口，海面升起一艘飞船](https://x.com/norio/status/2132530014067609654) | norio / @norio · X | 作者自述 | [视频](https://x.com/norio/status/2132530014067609654) · [提示词/过程](https://x.com/norio/status/2132485780388073814) |
-| [珠峰东南山脊一镜速降](https://www.bilibili.com/video/BV1f4UwzGEGh/) | 椒盐面包蟹 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1f4UwzGEGh/) |
-| [赛博山西，霓虹下的古街](https://www.bilibili.com/video/BV1aaUTz5EwT/) | 厚深AI · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1aaUTz5EwT/) |
-| [《山海经》扶桑神树与十日](https://lab.finiyang.com/#fusang-ten-suns:astra) | Fini.Yang / @FiniYang · 作者网站 | 作者自述 | [在线作品](https://lab.finiyang.com/play/fusang-ten-suns-astra/) · [源码](https://lab.finiyang.com/play/fusang-ten-suns-astra/source.zip) · [视频](https://lab.finiyang.com/play/fusang-ten-suns-astra/showcase.mp4) · [提示词/过程](https://lab.finiyang.com/demos.json) |
-| [A Year in Blossom：一座花园的四季](https://x.com/victornunez/status/2132140748183109859) | Victor E. Nunez / @victornunez · X | 作者自述 | [视频](https://x.com/victornunez/status/2132140748183109859) |
-| [Afterlight：废弃泳池里的实时全局光照](https://x.com/Dimillian/status/2131676819099361417) | Thomas Ricouard / @Dimillian · X | 作者自述 | [视频](https://x.com/Dimillian/status/2131676819099361417) |
-| [雨夜重庆、黑洞和赛车的五题实测](https://www.bilibili.com/video/BV1rWCUzAENe/) | AI上车指南 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1rWCUzAENe/) |
-| [用 WebGPU 做一段湖面快艇演示](https://x.com/chetanankola/status/2132068458120847505) | Chetan Ankola / @chetanankola · X | 作者自述 | [视频](https://x.com/chetanankola/status/2132068458120847505) |
-| [在现在和废弃未来之间切换高圆寺站](https://x.com/norio/status/2131761656107839488) | norio / @norio · X | 作者自述 | [视频](https://x.com/norio/status/2131761656107839488) |
-| [马里亚纳海沟下的玻璃穹顶城](https://x.com/FiniYang/status/2131626907305431518) | Fini.Yang / @FiniYang · X | 作者自述 | [视频](https://x.com/FiniYang/status/2131626907305431518) |
-| [潘多拉悬浮山与云海飞瀑](https://lab.finiyang.com/#hallelujah-floating-mountains:split) | Fini.Yang / @FiniYang · 作者网站 | 作者自述 | [在线作品](https://lab.finiyang.com/play/hallelujah-floating-mountains-astra/) · [源码](https://lab.finiyang.com/play/hallelujah-floating-mountains-astra/source.zip) · [视频](https://lab.finiyang.com/play/hallelujah-floating-mountains-astra/showcase.mp4) · [提示词/过程](https://lab.finiyang.com/demos.json) |
-| [从轨道空间站到再入的科幻短片](https://x.com/davis7/status/2131482130106773628) | Ben Davis / @davis7 · X | 作者自述 | [视频](https://x.com/davis7/status/2131482130106773628) |
-| [暮色里发光的树与蓝色河流](https://x.com/thtbee_/status/2131487743868051797) | Bee / @thtbee_ · X | 作者自述 | [视频](https://x.com/thtbee_/status/2131487743868051797) |
-| [用同一套 Blender 流程渲染四个世界](https://x.com/startvoyager/status/2131502380827164701) | Voyager / @startvoyager · X | 作者自述 | [视频](https://x.com/startvoyager/status/2131502380827164701) |
-| [三体第一舰队穿过星际尘埃云](https://lab.finiyang.com/#trisolaris-first-fleet:split) | Fini.Yang / @FiniYang · 作者网站 | 作者自述 | [在线作品](https://lab.finiyang.com/play/trisolaris-first-fleet-astra/) · [源码](https://lab.finiyang.com/play/trisolaris-first-fleet-astra/source.zip) · [视频](https://lab.finiyang.com/play/trisolaris-first-fleet-astra/showcase.mp4) · [提示词/过程](https://lab.finiyang.com/demos.json) |
-| [《天环》里的环形轨道站](https://www.bilibili.com/video/BV1MbCfz6EkN/) | 倒悬山QAQ · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1MbCfz6EkN/) |
-| [同题生成的两座北极世界](https://x.com/aimorebou/status/2130626627822350390) | Aimore / @aimorebou · X | 作者自述 | [视频](https://x.com/aimorebou/status/2130626627822350390) |
-| [从岸上到水下的海啸短片](https://www.bilibili.com/video/BV1CMCgzfEvc/) | Pancake_Reserve · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1CMCgzfEvc/) |
-| [飞进《星际穿越》的库珀空间站](https://x.com/FiniYang/status/2129293127714324836) | Fini.Yang / @FiniYang · X | 作者自述 | [视频](https://x.com/FiniYang/status/2129293127714324836) |
-| [穿越树林与瓦顶的 FPV 镜头](https://www.bilibili.com/video/BV1CZCAzGEZG/) | 断肠人在刷牙z · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1CZCAzGEZG/) |
-| [月夜城堡的两次龙降落](https://x.com/Spinzu/status/2128937804100944289) | Spinzu / @Spinzu · X | 作者自述 | [视频](https://x.com/Spinzu/status/2128937804100944289) |
-| [把《神奈川冲浪里》翻成三维浪涌](https://x.com/superalesha/status/2128290690601775274) | Alexey Fateev / @superalesha · X | 作者自述 | [视频](https://x.com/superalesha/status/2128290690601775274) |
-| [坐着热气球升上卡帕多奇亚](https://x.com/diegocabezas01/status/2128473827659448439) | Diego \| AI 🚀 - e/acc / @diegocabezas01 · X | 作者自述 | [视频](https://x.com/diegocabezas01/status/2128473827659448439) · [提示词/过程](https://x.com/diegocabezas01/status/2128473827659448439) |
-| [《B4 Passage》的 MiniDV 走廊](https://x.com/teddyaisi/status/2128496526779728055) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2128496526779728055) |
-| [在浏览器里俯瞰三维水族馆](https://x.com/hajimetwi3/status/2128175815607394556) | ついはじめ \| Hajime Tsui / @hajimetwi3 · X | 作者自述 | [视频](https://x.com/hajimetwi3/status/2128175815607394556) |
-| [旋转除雪车沿雪山铁路清出通道](https://x.com/EnvolDev/status/2128225947094806840) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2128225947094806840) |
-| [从里约云海上空看四种布景](https://x.com/EnvolDev/status/2128164287726469589) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2128164287726469589) |
-| [红车登上渡轮，三模型做水面](https://x.com/kaji0x/status/2128163524979405177) | Kaji / @kaji0x · X | 作者自述 | [视频](https://x.com/kaji0x/status/2128163524979405177) |
-| [极光下飞艇穿过冰封玄武岩](https://x.com/teddyaisi/status/2128067494682468459) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2128067494682468459) |
-| [水晶矿车过桥，三模型同题](https://x.com/EnvolDev/status/2127862298006245733) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2127862298006245733) |
-| [一辆雪橇飞过两种雪夜](https://x.com/Spinzu/status/2127813597413740703) | Spinzu / @Spinzu · X | 作者自述 | [视频](https://x.com/Spinzu/status/2127813597413740703) |
-| [龙卷风掠过堪萨斯，两版纯代码风暴](https://x.com/diegocabezas01/status/2127534194242793591) | Diego \| AI 🚀 - e/acc / @diegocabezas01 · X | 作者自述 | [视频](https://x.com/diegocabezas01/status/2127534194242793591) · [提示词/过程](https://x.com/diegocabezas01/status/2127534194242793591) |
-| [在时代广场让三组程序人群走起来](https://x.com/EnvolDev/status/2127499910039601195) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2127499910039601195) |
-| [重庆山城夜游与《山城飞线》公路原型](https://www.bilibili.com/video/BV11211zqEuV/?t=285) | AI设计师Lena · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV11211zqEuV/?t=285) |
-| [蒸汽机车穿过雾中的高架桥](https://x.com/EnvolDev/status/2126714736288927991) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2126714736288927991) |
-| [红色水上飞机从高山湖泊起飞](https://x.com/EnvolDev/status/2127077124385185984) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2127077124385185984) |
-| [一殿藏千里：从祈年殿飞进《千里江山图》](https://x.com/FiniYang/status/2126146043687686175) | Fini.Yang / @FiniYang · X | 作者自述 | [视频](https://x.com/FiniYang/status/2126146043687686175) |
-| [11,588 张多米诺骨牌：从一颗滚珠开始的连锁动画](https://x.com/itssotsot/status/2126372122050142567) | Sotiris Kaniras / @itssotsot · X | 作者自述 | [视频](https://x.com/itssotsot/status/2126372122050142567) |
-| [夜航风暴：从船头甲板看浪墙扑近](https://x.com/diegocabezas01/status/2126324927892537535) | Diego \| AI 🚀 - e/acc / @diegocabezas01 · X | 作者自述 | [视频](https://x.com/diegocabezas01/status/2126324927892537535) · [提示词/过程](https://x.com/diegocabezas01/status/2126324927892537535) |
-| [夜海直升机：两束探照灯穿过暴雨](https://x.com/askKlaus/status/2126181134178349400) | Klaus / @askKlaus · X | 作者自述 | [视频](https://x.com/askKlaus/status/2126181134178349400) · [提示词/过程](https://x.com/askKlaus/status/2126181134178349400) |
-| [桂林漓江：把家乡照片做成可切天气的三维场景](https://www.reddit.com/r/codex/comments/1y50ubv/my_favorite_3d_vibecoding_project/) | u/Young_Russell · Reddit | 作者自述 | [视频](https://v.redd.it/8j7c1giyip3i1/CMAF_720.mp4?source=fallback) |
-| [玄武岩海洞：两版日落运镜](https://x.com/teddyaisi/status/2126011573177307352) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2126011573177307352) · [提示词/过程](https://x.com/teddyaisi/status/2126011573177307352) |
-| [雨夜之城：让湿柏油与积水映出不同的霓虹](https://www.bilibili.com/video/BV1ZVyyz7EYe/) | unnone-studio · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1ZVyyz7EYe/) · [提示词/过程](https://www.bilibili.com/video/BV1ZVyyz7EYe/) |
-| [雾海到螺旋深渊：四座离线 Three.js 奇幻城](https://www.bilibili.com/video/BV1ZByfz4ESL/) | 变成红潮守护贝拉小姐 · Bilibili | 作者自述 | [源码](https://github.com/P40-traveler/concept-to-threejs) · [视频](https://www.bilibili.com/video/BV1ZByfz4ESL/) · [提示词/过程](https://www.bilibili.com/video/BV1ZByfz4ESL/) |
-| [亚特兰蒂斯鳐鱼：同题对照游动与水下光](https://x.com/EnvolDev/status/2125687970867154949) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2125687970867154949) |
-| [海岸列车遇上巨浪：三版场景运镜](https://x.com/rubenssoto_ai/status/2125630819251147181) | Rubens Soto \| AI & SaaS / @rubenssoto_ai · X | 作者自述 | [视频](https://x.com/rubenssoto_ai/status/2125630819251147181) |
-| [雾中轨道：把灯光、林地与音效放进浏览器](https://x.com/chetanankola/status/2125525605907309008) | Chetan Ankola / @chetanankola · X | 作者自述 | [视频](https://x.com/chetanankola/status/2125525605907309008) |
-| [Slipstream：同一辆概念赛车的两种风洞演示](https://x.com/diegocabezas01/status/2125214350843498981) | Diego \| AI 🚀 - e/acc / @diegocabezas01 · X | 作者自述 | [视频](https://x.com/diegocabezas01/status/2125214350843498981) · [提示词/过程](https://x.com/diegocabezas01/status/2125214350843498981) |
-| [Momiji Creek：沿着秋日溪流追拍鹡鸰](https://x.com/MengTo/status/2124548934270161077) | Meng To / @MengTo · X | 作者自述 | [在线作品](https://threeui.com/landing-pages/momiji-creek.html) · [视频](https://x.com/MengTo/status/2124548934270161077) |
-| [同一句铁路场景任务，三个模型怎么运镜](https://x.com/PlanSmit/status/2124664847480803504) | Atif / @PlanSmit · X | 作者自述 | [视频](https://x.com/PlanSmit/status/2124664847480803504) |
-| [沉没神殿：20 秒的水下 Three.js 镜头](https://x.com/teddyaisi/status/2124535879041761737) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2124535879041761737) |
-| [太空列车：同题比较三组舱内和外景镜头](https://x.com/EnvolDev/status/2124600807123288538) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2124600807123288538) |
-| [GaleWatch Atlántico：站上风暴中的货轮](https://x.com/TokenGremlin/status/2124154102661722370) | Token Gremlin / @TokenGremlin · X | 作者自述 | [视频](https://x.com/TokenGremlin/status/2124154102661722370) |
-| [Godot 手绘场景教程：把爱琴海概念图变成可走动的场景](https://x.com/thomas_guilcher/status/2123774006683709684) | Thomas Guilcher-Trouche / @thomas_guilcher · X | 作者自述 | [源码](https://github.com/Thmsglchr/godot-2-5d-environments) · [视频](https://x.com/thomas_guilcher/status/2123774006683709684) · [提示词/过程](https://x.com/thomas_guilcher/status/2123774006683709684) |
-| [同一条运镜指令：Three.js 三维场景与 Seedance 视频](https://x.com/ArtificialAnlys/status/2123581865965855205) | Artificial Analysis / @ArtificialAnlys · X | 官方展示 | [视频](https://x.com/ArtificialAnlys/status/2123581865965855205) |
-| [纽约体素微缩城：从雕像长到整座城市](https://x.com/semichenkko/status/2123837890182414567) | Semichenko / @semichenkko · X | 作者自述 | [视频](https://x.com/semichenkko/status/2123837890182414567) |
-| [Meridian Observatory：沿雪山盘道走到天文台](https://x.com/givros/status/2123763298839806347) | Givros / @givros · X | 作者自述 | [视频](https://x.com/givros/status/2123763298839806347) |
-| [Black Coast Burns：对比两个模型的熔岩海岸](https://x.com/EnvolDev/status/2124178021154431319) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2124178021154431319) |
-| [Alpine Gold：四个模型做同一段高山水上飞机镜头](https://x.com/EnvolDev/status/2124238419140444661) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2124238419140444661) |
-| [月下村落：粉色天际线与水面倒影](https://x.com/vib3coded/status/2123907432334217548) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2123907432334217548) |
-| [京都清晨穿过鸟居：同题看两条 Three.js 镜头](https://x.com/teddyaisi/status/2123627618146959641) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2123627618146959641) |
-| [木船遇上风暴：六轮调整后，巨浪遮住地平线](https://x.com/camperaigg/status/2123861437621662088) | camper 🦎🎣 / @camperaigg · X | 作者自述 | [视频](https://x.com/camperaigg/status/2123861437621662088) |
-| [雪中城堡：从高窗里看见暖光与室内](https://x.com/EnvolDev/status/2123815633347543159) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2123815633347543159) |
-| [Sylva 林地：滚动穿过雨后树林](https://x.com/MengTo/status/2123794210721804750) | Meng To / @MengTo · X | 作者自述 | [视频](https://x.com/MengTo/status/2123794210721804750) |
-| [Gullwatch Isle：从海港走上山顶城堡](https://x.com/givros/status/2123133158124036295) | Givros / @givros · X | 作者自述 | [视频](https://x.com/givros/status/2123133158124036295) · [提示词/过程](https://x.com/givros/status/2123133158124036295) |
-| [优胜美地火瀑：落日让瀑布像熔岩一样发亮](https://x.com/LexnLin/status/2123156510339465525) | Leon Lin / @LexnLin · X | 作者自述 | [视频](https://x.com/LexnLin/status/2123156510339465525) |
-| [同题造帆船：Astra 与 Opus 怎样处理木纹和浪](https://x.com/marcthecreatorr/status/2123135975308038590) | Marcel / @marcthecreatorr · X | 作者自述 | [视频](https://x.com/marcthecreatorr/status/2123135975308038590) · [提示词/过程](https://x.com/marcthecreatorr/status/2123135975308038590) |
-| [Kasane Valley：在日式山谷里从地面走到空中](https://x.com/givros/status/2122816304071803109) | Givros / @givros · X | 作者自述 | [源码](https://github.com/givros/kasane-valley/tree/main/artifacts/kasane_valley) · [视频](https://x.com/givros/status/2122816304071803109) · [提示词/过程](https://x.com/givros/status/2122816304071803109) |
-| [两个模型造迈阿密：海湾、酒店和水路](https://x.com/ArtificialAnlys/status/2122904331276177768) | Artificial Analysis / @ArtificialAnlys · X | 作者自述 | [视频](https://x.com/ArtificialAnlys/status/2122904331276177768) · [提示词/过程](https://x.com/ArtificialAnlys/status/2122904331276177768) |
-| [沙漠绿洲：把棕榈树、风沙和水面做成三维场景](https://x.com/chetanankola/status/2122276006690013225) | Chetan Ankola / @chetanankola · X | 作者自述 | [视频](https://x.com/chetanankola/status/2122276006690013225) · [提示词/过程](https://www.reddit.com/r/vibecoding/comments/1xxm17x/oasis_dunes_in_threejs/) |
-| [高山列车：从花田、河谷到石拱桥的三维镜头](https://x.com/rubenssoto_ai/status/2122389082114490781) | Rubens Soto \| AI & SaaS / @rubenssoto_ai · X | 作者自述 | [视频](https://x.com/rubenssoto_ai/status/2122389082114490781) |
-| [街角的复古电车：同一主题的四种三维实现](https://x.com/Lummox_eth/status/2121920575517962425) | Lummox / @Lummox_eth · X | 作者自述 | [视频](https://x.com/Lummox_eth/status/2121920575517962425) · [提示词/过程](https://x.com/Lummox_eth/status/2121920575517962425) |
-| [晶矿列车：矿石车驶出发光洞口](https://x.com/Lummox_eth/status/2121686941464760464) | Lummox / @Lummox_eth · X | 作者自述 | [视频](https://x.com/Lummox_eth/status/2121686941464760464) · [提示词/过程](https://x.com/Lummox_eth/status/2121686941464760464) |
-| [深海巨蚌：贝壳打开，露出一颗珍珠](https://x.com/teddyaisi/status/2121533596854825094) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2121533596854825094) · [提示词/过程](https://x.com/teddyaisi/status/2121533596854825094) |
-| [白瓷壶倒茶：细水流落进杯中](https://x.com/teddyaisi/status/2121382349690798262) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2121382349690798262) · [提示词/过程](https://x.com/teddyaisi/status/2121382349690798262) |
-| [雪山缆车：红色车厢沿高架轨道爬坡](https://x.com/teddyaisi/status/2121063324364497321) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2121063324364497321) · [提示词/过程](https://x.com/teddyaisi/status/2121063324364497321) |
-| [锻锤落下：高温钢坯与火星的机械动画](https://x.com/teddyaisi/status/2120931951142162944) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2120931951142162944) · [提示词/过程](https://x.com/teddyaisi/status/2120931951142162944) |
-| [冰峡航船：冰壁、海面与极光的四模型对照](https://x.com/EnvolDev/status/2120584341524742481) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2120584341524742481) · [提示词/过程](https://x.com/EnvolDev/status/2120584341524742481) |
-| [雪夜除雪车：沿阿尔卑斯木屋车道前行](https://x.com/teddyaisi/status/2120554236899737947) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2120554236899737947) · [提示词/过程](https://x.com/teddyaisi/status/2120554236899737947) |
-| [鼓楼灯车：木车驶过，长街灯笼依次亮起](https://x.com/teddyaisi/status/2120482204799381869) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2120482204799381869) · [提示词/过程](https://x.com/teddyaisi/status/2120482204799381869) |
-| [珊瑚色弹珠轨道与配重翻板桥](https://x.com/teddyaisi/status/2119302049234084047) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2119302049234084047) · [提示词/过程](https://x.com/teddyaisi/status/2119302049234084047) |
-| [山谷滑轮塔与黄色摆动吊舱](https://x.com/teddyaisi/status/2119289934351946228) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2119289934351946228) · [提示词/过程](https://x.com/teddyaisi/status/2119289934351946228) |
-| [Lumière Park：一页 HTML 的三维游乐园](https://github.com/satsuki-c6s/ai-3d-amusement-park) | さつき / satsuki-c6s · GitHub | 作者自述 | [在线作品](https://satsuki-c6s.github.io/ai-3d-amusement-park/astra-1.html) · [源码](https://github.com/satsuki-c6s/ai-3d-amusement-park) · [提示词/过程](https://github.com/satsuki-c6s/ai-3d-amusement-park/blob/aa9ffcb9ec054db631be5848b4b067468c0f63a8/prompt.txt) |
-| [掠过云上浮城的象牙白飞艇](https://x.com/teddyaisi/status/2118960786353836161) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2118960786353836161) · [提示词/过程](https://x.com/teddyaisi/status/2118960786353836161) |
-| [石灯塔里的旋转菲涅耳透镜](https://x.com/teddyaisi/status/2118812488032715126) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2118812488032715126) · [提示词/过程](https://x.com/teddyaisi/status/2118812488032715126) |
-| [单页 Three.js 埃菲尔铁塔导览](https://x.com/cfenghub/status/2119040166744527184) | CF长风 / @cfenghub · X | 作者自述 | [视频](https://x.com/cfenghub/status/2119040166744527184) · [提示词/过程](https://x.com/cfenghub/status/2119040166744527184) |
-| [雨夜霓虹城的高架电车](https://x.com/teddyaisi/status/2118636567648715060) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2118636567648715060) · [提示词/过程](https://x.com/teddyaisi/status/2118636567648715060) |
-| [开顶天文台里的黄铜望远镜](https://x.com/teddyaisi/status/2118527878942106036) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2118527878942106036) · [提示词/过程](https://x.com/teddyaisi/status/2118527878942106036) |
-| [海边观测台的发光浑天仪](https://x.com/teddyaisi/status/2118259327106687253) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2118259327106687253) · [提示词/过程](https://x.com/teddyaisi/status/2118259327106687253) |
-| [接住山村水流的木制水车](https://x.com/teddyaisi/status/2118190769463038119) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2118190769463038119) · [提示词/过程](https://x.com/teddyaisi/status/2118190769463038119) |
-| [怪兽卡车的三维碾压表演](https://x.com/olo_polo13/status/2118072310183887069) | Olo Polo / @olo_polo13 · X | 作者自述 | [视频](https://x.com/olo_polo13/status/2118072310183887069) · [提示词/过程](https://x.com/olo_polo13/status/2118072310183887069) |
-| [海湾里舒展的透明水母](https://x.com/teddyaisi/status/2117942156472308140) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2117942156472308140) · [提示词/过程](https://x.com/teddyaisi/status/2117942156472308140) |
-| [阳光钟楼里的摇摆铜钟](https://x.com/teddyaisi/status/2117896308472385787) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2117896308472385787) · [提示词/过程](https://x.com/teddyaisi/status/2117896308472385787) |
-| [Ruby Ascent 海岸火箭发射](https://x.com/EnvolDev/status/2117294843877888303) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2117294843877888303) · [提示词/过程](https://x.com/EnvolDev/status/2117294843877888303) |
-| [石渠里的升降木水闸](https://x.com/teddyaisi/status/2117620010420187178) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2117620010420187178) · [提示词/过程](https://x.com/teddyaisi/status/2117620010420187178) |
-| [强风中的布棚与草地](https://x.com/teddyaisi/status/2117565403325170175) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2117565403325170175) · [提示词/过程](https://x.com/teddyaisi/status/2117565403325170175) |
-| [连接海天的水龙卷](https://x.com/teddyaisi/status/2117475117525831982) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2117475117525831982) · [提示词/过程](https://x.com/teddyaisi/status/2117475117525831982) |
-| [追车镜头下的三维赛道](https://x.com/Andr1ycp/status/2116931399286452661) | AndrIy / @Andr1ycp · X | 作者自述 | [视频](https://x.com/Andr1ycp/status/2116931399286452661) |
-| [水流里的海带森林](https://x.com/teddyaisi/status/2116847177800798575) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2116847177800798575) |
-| [风吹过晾衣天台](https://x.com/teddyaisi/status/2116346545272770844) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2116346545272770844) |
-| [驶过暮色涌浪的渔船](https://x.com/teddyaisi/status/2116188637364920450) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2116188637364920450) |
-| [冰湖极光：可直接打开的 Three.js 场景](https://aibattles.dev/battles/aurora-borealis-over-a-frozen-lake-2026-10-27) | AI Battle（公开对照平台） · Website | 作者自述 | [在线作品](https://aibattles.dev/play/a1fd0a9f-4928-4e70-a3e3-3d9424f11e47) · [提示词/过程](https://aibattles.dev/battles/aurora-borealis-over-a-frozen-lake-2026-10-27) |
-| [自行车、奶牛与滑板：两模型三维叠骑](https://x.com/TimJayas/status/2115074545166287075) | Tim Jayas / @TimJayas · X | 作者自述 | [视频](https://x.com/TimJayas/status/2115074545166287075) · [提示词/过程](https://x.com/TimJayas/status/2115074545166287075) |
-| [入画 WITHIN：十八景三维漫游画馆](https://github.com/fatasia/within) | fatasia · GitHub | 作者自述 | [在线作品](https://fatasia.github.io/within/) · [源码](https://github.com/fatasia/within) · [提示词/过程](https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/126) |
-| [火箭发射与回收：三模型浏览器场景](https://x.com/Quaxguy/status/2115065795319669224) | Siddharth Jain / @Quaxguy · X | 作者自述 | [视频](https://x.com/Quaxguy/status/2115065795319669224) · [提示词/过程](https://x.com/Quaxguy/status/2115065795319669224) |
-| [机械沙虫：沙丘中的双模型连续动画](https://x.com/ivanainai/status/2114702817831338182) | Ivana / @ivanainai · X | 作者自述 | [视频](https://x.com/ivanainai/status/2114702817831338182) · [提示词/过程](https://x.com/ivanainai/status/2114702817831338182) |
-| [Stillwater：月光下的 Three.js 沼泽](https://x.com/chetanankola/status/2113909026253877485) | Chetan Ankola / @chetanankola · X | 作者自述 | [视频](https://x.com/chetanankola/status/2113909026253877485) · [提示词/过程](https://x.com/chetanankola/status/2113909026253877485) |
-| [奔马同题：三种模型的 Three.js 动画对照](https://x.com/AI_Screening/status/2113688082474221830) | Pranav Reddy / @AI_Screening · X | 作者自述 | [视频](https://x.com/AI_Screening/status/2113688082474221830) · [提示词/过程](https://x.com/AI_Screening/status/2113688082474221830) |
-| [Launch Jelly：果冻海块中的火箭太空港](https://x.com/vib3coded/status/2114132632166347208) | Vib3Coded / @vib3coded · X | 作者自述 | [在线作品](https://launch-jelly-vibecoded1.vercel.app/) · [视频](https://x.com/vib3coded/status/2114132632166347208) · [提示词/过程](https://x.com/vib3coded/status/2114132746645688569) |
-| [Grand Canyon：纯代码峡谷的连续飞行](https://x.com/diegocabezas01/status/2114033292999630853) | Diego \| AI 🚀 - e/acc / @diegocabezas01 · X | 作者自述 | [视频](https://x.com/diegocabezas01/status/2114033292999630853) · [提示词/过程](https://x.com/diegocabezas01/status/2114033292999630853) |
-| [Offshore Jelly：透明海块中的平台与风机](https://x.com/vib3coded/status/2113401221910253853) | Vib3Coded / @vib3coded · X | 作者自述 | [在线作品](https://offshore-jelly.vercel.app/) · [视频](https://x.com/vib3coded/status/2113401221910253853) · [提示词/过程](https://x.com/vib3coded/status/2113401353196466400) |
-| [自由泳：三种模型的泳姿与池水对照](https://x.com/AI_Screening/status/2113184121883435047) | Pranav Reddy / @AI_Screening · X | 作者自述 | [视频](https://x.com/AI_Screening/status/2113184121883435047) · [提示词/过程](https://x.com/AI_Screening/status/2113184121883435047) |
-| [瓶中风暴：Blender 帆船、海浪与闪电](https://x.com/MrTacticalX/status/2112184796419883354) | Mr Tactical / @MrTacticalX · X | 作者自述 | [视频](https://x.com/MrTacticalX/status/2112184796419883354) · [提示词/过程](https://x.com/MrTacticalX/status/2112184796419883354) |
-| [雨林缸：瀑布、薄雾与水下小鱼](https://x.com/Ananth7e/status/2111716745035821112) | Ananth / @Ananth7e · X | 作者自述 | [视频](https://x.com/Ananth7e/status/2111716745035821112) · [提示词/过程](https://x.com/Ananth7e/status/2111716745035821112) |
-| [LUNA PARK：摩天轮与过山车的三时段微缩乐园](https://github.com/umutseve4/astra-lunapark) | Umut Sever / umutseve4 · GitHub | 作者自述 | [源码](https://github.com/umutseve4/astra-lunapark) |
-| [Reef Lagoon：鲸鱼、鲨鱼与旋涡的四模型对照](https://x.com/vib3coded/status/2111888587360792982) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2111888587360792982) · [提示词/过程](https://x.com/vib3coded/status/2111888587360792982) |
-| [午夜钟楼：Astra、Fable 与 DeepSeek 的 Three.js 对照](https://x.com/agentsky_dev/status/2112137926922686800) | AgentSky / @agentsky_dev · X | 作者自述 | [视频](https://x.com/agentsky_dev/status/2112137926922686800) · [提示词/过程](https://x.com/agentsky_dev/status/2112137931498688982) |
-| [Ocean Shallows：浅海鳐鱼与水母场景对照](https://x.com/vib3coded/status/2111169828958449863) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2111169828958449863) |
-| [Iceberg Jelly：冰山与企鹅的软体微缩海湾](https://x.com/vib3coded/status/2110517313413796092) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2110517313413796092) |
-| [North Point：黄昏灯塔与单次生成对照](https://x.com/JeurgenHubatsch/status/2110054195734982817) | JOH / @JeurgenHubatsch · X | 作者自述 | [视频](https://x.com/JeurgenHubatsch/status/2110054195734982817) · [提示词/过程](https://x.com/JeurgenHubatsch/status/2110054584769302982) |
-| [Torii at High Tide：海中鸟居、神社微缩岛与双模型对照](https://x.com/vib3coded/status/2110014604524896392) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2110014604524896392) · [提示词/过程](https://x.com/vib3coded/status/2110014758548078979) |
-| [Tropical Cove：石灰岩湾、水体切片与双模型对照](https://x.com/vib3coded/status/2109345073703862419) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2109345073703862419) · [提示词/过程](https://x.com/vib3coded/status/2109345365761696119) |
-| [Cozy Creek / Hiroshi’s Island：林间溪流与网页漫游](https://x.com/chetanankola/status/2107996576228753545) | Chetan Ankola / @chetanankola · X | 作者自述 | [视频](https://x.com/chetanankola/status/2107996576228753545) |
-| [高速公路：红色跑车、摄像机与双模型网页场景](https://x.com/sgarlen01/status/2108981890493358527) | sgarlen / @sgarlen01 · X | 作者自述 | [视频](https://x.com/sgarlen01/status/2108981890493358527) · [提示词/过程](https://x.com/sgarlen01/status/2108981890493358527) |
-| [Junya 日本城市生成器：JSON 路网到 Blender 与 Unreal 渲染](https://note.com/j_t0310/n/ne60283c638ec) | Junya Tashiro / junya-tashiro · note | 作者自述 | [源码](https://github.com/junya-tashiro/agent-jp-citygen) · [提示词/过程](https://github.com/junya-tashiro/agent-jp-citygen/blob/main/README.md) |
-| [Coastal Jungle：可编辑丛林与 Three.js 植被世界](https://github.com/danielsobrado/Codex-and-Blender) | danielsobrado · GitHub | 作者自述 | [在线作品](https://danielsobrado.github.io/Codex-and-Blender/) · [源码](https://github.com/danielsobrado/Codex-and-Blender) · [提示词/过程](https://github.com/danielsobrado/Codex-and-Blender/blob/main/docs/TROPICAL_KIT.md) |
-| [Forn AI：Blender 与 Three.js 同题工程对照](https://github.com/fornhere/sonnet-vs-astra-benchmark) | Forn AI / fornhere · GitHub | 作者自述 | [源码](https://github.com/fornhere/sonnet-vs-astra-benchmark/tree/main/testler/t6-kapadokya/astra) · [提示词/过程](https://github.com/fornhere/sonnet-vs-astra-benchmark/blob/main/testler/t6-kapadokya/GOREV.md) |
-| [Astra Refined Animations：五个二十秒三维故事](https://github.com/az9713/gpt-6-astra-builds) | az9713 · GitHub | 作者自述 | [在线作品](https://az9713.github.io/gpt-6-astra-builds/latest/) · [源码](https://github.com/az9713/gpt-6-astra-builds) · [提示词/过程](https://github.com/az9713/gpt-6-astra-builds) |
-| [金色金字塔：Astra 与 Fable 的三维对照](https://x.com/demonugc/status/2105412081692352654) | demon / @demonugc · X | 转引待复核 | [视频](https://x.com/demonugc/status/2105412081692352654) · [提示词/过程](https://x.com/demonugc/status/2105412081692352654) |
-| [Pelagic：程序化海洋与帆船探索](https://github.com/az9713/gpt-6-astra-3D-ocean) | az9713 · GitHub | 作者自述 | [在线作品](https://az9713.github.io/gpt-6-astra-3D-ocean/) · [源码](https://github.com/az9713/gpt-6-astra-3D-ocean) · [提示词/过程](https://github.com/az9713/gpt-6-astra-3D-ocean/blob/main/README.txt) |
-| [Code4Scene：城镇构建与场景修复](https://arxiv.org/abs/2609.36777) | Xiaokang Ye 等 / Code4Scene · arXiv | 作者自述 | [提示词/过程](https://arxiv.org/html/2609.36777v1) |
-| [Rocket Launch：三个模型的发射场景对照](https://x.com/MatthewLebo_/status/2105047166733746209) | Matthew Lebo / @MatthewLebo_ · X | 转引待复核 | [提示词/过程](https://x.com/MatthewLebo_/status/2105047166733746209) |
-| [Clairval：森林湖泊与法式村庄](https://x.com/givros/status/2103860776419111285) | Givros / @givros · X | 转引待复核 | [提示词/过程](https://x.com/givros/status/2103860776419111285) |
-| [Super Heavy：Blender 火箭捕获对照](https://x.com/Vortlyn/status/2103966922127630820) | Vortlyn / @Vortlyn · X | 转引待复核 | [提示词/过程](https://x.com/Vortlyn/status/2103966922127630820) |
-| [LANTERN S-4：有源码与生成记录的深海探测器](https://github.com/matthew-kissinger/kiln/blob/main/examples/abyssal-surveyor.provenance.json) | Matthew Kissinger / Kiln · GitHub | 作者自述 | [在线作品](https://kilnstudio.tools/#/abyssal-surveyor) · [源码](https://github.com/matthew-kissinger/kiln) · [提示词/过程](https://github.com/matthew-kissinger/kiln/blob/main/examples/abyssal-surveyor.provenance.json) |
-| [鱿鱼群：用方程驱动身体和触手](https://x.com/vib3coded/status/2098043033446912315) | Vib3Coded / @vib3coded · X | 转引待复核 | [视频](https://x.com/vib3coded/status/2098043033446912315) |
-| [微缩寺庙：拆件、细化与重新组装](https://x.com/rionaifantasy/status/2098403061463224543) | Rion Wu / @rionaifantasy · X | 转引待复核 | [视频](https://x.com/rionaifantasy/status/2098403061463224543) |
-| [森林峡谷：用 Megascans 资产搭建 Blender 场景](https://x.com/onihachi/status/2096778157999391060) | Michiyoshi Shirota / @onihachi · X | 转引待复核 | [视频](https://x.com/onihachi/status/2096778157999391060) |
-| [像素湖畔：Minecraft 风格地图效果](https://x.com/pcstyle53/status/2096404170022522940) | pcstyle / @pcstyle53 · X | 转引待复核 | 原帖展示 |
-| [Houdini 飞机：把模型做成可调工具](https://community.openai.com/t/astra-in-action-share-your-builds-breakthroughs-aha-moments/1394945/45) | sokun · 开发者社区 | 作者自述 | 原帖展示 |
-| [OP-1 Field：Houdini 产品建模练习](https://x.com/_nscr/status/2097744564073218443) | Nick Scarcella / @_nscr · X | 转引待复核 | 原帖展示 |
-| [关节化头像：在手指间滚动硬币](https://x.com/yuntiandeng/status/2097805500859519088) | Yuntian Deng / @yuntiandeng · X | 转引待复核 | [视频](https://x.com/yuntiandeng/status/2097805500859519088) |
-| [Houdini：程序化建模、灯光与动画](https://x.com/Yokohara_h/status/2097666997719089337) | Hirokazu Yokohara / @Yokohara_h · X | 转引待复核 | [视频](https://x.com/Yokohara_h/status/2097666997719089337) |
-| [湿地湖畔：小屋、芦苇与野生动物](https://x.com/givros/status/2097343467026289039) | Givros / @givros · X | 转引待复核 | [视频](https://x.com/givros/status/2097343467026289039) · [提示词/过程](https://x.com/givros/status/2097343467026289039) |
-| [Verdant Forest：实时森林与自定义着色器](https://x.com/LexnLin/status/2096263046918197609) | Leon Lin / @LexnLin · X | 转引待复核 | [在线作品](https://verdant-forest.lexn8.chatgpt.site) · [视频](https://x.com/LexnLin/status/2096263046918197609) |
-| [雨夜机器人：天气、灯光与场景迭代](https://x.com/anshuc/status/2096584624432374151) | Anshu / @anshuc · X | 转引待复核 | [视频](https://x.com/anshuc/status/2096584624432374151) |
-| [Clouds in Motion：浏览器实时云层](https://x.com/shinboson/status/2096568055413231902) | 𝞍 Shin Megami Boson 𝞍 / @shinboson · X | 转引待复核 | [在线作品](https://clouds-in-motion.pages.dev) · [视频](https://x.com/shinboson/status/2096568055413231902) |
-| [SpeedTree：印度芒果树与树皮材质](https://x.com/waitin4agi_/status/2096572429066006845) | Varun Mayya / @waitin4agi_ · X | 转引待复核 | 原帖展示 |
-| [入画·汴京：走进清明上河图的虹桥与市井](https://github.com/Rising1234Sun/qingmingshanghetu) | Rising1234Sun · GitHub | 作者自述 | [在线作品](https://rising1234sun.github.io/qingmingshanghetu/) · [源码](https://github.com/Rising1234Sun/qingmingshanghetu) · [提示词/过程](https://github.com/Rising1234Sun/qingmingshanghetu/blob/main/docs/%E6%8F%90%E7%A4%BA%E8%AF%8D%E4%B8%8E%E8%BF%AD%E4%BB%A3%E6%B5%81%E7%A8%8B.md) |
-| [Abyssal：生物发光的深海生态](https://developers.openai.com/showcase/abyssal-bioluminescent-ecosystem) | VB Srivastav, OpenAI · OpenAI | 官方展示 | [在线作品](https://abyssal-ecosystem-astra-20260901.openai.chatgpt.site/) · [提示词/过程](https://developers.openai.com/showcase/abyssal-bioluminescent-ecosystem) |
-| [走进梵高画作：可连续漫步的 Three.js 小镇](https://x.com/petergostev/status/2095776685807346105) | Peter Gostev (@petergostev) · X | 转引待复核 | [在线作品](https://van-goghs-town.surge.sh/) · [源码](https://github.com/petergpt/gogh-strike/blob/main/reference/van-goghs-town.original.html) · [视频](https://x.com/petergostev/status/2095776685807346105) · [提示词/过程](https://x.com/petergostev/status/2095778829738393889) |
-| [瓶中船：17 世纪体素帆船与海浪](https://x.com/DeryaTR_/status/2095699049722581065) | Derya Unutmaz (@DeryaTR_) · X | 转引待复核 | [视频](https://x.com/DeryaTR_/status/2095699049722581065) |
-| [Living Deep：海面风暴与海底生态](https://x.com/emollick/status/2095673885605630429) | Ethan Mollick · X | 转引待复核 | [在线作品](https://abyssal-living-deep.netlify.app/) · [源码](https://github.com/emollick/abyssal-living-deep) · [视频](https://x.com/emollick/status/2095673885605630429) |
-| [Cluj-Napoca 联合广场：同题体素场景对照](https://x.com/danmana/status/2096262733259837681) | Dan Manastireanu · X | 作者自述 | [在线作品](https://piata-unirii.vercel.app/runs/gpt-astra-xhigh-01/index.html) · [源码](https://github.com/danmana/piata-unirii/tree/main/runs/gpt-astra-xhigh-01) · [视频](https://x.com/danmana/status/2096262733259837681) · [提示词/过程](https://github.com/danmana/piata-unirii/blob/main/prompt.md) |
-| [贴附表面行走的程序化多足虫](https://x.com/leo_xiaolei/status/2096460081982304546) | leo / 小磊 (@leo_xiaolei) · X | 转引待复核 | [在线作品](https://threerocks.github.io/web-3d-pages/) · [视频](https://x.com/leo_xiaolei/status/2096460081982304546) |
-| [首尔 3D Atlas：从地图数据搭建城市微缩景观](https://x.com/synabreu/status/2096557555086725159) | synabreu / @synabreu · X | 转引待复核 | [在线作品](https://seoul-3d-atlas.synabreu.chatgpt.site/) · [视频](https://x.com/synabreu/status/2096557555086725159) |
-
-### 角色与动画
+### 等距与微缩
 
 | 作品 | 作者 / 来源 | 证据 | 产物与过程 |
 |---|---|---|---|
-| [四国水族馆，抬头看鱼群穿过光束](https://www.bilibili.com/video/BV1RVS8zUEe4/) | ShIrOsEcho · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1RVS8zUEe4/) |
-| [瀑布与空中楼阁 · 一万五千帧的旅程](https://www.bilibili.com/video/BV1uiSszbEfw/) | 岩岩不会微分几何 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1uiSszbEfw/) |
-| [钟楼倾覆 · 从逃生镜头回看 UE5 特效](https://www.bilibili.com/video/BV1sNUXz8E9m/) | 汤姆拍个片 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1sNUXz8E9m/) |
-| [海边的合影 · 小鸟按下快门前](https://www.bilibili.com/video/BV1DQUSzhEtX/) | 念头编译中 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1DQUSzhEtX/) |
-| [鲨鱼帽下的小肥鱼，从头部布线到抬手跳舞](https://www.bilibili.com/video/BV18LSAzYEq8/) | 风屿初 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV18LSAzYEq8/) |
-| [雨后的高架桥，从远景切进两人对话](https://www.bilibili.com/video/BV19tSPzVEMb/) | 薄情寡义顽皮猫 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV19tSPzVEMb/) |
-| [滑板车和麦克风，Blender 怎样拍出平面感](https://www.bilibili.com/video/BV15ySAzCEew/) | FLOTHING · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV15ySAzCEew/) |
-| [从线条分镜到 Maya 角色，肩膀先往哪边转](https://www.bilibili.com/video/BV11ySwz9EN1/) | 为无维 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV11ySwz9EN1/) |
-| [一张全息面罩，怎样切换三种表情](https://www.bilibili.com/video/BV11HSAzbEaY/) | bili_12798605920 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV11HSAzbEaY/) |
-| [把冰晶定在挥手的一刻](https://www.bilibili.com/video/BV1b7SAzAEvn/) | 黑嘴酱 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1b7SAzAEvn/) |
-| [智子，三分钟里把粒子展开成一颗星球](https://www.bilibili.com/video/BV161UZzqE3L/) | 机智の小尼玛 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV161UZzqE3L/) |
-| [虚拟头像转到侧面，张嘴时哪里会变形](https://x.com/hajimetwi3/status/2134752247120867413) | ついはじめ \| Hajime Tsui / @hajimetwi3 · X | 作者自述 | [视频](https://x.com/hajimetwi3/status/2134752247120867413) |
-| [掌心里的星球长出第一艘飞船](https://x.com/keydol123/status/2134714408941338716) | Harry Jackson / @keydol123 · X | 作者自述 | [视频](https://x.com/keydol123/status/2134714408941338716) |
-| [奔跑的老虎，四肢什么时候离地](https://x.com/AI_Screening/status/2134694062942998667) | Pranav Reddy / @AI_Screening · X | 作者自述 | [视频](https://x.com/AI_Screening/status/2134694062942998667) |
-| [尘与星，从双翼机飞到深空望远镜](https://www.bilibili.com/video/BV1BUUZzvEW8/) | 车尼斯 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1BUUZzvEW8/) |
-| [一支舞拍两遍，第二遍换了 69 个镜头](https://www.bilibili.com/video/BV18oU9zCEej/) | 予你の安好 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV18oU9zCEej/) |
-| [换装镜头重做一遍，布料和表情怎么接](https://www.bilibili.com/video/BV1zmUZzKEb5/) | 藍羽浅葱Asagi · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1zmUZzKEb5/) |
-| [大肥鱼角色，两套骨骼和一组可调表情](https://www.bilibili.com/video/BV1XjUdzUESV/) | 星玄Sivan · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1XjUdzUESV/) |
-| [从角色预览到持琴动作，二十五分钟建模记录](https://www.bilibili.com/video/BV1z4UszrECn/) | _Feast · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1z4UszrECn/) |
-| [萨姆沙，白色兽人角色的表情测试](https://www.bilibili.com/video/BV1twURzgExj/) | 爱干饭的马喽 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1twURzgExj/) |
-| [世界全剧终，屋顶上的新艾利都](https://www.bilibili.com/video/BV1TAURz6EWE/) | 小乔她妹的 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1TAURz6EWE/) |
-| [艾米莉亚，从第一版上色到第六版](https://www.bilibili.com/video/BV1VeURzEE2B/) | CKssss · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1VeURzEE2B/) |
-| [两个人怎么接上一个动作](https://x.com/kevin_t_ngo/status/2134521729766887537) | Kevin Ngo / @kevin_t_ngo · X | 作者自述 | [源码](https://github.com/kevintngo/emotes) · [视频](https://x.com/kevin_t_ngo/status/2134521729766887537) |
-| [一滴鲸 · 洄声，从琴键潜入深海](https://www.bilibili.com/video/BV11vUWzjE7Q/) | 风u初客 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV11vUWzjE7Q/) |
-| [十二秒，从 22 岁笑到 80 岁](https://x.com/keydol123/status/2134405935875371452) | Harry Jackson / @keydol123 · X | 作者自述 | [视频](https://x.com/keydol123/status/2134405935875371452) |
-| [蓝发角色的九种表情，线框与成片同步看](https://x.com/keydol123/status/2134575323937460709) | Harry Jackson / @keydol123 · X | 作者自述 | [视频](https://x.com/keydol123/status/2134575323937460709) |
-| [坐进太空电梯，向上看发射基地](https://www.bilibili.com/video/BV19LUWzFERu/) | 伟叔Jack · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV19LUWzFERu/) |
-| [归途，对接之后穿过大气层](https://www.bilibili.com/video/BV11YUWzmEfJ/) | middle_jason · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV11YUWzmEfJ/) |
-| [息壤产线值班，机器忙着人歇着](https://www.bilibili.com/video/BV1ZmUWzMEbH/) | 川冥owo · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1ZmUWzMEbH/) |
-| [岑响，从素模表情到街头出拳](https://www.bilibili.com/video/BV1CvUWzjEbd/) | 抽刀断水水水仙 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1CvUWzjEbd/) |
-| [普拉娜，虚拟形象从建模到实时表演](https://www.bilibili.com/video/BV1KxUHz1E1Q/) | NekoTacom · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1KxUHz1E1Q/) |
-| [长发冰之女皇，转身时发梢慢了半拍](https://www.bilibili.com/video/BV19VUWzhEYo/) | Keqing-Ring0 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV19VUWzhEYo/) |
-| [噩梦续篇，废墟外站着什么](https://www.bilibili.com/video/BV1EsUpzNEYx/) | 高小晟_ · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1EsUpzNEYx/) |
-| [钢厂废墟，一段虚构的工业遗址短片](https://www.bilibili.com/video/BV1aBUpzxEci/) | 人间小屑 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1aBUpzxEci/) |
-| [《Welcome Home》，小企鹅的翅尖该停在哪儿](https://github.com/randallvollen-boop/welcome-home-ai-cartoon/blob/297bb5d6ff37f3518cc0ce85dba2709de2edf861/README.md) | Randall Vollen / randallvollen-boop · GitHub | 作者自述 | [源码](https://github.com/randallvollen-boop/welcome-home-ai-cartoon) · [视频](https://cdn.jsdelivr.net/gh/randallvollen-boop/welcome-home-ai-cartoon@297bb5d6ff37f3518cc0ce85dba2709de2edf861/media/polish.mp4) · [提示词/过程](https://github.com/randallvollen-boop/welcome-home-ai-cartoon/blob/297bb5d6ff37f3518cc0ce85dba2709de2edf861/briefs/README.md) |
-| [拖动灰色面罩，粉发角色做出同一张表情](https://x.com/0xOrionVega/status/2134414052013265247) | Orion / @0xOrionVega · X | 作者自述 | [视频](https://x.com/0xOrionVega/status/2134414052013265247) |
-| [翻墙、搬物、拥抱，动作从哪里开始发力](https://x.com/kevin_t_ngo/status/2134319204795031878) | Kevin Ngo / @kevin_t_ngo · X | 作者自述 | [视频](https://x.com/kevin_t_ngo/status/2134319204795031878) |
-| [转台上的格斗练习，从扫腿接到升龙拳](https://x.com/fishing_kiyogon/status/2134431307283472391) | きよごん / @fishing_kiyogon · X | 作者自述 | [视频](https://x.com/fishing_kiyogon/status/2134431307283472391) |
-| [熔岩角色从头像框里走出来](https://www.bilibili.com/video/BV1D5UJz5EyP/) | 热血-AIGC · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1D5UJz5EyP/) |
-| [《双人存档》，把两个人的回忆装进游戏界面](https://www.bilibili.com/video/BV1PWU7zhEGL/) | 死亡杀逆 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1PWU7zhEGL/) |
-| [《Yoyo2》镜头外，飞椅是怎么落下的](https://www.bilibili.com/video/BV1GpU5zeEU8/) | 7wgnF0tp · Bilibili | 作者自述 | [源码](https://github.com/xiaoiecc/Yoyo2-Blender) · [视频](https://www.bilibili.com/video/BV1GpU5zeEU8/) |
-| [《维斯珀 / 09》比发送早九秒的回信](https://www.bilibili.com/video/BV11ZUBzoEqF/) | 今夜寒冷不宜裸奔 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV11ZUBzoEqF/) |
-| [蛛后的八条腿，怎样分开控制](https://x.com/MengTo/status/2133991809546346559) | Meng To / @MengTo · X | 作者自述 | [视频](https://x.com/MengTo/status/2133991809546346559) |
-| [《回声入巷》坐索道去龙骨村看电影](https://www.bilibili.com/video/BV1PJUBz9ErP/) | LGO赵哥 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1PJUBz9ErP/) |
-| [《看得见声音的机器》拨杆推开一团粒子](https://www.bilibili.com/video/BV1VpUzzrEdx/) | 夏夏的AI灵感 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1VpUzzrEdx/) |
-| [把一段参考视频拆成 3ds Max 关键帧](https://www.bilibili.com/video/BV18tUqzbENj/) | 梦之仙神 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV18tUqzbENj/) |
-| [《Hopeful Dreamer》从琴键切到黄色舞台](https://www.bilibili.com/video/BV1X6UizhESR/) | 猪星糖 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1X6UizhESR/) |
-| [音葵，近景里的一次眨眼](https://www.bilibili.com/video/BV1iGU5z3E19/) | Shiroko白子酱qwq · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1iGU5z3E19/) |
-| [《题金山寺》，倒放时月亮钓起了船](https://www.bilibili.com/video/BV1S8UtzKEqw/) | 星尘豆豉 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1S8UtzKEqw/) |
-| [永恒圣龙，方块巨龙展开双翼时](https://www.bilibili.com/video/BV1B9UtzSExv/) | 奶龙大皇帝深蓝鲸 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1B9UtzSExv/) |
-| [雾中人物转身，两个镜头上下对照](https://www.bilibili.com/video/BV19fUxzBEZB/) | Mnx_x · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV19fUxzBEZB/) |
-| [《紫袍之下》安西唐卫的盔甲与衣褶](https://www.bilibili.com/video/BV1dTmSzqEQA/) | Joel0608 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1dTmSzqEQA/) |
-| [同一条果冻锦鲤，Astra 6.2 和 6.3 怎么游](https://x.com/vib3coded/status/2133288173530964159) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2133288173530964159) · [提示词/过程](https://x.com/vib3coded/status/2133288173530964159) |
-| [莱诺排字机，按下一颗键之后](https://www.bilibili.com/video/BV1fUmQz7Ew6/) | HYZ包子 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1fUmQz7Ew6/) |
-| [杏桃小猪，草地上的三渲二动画](https://www.bilibili.com/video/BV1Vbm2zdEMy/) | A_CONSTANT · Bilibili | 作者自述 | [源码](https://github.com/A-C0NSTANT/Apricot-Piglet) · [视频](https://www.bilibili.com/video/BV1Vbm2zdEMy/) |
-| [多转几个角度，检查角色脸型](https://github.com/JasChiang/vrm-portrait-fit/blob/0506e49934e7f86489d32c259dc3c6b97049f7a9/README.md) | JasChiang · GitHub | 作者自述 | [源码](https://github.com/JasChiang/vrm-portrait-fit) |
-| [角色绑好骨骼后，先试一段待机动画](https://www.bilibili.com/video/BV1Lsm2zbEjh/) | 佩奇的玛玛哈哈 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1Lsm2zbEjh/) |
-| [当奶蛙决定不再正常](https://www.bilibili.com/video/BV18YUTzCEnP/) | 绘梨衣SakuraQwQ · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV18YUTzCEnP/) |
-| [《桃花源记》走进四种实时三维画面](https://x.com/dotey/status/2131909617349480880) | 宝玉 / @dotey · X | 作者自述 | [在线作品](https://jimliu.github.io/taohuayuan/film/3d.html?style=petal) · [源码](https://github.com/JimLiu/taohuayuan) · [视频](https://x.com/dotey/status/2131909617349480880) · [提示词/过程](https://github.com/JimLiu/taohuayuan/blob/main/blender/notes/iterations.md) |
-| [《星河渡》：从白模走到星鲸](https://www.bilibili.com/video/BV1zWC2zsEsL/) | Misaka_Ai · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1zWC2zsEsL/) |
-| [DeepSeek-chan：三视图角色建模与绑定](https://banipest.com/posts/deepseek-chan-3d/en/) | Banipest · 作者网站 | 作者自述 | [在线作品](https://banipest.github.io/deepseek-chan-3d/) · [源码](https://github.com/banipest/deepseek-chan-3d) · [提示词/过程](https://banipest.com/posts/deepseek-chan-3d/en/) |
-| [在云海上荡一次日出秋千](https://x.com/0X_Vetra/status/2132130748630995250) | VETRA / @0X_Vetra · X | 作者自述 | [视频](https://x.com/0X_Vetra/status/2132130748630995250) |
-| [《小门》与珊瑚礁里的黄鱼](https://x.com/pvncher/status/2131468714155622405) | eric provencher / @pvncher · X | 官方展示 | [视频](https://x.com/pvncher/status/2131468714155622405) · [提示词/过程](https://developers.openai.com/showcase/the-little-door) |
-| [让 4,021 条金鱼变成水下波纹](https://www.bilibili.com/video/BV1jYyFzdE3A/) | 玩游戏就像开盲盒 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1jYyFzdE3A/) |
-| [钻过烟囱的圣诞老人黏土动画](https://x.com/ChrisGPT/status/2131497771006046484) | Chris / @ChrisGPT · X | 作者自述 | [视频](https://x.com/ChrisGPT/status/2131497771006046484) |
-| [从伞体到微丝，拆看绮缘水母](https://x.com/FiniYang/status/2129754671460016167) | Fini.Yang / @FiniYang · X | 作者自述 | [视频](https://x.com/FiniYang/status/2129754671460016167) |
-| [戳一戳，果冻河豚鼓起来](https://x.com/FiniYang/status/2129611977307643910) | Fini.Yang / @FiniYang · X | 作者自述 | [在线作品](https://lab.finiyang.com/play/puffer-jelly-astra/) · [源码](https://lab.finiyang.com/play/puffer-jelly-astra/source.zip) · [视频](https://x.com/FiniYang/status/2129611977307643910) · [提示词/过程](https://lab.finiyang.com/demos.json) |
-| [佩丽卡在雨夜骑行](https://www.bilibili.com/video/BV1xSCGzzEkW/) | supercoko · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1xSCGzzEkW/) |
-| [给 GPT 做一个紫发三维虚拟形象](https://www.bilibili.com/video/BV1VtCMzuEsm/) | nbd假的大会员 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1VtCMzuEsm/) |
-| [黄色角色在海岸圆台骑车](https://www.bilibili.com/video/BV1YECPzZErj/) | 璃橴 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1YECPzZErj/) |
-| [四个模型拍小马过溪](https://x.com/EnvolDev/status/2129261414904922309) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2129261414904922309) |
-| [果冻鱿鱼的拖拽和变色](https://x.com/vib3coded/status/2129359644329910463) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2129359644329910463) |
-| [用三维动效讲维生素 C](https://www.bilibili.com/video/BV1WnkHz4Ehb/) | 某有机物C6H8O6 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1WnkHz4Ehb/) |
-| [红斗篷科莫多巨蜥走过宫殿](https://x.com/0xKenny1st/status/2128243202062770182) | Kenny1st / @0xKenny1st · X | 作者自述 | [视频](https://x.com/0xKenny1st/status/2128243202062770182) |
-| [蛾子和萤火虫的森林短片](https://x.com/VraserX/status/2127841355020046354) | VraserX e/acc / @VraserX · X | 作者自述 | [视频](https://x.com/VraserX/status/2127841355020046354) |
-| [同一台四足机甲，用两套工具走雪地](https://x.com/vib3coded/status/2127855105407877586) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2127855105407877586) |
-| [《夜纺》把歌词织进三维线框](https://www.bilibili.com/video/BV1WE16zHEUD/) | 拨无因果_ · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1WE16zHEUD/) |
-| [同一片浪，Astra 四档推理怎么拍](https://x.com/EnvolDev/status/2127801899961172076) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2127801899961172076) |
-| [1928 年天文台醒来，彗星掠过马特洪峰](https://x.com/teddyaisi/status/2127278953970712981) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2127278953970712981) |
-| [同一个龙故事，两种 Blender 立体书](https://x.com/Hordak0x/status/2127009279479574719) | Hordak / @Hordak0x · X | 作者自述 | [视频](https://x.com/Hordak0x/status/2127009279479574719) |
-| [骑狐人穿过森林的四种版本](https://x.com/srikanthvaluri/status/2127258575152251352) | Sree / @srikanthvaluri · X | 作者自述 | [视频](https://x.com/srikanthvaluri/status/2127258575152251352) |
-| [码头吊车长出翅膀的程序动画](https://x.com/chetaslua/status/2126972154621440211) | Chetaslua / @chetaslua · X | 作者自述 | [视频](https://x.com/chetaslua/status/2126972154621440211) · [提示词/过程](https://x.com/chetaslua/status/2126972154621440211) |
-| [午夜钟声后，灰姑娘的马车变回南瓜](https://x.com/EnvolDev/status/2126775134241354094) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2126775134241354094) |
-| [《魔动王》召唤阵与机体变形短片](https://www.bilibili.com/video/BV1iM15zAEiz/) | 魔猿少主 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1iM15zAEiz/) |
-| [《魔鱼之旅》：骑扫帚飞过海边小镇](https://www.bilibili.com/video/BV1Gr1KzBEL1/) | DeepSeek大肥鱼摸鱼中 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1Gr1KzBEL1/) |
-| [凌晨 1:17 的末班车：23 轮 Three.js 视觉迭代](https://x.com/teddyaisi/status/2126184852148138338) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2126184852148138338) · [提示词/过程](https://x.com/teddyaisi/status/2126185557814645186) |
-| [《白龙骑行》：从龙背俯瞰屋顶和塔楼](https://www.bilibili.com/video/BV15q1Kz3EMM/) | 普普通通的异邦人 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV15q1Kz3EMM/) |
-| [66 号公路餐馆：用 Three.js 拍一段第一视角悬疑](https://x.com/kloss_xyz/status/2126358067759698115) | klöss / @kloss_xyz · X | 作者自述 | [视频](https://x.com/kloss_xyz/status/2126358067759698115) |
-| [Gate Air Race：两架小飞机贴湖穿门](https://x.com/EnvolDev/status/2126412746493227032) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2126412746493227032) |
-| [蜂鸟眼里的高山湖：两份 Blender 脚本，同一条航线](https://www.reddit.com/r/ChatGPT/comments/1y63f9y/zero_generated_assets_100_code_claude_fable_52/) | u/Fun_Walk_4965 · Reddit | 作者自述 | [视频](https://v.redd.it/8ql4kbew2z3i1/CMAF_480.mp4?source=fallback) · [提示词/过程](https://www.reddit.com/r/ChatGPT/comments/1y63f9y/zero_generated_assets_100_code_claude_fable_52/) |
-| [First Tracks Above：同一条雪坡上的两位滑雪者](https://x.com/EnvolDev/status/2126051891805295088) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2126051891805295088) |
-| [Belugas：冰墙下的三版白鲸动画](https://x.com/EnvolDev/status/2125989960662802928) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2125989960662802928) |
-| [四足货运机甲：同一个 Astra 分别写 Three.js 和 Blender](https://www.reddit.com/r/ArtificialInteligence/comments/1y4unti/same_model_same_prompt_two_pipelines_gpt62_astra/) | u/Fresh-Resolution182 · Reddit | 作者自述 | [视频](https://v.redd.it/3m0fad6dvn3i1/CMAF_480.mp4?source=fallback) · [提示词/过程](https://www.reddit.com/r/ArtificialInteligence/comments/1y4unti/same_model_same_prompt_two_pipelines_gpt62_astra/) |
-| [博物馆夜场：用 Blender 拍活恐龙骨架](https://www.reddit.com/r/TopologyAI/comments/1y5ihd4/i_directed_a_blender_short_with_gpt_astra_62/) | u/Minute_Razzmatazz914 · Reddit | 作者自述 | [视频](https://v.redd.it/37p2gurnnt3i1/CMAF_1080.mp4?source=fallback) |
-| [从角色图到 VRM：转身、动作与表情测试](https://x.com/hajimetwi3/status/2125505899523649966) | ついはじめ \| Hajime Tsui / @hajimetwi3 · X | 作者自述 | [视频](https://x.com/hajimetwi3/status/2125505899523649966) |
-| [Saffron Canopy：三次从海岛上空下降](https://x.com/EnvolDev/status/2125325740321460454) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2125325740321460454) |
-| [EVA 场景制作：同一机械参考的两版短片](https://x.com/PhotoGarrido/status/2125212057108688979) | David Garrido / @PhotoGarrido · X | 作者自述 | [视频](https://x.com/PhotoGarrido/status/2125212057108688979) |
-| [同一个步行机任务，两种 3D 工作流](https://x.com/vib3coded/status/2124899286739816771) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2124899286739816771) · [提示词/过程](https://x.com/vib3coded/status/2124899286739816771) |
-| [平安夜雪橇：同一分镜的三份 3D 动画](https://x.com/EnvolDev/status/2124916325051166884) | Tony / @EnvolDev · X | 作者自述 | [视频](https://x.com/EnvolDev/status/2124916325051166884) |
-| [擎天柱初次变形：在线旋转与拆解](https://x.com/FiniYang/status/2124839248679637440) | Fini.Yang / @FiniYang · X | 作者自述 | [在线作品](https://optimus.finiyang.com/) · [视频](https://x.com/FiniYang/status/2124839248679637440) |
-| [Heron-K7：把一张概念图拍成 Blender 机甲短片](https://x.com/apekshik/status/2124654375801159919) | apek / @apekshik · X | 作者自述 | [视频](https://x.com/apekshik/status/2124654375801159919) |
-| [《流浪地球 2》太空电梯：用 Blender 从港区升到云上](https://www.bilibili.com/video/BV1p1yGzKEv3/) | 花茶AI · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1p1yGzKEv3/) |
-| [骑行动作对照：站姿冲刺时车和人怎么摆](https://x.com/qingzhoucloud/status/2124657592295367098) | 产品晓东 / @qingzhoucloud · X | 作者自述 | [视频](https://x.com/qingzhoucloud/status/2124657592295367098) |
-| [城市自动售货机：条带堆叠和 Three.js 两版短片](https://x.com/puno7ray/status/2124665842629746738) | プノ / @puno7ray · X | 作者自述 | [视频](https://x.com/puno7ray/status/2124665842629746738) |
-| [从图到迷你角色：在预览里切换表情与动作](https://x.com/fishing_kiyogon/status/2124713415113572447) | きよごん / @fishing_kiyogon · X | 作者自述 | [视频](https://x.com/fishing_kiyogon/status/2124713415113572447) |
-| [《汐见台》：用 Blender 重建一个车站镜头](https://www.bilibili.com/video/BV1MCytzXE7Y/) | kidd同学 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1MCytzXE7Y/) |
-| [租屋小猫：镜头贴着地板拍一场冒险](https://x.com/rockeymen/status/2123605250825486383) | Rockeymen / @rockeymen · X | 作者自述 | [源码](https://github.com/rockeymen/rental-cat-pov) · [视频](https://x.com/rockeymen/status/2123605250825486383) |
-| [从概念图到浏览器里的绿色机器人](https://x.com/ouchi/status/2123707803932274901) | ノウチ / @ouchi · X | 作者自述 | [视频](https://x.com/ouchi/status/2123707803932274901) |
-| [森林小探险家：用 Blender Python 推进一段小故事](https://x.com/dingchilling/status/2124166516476461488) | @dingchilling / @dingchilling · X | 作者自述 | [视频](https://x.com/dingchilling/status/2124166516476461488) |
-| [走动和停下时，头发怎么跟随角色](https://x.com/ryanflorence/status/2123521045105975357) | Ryan Florence / @ryanflorence · X | 作者自述 | [视频](https://x.com/ryanflorence/status/2123521045105975357) · [提示词/过程](https://x.com/ryanflorence/status/2123521045105975357) |
-| [村落资产的分工：Sol 做网格，Astra 做细化和动画](https://x.com/TokenGremlin/status/2124186601118990667) | Token Gremlin / @TokenGremlin · X | 作者自述 | [视频](https://x.com/TokenGremlin/status/2124186601118990667) |
-| [从机甲模型到 Unreal 过场：GLB 如何接进场景](https://www.reddit.com/r/codex/comments/1y0c800/ingame_cutscene_with_astra_62/) | u/blendgame · Reddit | 作者自述 | [视频](https://v.redd.it/kjulihak8l2i1/CMAF_720.mp4?source=fallback) |
-| [冰岛座头鲸跃出海面：同一 Three.js 任务的四种演绎](https://x.com/teddyaisi/status/2122544449968373997) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2122544449968373997) · [提示词/过程](https://x.com/teddyaisi/status/2122544449968373997) |
-| [银色机械天鹅：展开金属翼再俯向水面](https://x.com/teddyaisi/status/2121320945570984394) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2121320945570984394) · [提示词/过程](https://x.com/teddyaisi/status/2121320945570984394) |
-| [毛绒小龙：在程序化角色里切换材质与配色](https://x.com/Andr1ycp/status/2120987887516909855) | AndrIy / @Andr1ycp · X | 作者自述 | [视频](https://x.com/Andr1ycp/status/2120987887516909855) · [提示词/过程](https://x.com/Andr1ycp/status/2120987887516909855) |
-| [狐狸扑雪：听声、起跳与扎进雪堆的动作对照](https://x.com/HavisT83099/status/2120851970588061822) | Havis \| Claude Code / @HavisT83099 · X | 作者自述 | [视频](https://x.com/HavisT83099/status/2120851970588061822) · [提示词/过程](https://x.com/HavisT83099/status/2120851970588061822) |
-| [刺猬野餐事故：从苹果旁滚向野餐篮](https://x.com/HavisT83099/status/2120489591811576166) | Havis \| Claude Code / @HavisT83099 · X | 作者自述 | [视频](https://x.com/HavisT83099/status/2120489591811576166) · [提示词/过程](https://x.com/HavisT83099/status/2120489591811576166) |
-| [柯基码头接飞盘：跳跃与入水动作](https://x.com/HavisT83099/status/2119554699888058378) | Havis \| Claude Code / @HavisT83099 · X | 作者自述 | [视频](https://x.com/HavisT83099/status/2119554699888058378) · [提示词/过程](https://x.com/HavisT83099/status/2119554699888058378) |
-| [骑电动车送外卖的熊猫](https://x.com/maker_jackie/status/2116756290383081763) | Maker Jackie / @maker_jackie · X | 作者自述 | [视频](https://x.com/maker_jackie/status/2116756290383081763) · [提示词/过程](https://x.com/maker_jackie/status/2116756290383081763) |
-| [沙漠机械蜈蚣：双模型的装甲与关节对照](https://x.com/0x_kaero/status/2115035244562636873) | Kaero / @0x_kaero · X | 作者自述 | [视频](https://x.com/0x_kaero/status/2115035244562636873) · [提示词/过程](https://x.com/0x_kaero/status/2115035244562636873) |
-| [袋鼠百米跑：三维角色与赛道动画](https://x.com/0xGull/status/2114739834568794292) | Gull / @0xGull · X | 作者自述 | [视频](https://x.com/0xGull/status/2114739834568794292) · [提示词/过程](https://x.com/0xGull/status/2114739834568794292) |
-| [Jelly Skeleton：两种果冻骷髅的交互实验](https://x.com/0xRhinoX/status/2112224962903683435) | Rhino / @0xRhinoX · X | 作者自述 | [视频](https://x.com/0xRhinoX/status/2112224962903683435) · [提示词/过程](https://x.com/0xRhinoX/status/2112224962903683435) |
-| [Jelly Ghost：桌面幽灵的双模型实验](https://x.com/0xRhinoX/status/2111879242812465174) | Rhino / @0xRhinoX · X | 作者自述 | [视频](https://x.com/0xRhinoX/status/2111879242812465174) · [提示词/过程](https://x.com/0xRhinoX/status/2111879242812465174) |
-| [五个食人魔：Blender 建模与步行对照](https://x.com/CongLe/status/2110139804805693469) | Cong Le / @CongLe · X | 作者自述 | [视频](https://x.com/CongLe/status/2110139804805693469) |
-| [Morrow：月光毛绒幽灵与可交互软体展厅](https://github.com/Kayou-31/moonlit-plush-gallery) | 作品提供者（未公开姓名）/ Kayou-31（整理发布） · GitHub | 转引待复核 | [在线作品](https://kayou-31.github.io/moonlit-plush-gallery/morrow.html) · [源码](https://github.com/Kayou-31/moonlit-plush-gallery/blob/main/morrow.html) |
-| [Moss & Moon：程序赤狐、林地生态与三模型对照](https://github.com/hdnng/ai-3d-animal-astra-vs-argon-vs-opus) | hdnng · GitHub | 作者自述 | [源码](https://github.com/hdnng/ai-3d-animal-astra-vs-argon-vs-opus/tree/main/astra) · [提示词/过程](https://github.com/hdnng/ai-3d-animal-astra-vs-argon-vs-opus/blob/main/PROMPT.md) |
-| [同一哥布林任务：Blender 六模型外形与走路对照](https://x.com/CongLe/status/2109268147068862675) | Cong Le / @CongLe · X | 作者自述 | [视频](https://x.com/CongLe/status/2109268147068862675) · [提示词/过程](https://x.com/CongLe/status/2109268147068862675) |
-| [护目镜小角色：素体、关节与衣装的多轮修正](https://note.com/limber_newt6087/n/n9aa3f59656cd) | ハヤシモン / Hayashimon · note | 作者自述 | [提示词/过程](https://note.com/limber_newt6087/n/n9aa3f59656cd) |
-| [黑外套低模角色：两轮建模失败与分工反思](https://note.com/takosumisann/n/n0dd12bcbbce0) | たこすみ / Takosumi · note | 作者自述 | [提示词/过程](https://note.com/takosumisann/n/n0dd12bcbbce0) |
-| [Leave a Way：折尺变桥的两分钟 Blender 音乐短片](https://www.reddit.com/r/AgentsOfAI/comments/1x19gzq/one_3kword_prompt_no_steering_gpt6_astra_ultra/) | Mika / u/mika314 / @mika314 · Reddit | 作者自述 | [视频](https://www.youtube.com/watch?v=WUztyIXQpik) · [提示词/过程](https://www.reddit.com/r/AgentsOfAI/comments/1x19gzq/one_3kword_prompt_no_steering_gpt6_astra_ultra/) |
-| [Shion 紫苑：Tripo 角色到 Blender 表情、绑定与摇动物](https://note.com/osushi_san/n/n0c2a7b88276f) | お寿司職人 / @SushiNFTart · note | 作者自述 | [提示词/过程](https://note.com/osushi_san/n/n0c2a7b88276f) |
-| [Heine 新衣装：猫耳外套、分层内搭与穿插修正](https://note.com/kentalife/n/nde5de7dc87ff) | kenta / テセウス・ノ・ハイネ开发者 / @kenta_shoko · note | 作者自述 | [提示词/过程](https://note.com/kentalife/n/nde5de7dc87ff) |
-| [Sonic 三维角色：同句提示的四模型对照](https://x.com/luckeyfaraday/status/2107877177303699584) | Luckey Faraday / @luckeyfaraday · X | 转引待复核 | [视频](https://x.com/luckeyfaraday/status/2107877177303699584) · [提示词/过程](https://x.com/luckeyfaraday/status/2107877177303699584) |
-| [混合順 Charakuru：Tripo 部件分类、朝向修正与 VRM 动作](https://note.com/kongo_jun/n/n0d90791ef6db) | 混合順 / @jun_kongo · note | 作者自述 | [提示词/过程](https://note.com/kongo_jun/n/n0d90791ef6db) |
-| [きょん Tripo 角色：从黏土感到动漫材质的反复修正](https://note.com/kyownruby/n/n57dc345801cc) | きょん(るびぃ) / kyownruby · note | 作者自述 | [提示词/过程](https://note.com/kyownruby/n/n57dc345801cc) |
-| [マツダ兔角色：Tripo 分件到 Astra 修复与 VRM](https://note.com/mina0805/n/nc1d8c8f20859) | マツダ / @Matuda_Familiar · note | 作者自述 | [提示词/过程](https://note.com/mina0805/n/nc1d8c8f20859) |
-| [Jill 角色：Tripo 分件、Astra 修复与 Opus 动作](https://note.com/852wa/n/nb681ba09e336) | 852話 / hakoniwa / @8co28 · note | 作者自述 | [视频](https://x.com/8co28/status/2107273573085872531) · [提示词/过程](https://note.com/852wa/n/nb681ba09e336) |
-| [Guan’s Fencing Club：击剑录像、三维回放与剑尖轨迹](https://github.com/samguan2020/guans-fencing-club) | samguan2020 · GitHub | 作者自述 | [源码](https://github.com/samguan2020/guans-fencing-club) |
-| [よぞねこ：单张猫插画到可修正的 Blender 静态模型](https://note.com/yakumo808/n/n7ba490ff95ee) | 八雲 / yakumo808 · note | 作者自述 | [提示词/过程](https://note.com/yakumo808/n/n7ba490ff95ee) |
-| [Moonlit Pajamas：程序化 Blender 睡衣人物与修正记录](https://github.com/ecooxai/gpt6-astra-pro-colabdev-blender-moonlit-pajamas) | ecooxai · GitHub | 作者自述 | [源码](https://github.com/ecooxai/gpt6-astra-pro-colabdev-blender-moonlit-pajamas) · [提示词/过程](https://github.com/ecooxai/gpt6-astra-pro-colabdev-blender-moonlit-pajamas/blob/gpt6-astra-pro_mcp-colabdev_refinement95/Agents.md) |
-| [Tuxedo / MONO：Blender 与 Three.js 程序化折耳猫](https://github.com/ecooxai/gpt6-astra-pro-blender-tuxedo-cat) | ecooxai · GitHub | 作者自述 | [在线作品](https://ecooxai.github.io/gpt6-astra-pro-colabdev-web-bwcat/) · [源码](https://github.com/ecooxai/gpt6-astra-pro-blender-tuxedo-cat) · [提示词/过程](https://github.com/ecooxai/gpt6-astra-pro-blender-tuxedo-cat/blob/GPT-6-Astra-Pro_mcp-colabdev_blender-cat/Agents.md) |
-| [FORM / 001：照片参考到程序化三维人物与 GLB](https://github.com/ecooxai/gpt6-astra-pro-colabdev-web-rgirljk) | ecooxai · GitHub | 作者自述 | [在线作品](https://ecooxai.github.io/gpt6-astra-pro-colabdev-web-rgirljk/) · [源码](https://github.com/ecooxai/gpt6-astra-pro-colabdev-web-rgirljk) · [提示词/过程](https://github.com/ecooxai/gpt6-astra-pro-colabdev-web-rgirljk/blob/f5779cff2d13ee71f42ec4b499ae1d3ed0548738/README.md) |
-| [毛绒 Agent Dot：Blender 到 Gaussian Splat](https://superspl.at/scene/ca6a4c9b) | abstrakt / u/OkTechnician7827 · 作者网站 | 作者自述 | [在线作品](https://superspl.at/scene/ca6a4c9b) · [提示词/过程](https://www.reddit.com/r/OpenAI/comments/1wvfapq/used_gpt6_astra_to_recreate_an_agent_dot_as_a_3d/) |
-| [粉发头像：Astra 建模与 Tripo 混合改进](https://qiita.com/Nob_Hi/items/17d9703c460122c15612) | Nob_Hi · Qiita | 作者自述 | [提示词/过程](https://qiita.com/Nob_Hi/items/17d9703c460122c15612) |
+| [把硬表面工厂缩到桌上](https://www.bilibili.com/video/BV1HZS7zcEUi/) | Deer言君 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1HZS7zcEUi/) |
+| [玻璃瓶里的海上平台 · 同题双版本](https://x.com/vib3coded/status/2135781143391940660) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2135781143391940660) · [提示词/过程](https://x.com/vib3coded/status/2135781143391940660) |
+| [拉开毛线雪山，村里亮起一盏盏灯](https://github.com/will-decker/zipper-alps/blob/6bc2c8286808e2f4fccfe601bac50846efc79017/README.md) | Will Decker / will-decker · GitHub | 作者自述 | [在线作品](https://zipper-alps.vercel.app/) · [源码](https://github.com/will-decker/zipper-alps) |
+| [盒里有个镇，午夜前要送完四封信](https://github.com/ayi-ai/box-starlight-town) | ayi-ai · GitHub | 作者自述 | [在线作品](https://ayi-ai.github.io/box-starlight-town/) · [源码](https://github.com/ayi-ai/box-starlight-town) |
+| [从零长出圣托里尼，四个模型并排搭岛](https://github.com/oh-ashen-one/santorini-ai-prompt/blob/58df8cdab78014d9c494e105f535bfa19a84b02d/README.md) | oh-ashen-one · GitHub | 作者自述 | [源码](https://github.com/oh-ashen-one/santorini-ai-prompt) · [提示词/过程](https://github.com/oh-ashen-one/santorini-ai-prompt/blob/58df8cdab78014d9c494e105f535bfa19a84b02d/PROMPT.md) |
+| [雨夜洗衣店，绕到招牌背后](https://x.com/cfenghub/status/2134823164567756893) | CF长风 / @cfenghub · X | 作者自述 | [视频](https://x.com/cfenghub/status/2134823164567756893) |
+| [圣诞夜的玩具桌，走进水晶球里过节](https://www.bilibili.com/video/BV1xMURzKEGd/) | 小龟龟吃愤怒野猪 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1xMURzKEGd/) |
+| [一间客厅，切到夜晚读书](https://github.com/alizhdanov/mini-room/blob/5f67e3f4c58454cfcfb0211b811f6f2b035b62517a6f5f168df3e69aa1be4fbe/README.md) | Ali Zhdanov / alizhdanov · GitHub | 作者自述 | [在线作品](https://mini-room.netlify.app/) · [源码](https://github.com/alizhdanov/mini-room) |
+| [粉色圣诞小镇，沿着灯串找到钟楼](https://www.bilibili.com/video/BV1bkUpzXEmU/) | 躺在废墟里 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1bkUpzXEmU/) |
+| [水榭楼台，把石桥、游船和水下地基装进一方景盒](https://www.bilibili.com/video/BV1sVUpzkELG/) | 伍柒六_ · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1sVUpzkELG/) |
+| [摇一摇，电影场景藏在水晶球里](https://x.com/itssotsot/status/2134041801631940666) | Sotiris Kaniras / @itssotsot · X | 作者自述 | [视频](https://x.com/itssotsot/status/2134041801631940666) |
+| [一块块拼起卡美洛的城门和圆塔](https://www.bilibili.com/video/BV1GpU5zeEMi/) | 魔法-芦苇 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1GpU5zeEMi/) |
+| [桌面拉力赛，从沙盘全景冲上木桥](https://x.com/N1njaCodex/status/2133688336246251807) | NinjaCodex / @N1njaCodex · X | 作者自述 | [视频](https://x.com/N1njaCodex/status/2133688336246251807) |
+| [洛杉矶在日落前一座座拼起来](https://github.com/tomdmeredith/los-angeles-in-code/blob/c8c32b19d2302f7caa111e4bc6433df6b356727a/README.md) | Tom Meredith · GitHub | 作者自述 | [源码](https://github.com/tomdmeredith/los-angeles-in-code) |
+| [雨夜便利店，推门前先绕街角一圈](https://www.bilibili.com/video/BV1dTmmzfEwR/) | EspressoOcean · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1dTmmzfEwR/) |
+| [一个任务，两座等距小渔港](https://www.bilibili.com/video/BV1npCZzRE5D/) | 凌风的季节的时候 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1npCZzRE5D/) |
+| [果冻岛的两种材质与视角](https://x.com/vib3coded/status/2130625902057070867) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2130625902057070867) |
+| [横放玻璃瓶里的微缩群岛](https://www.bilibili.com/video/BV1wECczwEaF/) | Fluter_ain · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1wECczwEaF/) |
+| [把风浪和灯塔装进一只玻璃瓶](https://x.com/cfenghub/status/2129400134681382945) | CF长风 / @cfenghub · X | 作者自述 | [视频](https://x.com/cfenghub/status/2129400134681382945) |
+| [把蒸汽朋克潜艇变成透明水族箱](https://x.com/srikanthvaluri/status/2127080914727665821) | Sree / @srikanthvaluri · X | 作者自述 | [视频](https://x.com/srikanthvaluri/status/2127080914727665821) |
+| [浮空纽约在夜色里缓缓转动](https://www.bilibili.com/video/BV1Go12zSEAm/) | EvanZ86 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1Go12zSEAm/) |
+| [Pocket City：把一段真实街区装进掌心](https://x.com/Aprilzz423/status/2123788440714260673) | April / @Aprilzz423 · X | 作者自述 | [在线作品](https://april-zhu.com/pocketcity?city=amsterdam) · [视频](https://x.com/Aprilzz423/status/2123788440714260673) · [提示词/过程](https://april-zhu.com/pocketcity?city=amsterdam) |
+| [纸艺邮递村：红色信封穿过山坡滑道](https://x.com/teddyaisi/status/2120143502109790337) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2120143502109790337) · [提示词/过程](https://x.com/teddyaisi/status/2120143502109790337) |
+| [糖面包山的体素搭建过程](https://x.com/lilobench/status/2117376203665367221) | Lilo Bench / @lilobench · X | 作者自述 | [视频](https://x.com/lilobench/status/2117376203665367221) |
+| [微缩城市的两轮模型对照](https://x.com/noclipepe/status/2116861310281351176) | noclipepe / @noclipepe · X | 作者自述 | [视频](https://x.com/noclipepe/status/2116948547027480802) · [提示词/过程](https://x.com/noclipepe/status/2116948674802495492) |
+| [红树林里的同步萤火](https://x.com/vib3coded/status/2116024691533979940) | Vib3Coded / @vib3coded · X | 作者自述 | [在线作品](https://mangrove-lights-vibecoded1.vercel.app/) · [视频](https://x.com/vib3coded/status/2116024691533979940) · [提示词/过程](https://x.com/vib3coded/status/2116024829639881137) |
+| [Cable Valley 雪岛缆车](https://x.com/olezhavich/status/2116143918890758198) | Olezhka / @olezhavich · X | 作者自述 | [视频](https://x.com/olezhavich/status/2116143918890758198) |
+| [Oasis Jelly 沙漠绿洲](https://x.com/MartinSzerment/status/2115449826481463529) | Martin Szerment \| Practical AI / @MartinSzerment · X | 作者自述 | [视频](https://x.com/MartinSzerment/status/2115449826481463529) · [提示词/过程](https://www.aicontenders.dev/c/xGiNFiXftYwHdmT4XJPu7A) |
+| [Tabletop Railway：桌面上的微缩铁路巡游](https://x.com/Amank1412/status/2113699831248220177) | Aman / @Amank1412 · X | 作者自述 | [视频](https://x.com/Amank1412/status/2113699831248220177) · [提示词/过程](https://x.com/Amank1412/status/2113699831248220177) |
+| [Pixel Ice Rink：雪夜微缩冰场](https://x.com/vib3coded/status/2113217041985401339) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2113217041985401339) · [提示词/过程](https://x.com/vib3coded/status/2113217041985401339) |
+| [Pixel Airport：昼夜与风雨中的微缩机场](https://x.com/vib3coded/status/2113849897438834851) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2113849897438834851) · [提示词/过程](https://x.com/vib3coded/status/2113849897438834851) |
+| [Lock / Jelly：船闸、风车与果冻运河](https://x.com/0xKenny1st/status/2112605599145832540) | Kenny1st / @0xKenny1st · X | 作者自述 | [视频](https://x.com/0xKenny1st/status/2112605599145832540) · [提示词/过程](https://x.com/0xKenny1st/status/2112605599145832540) |
+| [夜空浮岛：体素小屋、瀑布与发光方块](https://x.com/MrTacticalX/status/2109750408793223614) | Mr Tactical / @MrTacticalX · X | 作者自述 | [视频](https://x.com/MrTacticalX/status/2109750408793223614) · [提示词/过程](https://x.com/MrTacticalX/status/2109750408793223614) |
+| [Tidepool Jelly：潮池海岸切片与三维生态对照](https://x.com/vib3coded/status/2109015574177075610) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2109015574177075610) · [提示词/过程](https://x.com/vib3coded/status/2109016138030141473) |
+| [Castle Jelly：糖果岩层城堡、瀑布与双模型对照](https://x.com/vib3coded/status/2108649845405929924) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2108649845405929924) · [提示词/过程](https://x.com/vib3coded/status/2108649989098594707) |
 
 ### 建筑与室内
 
 | 作品 | 作者 / 来源 | 证据 | 产物与过程 |
 |---|---|---|---|
+| [一段视频里的寝室，走进虚幻引擎](https://www.bilibili.com/video/BV1WQSLz4EPQ/) | Lan无摩 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1WQSLz4EPQ/) |
+| [一栋暑假老屋的室内与庭院](https://www.bilibili.com/video/BV1AeSEziEqw/) | 羞涩の小红豆 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1AeSEziEqw/) |
 | [含元殿内，站在哪儿能看见御座](https://www.bilibili.com/video/BV12hS8zTEB2/) | 三顾游研室 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV12hS8zTEB2/) |
 | [一张户型图，三套能走进去的公寓](https://github.com/ElemarJR/da-planta-ao-3d/blob/17e0dab1b163a2d1db9de0aa35df21d2b1e29917/README.md) | ElemarJR · GitHub | 作者自述 | [在线作品](https://elemarjr.github.io/da-planta-ao-3d/#gpt) · [源码](https://github.com/ElemarJR/da-planta-ao-3d) · [提示词/过程](https://github.com/ElemarJR/da-planta-ao-3d/blob/17e0dab1b163a2d1db9de0aa35df21d2b1e29917/prompt.md) |
 | [纸上的魔法使 · 推开图书馆的门](https://www.bilibili.com/video/BV1TBSpzJE7H/) | Ogiso幻月 · Bilibili | 作者自述 | [在线作品](https://witty-linden-av9a.here.now/) · [视频](https://www.bilibili.com/video/BV1TBSpzJE7H/) |
@@ -998,73 +1164,89 @@
 
 | 作品 | 作者 / 来源 | 证据 | 产物与过程 |
 |---|---|---|---|
+| [用三维动画讲清风扇、行星和日照](https://www.bilibili.com/video/BV1gLS5zAEVx/) | 静电的AI研习社 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1gLS5zAEVx/) |
 | [像素人物怎么转出厚度](https://www.bilibili.com/video/BV1fPS8zREuU/) | 小小妮子欢乐多 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1fPS8zREuU/) |
 | [GPS：用三维球面讲清定位的连续故事](https://github.com/Citaborg/how-does-gps-work) | Lars Thomas Bredland / Citaborg · GitHub | 作者自述 | [在线作品](https://www.bredland.no/gps/gpt-6-astra/) · [源码](https://github.com/Citaborg/how-does-gps-work/tree/main/GPT6-Astra-xhigh) · [提示词/过程](https://github.com/Citaborg/how-does-gps-work/blob/main/USER_PROMPTS.md) |
 | [OpenEngineering：机械原理三维交互讲解](https://github.com/gulnoorCheema/OpenEngineering) | gulnoorCheema · GitHub | 作者自述 | [在线作品](https://gulnoorcheema.github.io/OpenEngineering/) · [源码](https://github.com/gulnoorCheema/OpenEngineering) |
 
-### 产品与角色
+### 科学与教育
 
 | 作品 | 作者 / 来源 | 证据 | 产物与过程 |
 |---|---|---|---|
-| [同一罐冷萃，两台自动售货机](https://github.com/poyrazavsever/opus-5-6-vs-astra-6-3/blob/1040ebcb26aa91b6ef25f2fa3afe6ccf5dbc0097/README.md) | poyrazavsever · GitHub | 作者自述 | [源码](https://github.com/poyrazavsever/opus-5-6-vs-astra-6-3) · [提示词/过程](https://github.com/poyrazavsever/opus-5-6-vs-astra-6-3/blob/1040ebcb26aa91b6ef25f2fa3afe6ccf5dbc0097/promptlar/1-otomat.md) |
-| [同一张四视图，四种蒸汽朋克道具](https://github.com/n0bl3z/bob-3d-test/blob/627053d3c6d4aee2804a0954fe885756155bc24f/README.md) | n0bl3z · GitHub | 作者自述 | [在线作品](https://n0bl3z.github.io/bob-3d-test/) · [源码](https://github.com/n0bl3z/bob-3d-test) |
-| [同一名飞行员，Blender 和 Three.js 各做一次](https://x.com/shmopixbzn/status/2134781785313583589) | shmopix / @shmopixbzn · X | 作者自述 | [视频](https://x.com/shmopixbzn/status/2134781785313583589) |
-| [一条红色波纹串起四件产品](https://www.bilibili.com/video/BV1WGURzYEoe/) | 蛋挞2890 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1WGURzYEoe/) |
-| [给渡鸦穿上外骨骼，再单独看胸挂](https://www.bilibili.com/video/BV1JJURzZEYz/) | Mitisan · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1JJURzZEYz/) |
-| [梦之翼，安 225 从雾里出现](https://www.bilibili.com/video/BV1VYUpzfEXk/) | 走地乌鸡 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1VYUpzfEXk/) |
-| [让参赛机器人拍一支出场片](https://www.bilibili.com/video/BV1HFUWz3E16/) | 中南大学FYT机器人战队 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1HFUWz3E16/) |
-| [美杜莎，绕着金黑头冠看一圈](https://www.bilibili.com/video/BV1gpUWzxER4/) | SakuraiYayoi · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1gpUWzxER4/) |
-| [龙爪护手弯刀，火光和闪电下的两种材质](https://x.com/shmopixbzn/status/2134457328019677654) | shmopix / @shmopixbzn · X | 作者自述 | [视频](https://x.com/shmopixbzn/status/2134457328019677654) |
-| [把太空载具拍成一支企业宣传片](https://www.bilibili.com/video/BV1nEUnzhENk/) | Loyeskii哲开 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1nEUnzhENk/) |
-| [「蜃炎梦火」只改面甲和上吻，侧影变了多少](https://www.bilibili.com/video/BV1PXUnzME8h/) | MakerMark · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1PXUnzME8h/) |
-| [紫色猫耳小人，从全身看到头饰细节](https://www.bilibili.com/video/BV1irUJzdEkq/) | 面板Iceegg · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1irUJzdEkq/) |
-| [合上 PSP Go，掌机就变成了桌钟](https://github.com/sabraman/psp-go/blob/b6e41b304b1eb5607a3e8f3a97460aa2875a5a3c/README.md) | sabraman · GitHub | 作者自述 | [在线作品](https://pspgo.sabraman.art/) · [源码](https://github.com/sabraman/psp-go) |
-| [从黄铜鸟嘴到皮靴，两套瘟疫医生模型](https://x.com/shmopixbzn/status/2134090615554019378) | shmopix / @shmopixbzn · X | 作者自述 | [视频](https://x.com/shmopixbzn/status/2134090615554019378) |
-| [沙扎比转身时，看看背后的喷口](https://www.bilibili.com/video/BV1asUqzhEVJ/) | 鲁路修大王 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1asUqzhEVJ/) |
-| [三张图怎样贴上同一辆车](https://www.bilibili.com/video/BV1ZeUBzVEm4/) | 韭菜囤囤鼠 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1ZeUBzVEm4/) |
-| [同一把绯红弯刀，白模和火焰分开看](https://x.com/shmopixbzn/status/2133957859482230979) | shmopix / @shmopixbzn · X | 作者自述 | [视频](https://x.com/shmopixbzn/status/2133957859482230979) |
-| [同一名角色，两组灰模转台](https://www.bilibili.com/video/BV1aPU4zNEe1/) | Shiroko白子酱qwq · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1aPU4zNEe1/) |
-| [大黄蜂表情包，从屏幕造型到打印托盘](https://www.bilibili.com/video/BV1TdU4z8Eaz/) | Rumi一号 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1TdU4z8Eaz/) |
-| [大肥鱼 3D v2，把蓝发角色带到海岛上](https://www.bilibili.com/video/BV1LYmDzzEsy/) | 不想待在银河系 · Bilibili | 作者自述 | [在线作品](https://tianhang-cheng.github.io/DeepFish3D/) · [源码](https://github.com/Tianhang-Cheng/DeepFish3D) · [视频](https://www.bilibili.com/video/BV1LYmDzzEsy/) |
-| [草地上的大耳朵三战角色](https://www.bilibili.com/video/BV15GmSzNEyn/) | 友谊满溢 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV15GmSzNEyn/) |
-| [把冲锋衣拆到一根缝线](https://x.com/SashaSawX/status/2132910019368636506) | Sasha Saw / @SashaSawX · X | 作者自述 | [在线作品](https://sashasaw.github.io/beta-ar-studio/) · [源码](https://github.com/SashaSaw/beta-ar-studio) · [视频](https://x.com/SashaSawX/status/2132910019368636506) · [提示词/过程](https://github.com/SashaSaw/beta-ar-studio/blob/main/docs/lessons.md) |
-| [初代随身听的孔位、按键和边角](https://www.bilibili.com/video/BV19TmmzfEhx/) | 狗牙儿er · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV19TmmzfEhx/) |
-| [JinYu 01 镂空腕表与幕后拆解](https://www.bilibili.com/video/BV1RBUPzkEM9/) | JinYu_emm · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1RBUPzkEM9/) |
-| [极地队员的两套建模路线](https://x.com/shmopixbzn/status/2132580779712557136) | shmopix / @shmopixbzn · X | 作者自述 | [视频](https://x.com/shmopixbzn/status/2132580779712557136) |
-| [两只果冻抹香鲸怎么晃](https://x.com/vib3coded/status/2128629865507082687) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2128629865507082687) |
-| [两张 VTuber 设定图变成三维角色](https://x.com/hajimetwi3/status/2128342229815292409) | ついはじめ \| Hajime Tsui / @hajimetwi3 · X | 作者自述 | [视频](https://x.com/hajimetwi3/status/2128342229815292409) |
-| [果冻螃蟹的高光、半透明和换色](https://x.com/vib3coded/status/2127345206743732571) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2127345206743732571) |
-| [给草莓浇巧克力的代码微距镜头](https://x.com/diegocabezas01/status/2126749113895064011) | Diego \| AI 🚀 - e/acc / @diegocabezas01 · X | 作者自述 | [视频](https://x.com/diegocabezas01/status/2126749113895064011) · [提示词/过程](https://x.com/diegocabezas01/status/2126749113895064011) |
-| [一杯威士忌：单文件 HTML 里的玻璃、冰和焦散](https://x.com/diegocabezas01/status/2125947575605821601) | Diego \| AI 🚀 - e/acc / @diegocabezas01 · X | 作者自述 | [视频](https://x.com/diegocabezas01/status/2125947575605821601) · [提示词/过程](https://x.com/diegocabezas01/status/2125947575605821601) |
-| [竞速无人机：机架与摄像头的三维装配演示](https://x.com/HavisT83099/status/2122110265499988342) | Havis \| Claude Code / @HavisT83099 · X | 作者自述 | [视频](https://x.com/HavisT83099/status/2122110265499988342) · [提示词/过程](https://x.com/HavisT83099/status/2122110265499988342) |
-| [游戏电脑装机：主板、显卡与 RGB 灯效的三维对照](https://x.com/HavisT83099/status/2121747908588380589) | Havis \| Claude Code / @HavisT83099 · X | 作者自述 | [视频](https://x.com/HavisT83099/status/2121747908588380589) · [提示词/过程](https://x.com/HavisT83099/status/2121747908588380589) |
-| [Codex 对话设备的外壳设计](https://openai.com/index/accelerating-engineering-for-the-physical-world/) | OpenAI · OpenAI | 官方展示 | 原帖展示 |
-| [液态金属包裹的未来球鞋](https://x.com/ESC__AI/status/2117365050138567112) | ESC AI / @ESC__AI · X | 作者自述 | [视频](https://x.com/ESC__AI/status/2117365050138567112) · [提示词/过程](https://x.com/ESC__AI/status/2117365050138567112) |
-| [火焰骷髅：四个模型的动态视觉对照](https://x.com/TypingMindApp/status/2115050582465806741) | TypingMind / @TypingMindApp · X | 作者自述 | [视频](https://x.com/TypingMindApp/status/2115050582465806741) · [提示词/过程](https://x.com/TypingMindApp/status/2115050582465806741) |
-| [Plush Spider：毛绒蜘蛛的双模型材质对照](https://x.com/darshal_/status/2112553636761043269) | Darshal Jaitwar / @darshal_ · X | 作者自述 | [视频](https://x.com/darshal_/status/2112553636761043269) · [提示词/过程](https://x.com/darshal_/status/2112553636761043269) |
-| [掌控每一面：照片重建的三维手柄](https://x.com/leo114119/status/2113878845426110685) | Leo · Building w/ AI / @leo114119 · X | 作者自述 | [视频](https://x.com/leo114119/status/2113878845426110685) · [提示词/过程](https://x.com/leo114119/status/2113878845426110685) |
-| [Pink Hour：四种模型的杯中液面实验](https://x.com/ann_nnng/status/2110234900616126769) | Ann Nguyen / @ann_nnng · X | 作者自述 | [视频](https://x.com/ann_nnng/status/2110234900616126769) · [提示词/过程](https://x.com/ann_nnng/status/2110234900616126769) |
-| [Adizero三维产品页：五模型同题重建对照](https://x.com/cedric_chee/status/2111559444207456366) | cedric / @cedric_chee · X | 作者自述 | [提示词/过程](https://x.com/cedric_chee/status/2111559444207456366) |
-| [Hina：撑伞角色的程序建模与四面检查](https://github.com/ecooxai/hina-gpt6-astra-pro-chatgpt-threejs) | ecooxai · GitHub | 作者自述 | [在线作品](https://ecooxai.github.io/hina-gpt6-astra-pro-chatgpt-threejs/) · [源码](https://github.com/ecooxai/hina-gpt6-astra-pro-chatgpt-threejs) |
-| [办公室增高件：Astra 辅助设计的一件实物打印](https://note.com/amasuki/n/n4895f6bc6fb9) | amazon大好きさん / amasuki · note | 作者自述 | 原帖展示 |
-| [单图巡洋舰：Astra 三档推理与不同工具环境对照](https://ohmyunicorn.com/labs/dream-loop/blender-cruiser-astra-vs-gemini4/) | OhMyUnicorn · 开发者博客 | 作者自述 | [在线作品](https://ohmyunicorn.com/labs/dream-loop/blender-cruiser-astra-vs-gemini4/) · [提示词/过程](https://ohmyunicorn.com/labs/dream-loop/blender-cruiser-astra-vs-gemini4/) |
-| [恐龙博士：照片到可换色 GLB 商品展示](https://note.com/sfp_note/n/naa76041df57b) | sfp / 清水あかり / South Field Planning · note | 作者自述 | [在线作品](https://estimator.jp/sample/fukui-dino-professor/) · [提示词/过程](https://note.com/sfp_note/n/naa76041df57b) |
-| [Plush Octopus：绒面章鱼、触腕弯折与软体翻倒](https://x.com/shmopixbzn/status/2109323102912156142) | shmopix / @shmopixbzn · X | 作者自述 | [视频](https://x.com/shmopixbzn/status/2109323102912156142) · [提示词/过程](https://x.com/shmopixbzn/status/2109323105617281235) |
-| [Plush Hammerhead：大眼锤头鲨与双模型软体对照](https://x.com/vib3coded/status/2108486895344767283) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2108486895344767283) · [提示词/过程](https://x.com/vib3coded/status/2108487206155194794) |
-| [NOA BOT：Blender 机器人到 VRM 与 CODE27 显示](https://note.com/jinken777/n/n8bdf2c2e1dfa) | カワちゃん / Kawa-chan / NOA工房 · note | 作者自述 | [提示词/过程](https://note.com/jinken777/n/n8bdf2c2e1dfa) |
-| [Mika 换脚姿态：初模、IK 与放弃的制作路线](https://note.com/kinshikou_lab/n/n22880f781568) | キンシコウ研究所 / Kinshikou Lab · note | 作者自述 | [提示词/过程](https://note.com/kinshikou_lab/n/n22880f781568) |
-| [四张陶龙照片到近似几何：Astra 初模与 Sol 接手](https://note.com/glad_frog1869/n/ncf626de0c303) | 高垣うずら / Takagaki Uzura · note | 作者自述 | [提示词/过程](https://note.com/glad_frog1869/n/ncf626de0c303) |
-| [Plush Marlin：毛绒旗鱼与夸张软体变形对照](https://x.com/vib3coded/status/2108850731750940711) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2108850731750940711) · [提示词/过程](https://x.com/vib3coded/status/2108852066655351202) |
-| [分体键盘 v3.2：白模外观、内部结构与干涉检查](https://note.com/compoundworksjp/n/ndcba7effd5b7) | Hiroyasu / compoundworksjp · note | 作者自述 | [提示词/过程](https://note.com/compoundworksjp/n/ndcba7effd5b7) |
-| [Honey Laptop：蜂蜜果冻笔记本与部件切开对照](https://x.com/keydol123/status/2108822897561399764) | Harry Jackson / @keydol123 · X | 作者自述 | [视频](https://x.com/keydol123/status/2108822897561399764) · [提示词/过程](https://x.com/keydol123/status/2108822897561399764) |
-| [Plush Penguin：毛绒企鹅、翻倒与双模型材质对照](https://x.com/vib3coded/status/2109288662319919127) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2109288662319919127) · [提示词/过程](https://x.com/vib3coded/status/2109288858701455535) |
-| [ORBIT：三维智能手表产品片的四模型对照](https://x.com/maker_evan/status/2108438685184401904) | chacha / @maker_evan · X | 作者自述 | [视频](https://x.com/maker_evan/status/2108438685184401904) · [提示词/过程](https://x.com/maker_evan/status/2108438685184401904) |
-| [AH-64E Apache：旋翼、机体与多视角三维展示](https://x.com/maker_evan/status/2108475056082850278) | chacha / @maker_evan · X | 作者自述 | [视频](https://x.com/maker_evan/status/2108475056082850278) · [提示词/过程](https://evals.ag/runs/run_465HH8G9H2ZM3N20M38A83BH3A) |
+| [从阿波罗 8 号舷窗看地出](https://www.bilibili.com/video/BV1GNSGzwERV/) | Cory_Gao · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1GNSGzwERV/) |
+| [沿着线圈进入托卡马克，九段镜头怎样衔接](https://github.com/aether-reel/kernfusion-3d-film/blob/1935e5293c5fea90dbc2076adcc6d1f3cc96408f/README.md) | Aether Reel / aether-reel · GitHub | 作者自述 | [源码](https://github.com/aether-reel/kernfusion-3d-film) |
+| [同一份任务，两个可旋转的解剖动画](https://github.com/sahinparlak/turn-back-the-clock/blob/ce9b7825fc04a22482e027add2b82fe47dea8539/README.md) | sahinparlak · GitHub | 作者自述 | [在线作品](https://sahinparlak.github.io/turn-back-the-clock/astra-6.3.html) · [源码](https://github.com/sahinparlak/turn-back-the-clock) · [提示词/过程](https://github.com/sahinparlak/turn-back-the-clock/blob/ce9b7825fc04a22482e027add2b82fe47dea8539/prompt.txt) |
+| [同一个后空翻，两套物理引擎落地时差在哪](https://github.com/danialhasan/better-mujoco/blob/1168b46ab6df97bef07a6dbb893271afe912fe04/README.md) | danialhasan · GitHub | 作者自述 | [源码](https://github.com/danialhasan/better-mujoco) · [提示词/过程](https://github.com/danialhasan/better-mujoco/blob/1168b46ab6df97bef07a6dbb893271afe912fe04/PHASE5_PROMPT.md) |
+| [换个内壁曲线，水滴还会溅回来吗](https://x.com/misat0x/status/2134770090793226264) | Misato / @misat0x · X | 作者自述 | [视频](https://x.com/misat0x/status/2134770090793226264) |
+| [从选手视角切到球台上空](https://www.bilibili.com/video/BV1F1UZzBEcQ/) | 冶承w · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1F1UZzBEcQ/) |
+| [一声啼哭传到客舱哪一排](https://x.com/kaji0x/status/2134607751166759243) | Kaji / @kaji0x · X | 作者自述 | [视频](https://x.com/kaji0x/status/2134607751166759243) |
+| [月面着陆之后，跟宇航员走下舷梯](https://x.com/AI_Screening/status/2134335519098359820) | Pranav Reddy / @AI_Screening · X | 作者自述 | [视频](https://x.com/AI_Screening/status/2134335519098359820) |
+| [协和逐日，追着太阳飞过时区](https://www.bilibili.com/video/BV1fFUHzaE71/) | 星汉于天 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1fFUHzaE71/) |
+| [一辆 20 吨卡车，两座不同命运的桁架桥](https://x.com/Lummox_eth/status/2134347067099107508) | Lummox / @Lummox_eth · X | 作者自述 | [视频](https://x.com/Lummox_eth/status/2134347067099107508) |
+| [方轮送蛋糕，怎样修路才能让车轴走直线](https://www.bilibili.com/video/BV1qrUJzdE5g/) | MEMOBOT · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1qrUJzdE5g/) |
+| [只把第一块琴键转一度，弹珠还能奏完整段吗](https://www.bilibili.com/video/BV1Z6UJz4Ezx/) | MEMOBOT · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1Z6UJz4Ezx/) |
+| [6,300 个固定光点，转个角度从硬币变成星星](https://www.bilibili.com/video/BV1q6UJz4EoS/) | MEMOBOT · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1q6UJz4EoS/) |
+| [换掉 2,120 个点，为什么三张投影完全一样](https://www.bilibili.com/video/BV11WUJzME2a/) | MEMOBOT · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV11WUJzME2a/) |
+| [拖动海岸上空的黑洞，看光环弯向哪边](https://github.com/userpx1/astra-11/blob/d9fc2155ef31e5cf3848c6f75700b6126ef3dda1/README.md) | userpx1 · GitHub | 作者自述 | [在线作品](https://userpx1.github.io/astra-11/) · [源码](https://github.com/userpx1/astra-11) |
+| [兔子拉梯子，六个镜头看懂变化率](https://www.bilibili.com/video/BV1ZMmQzyEEM/) | BunAndBolt · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1ZMmQzyEEM/) |
+| [把机械臂的关节读数摆在模型旁](https://github.com/ZHT1235456/Reality-Engine/blob/a571e27f49f5b5e6fb12144122b5f46ffad7a984/README.md) | ZHT1235456 · GitHub | 作者自述 | [源码](https://github.com/ZHT1235456/Reality-Engine) |
+| [把 F1 赛车变透明，看刹车时能量往哪走](https://www.bilibili.com/video/BV14pUhzBEFG/) | Min_Verstappen_ · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV14pUhzBEFG/) |
+| [土星五号，从喷管下方看到地球弧线](https://www.bilibili.com/video/BV1pxUbzZEZD/) | 清栀丶沐雨 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1pxUbzZEZD/) |
+| [Helio Atlas，在四百二十公里上空看日出](https://github.com/munsy0227/Helio-Atlas/blob/a48b1307f688febf8aa6ca3ca287f37bf55264c6/README.md) | munsy0227 · GitHub | 作者自述 | [源码](https://github.com/munsy0227/Helio-Atlas) |
+| [膝盖弯得一样，G1 为什么落地不同](https://www.bilibili.com/video/BV1NZmXzcEL1/) | 陨石少校 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1NZmXzcEL1/) |
+| [转动白质纤维束，在三张切片上找位置](https://github.com/matthewcso/diffusion-tractography-viewer/blob/e0ae2fee8946d0fd3a264253dcc507749b43ecba/README.md) | matthewcso · GitHub | 作者自述 | [在线作品](https://matthewcso.github.io/diffusion-tractography-viewer/) · [源码](https://github.com/matthewcso/diffusion-tractography-viewer) |
+| [把速拧录像变成能逐步回看的魔方](https://www.bilibili.com/video/BV1oNmmzcEJM/) | 和和弦 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1oNmmzcEJM/) |
+| [从单机位重建五个网球回合](https://www.bilibili.com/video/BV17bCZzDEHt/) | Ariescoco7 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV17bCZzDEHt/) |
+| [在网页风洞里观察激波](https://x.com/superalesha/status/2129742221045837978) | Alexey Fateev / @superalesha · X | 作者自述 | [视频](https://x.com/superalesha/status/2129742221045837978) |
+| [从卫星碎片到行星环](https://x.com/VeknQAQ/status/2129398917817381027) | VkDream / @VeknQAQ · X | 作者自述 | [视频](https://x.com/VeknQAQ/status/2129398917817381027) |
+| [用 Rust 做 G1 动作跟踪](https://www.bilibili.com/video/BV1hsCPz9EL9/) | 美得清新不流俗 · Bilibili | 作者自述 | [源码](https://github.com/XiaoPengYouCode/surprise-mimic) · [视频](https://www.bilibili.com/video/BV1hsCPz9EL9/) |
+| [雷雨夜的黄铜行星仪](https://x.com/Teddyaisi/status/2129068450081292694) | Teddy / @Teddyaisi · X | 作者自述 | [视频](https://x.com/Teddyaisi/status/2129068450081292694) |
+| [绕着克尔黑洞看光子环](https://x.com/superalesha/status/2128658573836063208) | Alexey Fateev / @superalesha · X | 作者自述 | [在线作品](https://bench-portal.pages.dev/games/kerr-black-hole-astra/) · [视频](https://x.com/superalesha/status/2128658764018421946) |
+| [从山顶到行星：Three.js 天体观测短片](https://x.com/OmoiroProject/status/2124664713191772647) | Omoiro Project \| AI × 美女＆音楽＆動画 \| ChatGPT × Grok / @OmoiroProject · X | 作者自述 | [视频](https://x.com/OmoiroProject/status/2124664713191772647) |
+| [机器人冰壶的三次投掷](https://github.com/MasahitoKumada/physical_ai_last_assignment/blob/2a96b1e5db830673c02cc7978f1d58438205d744/README.md) | MasahitoKumada / bonsai2026 · GitHub | 作者自述 | [源码](https://github.com/MasahitoKumada/physical_ai_last_assignment) |
+| [Embryo Explorer：可拆分的十六阶段三维示意](https://github.com/pratikgx/embryo-explorer) | Pratik Gandhi / pratikgx · GitHub | 作者自述 | [在线作品](https://embryoexplorer.com/) · [源码](https://github.com/pratikgx/embryo-explorer) · [视频](https://github.com/pratikgx/embryo-explorer/blob/main/media/embryo-explorer-walkthrough-with-music.mp4) · [提示词/过程](https://github.com/pratikgx/embryo-explorer) |
+| [WorldBench：体素浮岛与代码／画面对照检查](https://github.com/KrishBakshi/worldbench) | Krish Bakshi / WorldBench · GitHub | 作者自述 | [在线作品](https://worldbench.krishbakshi.com/tests/gpt-6-astra) · [源码](https://github.com/KrishBakshi/worldbench/blob/main/outputs/gpt-6-astra/world.html) · [提示词/过程](https://github.com/KrishBakshi/worldbench/blob/main/prompts/prompt.md) |
+| [AHa-3D：从室内视频到可编辑房间与接触动作](https://github.com/KevinXu02/aha-3d) | Congrong Xu、Siyuan Bian、Jiawei Wang、Haowei Sun、Jun Gao / AHa-3D · GitHub | 作者自述 | [在线作品](https://kevinxu02.github.io/real2sim-indoor-site/demos/open-concept/demo-fast.html) · [源码](https://github.com/KevinXu02/aha-3d) · [提示词/过程](https://kevinxu02.github.io/real2sim-indoor-site/#workflow) |
+| [Real2Gym：机器人与人手视频的场景重建对照](https://github.com/real2gym/Real2Gym) | Kerui Ren、Yingxiang Xu、Kaiwen Song、Linning Xu、Bo Dai、Mulin Yu、Tao Lu / Real2Gym 团队 · GitHub | 作者自述 | [源码](https://github.com/real2gym/Real2Gym) · [提示词/过程](https://github.com/real2gym/Real2Gym/blob/main/Real2Sim%20Prompt.md) |
+| [A Frontier for the Zeros：ζ函数曲面的三维镜头讲解](https://github.com/HarleyCoops/Math-To-Manim/tree/main/papers/quasi-riemann) | HarleyCoops / Math-To-Manim · GitHub | 作者自述 | [源码](https://github.com/HarleyCoops/Math-To-Manim/tree/main/papers/quasi-riemann) · [视频](https://github.com/HarleyCoops/Math-To-Manim/releases/download/quasi-riemann-film-2026-10-07/quasi-riemann-720p.mp4) · [提示词/过程](https://github.com/HarleyCoops/Math-To-Manim/blob/main/papers/quasi-riemann/prompt.txt) |
+| [AA-3D 任务输出：Astra 黑洞与交互场景合集](https://artificialanalysis.ai/articles/aa-3d) | Artificial Analysis · 开发者博客 | 作者自述 | [在线作品](https://artificialanalysiscdn.com/media-arena/87d0885e-c3d6-4403-9fcf-d5fb39eb7437/index.html) · [提示词/过程](https://artificialanalysis.ai/evaluations/aa-3d) |
+| [BHBench：Astra 原生黑洞、光线积分与曲率网格](https://github.com/SSHdotCodes/bhbench) | SSHdotCodes / BHBench · GitHub | 作者自述 | [在线作品](https://bhbench.ssh.codes/model/astra6) · [源码](https://github.com/SSHdotCodes/bhbench/tree/main/submissions/gpt-6-astra-xhigh) · [提示词/过程](https://bhbench.ssh.codes/model/astra6) |
+| [PhysCodeGym：牛顿摆重建与被测出的物理违例](https://github.com/ShaoShuai0605/PhysCodeGym) | Shuai Shao 等 / PhysCodeGym 研究团队 · GitHub | 作者自述 | [源码](https://github.com/ShaoShuai0605/PhysCodeGym) |
+| [One Equation, Three Worlds：同一洛伦兹轨迹的铜雕、水墨与光](https://github.com/davisbuilds/oneshots/tree/main/runs/three-worlds-chatgpt) | Davis / davisbuilds · GitHub | 作者自述 | [源码](https://github.com/davisbuilds/oneshots/tree/main/runs/three-worlds-chatgpt) · [视频](https://github.com/davisbuilds/oneshots/releases/download/run-three-worlds-chatgpt/One-Equation-Three-Worlds.mp4) · [提示词/过程](https://github.com/davisbuilds/oneshots/blob/main/runs/three-worlds-chatgpt/brief.md) |
+| [Gargantua：可环绕观察的吸积盘与弯曲光线](https://github.com/pedroaugustonyo/gargantua) | Pedro Augusto / pedroaugustonyo · GitHub | 作者自述 | [源码](https://github.com/pedroaugustonyo/gargantua) |
+| [G1 舞台波比跳：搬运支架、俯卧撑与跳跃仿真](https://github.com/Siriuslala/g1-robot-burpee) | Siriuslala · GitHub | 作者自述 | [在线作品](https://siriuslala.github.io/g1-robot-burpee/) · [源码](https://github.com/Siriuslala/g1-robot-burpee) · [视频](https://siriuslala.github.io/g1-robot-burpee/assets/media/transition.mp4) |
+| [3JSBench：意式店面与程序三维检查](https://github.com/GeneralContext/3jsbench) | General Context / GeneralContext · GitHub | 作者自述 | [在线作品](https://3jsbench.com) · [源码](https://github.com/GeneralContext/3jsbench) · [提示词/过程](https://github.com/GeneralContext/3jsbench/blob/main/tasks/italian-restaurant/prompt.md) |
+| [NVIDIA：从输送线过隙到 UR10 机械臂分拣](https://nvidia-omniverse.github.io/omniverse-labs/projects/astra-vscode-simulation/) | Ashley Goldstein / NVIDIA Omniverse · 作者网站 | 作者自述 | [视频](https://nvidia-omniverse.github.io/omniverse-labs/assets/videos/robotiq-pick.webm) · [提示词/过程](https://nvidia-omniverse.github.io/omniverse-labs/projects/astra-vscode-simulation/) |
+| [MRI 到实物：Astra 协助制作脑模型并 3D 打印](https://x.com/sourishsharma17/status/2099981891512242496) | Sourish Sharma / @sourishsharma17 · X | 作者自述 | [视频](https://x.com/sourishsharma17/status/2099981891512242496) · [提示词/过程](https://x.com/sourishsharma17/status/2099981891512242496) |
+| [Orbit Lab：太阳、地球与月球的四模型对照](https://zenn.dev/machikita/articles/5fb78e45b55e84) | まちきた / machikita（Tech News Radio） · Zenn | 作者自述 | [在线作品](https://technewsradio.tokyo/lab/gpt6-vs-opus55/apps/orbit/astra/) · [提示词/过程](https://technewsradio.tokyo/lab/gpt6-vs-opus55/assets/prompts/orbit-common.txt) |
+| [Isaac Sim：工作台场景重建](https://x.com/charleswongzx/status/2105323534398763307) | Charles Wong / @charleswongzx · X | 转引待复核 | [提示词/过程](https://x.com/charleswongzx/status/2105323534398763307) |
+| [LEGO-Anything：单图到可查询三维场景](https://arxiv.org/abs/2609.36380) | Xirui Li 等 / LEGO-Anything · arXiv | 作者自述 | [在线作品](https://xirui-li.github.io/lego-anything-website/#explorer) · [提示词/过程](https://arxiv.org/html/2609.36380v1) |
+| [CRISPR：交互教学场景的模型对照](https://x.com/AlejandroRomaan/status/2104605522640970208) | Alejandro / @AlejandroRomaan · X | 转引待复核 | [提示词/过程](https://x.com/AlejandroRomaan/status/2104605522640970208) |
+| [Crossing Lab：涩谷路口的人流密度可视化](https://rutinelabo.com/gpt6-astra-3d-simulator/) | せなお / Routine labo · 作者博客 | 作者自述 | [提示词/过程](https://rutinelabo.com/gpt6-astra-3d-simulator/) |
+| [桶狭间：地形与时间轴上的战役演示](https://rutinelabo.com/gpt6-astra-3d-simulator/) | せなお / Routine labo · 作者博客 | 作者自述 | [提示词/过程](https://rutinelabo.com/gpt6-astra-3d-simulator/) |
+| [City Pulse：纽约出租车的三维时间地图](https://x.com/tableau_viz/status/2098063352832610473) | Seoyeon Jun 📊 / @tableau_viz · X | 转引待复核 | [视频](https://x.com/tableau_viz/status/2098063352832610473) |
+| [机械手钢琴：手指、琴键与音乐的动态展示](https://x.com/KeWai386772/status/2098109252720078891) | MSB / @KeWai386772 · X | 转引待复核 | [视频](https://x.com/KeWai386772/status/2098109252720078891) |
+| [蜂巢观察室：蜂后、巢房与时间控制](https://x.com/higgsfield_ai/status/2097813773830791259) | Higgsfield AI 🧩 / @higgsfield_ai · X | 转引待复核 | [视频](https://x.com/higgsfield_ai/status/2097813773830791259) |
+| [GENESIS：可旋转的 AI 概念图谱](https://github.com/sayanpersonal123/AI-learning) | sayanpersonal123 · GitHub | 作者自述 | [在线作品](https://atlas.sayangupta.in) · [源码](https://github.com/sayanpersonal123/AI-learning) |
+| [配体变换：Blender 分子概念动画](https://x.com/EvgenyKirilin/status/2097758340105506917) | Evgeny Kirilin / @EvgenyKirilin · X | 转引待复核 | [视频](https://x.com/EvgenyKirilin/status/2097758340105506917) |
+| [Navier–Stokes：论文概念的三维表现](https://x.com/petergostev/status/2097801248099479576) | Peter Gostev / @petergostev · X | 转引待复核 | [在线作品](https://navier-stokes-solution.petergostev.chatgpt.site/) · [视频](https://x.com/petergostev/status/2097801248099479576) |
+| [V8 发动机：交互机械运动可视化](https://x.com/DilumSanjaya/status/2096280244663775423) | Dilum Sanjaya / @DilumSanjaya · X | 转引待复核 | [视频](https://x.com/DilumSanjaya/status/2096280244663775423) |
+| [Human Atlas：人体部件的三维浏览界面](https://x.com/ashebytes/status/2096221988763173186) | ashe / @ashebytes · X | 转引待复核 | [视频](https://x.com/ashebytes/status/2096221988763173186) |
+| [波音 777：着陆场景模拟展示](https://x.com/LuminaBench/status/2096946420234207459) | Lumina / @LuminaBench · X | 转引待复核 | [视频](https://x.com/LuminaBench/status/2096946420234207459) |
+| [Earth History：地球文明时间轴](https://x.com/akshdeeps_001/status/2096776530005488028) | Aksh / @akshdeeps_001 · X | 转引待复核 | [在线作品](https://earth.ethanplus.ai/) · [视频](https://x.com/akshdeeps_001/status/2096776530005488028) |
+| [九缸星型发动机：浏览器运动展示](https://x.com/techartist_/status/2096577974242033738) | Techartist / @techartist_ · X | 转引待复核 | [视频](https://x.com/techartist_/status/2096577974242033738) |
+| [Living Cell：可检查的细胞剖面](https://developers.openai.com/showcase/living-cell-cross-section) | VB Srivastav, OpenAI · OpenAI | 官方展示 | [在线作品](https://living-cell-astra-20260901.openai.chatgpt.site/) · [提示词/过程](https://developers.openai.com/showcase/living-cell-cross-section) |
+| [Physics museum：五个可操作的物理展项](https://developers.openai.com/showcase/physics-museum) | Katia Gil Guzman, OpenAI · OpenAI | 官方展示 | [在线作品](https://astra-museum-of-motion.openai.chatgpt.site/) · [提示词/过程](https://developers.openai.com/showcase/physics-museum) |
+| [Titan：土卫六三维科普展示](https://x.com/ArdaTugsat/status/2095986941753712841) | Arda Tugsat · X | 转引待复核 | [视频](https://x.com/ArdaTugsat/status/2095986941753712841) |
+| [HELIOS：太阳与戴森球概念场景](https://developers.openai.com/blog/architectural-visualization-with-astra) | Thomas Ricouard · OpenAI | 官方展示 | [提示词/过程](https://developers.openai.com/blog/architectural-visualization-with-astra#design-beyond-architecture) |
+| [曲柄滑块教材：CadQuery 参数化装配](https://github.com/Sawamura-Jun/Crank-Mech) | Sawamura-Jun · GitHub | 作者自述 | [源码](https://github.com/Sawamura-Jun/Crank-Mech) |
 
 ### Blender 建模
 
 | 作品 | 作者 / 来源 | 证据 | 产物与过程 |
 |---|---|---|---|
+| [《星海渡口》驶向下一站](https://www.bilibili.com/video/BV15gSjz5EhQ/) | SLY-0v0 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV15gSjz5EhQ/) |
+| [《坠入后室》走廊尽头还有一条走廊](https://www.bilibili.com/video/BV1pYSjzbEUt/) | 半截出土Official · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1pYSjzbEUt/) · [提示词/过程](https://www.bilibili.com/video/BV1pYSjzbEUt/) |
 | [在斯帕赛道上下一场大雨](https://www.bilibili.com/video/BV1xPSsznEMb/) | F1围场传媒中心 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1xPSsznEMb/) |
 | [从手绘概念稿到 Blender 的第一间房](https://www.bilibili.com/video/BV1vCUQzyEuE/) | 朱老ber · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1vCUQzyEuE/) |
 | [从耳机外壳到藤编孔洞，五款工具各做了什么](https://www.bilibili.com/video/BV1BiScz3EKn/) | 无霜建模 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1BiScz3EKn/) |
@@ -1159,49 +1341,11 @@
 | [AURELION-07：可编辑科幻巡洋舰](https://developers.openai.com/blog/architectural-visualization-with-astra) | Thomas Ricouard · OpenAI | 官方展示 | [提示词/过程](https://developers.openai.com/blog/architectural-visualization-with-astra#design-beyond-architecture) |
 | [拖拉机总成：长时间建模与动画实验](https://www.reddit.com/r/codex/comments/1wb8wgr/gpt6_astra_max_spent_7_hours_building_a_fully/) | yo_hello_123 · Reddit | 作者自述 | [提示词/过程](https://www.reddit.com/r/codex/comments/1wb8wgr/gpt6_astra_max_spent_7_hours_building_a_fully/) |
 
-### 等距与微缩
-
-| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
-|---|---|---|---|
-| [玻璃瓶里的海上平台 · 同题双版本](https://x.com/vib3coded/status/2135781143391940660) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2135781143391940660) · [提示词/过程](https://x.com/vib3coded/status/2135781143391940660) |
-| [拉开毛线雪山，村里亮起一盏盏灯](https://github.com/will-decker/zipper-alps/blob/6bc2c8286808e2f4fccfe601bac50846efc79017/README.md) | Will Decker / will-decker · GitHub | 作者自述 | [在线作品](https://zipper-alps.vercel.app/) · [源码](https://github.com/will-decker/zipper-alps) |
-| [盒里有个镇，午夜前要送完四封信](https://github.com/ayi-ai/box-starlight-town) | ayi-ai · GitHub | 作者自述 | [在线作品](https://ayi-ai.github.io/box-starlight-town/) · [源码](https://github.com/ayi-ai/box-starlight-town) |
-| [从零长出圣托里尼，四个模型并排搭岛](https://github.com/oh-ashen-one/santorini-ai-prompt/blob/58df8cdab78014d9c494e105f535bfa19a84b02d/README.md) | oh-ashen-one · GitHub | 作者自述 | [源码](https://github.com/oh-ashen-one/santorini-ai-prompt) · [提示词/过程](https://github.com/oh-ashen-one/santorini-ai-prompt/blob/58df8cdab78014d9c494e105f535bfa19a84b02d/PROMPT.md) |
-| [雨夜洗衣店，绕到招牌背后](https://x.com/cfenghub/status/2134823164567756893) | CF长风 / @cfenghub · X | 作者自述 | [视频](https://x.com/cfenghub/status/2134823164567756893) |
-| [圣诞夜的玩具桌，走进水晶球里过节](https://www.bilibili.com/video/BV1xMURzKEGd/) | 小龟龟吃愤怒野猪 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1xMURzKEGd/) |
-| [一间客厅，切到夜晚读书](https://github.com/alizhdanov/mini-room/blob/5f67e3f4c58454cfcfb0211b811f6f2b035b62517a6f5f168df3e69aa1be4fbe/README.md) | Ali Zhdanov / alizhdanov · GitHub | 作者自述 | [在线作品](https://mini-room.netlify.app/) · [源码](https://github.com/alizhdanov/mini-room) |
-| [粉色圣诞小镇，沿着灯串找到钟楼](https://www.bilibili.com/video/BV1bkUpzXEmU/) | 躺在废墟里 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1bkUpzXEmU/) |
-| [水榭楼台，把石桥、游船和水下地基装进一方景盒](https://www.bilibili.com/video/BV1sVUpzkELG/) | 伍柒六_ · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1sVUpzkELG/) |
-| [摇一摇，电影场景藏在水晶球里](https://x.com/itssotsot/status/2134041801631940666) | Sotiris Kaniras / @itssotsot · X | 作者自述 | [视频](https://x.com/itssotsot/status/2134041801631940666) |
-| [一块块拼起卡美洛的城门和圆塔](https://www.bilibili.com/video/BV1GpU5zeEMi/) | 魔法-芦苇 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1GpU5zeEMi/) |
-| [桌面拉力赛，从沙盘全景冲上木桥](https://x.com/N1njaCodex/status/2133688336246251807) | NinjaCodex / @N1njaCodex · X | 作者自述 | [视频](https://x.com/N1njaCodex/status/2133688336246251807) |
-| [洛杉矶在日落前一座座拼起来](https://github.com/tomdmeredith/los-angeles-in-code/blob/c8c32b19d2302f7caa111e4bc6433df6b356727a/README.md) | Tom Meredith · GitHub | 作者自述 | [源码](https://github.com/tomdmeredith/los-angeles-in-code) |
-| [雨夜便利店，推门前先绕街角一圈](https://www.bilibili.com/video/BV1dTmmzfEwR/) | EspressoOcean · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1dTmmzfEwR/) |
-| [一个任务，两座等距小渔港](https://www.bilibili.com/video/BV1npCZzRE5D/) | 凌风的季节的时候 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1npCZzRE5D/) |
-| [果冻岛的两种材质与视角](https://x.com/vib3coded/status/2130625902057070867) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2130625902057070867) |
-| [横放玻璃瓶里的微缩群岛](https://www.bilibili.com/video/BV1wECczwEaF/) | Fluter_ain · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1wECczwEaF/) |
-| [把风浪和灯塔装进一只玻璃瓶](https://x.com/cfenghub/status/2129400134681382945) | CF长风 / @cfenghub · X | 作者自述 | [视频](https://x.com/cfenghub/status/2129400134681382945) |
-| [把蒸汽朋克潜艇变成透明水族箱](https://x.com/srikanthvaluri/status/2127080914727665821) | Sree / @srikanthvaluri · X | 作者自述 | [视频](https://x.com/srikanthvaluri/status/2127080914727665821) |
-| [浮空纽约在夜色里缓缓转动](https://www.bilibili.com/video/BV1Go12zSEAm/) | EvanZ86 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1Go12zSEAm/) |
-| [Pocket City：把一段真实街区装进掌心](https://x.com/Aprilzz423/status/2123788440714260673) | April / @Aprilzz423 · X | 作者自述 | [在线作品](https://april-zhu.com/pocketcity?city=amsterdam) · [视频](https://x.com/Aprilzz423/status/2123788440714260673) · [提示词/过程](https://april-zhu.com/pocketcity?city=amsterdam) |
-| [纸艺邮递村：红色信封穿过山坡滑道](https://x.com/teddyaisi/status/2120143502109790337) | Teddy / @teddyaisi · X | 作者自述 | [视频](https://x.com/teddyaisi/status/2120143502109790337) · [提示词/过程](https://x.com/teddyaisi/status/2120143502109790337) |
-| [糖面包山的体素搭建过程](https://x.com/lilobench/status/2117376203665367221) | Lilo Bench / @lilobench · X | 作者自述 | [视频](https://x.com/lilobench/status/2117376203665367221) |
-| [微缩城市的两轮模型对照](https://x.com/noclipepe/status/2116861310281351176) | noclipepe / @noclipepe · X | 作者自述 | [视频](https://x.com/noclipepe/status/2116948547027480802) · [提示词/过程](https://x.com/noclipepe/status/2116948674802495492) |
-| [红树林里的同步萤火](https://x.com/vib3coded/status/2116024691533979940) | Vib3Coded / @vib3coded · X | 作者自述 | [在线作品](https://mangrove-lights-vibecoded1.vercel.app/) · [视频](https://x.com/vib3coded/status/2116024691533979940) · [提示词/过程](https://x.com/vib3coded/status/2116024829639881137) |
-| [Cable Valley 雪岛缆车](https://x.com/olezhavich/status/2116143918890758198) | Olezhka / @olezhavich · X | 作者自述 | [视频](https://x.com/olezhavich/status/2116143918890758198) |
-| [Oasis Jelly 沙漠绿洲](https://x.com/MartinSzerment/status/2115449826481463529) | Martin Szerment \| Practical AI / @MartinSzerment · X | 作者自述 | [视频](https://x.com/MartinSzerment/status/2115449826481463529) · [提示词/过程](https://www.aicontenders.dev/c/xGiNFiXftYwHdmT4XJPu7A) |
-| [Tabletop Railway：桌面上的微缩铁路巡游](https://x.com/Amank1412/status/2113699831248220177) | Aman / @Amank1412 · X | 作者自述 | [视频](https://x.com/Amank1412/status/2113699831248220177) · [提示词/过程](https://x.com/Amank1412/status/2113699831248220177) |
-| [Pixel Ice Rink：雪夜微缩冰场](https://x.com/vib3coded/status/2113217041985401339) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2113217041985401339) · [提示词/过程](https://x.com/vib3coded/status/2113217041985401339) |
-| [Pixel Airport：昼夜与风雨中的微缩机场](https://x.com/vib3coded/status/2113849897438834851) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2113849897438834851) · [提示词/过程](https://x.com/vib3coded/status/2113849897438834851) |
-| [Lock / Jelly：船闸、风车与果冻运河](https://x.com/0xKenny1st/status/2112605599145832540) | Kenny1st / @0xKenny1st · X | 作者自述 | [视频](https://x.com/0xKenny1st/status/2112605599145832540) · [提示词/过程](https://x.com/0xKenny1st/status/2112605599145832540) |
-| [夜空浮岛：体素小屋、瀑布与发光方块](https://x.com/MrTacticalX/status/2109750408793223614) | Mr Tactical / @MrTacticalX · X | 作者自述 | [视频](https://x.com/MrTacticalX/status/2109750408793223614) · [提示词/过程](https://x.com/MrTacticalX/status/2109750408793223614) |
-| [Tidepool Jelly：潮池海岸切片与三维生态对照](https://x.com/vib3coded/status/2109015574177075610) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2109015574177075610) · [提示词/过程](https://x.com/vib3coded/status/2109016138030141473) |
-| [Castle Jelly：糖果岩层城堡、瀑布与双模型对照](https://x.com/vib3coded/status/2108649845405929924) | Vib3Coded / @vib3coded · X | 作者自述 | [视频](https://x.com/vib3coded/status/2108649845405929924) · [提示词/过程](https://x.com/vib3coded/status/2108649989098594707) |
-
 ### 交互与工具
 
 | 作品 | 作者 / 来源 | 证据 | 产物与过程 |
 |---|---|---|---|
+| [自制三维软件里多了一个建模助手](https://www.bilibili.com/video/BV1mxSjzPELn/) | 陆工不折腾 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1mxSjzPELn/) |
 | [SP3D · 在模型表面实时画贴图](https://www.bilibili.com/video/BV1XkSHzoELf/) | vsmmvs · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1XkSHzoELf/) |
 | [NOVA CITY，把镜头移到两座桥上看车流](https://github.com/semihkislar/nova-city-astra-6-3/blob/7338f7f9ebaf4eaaa2d1160f420080d2fbc4a2b0/README.md) | semihkislar · GitHub | 作者自述 | [在线作品](https://semihkislar.github.io/nova-city-astra-6-3/) · [源码](https://github.com/semihkislar/nova-city-astra-6-3) |
 | [Press It All，把汽水罐压到一半再绕着看](https://github.com/saturndec/press-it-all/blob/0222730d7a5d45782456402f1bf8065ee546bfa5/README.md) | saturndec · GitHub | 作者自述 | [在线作品](https://pressitall.pages.dev/) · [源码](https://github.com/saturndec/press-it-all) |
@@ -1318,77 +1462,6 @@
 | [USS Enterprise：星舰 CAD 装配展示](https://x.com/DeryaTR_/status/2095641163441254676) | Derya Unutmaz (@DeryaTR_) · X | 转引待复核 | [视频](https://x.com/DeryaTR_/status/2095641163441254676) |
 | [机械光圈对照：保留原始生成代码与失败记录](https://github.com/teshnizi2/astra-fable-3d-iris) | teshnizi2 · GitHub | 作者自述 | [源码](https://github.com/teshnizi2/astra-fable-3d-iris) · [视频](https://github.com/teshnizi2/astra-fable-3d-iris/blob/main/evidence/high/comparison-high.mp4) · [提示词/过程](https://github.com/teshnizi2/astra-fable-3d-iris/blob/main/PROMPT.md) |
 | [电脑主机拆解：逐层查看核心部件](https://x.com/icooperhero/status/2096578761877860502) | cooper / @icooperhero · X | 转引待复核 | [视频](https://x.com/icooperhero/status/2096578761877860502) |
-
-### 科学与教育
-
-| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
-|---|---|---|---|
-| [沿着线圈进入托卡马克，九段镜头怎样衔接](https://github.com/aether-reel/kernfusion-3d-film/blob/1935e5293c5fea90dbc2076adcc6d1f3cc96408f/README.md) | Aether Reel / aether-reel · GitHub | 作者自述 | [源码](https://github.com/aether-reel/kernfusion-3d-film) |
-| [同一份任务，两个可旋转的解剖动画](https://github.com/sahinparlak/turn-back-the-clock/blob/ce9b7825fc04a22482e027add2b82fe47dea8539/README.md) | sahinparlak · GitHub | 作者自述 | [在线作品](https://sahinparlak.github.io/turn-back-the-clock/astra-6.3.html) · [源码](https://github.com/sahinparlak/turn-back-the-clock) · [提示词/过程](https://github.com/sahinparlak/turn-back-the-clock/blob/ce9b7825fc04a22482e027add2b82fe47dea8539/prompt.txt) |
-| [同一个后空翻，两套物理引擎落地时差在哪](https://github.com/danialhasan/better-mujoco/blob/1168b46ab6df97bef07a6dbb893271afe912fe04/README.md) | danialhasan · GitHub | 作者自述 | [源码](https://github.com/danialhasan/better-mujoco) · [提示词/过程](https://github.com/danialhasan/better-mujoco/blob/1168b46ab6df97bef07a6dbb893271afe912fe04/PHASE5_PROMPT.md) |
-| [换个内壁曲线，水滴还会溅回来吗](https://x.com/misat0x/status/2134770090793226264) | Misato / @misat0x · X | 作者自述 | [视频](https://x.com/misat0x/status/2134770090793226264) |
-| [从选手视角切到球台上空](https://www.bilibili.com/video/BV1F1UZzBEcQ/) | 冶承w · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1F1UZzBEcQ/) |
-| [一声啼哭传到客舱哪一排](https://x.com/kaji0x/status/2134607751166759243) | Kaji / @kaji0x · X | 作者自述 | [视频](https://x.com/kaji0x/status/2134607751166759243) |
-| [月面着陆之后，跟宇航员走下舷梯](https://x.com/AI_Screening/status/2134335519098359820) | Pranav Reddy / @AI_Screening · X | 作者自述 | [视频](https://x.com/AI_Screening/status/2134335519098359820) |
-| [协和逐日，追着太阳飞过时区](https://www.bilibili.com/video/BV1fFUHzaE71/) | 星汉于天 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1fFUHzaE71/) |
-| [一辆 20 吨卡车，两座不同命运的桁架桥](https://x.com/Lummox_eth/status/2134347067099107508) | Lummox / @Lummox_eth · X | 作者自述 | [视频](https://x.com/Lummox_eth/status/2134347067099107508) |
-| [方轮送蛋糕，怎样修路才能让车轴走直线](https://www.bilibili.com/video/BV1qrUJzdE5g/) | MEMOBOT · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1qrUJzdE5g/) |
-| [只把第一块琴键转一度，弹珠还能奏完整段吗](https://www.bilibili.com/video/BV1Z6UJz4Ezx/) | MEMOBOT · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1Z6UJz4Ezx/) |
-| [6,300 个固定光点，转个角度从硬币变成星星](https://www.bilibili.com/video/BV1q6UJz4EoS/) | MEMOBOT · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1q6UJz4EoS/) |
-| [换掉 2,120 个点，为什么三张投影完全一样](https://www.bilibili.com/video/BV11WUJzME2a/) | MEMOBOT · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV11WUJzME2a/) |
-| [拖动海岸上空的黑洞，看光环弯向哪边](https://github.com/userpx1/astra-11/blob/d9fc2155ef31e5cf3848c6f75700b6126ef3dda1/README.md) | userpx1 · GitHub | 作者自述 | [在线作品](https://userpx1.github.io/astra-11/) · [源码](https://github.com/userpx1/astra-11) |
-| [兔子拉梯子，六个镜头看懂变化率](https://www.bilibili.com/video/BV1ZMmQzyEEM/) | BunAndBolt · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1ZMmQzyEEM/) |
-| [把机械臂的关节读数摆在模型旁](https://github.com/ZHT1235456/Reality-Engine/blob/a571e27f49f5b5e6fb12144122b5f46ffad7a984/README.md) | ZHT1235456 · GitHub | 作者自述 | [源码](https://github.com/ZHT1235456/Reality-Engine) |
-| [把 F1 赛车变透明，看刹车时能量往哪走](https://www.bilibili.com/video/BV14pUhzBEFG/) | Min_Verstappen_ · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV14pUhzBEFG/) |
-| [土星五号，从喷管下方看到地球弧线](https://www.bilibili.com/video/BV1pxUbzZEZD/) | 清栀丶沐雨 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1pxUbzZEZD/) |
-| [Helio Atlas，在四百二十公里上空看日出](https://github.com/munsy0227/Helio-Atlas/blob/a48b1307f688febf8aa6ca3ca287f37bf55264c6/README.md) | munsy0227 · GitHub | 作者自述 | [源码](https://github.com/munsy0227/Helio-Atlas) |
-| [膝盖弯得一样，G1 为什么落地不同](https://www.bilibili.com/video/BV1NZmXzcEL1/) | 陨石少校 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1NZmXzcEL1/) |
-| [转动白质纤维束，在三张切片上找位置](https://github.com/matthewcso/diffusion-tractography-viewer/blob/e0ae2fee8946d0fd3a264253dcc507749b43ecba/README.md) | matthewcso · GitHub | 作者自述 | [在线作品](https://matthewcso.github.io/diffusion-tractography-viewer/) · [源码](https://github.com/matthewcso/diffusion-tractography-viewer) |
-| [把速拧录像变成能逐步回看的魔方](https://www.bilibili.com/video/BV1oNmmzcEJM/) | 和和弦 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV1oNmmzcEJM/) |
-| [从单机位重建五个网球回合](https://www.bilibili.com/video/BV17bCZzDEHt/) | Ariescoco7 · Bilibili | 作者自述 | [视频](https://www.bilibili.com/video/BV17bCZzDEHt/) |
-| [在网页风洞里观察激波](https://x.com/superalesha/status/2129742221045837978) | Alexey Fateev / @superalesha · X | 作者自述 | [视频](https://x.com/superalesha/status/2129742221045837978) |
-| [从卫星碎片到行星环](https://x.com/VeknQAQ/status/2129398917817381027) | VkDream / @VeknQAQ · X | 作者自述 | [视频](https://x.com/VeknQAQ/status/2129398917817381027) |
-| [用 Rust 做 G1 动作跟踪](https://www.bilibili.com/video/BV1hsCPz9EL9/) | 美得清新不流俗 · Bilibili | 作者自述 | [源码](https://github.com/XiaoPengYouCode/surprise-mimic) · [视频](https://www.bilibili.com/video/BV1hsCPz9EL9/) |
-| [雷雨夜的黄铜行星仪](https://x.com/Teddyaisi/status/2129068450081292694) | Teddy / @Teddyaisi · X | 作者自述 | [视频](https://x.com/Teddyaisi/status/2129068450081292694) |
-| [绕着克尔黑洞看光子环](https://x.com/superalesha/status/2128658573836063208) | Alexey Fateev / @superalesha · X | 作者自述 | [在线作品](https://bench-portal.pages.dev/games/kerr-black-hole-astra/) · [视频](https://x.com/superalesha/status/2128658764018421946) |
-| [从山顶到行星：Three.js 天体观测短片](https://x.com/OmoiroProject/status/2124664713191772647) | Omoiro Project \| AI × 美女＆音楽＆動画 \| ChatGPT × Grok / @OmoiroProject · X | 作者自述 | [视频](https://x.com/OmoiroProject/status/2124664713191772647) |
-| [机器人冰壶的三次投掷](https://github.com/MasahitoKumada/physical_ai_last_assignment/blob/2a96b1e5db830673c02cc7978f1d58438205d744/README.md) | MasahitoKumada / bonsai2026 · GitHub | 作者自述 | [源码](https://github.com/MasahitoKumada/physical_ai_last_assignment) |
-| [Embryo Explorer：可拆分的十六阶段三维示意](https://github.com/pratikgx/embryo-explorer) | Pratik Gandhi / pratikgx · GitHub | 作者自述 | [在线作品](https://embryoexplorer.com/) · [源码](https://github.com/pratikgx/embryo-explorer) · [视频](https://github.com/pratikgx/embryo-explorer/blob/main/media/embryo-explorer-walkthrough-with-music.mp4) · [提示词/过程](https://github.com/pratikgx/embryo-explorer) |
-| [WorldBench：体素浮岛与代码／画面对照检查](https://github.com/KrishBakshi/worldbench) | Krish Bakshi / WorldBench · GitHub | 作者自述 | [在线作品](https://worldbench.krishbakshi.com/tests/gpt-6-astra) · [源码](https://github.com/KrishBakshi/worldbench/blob/main/outputs/gpt-6-astra/world.html) · [提示词/过程](https://github.com/KrishBakshi/worldbench/blob/main/prompts/prompt.md) |
-| [AHa-3D：从室内视频到可编辑房间与接触动作](https://github.com/KevinXu02/aha-3d) | Congrong Xu、Siyuan Bian、Jiawei Wang、Haowei Sun、Jun Gao / AHa-3D · GitHub | 作者自述 | [在线作品](https://kevinxu02.github.io/real2sim-indoor-site/demos/open-concept/demo-fast.html) · [源码](https://github.com/KevinXu02/aha-3d) · [提示词/过程](https://kevinxu02.github.io/real2sim-indoor-site/#workflow) |
-| [Real2Gym：机器人与人手视频的场景重建对照](https://github.com/real2gym/Real2Gym) | Kerui Ren、Yingxiang Xu、Kaiwen Song、Linning Xu、Bo Dai、Mulin Yu、Tao Lu / Real2Gym 团队 · GitHub | 作者自述 | [源码](https://github.com/real2gym/Real2Gym) · [提示词/过程](https://github.com/real2gym/Real2Gym/blob/main/Real2Sim%20Prompt.md) |
-| [A Frontier for the Zeros：ζ函数曲面的三维镜头讲解](https://github.com/HarleyCoops/Math-To-Manim/tree/main/papers/quasi-riemann) | HarleyCoops / Math-To-Manim · GitHub | 作者自述 | [源码](https://github.com/HarleyCoops/Math-To-Manim/tree/main/papers/quasi-riemann) · [视频](https://github.com/HarleyCoops/Math-To-Manim/releases/download/quasi-riemann-film-2026-10-07/quasi-riemann-720p.mp4) · [提示词/过程](https://github.com/HarleyCoops/Math-To-Manim/blob/main/papers/quasi-riemann/prompt.txt) |
-| [AA-3D 任务输出：Astra 黑洞与交互场景合集](https://artificialanalysis.ai/articles/aa-3d) | Artificial Analysis · 开发者博客 | 作者自述 | [在线作品](https://artificialanalysiscdn.com/media-arena/87d0885e-c3d6-4403-9fcf-d5fb39eb7437/index.html) · [提示词/过程](https://artificialanalysis.ai/evaluations/aa-3d) |
-| [BHBench：Astra 原生黑洞、光线积分与曲率网格](https://github.com/SSHdotCodes/bhbench) | SSHdotCodes / BHBench · GitHub | 作者自述 | [在线作品](https://bhbench.ssh.codes/model/astra6) · [源码](https://github.com/SSHdotCodes/bhbench/tree/main/submissions/gpt-6-astra-xhigh) · [提示词/过程](https://bhbench.ssh.codes/model/astra6) |
-| [PhysCodeGym：牛顿摆重建与被测出的物理违例](https://github.com/ShaoShuai0605/PhysCodeGym) | Shuai Shao 等 / PhysCodeGym 研究团队 · GitHub | 作者自述 | [源码](https://github.com/ShaoShuai0605/PhysCodeGym) |
-| [One Equation, Three Worlds：同一洛伦兹轨迹的铜雕、水墨与光](https://github.com/davisbuilds/oneshots/tree/main/runs/three-worlds-chatgpt) | Davis / davisbuilds · GitHub | 作者自述 | [源码](https://github.com/davisbuilds/oneshots/tree/main/runs/three-worlds-chatgpt) · [视频](https://github.com/davisbuilds/oneshots/releases/download/run-three-worlds-chatgpt/One-Equation-Three-Worlds.mp4) · [提示词/过程](https://github.com/davisbuilds/oneshots/blob/main/runs/three-worlds-chatgpt/brief.md) |
-| [Gargantua：可环绕观察的吸积盘与弯曲光线](https://github.com/pedroaugustonyo/gargantua) | Pedro Augusto / pedroaugustonyo · GitHub | 作者自述 | [源码](https://github.com/pedroaugustonyo/gargantua) |
-| [G1 舞台波比跳：搬运支架、俯卧撑与跳跃仿真](https://github.com/Siriuslala/g1-robot-burpee) | Siriuslala · GitHub | 作者自述 | [在线作品](https://siriuslala.github.io/g1-robot-burpee/) · [源码](https://github.com/Siriuslala/g1-robot-burpee) · [视频](https://siriuslala.github.io/g1-robot-burpee/assets/media/transition.mp4) |
-| [3JSBench：意式店面与程序三维检查](https://github.com/GeneralContext/3jsbench) | General Context / GeneralContext · GitHub | 作者自述 | [在线作品](https://3jsbench.com) · [源码](https://github.com/GeneralContext/3jsbench) · [提示词/过程](https://github.com/GeneralContext/3jsbench/blob/main/tasks/italian-restaurant/prompt.md) |
-| [NVIDIA：从输送线过隙到 UR10 机械臂分拣](https://nvidia-omniverse.github.io/omniverse-labs/projects/astra-vscode-simulation/) | Ashley Goldstein / NVIDIA Omniverse · 作者网站 | 作者自述 | [视频](https://nvidia-omniverse.github.io/omniverse-labs/assets/videos/robotiq-pick.webm) · [提示词/过程](https://nvidia-omniverse.github.io/omniverse-labs/projects/astra-vscode-simulation/) |
-| [MRI 到实物：Astra 协助制作脑模型并 3D 打印](https://x.com/sourishsharma17/status/2099981891512242496) | Sourish Sharma / @sourishsharma17 · X | 作者自述 | [视频](https://x.com/sourishsharma17/status/2099981891512242496) · [提示词/过程](https://x.com/sourishsharma17/status/2099981891512242496) |
-| [Orbit Lab：太阳、地球与月球的四模型对照](https://zenn.dev/machikita/articles/5fb78e45b55e84) | まちきた / machikita（Tech News Radio） · Zenn | 作者自述 | [在线作品](https://technewsradio.tokyo/lab/gpt6-vs-opus55/apps/orbit/astra/) · [提示词/过程](https://technewsradio.tokyo/lab/gpt6-vs-opus55/assets/prompts/orbit-common.txt) |
-| [Isaac Sim：工作台场景重建](https://x.com/charleswongzx/status/2105323534398763307) | Charles Wong / @charleswongzx · X | 转引待复核 | [提示词/过程](https://x.com/charleswongzx/status/2105323534398763307) |
-| [LEGO-Anything：单图到可查询三维场景](https://arxiv.org/abs/2609.36380) | Xirui Li 等 / LEGO-Anything · arXiv | 作者自述 | [在线作品](https://xirui-li.github.io/lego-anything-website/#explorer) · [提示词/过程](https://arxiv.org/html/2609.36380v1) |
-| [CRISPR：交互教学场景的模型对照](https://x.com/AlejandroRomaan/status/2104605522640970208) | Alejandro / @AlejandroRomaan · X | 转引待复核 | [提示词/过程](https://x.com/AlejandroRomaan/status/2104605522640970208) |
-| [Crossing Lab：涩谷路口的人流密度可视化](https://rutinelabo.com/gpt6-astra-3d-simulator/) | せなお / Routine labo · 作者博客 | 作者自述 | [提示词/过程](https://rutinelabo.com/gpt6-astra-3d-simulator/) |
-| [桶狭间：地形与时间轴上的战役演示](https://rutinelabo.com/gpt6-astra-3d-simulator/) | せなお / Routine labo · 作者博客 | 作者自述 | [提示词/过程](https://rutinelabo.com/gpt6-astra-3d-simulator/) |
-| [City Pulse：纽约出租车的三维时间地图](https://x.com/tableau_viz/status/2098063352832610473) | Seoyeon Jun 📊 / @tableau_viz · X | 转引待复核 | [视频](https://x.com/tableau_viz/status/2098063352832610473) |
-| [机械手钢琴：手指、琴键与音乐的动态展示](https://x.com/KeWai386772/status/2098109252720078891) | MSB / @KeWai386772 · X | 转引待复核 | [视频](https://x.com/KeWai386772/status/2098109252720078891) |
-| [蜂巢观察室：蜂后、巢房与时间控制](https://x.com/higgsfield_ai/status/2097813773830791259) | Higgsfield AI 🧩 / @higgsfield_ai · X | 转引待复核 | [视频](https://x.com/higgsfield_ai/status/2097813773830791259) |
-| [GENESIS：可旋转的 AI 概念图谱](https://github.com/sayanpersonal123/AI-learning) | sayanpersonal123 · GitHub | 作者自述 | [在线作品](https://atlas.sayangupta.in) · [源码](https://github.com/sayanpersonal123/AI-learning) |
-| [配体变换：Blender 分子概念动画](https://x.com/EvgenyKirilin/status/2097758340105506917) | Evgeny Kirilin / @EvgenyKirilin · X | 转引待复核 | [视频](https://x.com/EvgenyKirilin/status/2097758340105506917) |
-| [Navier–Stokes：论文概念的三维表现](https://x.com/petergostev/status/2097801248099479576) | Peter Gostev / @petergostev · X | 转引待复核 | [在线作品](https://navier-stokes-solution.petergostev.chatgpt.site/) · [视频](https://x.com/petergostev/status/2097801248099479576) |
-| [V8 发动机：交互机械运动可视化](https://x.com/DilumSanjaya/status/2096280244663775423) | Dilum Sanjaya / @DilumSanjaya · X | 转引待复核 | [视频](https://x.com/DilumSanjaya/status/2096280244663775423) |
-| [Human Atlas：人体部件的三维浏览界面](https://x.com/ashebytes/status/2096221988763173186) | ashe / @ashebytes · X | 转引待复核 | [视频](https://x.com/ashebytes/status/2096221988763173186) |
-| [波音 777：着陆场景模拟展示](https://x.com/LuminaBench/status/2096946420234207459) | Lumina / @LuminaBench · X | 转引待复核 | [视频](https://x.com/LuminaBench/status/2096946420234207459) |
-| [Earth History：地球文明时间轴](https://x.com/akshdeeps_001/status/2096776530005488028) | Aksh / @akshdeeps_001 · X | 转引待复核 | [在线作品](https://earth.ethanplus.ai/) · [视频](https://x.com/akshdeeps_001/status/2096776530005488028) |
-| [九缸星型发动机：浏览器运动展示](https://x.com/techartist_/status/2096577974242033738) | Techartist / @techartist_ · X | 转引待复核 | [视频](https://x.com/techartist_/status/2096577974242033738) |
-| [Living Cell：可检查的细胞剖面](https://developers.openai.com/showcase/living-cell-cross-section) | VB Srivastav, OpenAI · OpenAI | 官方展示 | [在线作品](https://living-cell-astra-20260901.openai.chatgpt.site/) · [提示词/过程](https://developers.openai.com/showcase/living-cell-cross-section) |
-| [Physics museum：五个可操作的物理展项](https://developers.openai.com/showcase/physics-museum) | Katia Gil Guzman, OpenAI · OpenAI | 官方展示 | [在线作品](https://astra-museum-of-motion.openai.chatgpt.site/) · [提示词/过程](https://developers.openai.com/showcase/physics-museum) |
-| [Titan：土卫六三维科普展示](https://x.com/ArdaTugsat/status/2095986941753712841) | Arda Tugsat · X | 转引待复核 | [视频](https://x.com/ArdaTugsat/status/2095986941753712841) |
-| [HELIOS：太阳与戴森球概念场景](https://developers.openai.com/blog/architectural-visualization-with-astra) | Thomas Ricouard · OpenAI | 官方展示 | [提示词/过程](https://developers.openai.com/blog/architectural-visualization-with-astra#design-beyond-architecture) |
-| [曲柄滑块教材：CadQuery 参数化装配](https://github.com/Sawamura-Jun/Crank-Mech) | Sawamura-Jun · GitHub | 作者自述 | [源码](https://github.com/Sawamura-Jun/Crank-Mech) |
 
 ### CAD / Blender
 
@@ -1593,7 +1666,13 @@
 | [像素爆炸素材：从原始 GIF 到 Godot 精灵表](https://github.com/kasperzackgames/chatgpt-pixel-effects) | Kasper Zack Games · GitHub | 作者自述 | [源码](https://github.com/kasperzackgames/chatgpt-pixel-effects) · [原始 GIF](https://raw.githubusercontent.com/kasperzackgames/chatgpt-pixel-effects/d25ce128ac5f2487e8187d0f1c6f4ac27dced599/example/explosion.gif) · [提示词/过程](https://github.com/kasperzackgames/chatgpt-pixel-effects/blob/d25ce128ac5f2487e8187d0f1c6f4ac27dced599/PROMPT.md) |
 | [蓝羽骑士：像素侧身行走循环](https://imageat.com/gpt-image-2-6) | imageat · imageat | 作者自述 | [原始 GIF](https://cdn.imageat.com/marketing/gpt-image-2-6/pixel-knight-walk.gif) · [提示词/过程](https://imageat.com/gpt-image-2-6) |
 
-## 独立方法参考（14）
+## 独立方法参考（15）
+
+### 角色与动画
+
+| 作品 | 作者 / 来源 | 证据 | 产物与过程 |
+|---|---|---|---|
+| [从过山车到产品短片，五类代码动画对照](https://www.bilibili.com/video/BV1qpSLzjEsA/) | AI_Youtuber · Bilibili | 方法参考 | [视频](https://www.bilibili.com/video/BV1qpSLzjEsA/) |
 
 ### CAD / Blender
 

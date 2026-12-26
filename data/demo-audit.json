@@ -2507,6 +2507,168 @@
       "result": "verified-rendered",
       "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
       "browserEvidence": "已从地图选择佩特拉，进入场景操作说明。"
+    },
+    {
+      "id": "superaligned-repo-tree",
+      "url": "https://superaligned.to/xmas/carpentry-liu/awesome-astra-3d",
+      "status": 200,
+      "observedAt": "2026-12-26",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已载入本站仓库、Linux 和自选仓库入口，实测可旋转、缩放。"
+    },
+    {
+      "id": "bottle-storm",
+      "url": "https://liwang2013.github.io/ship-in-a-bottle/gpt-6.3-astra.html",
+      "status": 200,
+      "observedAt": "2026-12-26",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已打开两款帆船，切换了 Astra 版的暴风雨天气。"
+    },
+    {
+      "id": "asuma-watch",
+      "url": "https://watch.asumacodes.xyz/",
+      "status": 200,
+      "observedAt": "2026-12-26",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已显示机械表与零件交互面板。"
+    },
+    {
+      "id": "cad-rally",
+      "url": "https://sunwood-ai-labs.github.io/ai-rally-cars-cadquery/",
+      "status": 200,
+      "observedAt": "2026-12-26",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "页面已显示赛车组装过程和车型数据。"
+    },
+    {
+      "id": "fly-pieter-two",
+      "url": "https://fly.pieter.com/",
+      "status": 200,
+      "observedAt": "2026-12-26",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已看到三维飞行画面和加入游戏的入口。未加入多人游戏。"
+    },
+    {
+      "id": "pandora-generator",
+      "url": "https://liwang2013.github.io/pandora/claude-opus-5.6.html",
+      "status": 200,
+      "observedAt": "2026-12-26",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已载入 Opus 版的浮岛和场景控制面板。"
+    },
+    {
+      "id": "sofa-fit",
+      "url": "https://emilyduet.github.io/will-the-sofa-fit/",
+      "status": 200,
+      "observedAt": "2026-12-26",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已看到沙发试搬和间隙数据。"
+    },
+    {
+      "id": "rainy-study",
+      "url": "https://emilyduet.github.io/rainy-study-room/",
+      "status": 200,
+      "observedAt": "2026-12-26",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已显示三维书房和环境声面板。"
+    },
+    {
+      "id": "paris-pedals",
+      "url": "https://linkoinsight.github.io/paris-at-sunset/",
+      "status": 200,
+      "observedAt": "2026-12-26",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "点击开始骑行后，已看到街道、行人与操作界面。"
+    },
+    {
+      "id": "island-shadow",
+      "url": "https://ammosu.github.io/opus56-island-shadow/",
+      "status": 200,
+      "observedAt": "2026-12-26",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已开始骑行，看到草原与实时车速。"
+    },
+    {
+      "id": "meadow-ride",
+      "url": "https://ammosu.github.io/opus56-meadow-ride/",
+      "status": 200,
+      "observedAt": "2026-12-26",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已进入游戏并骑过山坡。"
+    },
+    {
+      "id": "firing-order",
+      "url": "https://arminkhaleghirod.github.io/firing-order-3d/",
+      "status": 200,
+      "observedAt": "2026-12-26",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已渲染发动机、零件列表和测功入口。"
+    },
+    {
+      "id": "signal-fog",
+      "url": "https://allclear.baffico.me",
+      "status": 200,
+      "observedAt": "2026-12-26",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已进入信号房，看到控制杆和操作提示。"
+    },
+    {
+      "id": "gutterfunk",
+      "url": "https://suspenseandsurprise.github.io/GutterFunk/",
+      "status": 200,
+      "observedAt": "2026-12-26",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已进入节日保龄球模式选择页。"
+    },
+    {
+      "id": "lock-up-night",
+      "url": "https://lockup.baffico.me",
+      "status": 200,
+      "observedAt": "2026-12-26",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已进入住宅并看到后门任务提示。"
+    },
+    {
+      "id": "singapore-ride",
+      "url": "https://singaride.com",
+      "status": 200,
+      "observedAt": "2026-12-26",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已开始骑行并看到滨水街道和车把。"
+    },
+    {
+      "id": "swish-kringle",
+      "url": "https://databallr.com/iso/explore/swish-kringle",
+      "status": 200,
+      "observedAt": "2026-12-26",
+      "result": "verified-rendered",
+      "scope": "Chrome. Checked the rendered scene or render comparison visually. No complete playthrough or independent build.",
+      "browserEvidence": "已开始游戏，看到投篮瞄准线和篮筐。"
+    },
+    {
+      "id": "bottle-storm",
+      "url": "https://liwang2013.github.io/ship-in-a-bottle/claude-opus-5.6.html",
+      "status": 200,
+      "observedAt": "2026-12-26",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the Opus ship and its weather controls.",
+      "browserEvidence": "已渲染第二版瓶中船和天气选项。"
     }
   ]
 }

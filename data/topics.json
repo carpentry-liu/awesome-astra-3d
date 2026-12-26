@@ -3,10 +3,11 @@
     "slug": "model-comparison",
     "title": "Astra 与 Claude 同题对照",
     "titleEn": "GPT-6.3 Astra vs Claude Opus 5.6 & Fable 5.2",
-    "description": "先试两座圣诞小镇，再用一段提示词玩四款游戏。也可以换一张户型图，比较模型怎样安排同一间客厅。",
-    "descriptionEn": "Start with two Christmas towns, then play four games built from one prompt. Compare how three models furnished the same apartment.",
+    "description": "从两座圣诞小镇开始，再把瓶中帆船切到暴风雨。用同一段提示词玩四款游戏，看看各版做了什么选择。",
+    "descriptionEn": "Explore two Christmas towns, then switch both ships in a bottle to stormy weather. Play four games built from one prompt.",
     "ids": [
       "winter-shader-pair",
+      "bottle-storm",
       "four-games-one-prompt",
       "plan-three-flats",
       "snowfall-three-cards",
@@ -16,8 +17,7 @@
       "i10x-threejs-lighthouse",
       "death-star-comparison",
       "mizugame-kyoto-alleys",
-      "mizugame-dotonbori",
-      "happycapy-sagrada-nave"
+      "mizugame-dotonbori"
     ]
   },
   {
@@ -27,6 +27,9 @@
     "description": "从角色、3D 网页和游戏入手。每件作品都能打开工程或源码，先读作者说明，再挑一处材质、镜头或交互动手改。",
     "descriptionEn": "Study GPT-6.3 Astra 3D projects with public source code or project files. Start with a material, camera move or interaction in a character study, game or 3D website.",
     "ids": [
+      "bottle-storm",
+      "ink-rocket",
+      "voxel-red-cars",
       "snowfall-three-cards",
       "los-angeles-in-code",
       "helio-atlas",
@@ -35,10 +38,7 @@
       "star-cat-skatepark",
       "pig-npr-blender",
       "echo-seven-antarctic",
-      "sashasaw-beta-ar",
-      "jelajah-antariksa",
-      "vrm-portrait-fit",
-      "dotey-peach-blossom"
+      "sashasaw-beta-ar"
     ]
   },
   {
@@ -48,6 +48,7 @@
     "description": "先打开演示，找到一个想复现的操作，再对照源码研究相机、材质、拾取与动画。每件作品都同时提供演示和工程入口。",
     "descriptionEn": "Run interactive Three.js examples in your browser, then inspect their source code. Explore camera controls, materials, picking and animation in projects made with GPT Astra.",
     "ids": [
+      "bottle-storm",
       "four-games-one-prompt",
       "sjzu-campus",
       "bigfish-model",
@@ -58,8 +59,7 @@
       "satsuki-amusement-park",
       "fini-forbidden-city-corner-tower",
       "meng-cloud-pass",
-      "pratikgx-embryo-explorer",
-      "fini-space-elevator"
+      "pratikgx-embryo-explorer"
     ]
   },
   {
@@ -70,6 +70,8 @@
     "descriptionEn": "Read original GPT Astra 3D prompts alongside their results. Trace two rounds of feedback on a space city and see how creators specify motion, lighting and glass materials.",
     "ids": [
       "w1379-asia-one-space-city",
+      "bottle-storm",
+      "voxel-red-cars",
       "four-games-one-prompt",
       "plan-three-flats",
       "kuzey-machine",
@@ -78,9 +80,7 @@
       "diego-storm-at-sea",
       "makerjackie-vibeville-remake",
       "diego-whiskey-glass",
-      "mweman-ortho-character",
-      "diego-chocolate-strawberries",
-      "liushang-transparent-pc"
+      "mweman-ortho-character"
     ]
   },
   {
@@ -92,6 +92,7 @@
     "ids": [
       "pig-npr-blender",
       "w1379-asia-one-space-city",
+      "ink-rocket",
       "sashasaw-beta-ar",
       "simonw-pelican-bicycle",
       "dotey-peach-blossom",
@@ -100,8 +101,7 @@
       "kingy-fieldnote-rover",
       "cwc-komorebi-shrine",
       "realsee-editable-space",
-      "teshnizi-mechanical-iris",
-      "xinz-xianlin-campus"
+      "teshnizi-mechanical-iris"
     ]
   },
   {
@@ -111,6 +111,8 @@
     "description": "从作者演示走进游戏、可探索世界与三维交互原型；公开源码另行标记。",
     "descriptionEn": "Visit author demos of games, explorable worlds and interactive 3D prototypes. Public source links are labeled individually.",
     "ids": [
+      "fly-pieter-two",
+      "lock-up-night",
       "four-games-one-prompt",
       "openai-sunwake",
       "songkeys-little-flock",
@@ -120,9 +122,7 @@
       "openai-meridian-sound-racing",
       "mrtwizzles-glider",
       "varun-hot-wheeler",
-      "ayi-mosswing",
-      "chongdashu-canteen-crashers",
-      "kvickan-vesper"
+      "ayi-mosswing"
     ]
   },
   {
@@ -134,6 +134,8 @@
     "ids": [
       "sjzu-campus",
       "bambssquad-jetis-digital-twin",
+      "zhuozheng-stroll",
+      "pudong-departure",
       "wuhan-flight",
       "plan-three-flats",
       "openai-solace-garden-house",
@@ -141,9 +143,7 @@
       "pantoja-astralod3",
       "routine-kyoto",
       "sldyns-pku-3d",
-      "xinz-xianlin-campus",
-      "magicyan-room-studio",
-      "dan-chicago-fair"
+      "xinz-xianlin-campus"
     ]
   },
   {
