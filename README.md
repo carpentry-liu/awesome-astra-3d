@@ -11,7 +11,7 @@
 </div>
 
 <!-- atlas:summary:start -->
-更新于 **2026-12-25（Asia/Shanghai）** · **1356** 条记录（**1310** 件三维作品、**32** 件 GIF 动图、**14** 条方法参考） · **321** 个源码或工程入口、**300** 个演示入口、**658** 段完整录像。跨模型作品只计一次。
+更新于 **2026-12-26（Asia/Shanghai）** · **1420** 条记录（**1373** 件三维作品、**32** 件 GIF 动图、**15** 条方法参考） · **346** 个源码或工程入口、**317** 个演示入口、**679** 段完整录像。跨模型作品只计一次。
 <!-- atlas:summary:end -->
 
 <!-- atlas:comparison:start -->
@@ -31,22 +31,22 @@
 ## 最新作品与社区精选
 
 <!-- atlas:update-previews:start -->
-**生成模型** · [GPT-Ada · 7](https://carpentry-liu.github.io/awesome-astra-3d/?group=ada#collection) · [Claude Opus 5.6 · 103](https://carpentry-liu.github.io/awesome-astra-3d/?group=opus56#collection) · [Claude Sonnet 5.6 · 11](https://carpentry-liu.github.io/awesome-astra-3d/?group=sonnet56#collection) · [GPT-6.3 Astra · 449](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63#collection) · [GPT-6.2 Astra · 204](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra6#collection) · [Fable 5.2 · 70](https://carpentry-liu.github.io/awesome-astra-3d/?group=fable#collection)
+**生成模型** · [GPT-Ada · 8](https://carpentry-liu.github.io/awesome-astra-3d/?group=ada#collection) · [Claude Opus 5.6 · 147](https://carpentry-liu.github.io/awesome-astra-3d/?group=opus56#collection) · [Claude Sonnet 5.6 · 16](https://carpentry-liu.github.io/awesome-astra-3d/?group=sonnet56#collection) · [GPT-6.3 Astra · 475](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63#collection) · [GPT-6.2 Astra · 205](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra6#collection) · [Fable 5.2 · 70](https://carpentry-liu.github.io/awesome-astra-3d/?group=fable#collection)
 
-**创作工具** · [Claude Code · 41](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code#collection)
+**创作工具** · [Claude Code · 48](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code#collection)
 
-| [同一句话，四款能玩的 3D 游戏](https://carpentry-liu.github.io/awesome-astra-3d/cases/four-games-one-prompt/) | [云上活字局，跟小墨狸印一封信](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [代班圣诞老人，点亮 110 户人家](https://carpentry-liu.github.io/awesome-astra-3d/cases/substitute-santa/) |
+| [把 GitHub 仓库种成一棵圣诞树](https://carpentry-liu.github.io/awesome-astra-3d/cases/superaligned-repo-tree/) | [瓶中风暴，同一道题造十艘船](https://carpentry-liu.github.io/awesome-astra-3d/cases/bottle-storm/) | [雪山镜头背后的三维网格](https://carpentry-liu.github.io/awesome-astra-3d/cases/ada-sim-behind/) |
 | --- | --- | --- |
-| [<img src="https://raw.githubusercontent.com/thetokendesk/3d-games/46263c94a0a45470f86a8e7efcfae22ee685bd81/pictures/wake-rush.jpg" width="310" alt="同一句话，四款能玩的 3D 游戏">](https://carpentry-liu.github.io/awesome-astra-3d/cases/four-games-one-prompt/) | [<img src="https://cnedwin.github.io/PortedGamesEgret/showcase/media/skybound/detail-2.webp" width="310" alt="云上活字局，跟小墨狸印一封信">](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | [<img src="https://raw.githubusercontent.com/ammosu/opus56-substitute-santa/9083d28b4c20166eab86d176e5d1d95ea13bc975/docs/flight.jpg" width="310" alt="代班圣诞老人，点亮 110 户人家">](https://carpentry-liu.github.io/awesome-astra-3d/cases/substitute-santa/) |
-| The Token Desk / thetokendesk · [试玩](https://thetokendesk.github.io/3d-games/) · [源码](https://github.com/thetokendesk/3d-games) · [提示词](https://github.com/thetokendesk/3d-games/blob/46263c94a0a45470f86a8e7efcfae22ee685bd81/README.md#the-prompt) | Edwin Chen / @cnedwin · [试玩](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) · [源码](https://github.com/cnedwin/PortedGamesEgret/tree/main/SkyboundPress) | ammosu · [试玩](https://ammosu.github.io/opus56-substitute-santa/) · [源码](https://github.com/ammosu/opus56-substitute-santa) |
+| [<img src="https://superaligned.to/assets/og-xmas.png" width="310" alt="把 GitHub 仓库种成一棵圣诞树">](https://carpentry-liu.github.io/awesome-astra-3d/cases/superaligned-repo-tree/) | [<img src="https://raw.githubusercontent.com/liwang2013/ship-in-a-bottle/e2f78bea1a7a07f1fbbcca2e34c430f81daf7946/screenshots/gpt-6.3-astra-tempest.webp" width="310" alt="瓶中风暴，同一道题造十艘船">](https://carpentry-liu.github.io/awesome-astra-3d/cases/bottle-storm/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-26/ada-sim-behind-preview.jpg" width="310" alt="雪山镜头背后的三维网格">](https://carpentry-liu.github.io/awesome-astra-3d/cases/ada-sim-behind/) |
+| Roberto Montalti / @rhighs_ · Superaligned · [试玩](https://superaligned.to/xmas/carpentry-liu/awesome-astra-3d) · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/superaligned-repo-tree/#videos) | liwang2013 · [试玩](https://liwang2013.github.io/ship-in-a-bottle/gpt-6.3-astra.html) · [源码](https://github.com/liwang2013/ship-in-a-bottle) · [提示词](https://github.com/liwang2013/ship-in-a-bottle/blob/e2f78bea1a7a07f1fbbcca2e34c430f81daf7946/prompt.md) | Greg Brockman / @gdb · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/ada-sim-behind/#videos) |
 
-| [仓鼠拳击馆，从角色提示词到上擂台](https://carpentry-liu.github.io/awesome-astra-3d/cases/hamster-haymaker/) | [画里的城堡，走进去是什么样](https://carpentry-liu.github.io/awesome-astra-3d/cases/hollow-oath-castle/) | [从杨春湖飞进武汉站 11 站台](https://carpentry-liu.github.io/awesome-astra-3d/cases/wuhan-flight/) |
+| [《下行优先》舰队起飞前的最后一班电梯](https://carpentry-liu.github.io/awesome-astra-3d/cases/downlink-first/) | [拆掉擒纵叉，手表能跑多快？](https://carpentry-liu.github.io/awesome-astra-3d/cases/asuma-watch/) | [从几百个零件拼出三辆拉力赛车](https://carpentry-liu.github.io/awesome-astra-3d/cases/cad-rally/) |
 | --- | --- | --- |
-| [<img src="https://raw.githubusercontent.com/nzagros/hamster-haymaker/1ade0d5dc0c311b0de161d236c6fe17ce9ec55e2/docs/character.jpg" width="310" alt="仓鼠拳击馆，从角色提示词到上擂台">](https://carpentry-liu.github.io/awesome-astra-3d/cases/hamster-haymaker/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-25/hollow-oath-castle-preview.jpg" width="310" alt="画里的城堡，走进去是什么样">](https://carpentry-liu.github.io/awesome-astra-3d/cases/hollow-oath-castle/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-25/wuhan-flight-preview.jpg" width="310" alt="从杨春湖飞进武汉站 11 站台">](https://carpentry-liu.github.io/awesome-astra-3d/cases/wuhan-flight/) |
-| nzagros · [试玩](https://nzagros.github.io/hamster-haymaker/) · [源码](https://github.com/nzagros/hamster-haymaker) · [提示词](https://github.com/nzagros/hamster-haymaker/blob/1ade0d5dc0c311b0de161d236c6fe17ce9ec55e2/docs/model-prompt.md) | Ege Beşe / @egebese · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/hollow-oath-castle/#videos) | Distorted_W · [Bilibili](https://www.bilibili.com/video/BV1RVS8zUERg/) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-26/downlink-first-preview.jpg" width="310" alt="《下行优先》舰队起飞前的最后一班电梯">](https://carpentry-liu.github.io/awesome-astra-3d/cases/downlink-first/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-26/asuma-watch-preview.jpg" width="310" alt="拆掉擒纵叉，手表能跑多快？">](https://carpentry-liu.github.io/awesome-astra-3d/cases/asuma-watch/) | [<img src="https://raw.githubusercontent.com/Sunwood-ai-labs/ai-rally-cars-cadquery/15e304c236af9204a2b329c738246f364d154743/assets/readme/demo-desktop.png" width="310" alt="从几百个零件拼出三辆拉力赛车">](https://carpentry-liu.github.io/awesome-astra-3d/cases/cad-rally/) |
+| AngusPhotograph · [Bilibili](https://www.bilibili.com/video/BV1R2SjzUERR/) | Asuma / @AsumaCodes · [试玩](https://watch.asumacodes.xyz/) · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/asuma-watch/#videos) | Sunwood-ai-labs · [试玩](https://sunwood-ai-labs.github.io/ai-rally-cars-cadquery/) · [源码](https://github.com/Sunwood-ai-labs/ai-rally-cars-cadquery) · [提示词](https://github.com/Sunwood-ai-labs/ai-rally-cars-cadquery/blob/15e304c236af9204a2b329c738246f364d154743/prompts/README.md) |
 <!-- atlas:update-previews:end -->
 
-[12 月 25 日新增 44 条](docs/catalog/updates.md#2026-12-25--44-个案例) · 20 个 GitHub 项目、12 条 B 站记录和 [12 段 X 完整录像](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-25)。[按最新收录查看原始提示词](https://carpentry-liu.github.io/awesome-astra-3d/?resource=prompt&order=newest#collection)
+[12 月 26 日新增 64 条](docs/catalog/updates.md#2026-12-26--64-个案例) · 24 个 GitHub 项目、19 条 B 站记录和 [21 段 X 完整录像](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-26)。[按最新收录查看原始提示词](https://carpentry-liu.github.io/awesome-astra-3d/?resource=prompt&order=newest#collection)
 
 同题对照可出现在多个模型中，未标明版本的 Astra 作品保留在全系列里。Claude Code 按作者披露的使用方式区分「参与制作」与「同题对照」。
 
@@ -54,16 +54,16 @@
 
 ## 网站实拍
 
-[![GPT-Ada · Claude 5.6 · GPT-6.3 Astra](docs/media/homepage-2026-12-25.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
+[![GPT-Ada · Claude 5.6 · GPT-6.3 Astra](docs/media/homepage-2026-12-26.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
 
 <details>
-<summary>查看桌面、手机端的模型筛选与作品详情 · 2026-12-25</summary>
+<summary>查看模型筛选、手机首页与作品详情 · 2026-12-26</summary>
 
-[![GPT-6.3 Astra](docs/media/collection-2026-12-25.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
+[![Claude Opus 5.6](docs/media/collection-2026-12-26.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=opus56&order=newest#collection)
 
-[![Astra 3D Atlas · Mobile](docs/media/mobile-2026-12-25.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
+[![Astra 3D Atlas · Mobile](docs/media/mobile-2026-12-26.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
 
-[![同一句话，四款能玩的 3D 游戏](docs/media/case-2026-12-25.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/four-games-one-prompt/)
+[![把 GitHub 仓库种成一棵圣诞树](docs/media/case-2026-12-26.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/superaligned-repo-tree/)
 
 </details>
 
@@ -74,14 +74,14 @@
 <!-- atlas:latest:start -->
 | 作品 | 原作者 | 直接入口 |
 | --- | --- | --- |
+| [把 GitHub 仓库种成一棵圣诞树](https://carpentry-liu.github.io/awesome-astra-3d/cases/superaligned-repo-tree/) | Roberto Montalti / @rhighs_ · Superaligned | [演示](https://superaligned.to/xmas/carpentry-liu/awesome-astra-3d) · [Issue #62](https://github.com/carpentry-liu/awesome-astra-3d/issues/62) · [原始来源](https://x.com/rhighs_/status/2136426431555219679) |
 | [云上活字局，跟小墨狸印一封信](https://carpentry-liu.github.io/awesome-astra-3d/cases/cnedwin-skybound-press/) | Edwin Chen / @cnedwin | [演示](https://cnedwin.github.io/PortedGamesEgret/SkyboundPress/) · [源码](https://github.com/cnedwin/PortedGamesEgret/tree/main/SkyboundPress) · [Issue #49](https://github.com/carpentry-liu/awesome-astra-3d/issues/49) · [原始来源](https://github.com/cnedwin/PortedGamesEgret/blob/3ca05a741918763b334c50891147ed10ba3b1a39/SkyboundPress/docs/ART.md#L3) |
 | [桥梁压力测试](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-bridge-stress-test/) | Ant Games | [演示](https://antgames.ai/zh/play/bridge-stress-test/) · [Issue #34](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) |
 | [战舰工坊](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-warship-workshop/) | Ant Games | [演示](https://antgames.ai/zh/play/warship-workshop/#play) · [Issue #33](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) |
 | [亚洲一号：圆筒太空城全景](https://carpentry-liu.github.io/awesome-astra-3d/cases/w1379-asia-one-space-city/) | w1379 | [演示](https://w1379.com/asia-one/) · [提示词](https://github.com/w1379/Asia-One/blob/main/PROMPTS.md) · [源码](https://github.com/w1379/Asia-One) · [Issue #29](https://github.com/carpentry-liu/awesome-astra-3d/issues/29) · [原始来源](https://www.bilibili.com/video/BV1YtyZzLEpY/) |
-| [同一句话，四款能玩的 3D 游戏](https://carpentry-liu.github.io/awesome-astra-3d/cases/four-games-one-prompt/) | The Token Desk / thetokendesk | [演示](https://thetokendesk.github.io/3d-games/) · [提示词](https://github.com/thetokendesk/3d-games/blob/46263c94a0a45470f86a8e7efcfae22ee685bd81/README.md#the-prompt) · [源码](https://github.com/thetokendesk/3d-games) · [原始来源](https://github.com/thetokendesk/3d-games/blob/46263c94a0a45470f86a8e7efcfae22ee685bd81/README.md) |
-| [代班圣诞老人，点亮 110 户人家](https://carpentry-liu.github.io/awesome-astra-3d/cases/substitute-santa/) | ammosu | [演示](https://ammosu.github.io/opus56-substitute-santa/) · [源码](https://github.com/ammosu/opus56-substitute-santa) · [原始来源](https://github.com/ammosu/opus56-substitute-santa/blob/9083d28b4c20166eab86d176e5d1d95ea13bc975/README.md) |
-| [从杨春湖飞进武汉站 11 站台](https://carpentry-liu.github.io/awesome-astra-3d/cases/wuhan-flight/) | Distorted_W | [原始来源](https://www.bilibili.com/video/BV1RVS8zUERg/) |
-| [同一间客厅，悄悄变了 18 次](https://carpentry-liu.github.io/awesome-astra-3d/cases/same-room-film/) | arakarefilm | [演示](https://arakarefilm.github.io/same-room/) · [源码](https://github.com/arakarefilm/same-room) · [原始来源](https://github.com/arakarefilm/same-room/blob/03555cbe839c7619187e8676350ec384136bbea2/README.md) |
+| [瓶中风暴，同一道题造十艘船](https://carpentry-liu.github.io/awesome-astra-3d/cases/bottle-storm/) | liwang2013 | [GPT-6.3 Astra](https://liwang2013.github.io/ship-in-a-bottle/gpt-6.3-astra.html) · [Claude Opus 5.6](https://liwang2013.github.io/ship-in-a-bottle/claude-opus-5.6.html) · [提示词](https://github.com/liwang2013/ship-in-a-bottle/blob/e2f78bea1a7a07f1fbbcca2e34c430f81daf7946/prompt.md) · [源码](https://github.com/liwang2013/ship-in-a-bottle) · [原始来源](https://github.com/liwang2013/ship-in-a-bottle/blob/e2f78bea1a7a07f1fbbcca2e34c430f81daf7946/README.md) |
+| [雪山镜头背后的三维网格](https://carpentry-liu.github.io/awesome-astra-3d/cases/ada-sim-behind/) | Greg Brockman / @gdb | [原始来源](https://x.com/gdb/status/2136195685477486879) |
+| [《下行优先》舰队起飞前的最后一班电梯](https://carpentry-liu.github.io/awesome-astra-3d/cases/downlink-first/) | AngusPhotograph | [原始来源](https://www.bilibili.com/video/BV1R2SjzUERR/) |
 <!-- atlas:latest:end -->
 
 [完整更新目录 →](docs/catalog/updates.md) · [维护与核查说明](docs/maintenance.md)

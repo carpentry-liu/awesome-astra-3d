@@ -26,9 +26,9 @@
 
 ## 网站实拍
 
-[桌面首页与游戏试玩](media/homepage-2026-12-25.jpg) · [模型筛选](media/collection-2026-12-25.jpg) · [手机布局](media/mobile-2026-12-25.jpg) · [作品详情](media/case-2026-12-25.jpg)
+[桌面首页与作者投稿](media/homepage-2026-12-26.jpg) · [模型筛选](media/collection-2026-12-26.jpg) · [手机布局](media/mobile-2026-12-26.jpg) · [作品详情](media/case-2026-12-26.jpg)
 
-2026-12-25 从 GitHub Pages 生产构建实拍，详情图为 The Token Desk 的四款同题游戏。中英文首页共用四张截图，分享封面与桌面首页图一致。第三方作品权利归原作者。
+2026-12-26 从 GitHub Pages 生产构建实拍，详情图为 Superaligned 投稿的 GitHub 仓库圣诞树。中英文首页共用四张截图，分享封面与桌面首页图一致。第三方作品权利归原作者。
 
 ## 需求与实现
 
