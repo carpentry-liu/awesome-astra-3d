@@ -3,17 +3,17 @@
     "slug": "model-comparison",
     "title": "Astra 与 Claude 同题对照",
     "titleEn": "GPT-6.3 Astra vs Claude Opus 5.6 & Fable 5.2",
-    "description": "从两座圣诞小镇开始，再把瓶中帆船切到暴风雨。用同一段提示词玩四款游戏，看看各版做了什么选择。",
-    "descriptionEn": "Explore two Christmas towns, then switch both ships in a bottle to stormy weather. Play four games built from one prompt.",
+    "description": "从两座圣诞小镇开始，切开应县木塔看斜撑，比较春日列车的运镜，再沿着一支铅笔找水里的折射。",
+    "descriptionEn": "Explore two Christmas towns, compare braces inside the Yingxian Pagoda, follow a spring steam train and trace a pencil through water.",
     "ids": [
       "winter-shader-pair",
+      "yingxian-section",
+      "spring-train",
+      "water-pencil",
+      "minamo-house",
       "bottle-storm",
       "four-games-one-prompt",
-      "plan-three-flats",
-      "snowfall-three-cards",
-      "wolf-chase",
       "clock-anatomy",
-      "fini-jellyfish-layers",
       "i10x-threejs-lighthouse",
       "death-star-comparison",
       "mizugame-kyoto-alleys",
@@ -27,6 +27,9 @@
     "description": "从角色、3D 网页和游戏入手。每件作品都能打开工程或源码，先读作者说明，再挑一处材质、镜头或交互动手改。",
     "descriptionEn": "Study GPT-6.3 Astra 3D projects with public source code or project files. Start with a material, camera move or interaction in a character study, game or 3D website.",
     "ids": [
+      "yingxian-section",
+      "life-of-bee",
+      "train-below",
       "bottle-storm",
       "ink-rocket",
       "voxel-red-cars",
@@ -35,10 +38,7 @@
       "helio-atlas",
       "sjzu-campus",
       "jiangfeng-night-ferry",
-      "star-cat-skatepark",
-      "pig-npr-blender",
-      "echo-seven-antarctic",
-      "sashasaw-beta-ar"
+      "star-cat-skatepark"
     ]
   },
   {
@@ -48,6 +48,9 @@
     "description": "先打开演示，找到一个想复现的操作，再对照源码研究相机、材质、拾取与动画。每件作品都同时提供演示和工程入口。",
     "descriptionEn": "Run interactive Three.js examples in your browser, then inspect their source code. Explore camera controls, materials, picking and animation in projects made with GPT Astra.",
     "ids": [
+      "spring-train",
+      "zhuhai-skate",
+      "minamo-house",
       "bottle-storm",
       "four-games-one-prompt",
       "sjzu-campus",
@@ -56,10 +59,7 @@
       "echo-seven-antarctic",
       "fini-fusang-suns",
       "fatasia-within-gallery",
-      "satsuki-amusement-park",
-      "fini-forbidden-city-corner-tower",
-      "meng-cloud-pass",
-      "pratikgx-embryo-explorer"
+      "satsuki-amusement-park"
     ]
   },
   {
@@ -70,6 +70,9 @@
     "descriptionEn": "Read original GPT Astra 3D prompts alongside their results. Trace two rounds of feedback on a space city and see how creators specify motion, lighting and glass materials.",
     "ids": [
       "w1379-asia-one-space-city",
+      "spring-train",
+      "water-pencil",
+      "lantern-wake",
       "bottle-storm",
       "voxel-red-cars",
       "four-games-one-prompt",
@@ -77,10 +80,7 @@
       "kuzey-machine",
       "norio-kamakura-crossing",
       "fini-forbidden-city-corner-tower",
-      "diego-storm-at-sea",
-      "makerjackie-vibeville-remake",
-      "diego-whiskey-glass",
-      "mweman-ortho-character"
+      "diego-storm-at-sea"
     ]
   },
   {
@@ -92,6 +92,7 @@
     "ids": [
       "pig-npr-blender",
       "w1379-asia-one-space-city",
+      "first-snow-room",
       "ink-rocket",
       "sashasaw-beta-ar",
       "simonw-pelican-bicycle",
@@ -100,8 +101,7 @@
       "qwen-blenderworld-astra",
       "kingy-fieldnote-rover",
       "cwc-komorebi-shrine",
-      "realsee-editable-space",
-      "teshnizi-mechanical-iris"
+      "realsee-editable-space"
     ]
   },
   {
@@ -111,6 +111,9 @@
     "description": "从作者演示走进游戏、可探索世界与三维交互原型；公开源码另行标记。",
     "descriptionEn": "Visit author demos of games, explorable worlds and interactive 3D prototypes. Public source links are labeled individually.",
     "ids": [
+      "lantern-wake",
+      "zhuhai-skate",
+      "train-below",
       "fly-pieter-two",
       "lock-up-night",
       "four-games-one-prompt",
@@ -119,10 +122,7 @@
       "scottstts-jelly-baby",
       "angello-drone-io",
       "emmtee-paperroute",
-      "openai-meridian-sound-racing",
-      "mrtwizzles-glider",
-      "varun-hot-wheeler",
-      "ayi-mosswing"
+      "openai-meridian-sound-racing"
     ]
   },
   {
@@ -132,6 +132,8 @@
     "description": "从平面图、照片和场景参考探索建筑重建、空间漫游与可编辑工程。",
     "descriptionEn": "Explore building reconstruction, spatial walkthroughs and author projects based on floor plans, photographs and scene references.",
     "ids": [
+      "yingxian-section",
+      "minamo-house",
       "sjzu-campus",
       "bambssquad-jetis-digital-twin",
       "zhuozheng-stroll",
@@ -141,9 +143,7 @@
       "openai-solace-garden-house",
       "realsee-editable-space",
       "pantoja-astralod3",
-      "routine-kyoto",
-      "sldyns-pku-3d",
-      "xinz-xianlin-campus"
+      "routine-kyoto"
     ]
   },
   {
@@ -153,6 +153,7 @@
     "description": "旋转、隔离和拆分部件；完整录像与公开材料分开标记，不把外观演示当作工程验证。",
     "descriptionEn": "Explore rotating, isolating and separating parts. Full recordings and public materials are labeled separately from engineering verification.",
     "ids": [
+      "headset-atlas",
       "paruchh-time-undone",
       "marcel-transforming-car",
       "ashe-model-x",

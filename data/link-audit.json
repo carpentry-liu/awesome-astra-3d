@@ -58643,6 +58643,1791 @@
         }
       ],
       "scope": "Checked 64 entries, 25 source repositories and 17 cases with demos, including both ship demos. Verified the hashes of all 82 public release assets. Checked the author cover for issue 62 and 25 images from pinned GitHub commits."
+    },
+    {
+      "checkedAt": "2026-12-27",
+      "round": "morning",
+      "addedCaseIds": [
+        "yingxian-section",
+        "leviathan-city",
+        "farm-401",
+        "spring-train",
+        "interlaken",
+        "life-of-bee",
+        "zhuhai-skate",
+        "ashraf-creatures",
+        "train-below",
+        "lantern-wake",
+        "water-pencil",
+        "minamo-house",
+        "snoopty-double",
+        "rain-blind",
+        "astra-horizon",
+        "headset-atlas",
+        "last-delivery",
+        "bannerbreak",
+        "first-snow-room",
+        "fuji-after-rain",
+        "river-sprint",
+        "alpine-viper",
+        "midnight-station",
+        "kyoto-rain",
+        "dune-erg",
+        "fourteen-degrees",
+        "cloud-castle",
+        "leopard-eye",
+        "amazon-tank",
+        "volcano-upgrade",
+        "jet-waves",
+        "island-lens",
+        "black-hole-ray",
+        "folded-film",
+        "fuse-box",
+        "elory-dunes",
+        "vr-inverted",
+        "vr-dream",
+        "model-218",
+        "climb-record",
+        "one-task",
+        "giants-arrive",
+        "hd2d-ue",
+        "lunch-crowd",
+        "race-rebuild",
+        "ocean-33",
+        "star-hill",
+        "earth-eyes",
+        "shore-store",
+        "sword-world",
+        "sailing-prototype",
+        "oddities",
+        "mini-isle",
+        "inside-chat",
+        "unreal-mouse",
+        "fortress-city",
+        "browsertown",
+        "fc-rebuild",
+        "alice-model",
+        "evernight",
+        "rally-after",
+        "snow-powder"
+      ],
+      "updatedCaseIds": [
+        "superaligned-repo-tree",
+        "saroha-world"
+      ],
+      "previewChecks": [
+        {
+          "url": "https://raw.githubusercontent.com/youngkermit8-coder/yingxian-pagoda-comparison/f0b0493306ace3fcd2b847cb48711c151cc99496/media/cover.jpg",
+          "bytes": 145234,
+          "sha256": "e2b5117045c118b493393b7968c8a2b41b6b49a5024c645400884e08f156e9c0",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1200,
+            630
+          ],
+          "format": "JPEG",
+          "caseId": "yingxian-section",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Rocky9955/leviathan/cc43de0b4f7aa6dde5fdc8012131b3d4efe0b217/docs/hero.jpg",
+          "bytes": 176517,
+          "sha256": "65ab3902aabcae20b3b5eb442c47dddde94696ebb18071d3223e159b2d99cd13",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "format": "JPEG",
+          "caseId": "leviathan-city",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "farm-401",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "farm-401-preview.jpg",
+          "sourceUrl": "https://x.com/Linus_K_AI/status/2136866557993136516",
+          "timestampSeconds": 215.244,
+          "archiveOrdinal": 1,
+          "bytes": 108783,
+          "sha256": "0c26060728cad2780b0957f98bc29a4bb77f5bc6eb52facb73f9ab41d85d764b",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949881743,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/farm-401-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/satsuki-c6s/ai-3d-films/d12624e4141edb6447247fc850aa9c2bdf0e4aea/images/sl-astra63.jpg",
+          "bytes": 61211,
+          "sha256": "39c8ef0f28a6484dc59e4869b84a441849f82df5ff83c4e0c598f5eda7705e08",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            960,
+            540
+          ],
+          "format": "JPEG",
+          "caseId": "spring-train",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/satsuki-c6s/ai-3d-films/d12624e4141edb6447247fc850aa9c2bdf0e4aea/images/sl-opus56.jpg",
+          "bytes": 53680,
+          "sha256": "69a9d41bce61f146354b717bb68547613456ebf7a01d1748bb04cfaf2cdca6a3",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            960,
+            540
+          ],
+          "format": "JPEG",
+          "caseId": "spring-train",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "interlaken",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "interlaken-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1PiSEzNEHU/",
+          "timestampSeconds": 20,
+          "archiveOrdinal": 1,
+          "bytes": 96721,
+          "sha256": "9675882a7f247cb60e55f19d834ea0ee6c3c5ff0c6192b88f1dfa6aa8eaf0eb7",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949881727,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/interlaken-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "life-of-bee",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "life-of-bee-preview.jpg",
+          "sourceUrl": "https://x.com/AravSrinivas/status/2136854512023507365",
+          "timestampSeconds": 42.12,
+          "archiveOrdinal": 1,
+          "bytes": 108262,
+          "sha256": "bb9d50604451c1cfbebbf5ea57bdbe52a09cfe35ca019f2ce2065cee1a257797",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949881691,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/life-of-bee-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "zhuhai-skate",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "zhuhai-skate-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1XqS7zyEJH/",
+          "timestampSeconds": 28.4,
+          "archiveOrdinal": 1,
+          "bytes": 57789,
+          "sha256": "5396f2a0694e5ace10b994dfb3b2803270dc0337ca096e103133e81322086de1",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949882135,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/zhuhai-skate-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "ashraf-creatures",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "ashraf-creatures-preview.jpg",
+          "sourceUrl": "https://x.com/MohammedAshraf/status/2136887838734262741",
+          "timestampSeconds": 90.09,
+          "archiveOrdinal": 1,
+          "bytes": 223005,
+          "sha256": "2265a840b653f5a87004947b9b3b93967c81abdffc0ad63b1b107f75deeda5c4",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949881567,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/ashraf-creatures-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Yasei-no-otoko/last-train-below/6048c53977de6ba179019a3786254766b79d280c/docs/images/window.jpg",
+          "bytes": 1272987,
+          "sha256": "8095920c5a9beebdb944d249efef96f4bec3e2f1c0ce10e886576e648f0d5a85",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "format": "JPEG",
+          "caseId": "train-below",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/syunkuro123/lantern-wake/7ecc71fdcc5f606eecdd3ec50c43ca6a4ad29376/cover.jpg",
+          "bytes": 340949,
+          "sha256": "64bd44801eb2ff52c7ea95a369eab39ebfa744f64ef2a4dacdf05187a128354a",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "caseId": "lantern-wake",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/YYalcinoz/glass-of-water-benchmark/982a1cb950ca9e8a1db0266171d57633d83b8dda/assets/thumbs/gpt-6.3-astra-high.jpg",
+          "bytes": 62330,
+          "sha256": "951a7fa78f84106037037133c4809789e0356d99863059979d8995418855fa63",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            720,
+            608
+          ],
+          "format": "JPEG",
+          "caseId": "water-pencil",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/YYalcinoz/glass-of-water-benchmark/982a1cb950ca9e8a1db0266171d57633d83b8dda/assets/thumbs/opus-5.6-high.jpg",
+          "bytes": 47206,
+          "sha256": "db30970b22fd70718f157f66c08bf4fbf43a0cc44cb5ed0fc1cbf5d0d2546c72",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            720,
+            608
+          ],
+          "format": "JPEG",
+          "caseId": "water-pencil",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Sam1983Aing/minamo-house/9595df9432daf16795701b4e18237b4c8a03897c/img/living-a-1600.webp",
+          "bytes": 121492,
+          "sha256": "b840a4d6e55f3d3b96cd81afbb88efd23fac1bf59d3c5cb2481d1184c0d3eac7",
+          "httpStatus": 200,
+          "contentType": "image/webp",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "format": "WEBP",
+          "caseId": "minamo-house",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Sam1983Aing/minamo-house/9595df9432daf16795701b4e18237b4c8a03897c/img/living-o-1600.webp",
+          "bytes": 113098,
+          "sha256": "1f54d074643eaf15e7362cafa489f7e42933057941691799bb094da4efd9c1b7",
+          "httpStatus": 200,
+          "contentType": "image/webp",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "format": "WEBP",
+          "caseId": "minamo-house",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "snoopty-double",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "snoopty-double-preview.jpg",
+          "sourceUrl": "https://x.com/SnooptyX/status/2136831451580776819",
+          "timestampSeconds": 6.4,
+          "archiveOrdinal": 1,
+          "bytes": 303527,
+          "sha256": "8e4c3bd28d7d2bb4b2cc224595290f21d313cf01765d03c0996d616569bc7c7a",
+          "dimensions": [
+            1600,
+            2000
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949881547,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/snoopty-double-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Albert-Lsk/one-line-rain/78e8ea0974fffa86f7ed8b065e4554b60e3d7544/works/rain/B.webp",
+          "bytes": 76144,
+          "sha256": "53b3e0b0c105307fbb7489ddf24d090b355217b8028d12e809714ffc35054b61",
+          "httpStatus": 200,
+          "contentType": "image/webp",
+          "dimensions": [
+            600,
+            800
+          ],
+          "format": "WEBP",
+          "caseId": "rain-blind",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mevlanayalcin/astra-horizon/bf1a56c1302ebd29200664dec9bc1acd878ae19d/shots/cinematic.png",
+          "bytes": 1410342,
+          "sha256": "258ac01009e5cb244eeab6c727250353cdf473e008f4e613552cc26e68d06459",
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "PNG",
+          "caseId": "astra-horizon",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ecliPSVR2/3d-model/bdddf71a9a18bfde1305d4829efb705a387a5247/Model/Renders/overview.png",
+          "bytes": 2179660,
+          "sha256": "2645f4aa4cf53b041e8b09ca30ec31cc95a80b2dfccc58868d4ed0448123958c",
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "dimensions": [
+            1800,
+            1250
+          ],
+          "format": "PNG",
+          "caseId": "headset-atlas",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/AeoliumTheGreater/aislop/a8d447a6f29601338827ad95a297e84563680c3a/aislop-preview.png",
+          "bytes": 447672,
+          "sha256": "8050d515c40285226216941328180f195112a97d2eddcb3a70d1a0b6730fb08f",
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "dimensions": [
+            1280,
+            640
+          ],
+          "format": "PNG",
+          "caseId": "last-delivery",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jarretaorcutt/bannerbreak/7431f4b2421247bd63daf4899165e05fe42fcd09/docs/city.jpg",
+          "bytes": 256507,
+          "sha256": "f30813e02d3443a723bded154980ee568690e326d854f71da6d8b6fa5c79458b",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "caseId": "bannerbreak",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sergepoliakov/first-snow/3b29ee0571f1a17c089582b239d063fe3deb6b87/docs/poster.jpg",
+          "bytes": 438305,
+          "sha256": "4324a3c9537cf0d601e02fdfeab4c41bec6dc3fda88c8d5e142e287f359e47dc",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1080,
+            1920
+          ],
+          "format": "JPEG",
+          "caseId": "first-snow-room",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/liweiying-ivy/fuji-after-rain/1a0540c05294368c44cd86f7a1e9e2b1284de768/still/0.webp",
+          "bytes": 521186,
+          "sha256": "2006806e2c30c60ba1194c61b7deb42547add81c3cfb990dcc058129b03d6f53",
+          "httpStatus": 200,
+          "contentType": "image/webp",
+          "dimensions": [
+            2048,
+            1152
+          ],
+          "format": "WEBP",
+          "caseId": "fuji-after-rain",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "river-sprint",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "river-sprint-preview.jpg",
+          "sourceUrl": "https://x.com/ShiewichAI/status/2136877906035138769",
+          "timestampSeconds": 15.66,
+          "archiveOrdinal": 1,
+          "bytes": 194052,
+          "sha256": "837d1e8aa8583e6d179671fa6f874fea605b02f009ebde827d0db0bc1cd4e545",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949881609,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/river-sprint-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "alpine-viper",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "alpine-viper-preview.jpg",
+          "sourceUrl": "https://x.com/davidtopolansky/status/2136737979607769545",
+          "timestampSeconds": 69.691,
+          "archiveOrdinal": 1,
+          "bytes": 83264,
+          "sha256": "0c10d991f3114c0c27c373567e8b050b9aa2a65666248b3c8d0af03aa2e09366",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949881823,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/alpine-viper-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/netsadly/midnight-mechanism/40d378f783d40c3800f541242d974bb91e00d58d/covers/zero.webp",
+          "bytes": 123630,
+          "sha256": "66661e6acca6e01b166eb4449bc36b6e05fc692dce3a302f6a2ef239df5b9031",
+          "httpStatus": 200,
+          "contentType": "image/webp",
+          "dimensions": [
+            1440,
+            810
+          ],
+          "format": "WEBP",
+          "caseId": "midnight-station",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kabyledtr/rainy-night-in-kyoto/dd31e5c853dbb6f8202c52803acf7d8e6d81c3a5/docs/canal.jpg",
+          "bytes": 132804,
+          "sha256": "038994be8530f2d57236b1fce6c633a85561bfdad10b4ed7aa368ded99f36c01",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "caseId": "kyoto-rain",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kabyledtr/erg-sandboard/99c443daf918d1ad20152030e63962696bebe674/docs/leap.jpg",
+          "bytes": 46381,
+          "sha256": "de7326401c667e1b05569e4461049bc6d4561a1ae3c27af369f113aac45aa678",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "caseId": "dune-erg",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/u7ana/fourteen-degrees/e12c5e1424b8afab17dbe1d0eee33ff17fbcacf7/docs/race.jpg",
+          "bytes": 129097,
+          "sha256": "1806219f8373012c1ed0c0ec4b855dec8e6d7ef4f2c4ddf0d17d0136d8943afa",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "caseId": "fourteen-degrees",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/KiaraMarku/castle-above-the-clouds/b251f1ae4fb1a37ed509511f16eb684cd8ed1e41/preview.jpg",
+          "bytes": 212910,
+          "sha256": "86ae31ee70ca39e5cbe198aa58d2ce009f0287e7197b4fd3e58b20e44c760edf",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1200,
+            627
+          ],
+          "format": "JPEG",
+          "caseId": "cloud-castle",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Attimb/snow-leopard/0f299f2e82c46fd44591a319799875090a4672c4/snow_leopard.jpg",
+          "bytes": 219298,
+          "sha256": "2daad8804d7c9ae536e5b785cef1405b613b6d133b1b7cb591f544eadbe43558",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            720,
+            1280
+          ],
+          "format": "JPEG",
+          "caseId": "leopard-eye",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/trailbuilt/amazon-aquarium/62a519ce52e773879803c769e546347ae3fd4d45/docs/images/tank.jpg",
+          "bytes": 411750,
+          "sha256": "935f25daca1b40ff8a0c9012abece8ed683014246195496f8c6e59814f9b2d5b",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "format": "JPEG",
+          "caseId": "amazon-tank",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/aiuniqreate/volcano-rally/ee836950f89eafbf39cb749a150d37e1d861e4ea/media/before-after.jpg",
+          "bytes": 202754,
+          "sha256": "9ef0dff6f51be9b207cc5a939816a875f21c800f731b12040167e45a69efbb73",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1600,
+            814
+          ],
+          "format": "JPEG",
+          "caseId": "volcano-upgrade",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/M7mdt7/jet-threejs-video/dc0b79e5d1f3d288d88d90ffb74a0128095a47c8/docs/preview.jpg",
+          "bytes": 288847,
+          "sha256": "7eda9a94c7d55c0c705984e3f8763ddbad8535254ed20b8f1741e77b158efef1",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "JPEG",
+          "caseId": "jet-waves",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/artdanish88/aivza-the-island/1f402208489f5acbe0e7e3f4d046e1ef64144949/steps/8/page.jpg",
+          "bytes": 164457,
+          "sha256": "d898866ae370335d005210abd377b148980d7468b221910e6b4c700c60d5b148",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "JPEG",
+          "caseId": "island-lens",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/rupeshs/black-hole-ray-tracer/625ea116ab466afa6536073e897b23d7d80153fb/blackhole-render.jpg",
+          "bytes": 94141,
+          "sha256": "0d36b6811cf91fe466cb57d9d6b033555f0269aad50c1b7f65051da1c4389b52",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1174,
+            648
+          ],
+          "format": "JPEG",
+          "caseId": "black-hole-ray",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sarpstar/anything-anywhere/0c8e7894e6bb27f629510a7224c45bcdd5bd869e/docs/mountain.jpg",
+          "bytes": 113226,
+          "sha256": "034024ef7bdbb6e9564817200df5a999e1aabf7ae043dff32c47afcf06cacfbd",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "format": "JPEG",
+          "caseId": "folded-film",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/stefangrozdanovski-sys/fuse-box-6-way-3d/125c256f9e7ad11b5de92b0e5b83b5b80fba4f8b/images/00-3d-model.png",
+          "bytes": 274463,
+          "sha256": "fa538a4d92fc3bdd69aed851db6bb07ef8a20fa97031bacc5e5553ccbb6d7bc9",
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "dimensions": [
+            2210,
+            1005
+          ],
+          "format": "PNG",
+          "caseId": "fuse-box",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "elory-dunes",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "elory-dunes-preview.jpg",
+          "sourceUrl": "https://x.com/leo_elory/status/2136931844734251487",
+          "timestampSeconds": 4.576,
+          "archiveOrdinal": 1,
+          "bytes": 177392,
+          "sha256": "e1f6d734f9da62bc656c2446db813a1931f858f43b863c5608a2d435bf78e84e",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949881685,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/elory-dunes-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "vr-inverted",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "vr-inverted-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1ckSEzcEyP/",
+          "timestampSeconds": 74.4,
+          "archiveOrdinal": 1,
+          "bytes": 63108,
+          "sha256": "e9d3ae7449587e2530390d48b97c1095f93d54927b47309e914f6c3809cf6c35",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949882055,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/vr-inverted-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "vr-dream",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "vr-dream-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Xp2VzoEbz/",
+          "timestampSeconds": 56.4,
+          "archiveOrdinal": 1,
+          "bytes": 60287,
+          "sha256": "8bbadb2c6541c57bcd2a1114911599cf64866c3509446e89d69b98c5f04ff08a",
+          "dimensions": [
+            640,
+            270
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949882088,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/vr-dream-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "model-218",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "model-218-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV18T25zoE4b/",
+          "timestampSeconds": 12.6,
+          "archiveOrdinal": 1,
+          "bytes": 50899,
+          "sha256": "70d32ae8699e4b056afaa37ef55a3668df53e52a62740928dbda3f01d74e1e15",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949882680,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/model-218-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "climb-record",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "climb-record-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1RXSEzpEgY/",
+          "timestampSeconds": 51.5,
+          "archiveOrdinal": 1,
+          "bytes": 35764,
+          "sha256": "d532b0602d3a5645cf34ae85f94a019ad1605c752213546cddd44766e8e056bf",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949882702,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/climb-record-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "one-task",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "one-task-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Cr2VzyEhj/",
+          "timestampSeconds": 192.4,
+          "archiveOrdinal": 1,
+          "bytes": 63265,
+          "sha256": "a691ba5e7973b41a1c6b2ea9dcc8b24acf8cf7498384c04a08d16bce8cc803ad",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949882024,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/one-task-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "giants-arrive",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "giants-arrive-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1y62VzLEPN/",
+          "timestampSeconds": 19.2,
+          "archiveOrdinal": 1,
+          "bytes": 73809,
+          "sha256": "0c3aa040255e0f74498660b3890e031e1d6780e4c8937a1c1ebe17b2529e2a0a",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949881860,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/giants-arrive-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "hd2d-ue",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "hd2d-ue-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Ci23zgExz/",
+          "timestampSeconds": 75,
+          "archiveOrdinal": 1,
+          "bytes": 65481,
+          "sha256": "9c75a059a52cf353ba5e3ec8dedf3c5ccd8c9eb9a61d5bedf87692e2a7846976",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949881980,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/hd2d-ue-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "lunch-crowd",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "lunch-crowd-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1JySEzfEYk/",
+          "timestampSeconds": 78.7,
+          "archiveOrdinal": 1,
+          "bytes": 81226,
+          "sha256": "b5f564b1dfca4d0fb7b31c103bb42d1e115b3ca81d6566d857cac6b7a1d1f7e1",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949881861,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/lunch-crowd-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "race-rebuild",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "race-rebuild-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV12GSJzzEpW/",
+          "timestampSeconds": 186.6,
+          "archiveOrdinal": 1,
+          "bytes": 53656,
+          "sha256": "25c7bd27e8a5cdb3e778d51850a741c63f774a59ea9f9f83ad2f053b2e8e1395",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949882581,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/race-rebuild-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "ocean-33",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "ocean-33-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1DZSjz3Eyq/",
+          "timestampSeconds": 33.6,
+          "archiveOrdinal": 1,
+          "bytes": 52081,
+          "sha256": "d76ef07692668035f2055273486317c1a35db7c3ba3b97c2f4d00be42e8567a3",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949882586,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/ocean-33-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "star-hill",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "star-hill-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1WdSJzgEX2/",
+          "timestampSeconds": 80.5,
+          "archiveOrdinal": 1,
+          "bytes": 67374,
+          "sha256": "846a6d83c83a6fc22644e4fe46e0218a021b612c97868517b16f81af386381eb",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949881953,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/star-hill-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "earth-eyes",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "earth-eyes-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1deSJzsEUY/",
+          "timestampSeconds": 48.9,
+          "archiveOrdinal": 1,
+          "bytes": 63285,
+          "sha256": "71463d948491c0b79cf8f86010196934f85589085538263d8de2b0a6aff4655c",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949882020,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/earth-eyes-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "shore-store",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "shore-store-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1ibSJzZEyF/",
+          "timestampSeconds": 14.9,
+          "archiveOrdinal": 1,
+          "bytes": 51138,
+          "sha256": "9e70756630555a3ef3020463c19b4cec7d8638f26dab6b60a58e8577861cc723",
+          "dimensions": [
+            480,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949882676,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/shore-store-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "sword-world",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "sword-world-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1aCSJzEEGA/",
+          "timestampSeconds": 49.8,
+          "archiveOrdinal": 1,
+          "bytes": 51145,
+          "sha256": "6151a7898bde304cdcb27f84745a7a4a2b6756ede0485f7db806945b67a922d4",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949882701,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/sword-world-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "sailing-prototype",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "sailing-prototype-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV14SSJz5Een/",
+          "timestampSeconds": 184.8,
+          "archiveOrdinal": 1,
+          "bytes": 69010,
+          "sha256": "0643ccbc58eb8eaefa349235ae32de80d5c39a23c8944326bf0eb2458a562de4",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949881924,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/sailing-prototype-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "oddities",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "oddities-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1hqS7zyEUu/",
+          "timestampSeconds": 369.5,
+          "archiveOrdinal": 1,
+          "bytes": 34541,
+          "sha256": "0b04525189066c4cdd59ef934fb99b1381f989cec42094d9aa3ff774662fbe14",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949882825,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/oddities-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "mini-isle",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "mini-isle-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1CUSVzDEpy/",
+          "timestampSeconds": 13.7,
+          "archiveOrdinal": 1,
+          "bytes": 52635,
+          "sha256": "a64daece1816dd993803daf4afde2d03c7883d06d3b54233aa4368ac7ddc86a4",
+          "dimensions": [
+            360,
+            480
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949882579,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/mini-isle-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "inside-chat",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "inside-chat-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV18ySJzmEW3/",
+          "timestampSeconds": 68.9,
+          "archiveOrdinal": 1,
+          "bytes": 82288,
+          "sha256": "92dd48be8a9a307b2fe296ec219f8658ff4d525798f4fb0ef9f8619eb0b0f8ff",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949881788,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/inside-chat-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "unreal-mouse",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "unreal-mouse-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1AfSJzuEcD/",
+          "timestampSeconds": 19.2,
+          "archiveOrdinal": 1,
+          "bytes": 32235,
+          "sha256": "9cc190df37f7f2310f9d561ebf5e2e44e685944cb90964339cfe274bc7f1d6ee",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949882892,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/unreal-mouse-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "fortress-city",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "fortress-city-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1hzS7zVEcE/",
+          "timestampSeconds": 48.3,
+          "archiveOrdinal": 1,
+          "bytes": 35482,
+          "sha256": "f87422d4672c5b98cae75f0dd3bc7a312c61b2ce70fff6d084ccc6a39716f21a",
+          "dimensions": [
+            640,
+            268
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949882784,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/fortress-city-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "browsertown",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "browsertown-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1nN2VzgEL8/",
+          "timestampSeconds": 54.6,
+          "archiveOrdinal": 1,
+          "bytes": 72356,
+          "sha256": "5a185ebad4e87d270db042735f4690edd74c92aaf0cf8f841fc63552bb22da64",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949881911,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/browsertown-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "fc-rebuild",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "fc-rebuild-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1o323z4EvA/",
+          "timestampSeconds": 340.2,
+          "archiveOrdinal": 1,
+          "bytes": 54318,
+          "sha256": "f0002f5056464a3a569a2022171e66fc1e30c81aa384b1725e2304d154ffaaaf",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949882453,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/fc-rebuild-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "alice-model",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "alice-model-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1rk23zKEPD/",
+          "timestampSeconds": 6.2,
+          "archiveOrdinal": 1,
+          "bytes": 21957,
+          "sha256": "1969eaf5ded3f75580e9e1c640691608953df4e56c236b8b98d554780d82553c",
+          "dimensions": [
+            360,
+            450
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949882905,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/alice-model-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "evernight",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "evernight-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1PiSEzNEzi/",
+          "timestampSeconds": 236.2,
+          "archiveOrdinal": 1,
+          "bytes": 54180,
+          "sha256": "103c0a253d62a1ec74429a70925b861d191417baee5b1b86201c8443e4ace932",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949882562,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/evernight-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "rally-after",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "rally-after-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1LuSEzXEgC/",
+          "timestampSeconds": 13,
+          "archiveOrdinal": 1,
+          "bytes": 57736,
+          "sha256": "78fc68059c5b744da74982696070ea08885afb13849d98dea73bda7284b50b3c",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949882129,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/rally-after-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "snow-powder",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "snow-powder-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1bjS5zaEpA/",
+          "timestampSeconds": 56.4,
+          "archiveOrdinal": 1,
+          "bytes": 35191,
+          "sha256": "aae1ce9f2e20c93de85974ba744a48fc860a1e1c2672ce4a71e78478a21a3966",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 949882850,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/snow-powder-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "bytes": 368978,
+          "sha256": "a24edb5d997f838fabcbb2659484e453b8e1d4c830d2c9dcf65f17fbf04a2483",
+          "contentType": "image/png",
+          "dimensions": [
+            1200,
+            630
+          ],
+          "format": "PNG",
+          "filename": "superaligned-og-xmas.png",
+          "caseId": "superaligned-repo-tree",
+          "kind": "author-result",
+          "sourceUrl": "https://superaligned.to/assets/og-xmas.png",
+          "assetId": 949968233,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/superaligned-og-xmas.png",
+          "visuallyReviewed": true,
+          "releaseDigestMatched": true,
+          "attribution": "Superaligned / Roberto Montalti",
+          "permissionUrl": "https://github.com/carpentry-liu/awesome-astra-3d/issues/62"
+        }
+      ],
+      "sourceChecks": [
+        {
+          "caseId": "farm-401",
+          "sourceUrl": "https://x.com/Linus_K_AI/status/2136866557993136516",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-27T00:47:43+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2136859612959670272",
+          "officialEmbedUrl": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2FLinus_K_AI%2Fstatus%2F2136866557993136516",
+          "mirrorUrl": "https://api.fxtwitter.com/Linus_K_AI/status/2136866557993136516",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true
+        },
+        {
+          "caseId": "life-of-bee",
+          "sourceUrl": "https://x.com/AravSrinivas/status/2136854512023507365",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-26T23:59:51+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2136854348063965184",
+          "officialEmbedUrl": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2FAravSrinivas%2Fstatus%2F2136854512023507365",
+          "mirrorUrl": "https://api.fxtwitter.com/AravSrinivas/status/2136854512023507365",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true
+        },
+        {
+          "caseId": "ashraf-creatures",
+          "sourceUrl": "https://x.com/MohammedAshraf/status/2136887838734262741",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-27T02:12:16+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2136883254737379328",
+          "officialEmbedUrl": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2FMohammedAshraf%2Fstatus%2F2136887838734262741",
+          "mirrorUrl": "https://api.fxtwitter.com/MohammedAshraf/status/2136887838734262741",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true
+        },
+        {
+          "caseId": "snoopty-double",
+          "sourceUrl": "https://x.com/SnooptyX/status/2136831451580776819",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-26T22:28:13+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2136831399575597056",
+          "officialEmbedUrl": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2FSnooptyX%2Fstatus%2F2136831451580776819",
+          "mirrorUrl": "https://api.fxtwitter.com/SnooptyX/status/2136831451580776819",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true
+        },
+        {
+          "caseId": "river-sprint",
+          "sourceUrl": "https://x.com/ShiewichAI/status/2136877906035138769",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-27T01:32:48+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2136866146423033856",
+          "officialEmbedUrl": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2FShiewichAI%2Fstatus%2F2136877906035138769",
+          "mirrorUrl": "https://api.fxtwitter.com/ShiewichAI/status/2136877906035138769",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true
+        },
+        {
+          "caseId": "alpine-viper",
+          "sourceUrl": "https://x.com/davidtopolansky/status/2136737979607769545",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-26T16:16:47+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2136737697679257600",
+          "officialEmbedUrl": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fdavidtopolansky%2Fstatus%2F2136737979607769545",
+          "mirrorUrl": "https://api.fxtwitter.com/davidtopolansky/status/2136737979607769545",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true
+        },
+        {
+          "caseId": "elory-dunes",
+          "sourceUrl": "https://x.com/leo_elory/status/2136931844734251487",
+          "archiveOrdinal": 1,
+          "createdAtShanghai": "2026-12-27T05:07:08+08:00",
+          "authorMatched": true,
+          "mirrorTimestampMatched": true,
+          "sourceVideoCount": 1,
+          "httpStatus": 200,
+          "contentType": "text/html",
+          "selectedMediaId": "2136931627481604096",
+          "officialEmbedUrl": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fleo_elory%2Fstatus%2F2136931844734251487",
+          "mirrorUrl": "https://api.fxtwitter.com/leo_elory/status/2136931844734251487",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true
+        }
+      ],
+      "authorDemos": [
+        {
+          "caseId": "yingxian-section",
+          "url": "https://youngkermit8-coder.github.io/yingxian-pagoda-comparison/",
+          "checkedAt": "2026-12-27",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已打开装配对照，核对同一进度下的两座塔。"
+        },
+        {
+          "caseId": "leviathan-city",
+          "url": "https://rocky9955.github.io/leviathan/",
+          "checkedAt": "2026-12-27",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已看到云海、鲸背城市和飞行入口。"
+        },
+        {
+          "caseId": "farm-401",
+          "url": "https://linuskon.github.io/the-boy-who-spoke-to-the-shadows/",
+          "checkedAt": "2026-12-27",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已进入黄昏探索模式，看到农场的水岸和木栈道。"
+        },
+        {
+          "caseId": "spring-train",
+          "url": "https://satsuki-c6s.github.io/ai-3d-films/sl-astra63.html",
+          "checkedAt": "2026-12-27",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已看到 Astra 与 Opus 两版机车行驶画面。"
+        },
+        {
+          "caseId": "zhuhai-skate",
+          "url": "https://nanihaikeyidai.github.io/zhuhai-skate/",
+          "checkedAt": "2026-12-27",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已沿海岸滑行，看到爱情灯塔附近的路段。"
+        },
+        {
+          "caseId": "train-below",
+          "url": "https://last-train-below.yasei-no-otoko.chatgpt.site/",
+          "checkedAt": "2026-12-27",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已看到海底站台、鱼群与按住开门提示。"
+        },
+        {
+          "caseId": "lantern-wake",
+          "url": "https://syunkuro123.github.io/lantern-wake/",
+          "checkedAt": "2026-12-27",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已开始拾取灯笼，看到桥下的纸船和计数变化。"
+        },
+        {
+          "caseId": "water-pencil",
+          "url": "https://yyalcinoz.github.io/glass-of-water-benchmark/results/gpt-6.3-astra-high/",
+          "checkedAt": "2026-12-27",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已看到两版玻璃杯、水和桌面投影。"
+        },
+        {
+          "caseId": "minamo-house",
+          "url": "https://sam1983aing.github.io/minamo-house/astra-6-3/",
+          "checkedAt": "2026-12-27",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已在两版中从平面图滚动到庭院门口。"
+        },
+        {
+          "caseId": "rain-blind",
+          "url": "https://albert-lsk.github.io/one-line-rain/",
+          "checkedAt": "2026-12-27",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已看到画廊内嵌的雨夜动画和场景切换。"
+        },
+        {
+          "caseId": "astra-horizon",
+          "url": "https://mevlanayalcin.github.io/astra-horizon/",
+          "checkedAt": "2026-12-27",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已渲染黑洞与飞行模式入口。"
+        },
+        {
+          "caseId": "last-delivery",
+          "url": "https://aeoliumthegreater.github.io/aislop/",
+          "checkedAt": "2026-12-27",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已载入海边城区、骑手和开工入口。"
+        },
+        {
+          "caseId": "bannerbreak",
+          "url": "https://jarretaorcutt.github.io/bannerbreak/play/",
+          "checkedAt": "2026-12-27",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已进入盐谷场景，角色、地图和动作栏均可见。"
+        },
+        {
+          "caseId": "alpine-viper",
+          "url": "https://alpine-viper.pages.dev",
+          "checkedAt": "2026-12-27",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已看到山谷飞行预览和飞行任务选择界面。"
+        },
+        {
+          "caseId": "midnight-station",
+          "url": "https://netsadly.github.io/midnight-mechanism/opus/",
+          "checkedAt": "2026-12-27",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已打开两张车票对应的站台，默认进入 Opus 版。"
+        },
+        {
+          "caseId": "kyoto-rain",
+          "url": "https://walkinkyoto.vercel.app",
+          "checkedAt": "2026-12-27",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已看到雨中的街道和操作提示。"
+        },
+        {
+          "caseId": "dune-erg",
+          "url": "https://erg-sandboard.vercel.app",
+          "checkedAt": "2026-12-27",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已看到滑沙者、沙丘与风暴。"
+        },
+        {
+          "caseId": "fourteen-degrees",
+          "url": "https://fourteen-degrees.vercel.app",
+          "checkedAt": "2026-12-27",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已进入自由驾驶模式，观察到车速变化。"
+        },
+        {
+          "caseId": "cloud-castle",
+          "url": "https://kiaramarku.github.io/castle-above-the-clouds/",
+          "checkedAt": "2026-12-27",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已看到云上的城堡、长桥与控制栏。"
+        },
+        {
+          "caseId": "saroha-world",
+          "url": "https://rain.dhruvsaroha.space/",
+          "checkedAt": "2026-12-27",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "result": "已打开作者后续回复给出的试玩地址，进入林间赛道，看到车把、起点和驾驶提示。"
+        }
+      ],
+      "sourceDownloads": [
+        {
+          "url": "https://raw.githubusercontent.com/youngkermit8-coder/yingxian-pagoda-comparison/f0b0493306ace3fcd2b847cb48711c151cc99496/data/findings.md",
+          "bytes": 4414,
+          "sha256": "12be924c591539a6b41eed122a092ac4e93573b7a3f8a9edfa2af44f2bfcf0eb",
+          "httpStatus": 200,
+          "contentType": "text/plain; charset=utf-8",
+          "caseId": "yingxian-section"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/YYalcinoz/glass-of-water-benchmark/982a1cb950ca9e8a1db0266171d57633d83b8dda/prompt.md",
+          "bytes": 1747,
+          "sha256": "4a2a3216621b5462b782bbd62379b1730838e8b452f0bde9ecccbf04ab352dec",
+          "httpStatus": 200,
+          "contentType": "text/plain; charset=utf-8",
+          "caseId": "water-pencil"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/satsuki-c6s/ai-3d-films/d12624e4141edb6447247fc850aa9c2bdf0e4aea/prompt-sl.txt",
+          "bytes": 2457,
+          "sha256": "fe7e58cef371357c23aba31a8b13e3418c435c0277589d5e0b73bb9faeb76285",
+          "httpStatus": 200,
+          "contentType": "text/plain; charset=utf-8",
+          "caseId": "spring-train"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mevlanayalcin/astra-horizon/bf1a56c1302ebd29200664dec9bc1acd878ae19d/PROMPT.md",
+          "bytes": 13450,
+          "sha256": "58b515f32eea62deea3d2adec7f801093cc5d904898aac49680829cc684601ae",
+          "httpStatus": 200,
+          "contentType": "text/plain; charset=utf-8",
+          "caseId": "astra-horizon"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mevlanayalcin/astra-horizon/bf1a56c1302ebd29200664dec9bc1acd878ae19d/BRIEF.md",
+          "bytes": 5635,
+          "sha256": "a8d205e431e096a470f6dd5d6e4239458e5bf4d4c5f5f18cc59fe70128b7dcb1",
+          "httpStatus": 200,
+          "contentType": "text/plain; charset=utf-8",
+          "caseId": "astra-horizon"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/syunkuro123/lantern-wake/7ecc71fdcc5f606eecdd3ec50c43ca6a4ad29376/PROMPT.md",
+          "bytes": 2372,
+          "sha256": "8c76912bcf8176fe1f7d041ce0adbdd4b1be09852e093becab20c7b4e6950f0d",
+          "httpStatus": 200,
+          "contentType": "text/plain; charset=utf-8",
+          "caseId": "lantern-wake"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Yasei-no-otoko/last-train-below/6048c53977de6ba179019a3786254766b79d280c/PROMPTS.md",
+          "bytes": 3020,
+          "sha256": "7bde6342f1165cadbaa036391f6b651153bf0c7503c9ab77fa9780ee50dc6db3",
+          "httpStatus": 200,
+          "contentType": "text/plain; charset=utf-8",
+          "caseId": "train-below"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sergepoliakov/first-snow/3b29ee0571f1a17c089582b239d063fe3deb6b87/docs/prompts.txt",
+          "bytes": 9583,
+          "sha256": "8b5ab6346fec123f7f8064561713d06f605c1194d99bf4f40679943c2254decd",
+          "httpStatus": 200,
+          "contentType": "text/plain; charset=utf-8",
+          "caseId": "first-snow-room"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Sam1983Aing/minamo-house/9595df9432daf16795701b4e18237b4c8a03897c/downloads/minamo-house-detail-sheet.md",
+          "bytes": 21537,
+          "sha256": "b1b6b0161c42ddb897105274329181fa0076635ccb220d8473daea7eace5ee84",
+          "httpStatus": 200,
+          "contentType": "text/plain; charset=utf-8",
+          "caseId": "minamo-house"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/liweiying-ivy/fuji-after-rain/1a0540c05294368c44cd86f7a1e9e2b1284de768/SKILL.md",
+          "bytes": 4396,
+          "sha256": "288937ad636028ae2fb39d6491c3ff5e224218670b8712300babd324633b7678",
+          "httpStatus": 200,
+          "contentType": "text/plain; charset=utf-8",
+          "caseId": "fuji-after-rain"
+        }
+      ],
+      "primarySources": [
+        {
+          "caseId": "yingxian-section",
+          "repositoryUrl": "https://github.com/youngkermit8-coder/yingxian-pagoda-comparison",
+          "createdAt": "2026-12-26T18:07:46Z",
+          "commit": "f0b0493306ace3fcd2b847cb48711c151cc99496",
+          "readme": "https://github.com/youngkermit8-coder/yingxian-pagoda-comparison/blob/f0b0493306ace3fcd2b847cb48711c151cc99496/README.md"
+        },
+        {
+          "caseId": "leviathan-city",
+          "repositoryUrl": "https://github.com/Rocky9955/leviathan",
+          "createdAt": "2026-12-26T18:04:30Z",
+          "commit": "cc43de0b4f7aa6dde5fdc8012131b3d4efe0b217",
+          "readme": "https://github.com/Rocky9955/leviathan/blob/cc43de0b4f7aa6dde5fdc8012131b3d4efe0b217/README.md"
+        },
+        {
+          "caseId": "farm-401",
+          "repositoryUrl": "https://github.com/LinusKon/the-boy-who-spoke-to-the-shadows",
+          "createdAt": "2026-12-22T19:37:04Z",
+          "commit": "ccfcad1bab91eeb485193e47fbff95cef3170d05",
+          "readme": "https://github.com/LinusKon/the-boy-who-spoke-to-the-shadows/blob/ccfcad1bab91eeb485193e47fbff95cef3170d05/README.md"
+        },
+        {
+          "caseId": "spring-train",
+          "repositoryUrl": "https://github.com/satsuki-c6s/ai-3d-films",
+          "createdAt": "2026-12-27T00:23:39Z",
+          "commit": "d12624e4141edb6447247fc850aa9c2bdf0e4aea",
+          "readme": "https://github.com/satsuki-c6s/ai-3d-films/blob/d12624e4141edb6447247fc850aa9c2bdf0e4aea/README.md"
+        },
+        {
+          "caseId": "life-of-bee",
+          "repositoryUrl": "https://github.com/trenbolone1122/the-life-of-a-bee",
+          "createdAt": "2026-12-26T12:55:11Z",
+          "commit": "7acb22f76db5305c7edfdfbff6d53bc7072162ff",
+          "readme": "https://github.com/trenbolone1122/the-life-of-a-bee/blob/7acb22f76db5305c7edfdfbff6d53bc7072162ff/README.md"
+        },
+        {
+          "caseId": "zhuhai-skate",
+          "repositoryUrl": "https://github.com/nanihaikeyidai/zhuhai-skate",
+          "createdAt": "2026-12-26T10:17:49Z",
+          "commit": "1a9a372c77a0e82ab4e7bd831349043ef0ba71cf",
+          "readme": "https://github.com/nanihaikeyidai/zhuhai-skate/blob/1a9a372c77a0e82ab4e7bd831349043ef0ba71cf/README.md"
+        },
+        {
+          "caseId": "train-below",
+          "repositoryUrl": "https://github.com/Yasei-no-otoko/last-train-below",
+          "createdAt": "2026-12-26T12:33:23Z",
+          "commit": "6048c53977de6ba179019a3786254766b79d280c",
+          "readme": "https://github.com/Yasei-no-otoko/last-train-below/blob/6048c53977de6ba179019a3786254766b79d280c/README.md"
+        },
+        {
+          "caseId": "lantern-wake",
+          "repositoryUrl": "https://github.com/syunkuro123/lantern-wake",
+          "createdAt": "2026-12-26T13:46:48Z",
+          "commit": "7ecc71fdcc5f606eecdd3ec50c43ca6a4ad29376",
+          "readme": "https://github.com/syunkuro123/lantern-wake/blob/7ecc71fdcc5f606eecdd3ec50c43ca6a4ad29376/README.md"
+        },
+        {
+          "caseId": "water-pencil",
+          "repositoryUrl": "https://github.com/YYalcinoz/glass-of-water-benchmark",
+          "createdAt": "2026-12-26T21:16:19Z",
+          "commit": "982a1cb950ca9e8a1db0266171d57633d83b8dda",
+          "readme": "https://github.com/YYalcinoz/glass-of-water-benchmark/blob/982a1cb950ca9e8a1db0266171d57633d83b8dda/README.md"
+        },
+        {
+          "caseId": "minamo-house",
+          "repositoryUrl": "https://github.com/Sam1983Aing/minamo-house",
+          "createdAt": "2026-12-26T18:17:36Z",
+          "commit": "9595df9432daf16795701b4e18237b4c8a03897c",
+          "readme": "https://github.com/Sam1983Aing/minamo-house/blob/9595df9432daf16795701b4e18237b4c8a03897c/README.md"
+        },
+        {
+          "caseId": "rain-blind",
+          "repositoryUrl": "https://github.com/Albert-Lsk/one-line-rain",
+          "createdAt": "2026-12-26T07:52:12Z",
+          "commit": "78e8ea0974fffa86f7ed8b065e4554b60e3d7544",
+          "readme": "https://github.com/Albert-Lsk/one-line-rain/blob/78e8ea0974fffa86f7ed8b065e4554b60e3d7544/README.md"
+        },
+        {
+          "caseId": "astra-horizon",
+          "repositoryUrl": "https://github.com/mevlanayalcin/astra-horizon",
+          "createdAt": "2026-12-26T14:08:25Z",
+          "commit": "bf1a56c1302ebd29200664dec9bc1acd878ae19d",
+          "readme": "https://github.com/mevlanayalcin/astra-horizon/blob/bf1a56c1302ebd29200664dec9bc1acd878ae19d/README.md"
+        },
+        {
+          "caseId": "headset-atlas",
+          "repositoryUrl": "https://github.com/ecliPSVR2/3d-model",
+          "createdAt": "2026-12-27T00:27:48Z",
+          "commit": "bdddf71a9a18bfde1305d4829efb705a387a5247",
+          "readme": "https://github.com/ecliPSVR2/3d-model/blob/bdddf71a9a18bfde1305d4829efb705a387a5247/README.md"
+        },
+        {
+          "caseId": "last-delivery",
+          "repositoryUrl": "https://github.com/AeoliumTheGreater/aislop",
+          "createdAt": "2026-12-26T20:34:33Z",
+          "commit": "a8d447a6f29601338827ad95a297e84563680c3a",
+          "readme": "https://github.com/AeoliumTheGreater/aislop/blob/a8d447a6f29601338827ad95a297e84563680c3a/README.md"
+        },
+        {
+          "caseId": "bannerbreak",
+          "repositoryUrl": "https://github.com/jarretaorcutt/bannerbreak",
+          "createdAt": "2026-12-26T06:57:46Z",
+          "commit": "7431f4b2421247bd63daf4899165e05fe42fcd09",
+          "readme": "https://github.com/jarretaorcutt/bannerbreak/blob/7431f4b2421247bd63daf4899165e05fe42fcd09/README.md"
+        },
+        {
+          "caseId": "first-snow-room",
+          "repositoryUrl": "https://github.com/sergepoliakov/first-snow",
+          "createdAt": "2026-12-26T11:12:53Z",
+          "commit": "3b29ee0571f1a17c089582b239d063fe3deb6b87",
+          "readme": "https://github.com/sergepoliakov/first-snow/blob/3b29ee0571f1a17c089582b239d063fe3deb6b87/README.md"
+        },
+        {
+          "caseId": "fuji-after-rain",
+          "repositoryUrl": "https://github.com/liweiying-ivy/fuji-after-rain",
+          "createdAt": "2026-12-26T11:04:35Z",
+          "commit": "1a0540c05294368c44cd86f7a1e9e2b1284de768",
+          "readme": "https://github.com/liweiying-ivy/fuji-after-rain/blob/1a0540c05294368c44cd86f7a1e9e2b1284de768/README.md"
+        },
+        {
+          "caseId": "midnight-station",
+          "repositoryUrl": "https://github.com/netsadly/midnight-mechanism",
+          "createdAt": "2026-12-26T14:50:47Z",
+          "commit": "40d378f783d40c3800f541242d974bb91e00d58d",
+          "readme": "https://github.com/netsadly/midnight-mechanism/blob/40d378f783d40c3800f541242d974bb91e00d58d/README.md"
+        },
+        {
+          "caseId": "kyoto-rain",
+          "repositoryUrl": "https://github.com/kabyledtr/rainy-night-in-kyoto",
+          "createdAt": "2026-12-27T00:07:13Z",
+          "commit": "dd31e5c853dbb6f8202c52803acf7d8e6d81c3a5",
+          "readme": "https://github.com/kabyledtr/rainy-night-in-kyoto/blob/dd31e5c853dbb6f8202c52803acf7d8e6d81c3a5/README.md"
+        },
+        {
+          "caseId": "dune-erg",
+          "repositoryUrl": "https://github.com/kabyledtr/erg-sandboard",
+          "createdAt": "2026-12-27T00:26:39Z",
+          "commit": "99c443daf918d1ad20152030e63962696bebe674",
+          "readme": "https://github.com/kabyledtr/erg-sandboard/blob/99c443daf918d1ad20152030e63962696bebe674/README.md"
+        },
+        {
+          "caseId": "fourteen-degrees",
+          "repositoryUrl": "https://github.com/u7ana/fourteen-degrees",
+          "createdAt": "2026-12-26T11:26:07Z",
+          "commit": "e12c5e1424b8afab17dbe1d0eee33ff17fbcacf7",
+          "readme": "https://github.com/u7ana/fourteen-degrees/blob/e12c5e1424b8afab17dbe1d0eee33ff17fbcacf7/README.md"
+        },
+        {
+          "caseId": "cloud-castle",
+          "repositoryUrl": "https://github.com/KiaraMarku/castle-above-the-clouds",
+          "createdAt": "2026-12-26T16:28:49Z",
+          "commit": "b251f1ae4fb1a37ed509511f16eb684cd8ed1e41",
+          "readme": "https://github.com/KiaraMarku/castle-above-the-clouds/blob/b251f1ae4fb1a37ed509511f16eb684cd8ed1e41/README.md"
+        },
+        {
+          "caseId": "leopard-eye",
+          "repositoryUrl": "https://github.com/Attimb/snow-leopard",
+          "createdAt": "2026-12-26T20:06:43Z",
+          "commit": "0f299f2e82c46fd44591a319799875090a4672c4",
+          "readme": "https://github.com/Attimb/snow-leopard/blob/0f299f2e82c46fd44591a319799875090a4672c4/README.md"
+        },
+        {
+          "caseId": "amazon-tank",
+          "repositoryUrl": "https://github.com/trailbuilt/amazon-aquarium",
+          "createdAt": "2026-12-26T15:24:42Z",
+          "commit": "62a519ce52e773879803c769e546347ae3fd4d45",
+          "readme": "https://github.com/trailbuilt/amazon-aquarium/blob/62a519ce52e773879803c769e546347ae3fd4d45/README.md"
+        },
+        {
+          "caseId": "volcano-upgrade",
+          "repositoryUrl": "https://github.com/aiuniqreate/volcano-rally",
+          "createdAt": "2026-12-26T20:25:44Z",
+          "commit": "ee836950f89eafbf39cb749a150d37e1d861e4ea",
+          "readme": "https://github.com/aiuniqreate/volcano-rally/blob/ee836950f89eafbf39cb749a150d37e1d861e4ea/README.md"
+        },
+        {
+          "caseId": "jet-waves",
+          "repositoryUrl": "https://github.com/M7mdt7/jet-threejs-video",
+          "createdAt": "2026-12-26T13:40:15Z",
+          "commit": "dc0b79e5d1f3d288d88d90ffb74a0128095a47c8",
+          "readme": "https://github.com/M7mdt7/jet-threejs-video/blob/dc0b79e5d1f3d288d88d90ffb74a0128095a47c8/README.md"
+        },
+        {
+          "caseId": "island-lens",
+          "repositoryUrl": "https://github.com/artdanish88/aivza-the-island",
+          "createdAt": "2026-12-26T11:53:46Z",
+          "commit": "1f402208489f5acbe0e7e3f4d046e1ef64144949",
+          "readme": "https://github.com/artdanish88/aivza-the-island/blob/1f402208489f5acbe0e7e3f4d046e1ef64144949/README.md"
+        },
+        {
+          "caseId": "black-hole-ray",
+          "repositoryUrl": "https://github.com/rupeshs/black-hole-ray-tracer",
+          "createdAt": "2026-12-26T10:15:02Z",
+          "commit": "625ea116ab466afa6536073e897b23d7d80153fb",
+          "readme": "https://github.com/rupeshs/black-hole-ray-tracer/blob/625ea116ab466afa6536073e897b23d7d80153fb/README.md"
+        },
+        {
+          "caseId": "folded-film",
+          "repositoryUrl": "https://github.com/sarpstar/anything-anywhere",
+          "createdAt": "2026-12-26T15:23:07Z",
+          "commit": "0c8e7894e6bb27f629510a7224c45bcdd5bd869e",
+          "readme": "https://github.com/sarpstar/anything-anywhere/blob/0c8e7894e6bb27f629510a7224c45bcdd5bd869e/README.md"
+        },
+        {
+          "caseId": "fuse-box",
+          "repositoryUrl": "https://github.com/stefangrozdanovski-sys/fuse-box-6-way-3d",
+          "createdAt": "2026-12-26T19:39:00Z",
+          "commit": "125c256f9e7ad11b5de92b0e5b83b5b80fba4f8b",
+          "readme": "https://github.com/stefangrozdanovski-sys/fuse-box-6-way-3d/blob/125c256f9e7ad11b5de92b0e5b83b5b80fba4f8b/README.md"
+        }
+      ],
+      "scope": "Checked 62 additions and one returning work, 30 repositories and 20 cases with new playable links. Viewed all three pairs in Chrome. Verified 50 public asset hashes including the unmodified Superaligned cover."
     }
   ]
 }

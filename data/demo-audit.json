@@ -2669,6 +2669,221 @@
       "result": "verified-rendered",
       "scope": "Chrome. Viewed the Opus ship and its weather controls.",
       "browserEvidence": "已渲染第二版瓶中船和天气选项。"
+    },
+    {
+      "id": "yingxian-section",
+      "url": "https://youngkermit8-coder.github.io/yingxian-pagoda-comparison/",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已打开装配对照，核对同一进度下的两座塔。"
+    },
+    {
+      "id": "leviathan-city",
+      "url": "https://rocky9955.github.io/leviathan/",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到云海、鲸背城市和飞行入口。"
+    },
+    {
+      "id": "farm-401",
+      "url": "https://linuskon.github.io/the-boy-who-spoke-to-the-shadows/",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入黄昏探索模式，看到农场的水岸和木栈道。"
+    },
+    {
+      "id": "spring-train",
+      "url": "https://satsuki-c6s.github.io/ai-3d-films/sl-astra63.html",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到 Astra 与 Opus 两版机车行驶画面。"
+    },
+    {
+      "id": "zhuhai-skate",
+      "url": "https://nanihaikeyidai.github.io/zhuhai-skate/",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已沿海岸滑行，看到爱情灯塔附近的路段。"
+    },
+    {
+      "id": "train-below",
+      "url": "https://last-train-below.yasei-no-otoko.chatgpt.site/",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到海底站台、鱼群与按住开门提示。"
+    },
+    {
+      "id": "lantern-wake",
+      "url": "https://syunkuro123.github.io/lantern-wake/",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已开始拾取灯笼，看到桥下的纸船和计数变化。"
+    },
+    {
+      "id": "water-pencil",
+      "url": "https://yyalcinoz.github.io/glass-of-water-benchmark/results/gpt-6.3-astra-high/",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到两版玻璃杯、水和桌面投影。"
+    },
+    {
+      "id": "minamo-house",
+      "url": "https://sam1983aing.github.io/minamo-house/astra-6-3/",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已在两版中从平面图滚动到庭院门口。"
+    },
+    {
+      "id": "rain-blind",
+      "url": "https://albert-lsk.github.io/one-line-rain/",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到画廊内嵌的雨夜动画和场景切换。"
+    },
+    {
+      "id": "astra-horizon",
+      "url": "https://mevlanayalcin.github.io/astra-horizon/",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已渲染黑洞与飞行模式入口。"
+    },
+    {
+      "id": "last-delivery",
+      "url": "https://aeoliumthegreater.github.io/aislop/",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已载入海边城区、骑手和开工入口。"
+    },
+    {
+      "id": "bannerbreak",
+      "url": "https://jarretaorcutt.github.io/bannerbreak/play/",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入盐谷场景，角色、地图和动作栏均可见。"
+    },
+    {
+      "id": "alpine-viper",
+      "url": "https://alpine-viper.pages.dev",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到山谷飞行预览和飞行任务选择界面。"
+    },
+    {
+      "id": "midnight-station",
+      "url": "https://netsadly.github.io/midnight-mechanism/opus/",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已打开两张车票对应的站台，默认进入 Opus 版。"
+    },
+    {
+      "id": "kyoto-rain",
+      "url": "https://walkinkyoto.vercel.app",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到雨中的街道和操作提示。"
+    },
+    {
+      "id": "dune-erg",
+      "url": "https://erg-sandboard.vercel.app",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到滑沙者、沙丘与风暴。"
+    },
+    {
+      "id": "fourteen-degrees",
+      "url": "https://fourteen-degrees.vercel.app",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入自由驾驶模式，观察到车速变化。"
+    },
+    {
+      "id": "cloud-castle",
+      "url": "https://kiaramarku.github.io/castle-above-the-clouds/",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到云上的城堡、长桥与控制栏。"
+    },
+    {
+      "id": "saroha-world",
+      "url": "https://rain.dhruvsaroha.space/",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已打开作者后续回复给出的试玩地址，进入林间赛道，看到车把、起点和驾驶提示。"
+    },
+    {
+      "id": "spring-train",
+      "url": "https://satsuki-c6s.github.io/ai-3d-films/sl-opus56.html",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Viewed the second version in Chrome.",
+      "browserEvidence": "作者的 Opus 版，蒸汽机车贴着春日的花海驶过。"
+    },
+    {
+      "id": "water-pencil",
+      "url": "https://yyalcinoz.github.io/glass-of-water-benchmark/results/opus-5.6-high/",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Viewed the second version in Chrome.",
+      "browserEvidence": "作者提供的 Opus 版杯壁折射与桌面光斑。"
+    },
+    {
+      "id": "minamo-house",
+      "url": "https://sam1983aing.github.io/minamo-house/opus-5-6/",
+      "status": 200,
+      "observedAt": "2026-12-27",
+      "result": "verified-rendered",
+      "scope": "Viewed the second version in Chrome.",
+      "browserEvidence": "作者的 Opus 版客厅，在 Astra 版本上继续调整。"
+    },
+    {
+      "id": "superaligned-repo-tree",
+      "url": "https://superaligned.to/xmas/carpentry-liu/awesome-astra-3d",
+      "status": 403,
+      "observedAt": "2026-12-27",
+      "result": "access-challenge",
+      "scope": "Browser saw a Vercel access check on this visit. Retained the author demo tested yesterday and the playable local archive."
     }
   ]
 }
