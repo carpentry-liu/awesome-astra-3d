@@ -27,6 +27,9 @@
     "description": "从角色、3D 网页和游戏入手。每件作品都能打开工程或源码，先读作者说明，再挑一处材质、镜头或交互动手改。",
     "descriptionEn": "Study GPT-6.3 Astra 3D projects with public source code or project files. Start with a material, camera move or interaction in a character study, game or 3D website.",
     "ids": [
+      "real-glass",
+      "red-hare",
+      "six-hands",
       "yingxian-section",
       "life-of-bee",
       "train-below",
@@ -35,10 +38,7 @@
       "voxel-red-cars",
       "snowfall-three-cards",
       "los-angeles-in-code",
-      "helio-atlas",
-      "sjzu-campus",
-      "jiangfeng-night-ferry",
-      "star-cat-skatepark"
+      "helio-atlas"
     ]
   },
   {
@@ -48,6 +48,9 @@
     "description": "先打开演示，找到一个想复现的操作，再对照源码研究相机、材质、拾取与动画。每件作品都同时提供演示和工程入口。",
     "descriptionEn": "Run interactive Three.js examples in your browser, then inspect their source code. Explore camera controls, materials, picking and animation in projects made with GPT Astra.",
     "ids": [
+      "thirteenth-pass",
+      "bronze-echoes",
+      "rattlejaw",
       "spring-train",
       "zhuhai-skate",
       "minamo-house",
@@ -56,10 +59,7 @@
       "sjzu-campus",
       "bigfish-model",
       "sashasaw-beta-ar",
-      "echo-seven-antarctic",
-      "fini-fusang-suns",
-      "fatasia-within-gallery",
-      "satsuki-amusement-park"
+      "echo-seven-antarctic"
     ]
   },
   {
@@ -70,6 +70,9 @@
     "descriptionEn": "Read original GPT Astra 3D prompts alongside their results. Trace two rounds of feedback on a space city and see how creators specify motion, lighting and glass materials.",
     "ids": [
       "w1379-asia-one-space-city",
+      "real-glass",
+      "journey-home",
+      "rattlejaw",
       "spring-train",
       "water-pencil",
       "lantern-wake",
@@ -77,10 +80,7 @@
       "voxel-red-cars",
       "four-games-one-prompt",
       "plan-three-flats",
-      "kuzey-machine",
-      "norio-kamakura-crossing",
-      "fini-forbidden-city-corner-tower",
-      "diego-storm-at-sea"
+      "kuzey-machine"
     ]
   },
   {
@@ -92,6 +92,8 @@
     "ids": [
       "pig-npr-blender",
       "w1379-asia-one-space-city",
+      "astra-harbor",
+      "six-acts",
       "first-snow-room",
       "ink-rocket",
       "sashasaw-beta-ar",
@@ -99,9 +101,7 @@
       "dotey-peach-blossom",
       "ruofeng-orbital-core",
       "qwen-blenderworld-astra",
-      "kingy-fieldnote-rover",
-      "cwc-komorebi-shrine",
-      "realsee-editable-space"
+      "kingy-fieldnote-rover"
     ]
   },
   {
@@ -111,6 +111,9 @@
     "description": "从作者演示走进游戏、可探索世界与三维交互原型；公开源码另行标记。",
     "descriptionEn": "Visit author demos of games, explorable worlds and interactive 3D prototypes. Public source links are labeled individually.",
     "ids": [
+      "red-hare",
+      "rattlejaw",
+      "thirteenth-pass",
       "lantern-wake",
       "zhuhai-skate",
       "train-below",
@@ -119,10 +122,7 @@
       "four-games-one-prompt",
       "openai-sunwake",
       "songkeys-little-flock",
-      "scottstts-jelly-baby",
-      "angello-drone-io",
-      "emmtee-paperroute",
-      "openai-meridian-sound-racing"
+      "scottstts-jelly-baby"
     ]
   },
   {
@@ -132,6 +132,8 @@
     "description": "从平面图、照片和场景参考探索建筑重建、空间漫游与可编辑工程。",
     "descriptionEn": "Explore building reconstruction, spatial walkthroughs and author projects based on floor plans, photographs and scene references.",
     "ids": [
+      "hanyuan-beams",
+      "dangyang-crossing",
       "yingxian-section",
       "minamo-house",
       "sjzu-campus",
@@ -141,9 +143,7 @@
       "wuhan-flight",
       "plan-three-flats",
       "openai-solace-garden-house",
-      "realsee-editable-space",
-      "pantoja-astralod3",
-      "routine-kyoto"
+      "realsee-editable-space"
     ]
   },
   {
@@ -153,6 +153,8 @@
     "description": "旋转、隔离和拆分部件；完整录像与公开材料分开标记，不把外观演示当作工程验证。",
     "descriptionEn": "Explore rotating, isolating and separating parts. Full recordings and public materials are labeled separately from engineering verification.",
     "ids": [
+      "real-glass",
+      "babbage-wheels",
       "headset-atlas",
       "paruchh-time-undone",
       "marcel-transforming-car",

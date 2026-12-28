@@ -2884,6 +2884,231 @@
       "observedAt": "2026-12-27",
       "result": "access-challenge",
       "scope": "Browser saw a Vercel access check on this visit. Retained the author demo tested yesterday and the playable local archive."
+    },
+    {
+      "id": "thirteenth-pass",
+      "url": "https://zkrausman.github.io/empire-state-1931/",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已打开飞艇实景，试过按住和松开空格控制绞盘。"
+    },
+    {
+      "id": "monaco-1990",
+      "url": "https://dimi-fal.github.io/monaco-1990/",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已点开回放，驾驶席视角的画面和遥测均有推进。"
+    },
+    {
+      "id": "real-glass",
+      "url": "https://glass-brz83da5.ihor.work",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入光学台，看到镜组剖面和实时照片并列显示。"
+    },
+    {
+      "id": "bronze-echoes",
+      "url": "https://shawnsiao.github.io/yiming-echoes/",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到湖上编钟和可点选的演奏界面。"
+    },
+    {
+      "id": "red-hare",
+      "url": "https://poplx2023-svg.github.io/red-hare/",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已在虎牢关前进入骑行场景，看到初阵目标和马匹。"
+    },
+    {
+      "id": "japan-local",
+      "url": "https://japan.asumacodes.xyz",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到京都街道和换站控件。"
+    },
+    {
+      "id": "opposite-lock",
+      "url": "https://opposite-lock-weld.vercel.app",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入雪地赛道，看到车辆、车辙和跟车视角。"
+    },
+    {
+      "id": "six-hands",
+      "url": "https://hand-movement.petergostev.chatgpt.site",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已打开手部查看器，看到手势、版本选择和三维手模。"
+    },
+    {
+      "id": "rattlejaw",
+      "url": "https://sn3hhaa.github.io/rattlejaw/",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入霓虹街道，看到计时、角色与跳台目标。"
+    },
+    {
+      "id": "sea-six",
+      "url": "https://sea-to-six.reddington11.chatgpt.site/",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已开始游戏，看到海面和第一朵浪。"
+    },
+    {
+      "id": "babbage-wheels",
+      "url": "https://guyentract.com/analytical-engine/",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到齿轮立在蓝图上，页面列出机构分解步骤。"
+    },
+    {
+      "id": "monsoon-rescue",
+      "url": "https://monsoon-rescue-two-skips.amityonline-9548.chatgpt.site/",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已打开任务地图，看到瀑布上方的救援路线和绞车任务。"
+    },
+    {
+      "id": "snack-ring",
+      "url": "https://games.snktcodes.com/nashta-knockout/",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入练习模式的选角界面，能看到对战双方的角色。"
+    },
+    {
+      "id": "steel-crawlers",
+      "url": "https://steel-crawlers.pages.dev/",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入厂区对战，能看到机体、场景和计分。"
+    },
+    {
+      "id": "dogfight-cloud",
+      "url": "https://lazyluigi.github.io/sandur/",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "等候加载后，已看到飞机在云层中飞行的场景。"
+    },
+    {
+      "id": "blue-hour",
+      "url": "https://rezait00.github.io/blue-hour/",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到雨后街巷里的送件员和单键飞行提示。"
+    },
+    {
+      "id": "rainy-shop",
+      "url": "https://aicp.space/s/bedjvh/",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已打开店铺夜景，看到雨量、机位与场景切换控件。"
+    },
+    {
+      "id": "football-22",
+      "url": "https://az9713.github.io/opus-5.6-football-game/",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已开球，看到中圈站位与下方雷达。"
+    },
+    {
+      "id": "hadley-rille",
+      "url": "https://max7.dev/no-air/",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入月面，看到着陆器、影子和行走界面。"
+    },
+    {
+      "id": "garden-flight",
+      "url": "https://www.elcioreuter.com.br/de-flor-em-flor/",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到花田与访花动物选择栏。"
+    },
+    {
+      "id": "nobody-ages",
+      "url": "https://lab.edizegemercan.com/play/nobody/",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到三维人脸、年龄与光照工具，首次加载需要等待。"
+    },
+    {
+      "id": "svj-code",
+      "url": "https://lambo.qwinty.my/",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已等到整车和车身检查工具出现，首次生成耗时较长。"
+    },
+    {
+      "id": "unwatched",
+      "url": "https://jangulo7.github.io/unwatched_ai_game/",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已走过开场，进入第一处巡查区域。"
+    },
+    {
+      "id": "solarpunk-city",
+      "url": "https://shinigami92.github.io/solarpunk-web/",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已等到城市和探索入口出现。首次生成材质可能要等几分钟。"
+    },
+    {
+      "id": "lion-chase",
+      "url": "https://chase.skmail.dev/",
+      "status": 200,
+      "observedAt": "2026-12-28",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到林中动物和开始按钮。需要 WebGPU，首次生成植被可能要等几分钟。"
     }
   ]
 }
