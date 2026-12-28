@@ -1,5 +1,5 @@
 {
-  "observedAt": "2026-12-27",
+  "observedAt": "2026-12-28",
   "officialSources": [
     "https://developers.openai.com/showcase/all",
     "https://developers.openai.com/api/docs/models/gpt-6-astra"
@@ -33170,6 +33170,690 @@
       "newMediaFiles": 14,
       "newMediaBytes": 621563819,
       "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-27"
+    },
+    {
+      "observedAt": "2026-12-28",
+      "timezone": "Asia/Shanghai",
+      "round": "morning",
+      "baselineCommit": "6135372b5d750ea5f1c64f14bf7ae0714a132ab9",
+      "baselineCount": 1482,
+      "resultingCount": 1546,
+      "addedCaseIds": [
+        "thirteenth-pass",
+        "knight-treasure",
+        "monaco-1990",
+        "real-glass",
+        "whales-cross",
+        "bronze-echoes",
+        "red-hare",
+        "japan-local",
+        "opposite-lock",
+        "derniere-mise",
+        "six-hands",
+        "rattlejaw",
+        "sea-six",
+        "babbage-wheels",
+        "storm-hammer",
+        "hanyuan-beams",
+        "mumbai-eve",
+        "mall-slope",
+        "meadow-desk",
+        "monsoon-rescue",
+        "neon-return",
+        "snack-ring",
+        "steel-crawlers",
+        "dogfight-cloud",
+        "blue-hour",
+        "gyeongbok-roofs",
+        "rainy-shop",
+        "astra-harbor",
+        "dangyang-crossing",
+        "english-camera",
+        "six-acts",
+        "football-22",
+        "island-golf",
+        "hadley-rille",
+        "journey-home",
+        "garden-flight",
+        "interlock-cube",
+        "nobody-ages",
+        "avatar-motion",
+        "portrait-anim",
+        "vtuber-test",
+        "lily-test",
+        "bus-mod",
+        "bus-ev",
+        "svj-code",
+        "school-neon",
+        "daisies",
+        "fan-room",
+        "unwatched",
+        "beehive-festival",
+        "breakwater-nine",
+        "floor-thirteen",
+        "cold-start",
+        "after-you",
+        "outside-shot",
+        "el-cap-holds",
+        "mohen-ink",
+        "gundam-steps",
+        "scifi-prop",
+        "breach-ue",
+        "next-life",
+        "cloud-palace",
+        "solarpunk-city",
+        "lion-chase"
+      ],
+      "updatedCaseIds": [],
+      "removedCaseIds": [],
+      "observations": [
+        {
+          "id": "thirteenth-pass",
+          "sourceUrl": "https://github.com/Zkrausman/empire-state-1931/blob/fd58e982d897cdc6e3e188ddf48c41c5b76e6742/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · Three.js · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "knight-treasure",
+          "sourceUrl": "https://github.com/anstapnever/the-knight/blob/b8de67da029c0d208a8b020da97947a5fe12fdfa/README.md",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "Claude Opus 5.6 · Claude Code · Tripo · Three.js",
+          "group": "opus56"
+        },
+        {
+          "id": "monaco-1990",
+          "sourceUrl": "https://github.com/dimi-fal/monaco-1990/blob/c3d2aeb7bc076c79783d2be6acfc08ec6adae37e/README.md",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "GPT-Ada · fal MCP · Blender",
+          "group": "ada"
+        },
+        {
+          "id": "real-glass",
+          "sourceUrl": "https://github.com/iphoter-kolosov/real-glass/blob/e5577e2cfa688c9a124145d3e0e6ccb619d3c198/README.md",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "GPT-6.3 Astra · Claude · WebGL 2",
+          "group": "astra"
+        },
+        {
+          "id": "whales-cross",
+          "sourceUrl": "https://www.bilibili.com/video/BV1mS2Hz3Eg5/",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "GPT-6.3 Astra · Blender · Python · GLSL",
+          "group": "astra"
+        },
+        {
+          "id": "bronze-echoes",
+          "sourceUrl": "https://github.com/ShawnSiao/yiming-echoes/blob/5ebb43fb30e212b330c759bc7c0b4b80645a7f05/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · Codex · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "red-hare",
+          "sourceUrl": "https://github.com/poplx2023-svg/red-hare/blob/273fcee5fdfee513c8c978896add0b80fc20dffc/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · Codex · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "japan-local",
+          "sourceUrl": "https://x.com/AsumaCodes/status/2137303986126594280",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "Claude Opus 5.6",
+          "group": "opus56"
+        },
+        {
+          "id": "opposite-lock",
+          "sourceUrl": "https://github.com/Tanveer-rajpurohit/opposite-lock/blob/50312c75a65a860043291a762832f3b19d9b7468/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "Claude Opus 5.6 · Claude Code · WebGL 2",
+          "group": "opus56"
+        },
+        {
+          "id": "derniere-mise",
+          "sourceUrl": "https://github.com/Benitoow/casino-sonnet-5.6/blob/9c0f3087d6065a05da9c2cf8d58445192c3a0132/README.md",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "Claude Sonnet 5.6 · Godot · Blender",
+          "group": "sonnet56"
+        },
+        {
+          "id": "six-hands",
+          "sourceUrl": "https://github.com/petergpt/astra-hand/blob/7be9becab8ea78a50ce5594f9100606ff50e9790/README.md",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "GPT-6.3 Astra · Codex · C++",
+          "group": "astra"
+        },
+        {
+          "id": "rattlejaw",
+          "sourceUrl": "https://github.com/sn3hhaa/rattlejaw/blob/4bb5559dccd5f6dd00740114452eaa0ea9d11b13/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · Three.js · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "sea-six",
+          "sourceUrl": "https://www.bilibili.com/video/BV1u62Jz6E7U/",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "GPT-6.3 Astra · Godot",
+          "group": "astra"
+        },
+        {
+          "id": "babbage-wheels",
+          "sourceUrl": "https://github.com/Entract/babbage-analytical-engine/blob/aa645845c9730654c5e6f333cb6910595502c1d4/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · Claude Opus 5.6 · Codex",
+          "group": "astra"
+        },
+        {
+          "id": "storm-hammer",
+          "sourceUrl": "https://x.com/shmopixbzn/status/2137320647831269772",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "Claude Opus 5.6 · Blender · Three.js",
+          "group": "opus56"
+        },
+        {
+          "id": "hanyuan-beams",
+          "sourceUrl": "https://www.bilibili.com/video/BV1t42nzMEgU/",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "mumbai-eve",
+          "sourceUrl": "https://x.com/AsumaCodes/status/2137274103598113106",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "GPT-6.3 Astra · Claude Opus 5.6",
+          "group": "astra"
+        },
+        {
+          "id": "mall-slope",
+          "sourceUrl": "https://x.com/teddyaisi/status/2137040887544975505",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "Claude Opus 5.6 · Blender",
+          "group": "opus56"
+        },
+        {
+          "id": "meadow-desk",
+          "sourceUrl": "https://github.com/anubhavcore/floating-desk-blender/blob/ce6b73bba4c361dc3fe1383adae162d77bb3d4ae/README.md",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "Claude Opus 5.6 · Claude Code · Blender",
+          "group": "opus56"
+        },
+        {
+          "id": "monsoon-rescue",
+          "sourceUrl": "https://github.com/arafanh1/monsoon-rescue/blob/c365639620bdfaa4469850c34a116deb758740a8/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "neon-return",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Ya27zMEr2/",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · Three.js · WebGPU",
+          "group": "astra"
+        },
+        {
+          "id": "snack-ring",
+          "sourceUrl": "https://x.com/snktcodes/status/2137209697837134271",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "Claude Opus 5.6 · Three.js",
+          "group": "opus56"
+        },
+        {
+          "id": "steel-crawlers",
+          "sourceUrl": "https://x.com/vib3coded/status/2137193914981372226",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · Three.js · WebGL · GLSL",
+          "group": "astra"
+        },
+        {
+          "id": "dogfight-cloud",
+          "sourceUrl": "https://x.com/theLazyLuigi/status/2136993190041546880",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "Claude Opus 5.6 · Three.js · WebGPU",
+          "group": "opus56"
+        },
+        {
+          "id": "blue-hour",
+          "sourceUrl": "https://github.com/RezAIT00/blue-hour/blob/dbe66545ca2f61c3622a451c05d65bd558ff0177/README.md",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "GPT-6.3 Astra · Claude Opus 5.6 · WebGPU",
+          "group": "astra"
+        },
+        {
+          "id": "gyeongbok-roofs",
+          "sourceUrl": "https://github.com/Rneayan/gyeongbokgung-procedural-3d/blob/f799fe22725b7b0e3be94ad49cdfa4508552c655/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "Claude Opus 5.6 · Blender · Python",
+          "group": "opus56"
+        },
+        {
+          "id": "rainy-shop",
+          "sourceUrl": "https://www.bilibili.com/video/BV1J62nzbEZU/",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "astra-harbor",
+          "sourceUrl": "https://github.com/roryp/astra-harbor/blob/c12602f5448a5074aaf65909f9481fab7557f641/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · Blender · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "dangyang-crossing",
+          "sourceUrl": "https://github.com/poplx2023-svg/three-kingdoms-dangyang/blob/34f67eca1b4ca4c9d5706942fa7d5f28777750ef/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · Three.js · WebGL 2",
+          "group": "astra"
+        },
+        {
+          "id": "english-camera",
+          "sourceUrl": "https://github.com/tjxj/english-camera-3d/blob/53b8f26951f70a274d8d90b7dc98abab55e41560/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "Claude Opus 5.6 · Three.js · Python",
+          "group": "opus56"
+        },
+        {
+          "id": "six-acts",
+          "sourceUrl": "https://github.com/krish-linggo/the-creator/blob/bf2019d1821f49e774ea649d6c06a105242ea420/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · Codex · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "football-22",
+          "sourceUrl": "https://github.com/az9713/opus-5.6-football-game/blob/a478f014dcc4b7674dd28dc24b7c180ed78a7d98/README.md",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "Claude Opus 5.6 · Three.js · Blender",
+          "group": "opus56"
+        },
+        {
+          "id": "island-golf",
+          "sourceUrl": "https://www.bilibili.com/video/BV1cY2jzUE2R/",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "Claude Opus 5.6",
+          "group": "opus56"
+        },
+        {
+          "id": "hadley-rille",
+          "sourceUrl": "https://github.com/max7dev/no-air-workflow/blob/e10c521974eb7fc5cce5f4c453c49bb2b7c5c4e4/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · Codex",
+          "group": "astra"
+        },
+        {
+          "id": "journey-home",
+          "sourceUrl": "https://github.com/JasonSheng122/a-journey-home/blob/f70dd991e087bb06f3baf0c3f224d64679e9a9ef/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · Codex · Metal",
+          "group": "astra"
+        },
+        {
+          "id": "garden-flight",
+          "sourceUrl": "https://github.com/elcioreuter/de-flor-em-flor/blob/41af6bed2123176a7f2afbe17f3e38884c2a3b94/README.md",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "Claude Opus 5.6 · Claude Code · Three.js",
+          "group": "opus56"
+        },
+        {
+          "id": "interlock-cube",
+          "sourceUrl": "https://github.com/davidgontier/interlocking-puzzles/blob/f6db95237c7428bd2ad016a83ea6ad0b851644df/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "Claude Opus 5.6 · 3D 打印",
+          "group": "opus56"
+        },
+        {
+          "id": "nobody-ages",
+          "sourceUrl": "https://github.com/EddizEge/nobody/blob/15add347ddb6d988e261837cb48488cd2575ab1e/README.md",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "Claude Opus 5.6 · Claude Code · WebGPU",
+          "group": "opus56"
+        },
+        {
+          "id": "avatar-motion",
+          "sourceUrl": "https://x.com/hajimetwi3/status/2137132583297392974",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · Codex",
+          "group": "astra"
+        },
+        {
+          "id": "portrait-anim",
+          "sourceUrl": "https://www.bilibili.com/video/BV1L12Ez7EB3/",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · Blender MCP",
+          "group": "astra"
+        },
+        {
+          "id": "vtuber-test",
+          "sourceUrl": "https://www.bilibili.com/video/BV1zF2nzdEfF/",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "lily-test",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Fs2HzbEcN/",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "bus-mod",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Kc27zbENx/",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · Codex · Blender · openOMSI",
+          "group": "astra"
+        },
+        {
+          "id": "bus-ev",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Ag2JzcESW/",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · Codex",
+          "group": "astra"
+        },
+        {
+          "id": "svj-code",
+          "sourceUrl": "https://github.com/Qwinty/aventador-svj-webgpu/blob/30c8a37094d2310cb20eac0a100bbf222f3f49d9/README.md",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "Claude Opus 5.6 · Rust · WGSL",
+          "group": "opus56"
+        },
+        {
+          "id": "school-neon",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Um2HzkEPn/",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "GPT-6.3 Astra · Neon",
+          "group": "astra"
+        },
+        {
+          "id": "daisies",
+          "sourceUrl": "https://www.bilibili.com/video/BV1BZ27zJEyY/",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · Substance Designer · Unreal Engine 5",
+          "group": "astra"
+        },
+        {
+          "id": "fan-room",
+          "sourceUrl": "https://www.bilibili.com/video/BV1vN2EzyESM/",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "unwatched",
+          "sourceUrl": "https://github.com/Jangulo7/unwatched_ai_game/blob/de506afc5f547fd75e33f8daf80d868cb3951a80/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "Claude Opus 5.6 · Three.js",
+          "group": "opus56"
+        },
+        {
+          "id": "beehive-festival",
+          "sourceUrl": "https://github.com/wisepilot071/hit-me-beehive/blob/2959ae60127a792b72e1ef2bf02db8438e164250/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "Claude Opus 5.6 · Claude Code · Three.js",
+          "group": "opus56"
+        },
+        {
+          "id": "breakwater-nine",
+          "sourceUrl": "https://github.com/siavash-m/breakwater-nine/blob/adbd88390a3cab1c04193761911e0cf9884b87b3/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "Claude Opus 5.6 · Claude Code · Three.js",
+          "group": "opus56"
+        },
+        {
+          "id": "floor-thirteen",
+          "sourceUrl": "https://github.com/adityajoshibeast-pixel/The-13th-floor/blob/f63a75b02ad7d52c4819008cdfd7e8da61473b61/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "Claude Opus 5.6 · Three.js · TypeScript",
+          "group": "opus56"
+        },
+        {
+          "id": "cold-start",
+          "sourceUrl": "https://github.com/Dieg0raf/cold-start/blob/9db343c602b40b510172c4ee8cba91318621aefe/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "Claude Opus 5.6 · Claude Code · Blender",
+          "group": "opus56"
+        },
+        {
+          "id": "after-you",
+          "sourceUrl": "https://github.com/Dieg0raf/after-you/blob/aa0c234e5d98bcfd2151fb0b43e474082b276e51/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "Claude Opus 5.6 · Claude Code · Blender",
+          "group": "opus56"
+        },
+        {
+          "id": "outside-shot",
+          "sourceUrl": "https://x.com/kargayasor/status/2136951472415768607",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "Claude Opus 5.6 · 光线追踪",
+          "group": "opus56"
+        },
+        {
+          "id": "el-cap-holds",
+          "sourceUrl": "https://x.com/jakeackerm/status/2136961791557001621",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "Claude Opus 5.6",
+          "group": "opus56"
+        },
+        {
+          "id": "mohen-ink",
+          "sourceUrl": "https://github.com/kasuganoharuga/Mohen/blob/13f09341d22a40816fc1d1a42ecb839fa75076e1/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · MiniMax-M4 · Godot",
+          "group": "astra"
+        },
+        {
+          "id": "gundam-steps",
+          "sourceUrl": "https://www.bilibili.com/video/BV1jB25ziEL9/",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "Claude Opus 5.6 · Python · Blender",
+          "group": "opus56"
+        },
+        {
+          "id": "scifi-prop",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Xb2LzaEi8/",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · Rust",
+          "group": "astra"
+        },
+        {
+          "id": "breach-ue",
+          "sourceUrl": "https://www.bilibili.com/video/BV1uf2EzBEMq/",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra · Unreal Engine 5",
+          "group": "astra"
+        },
+        {
+          "id": "next-life",
+          "sourceUrl": "https://www.bilibili.com/video/BV1cd27zQEgA/",
+          "sourceDate": "2026-12-28",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "cloud-palace",
+          "sourceUrl": "https://www.bilibili.com/video/BV1N92GzmEfn/",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "solarpunk-city",
+          "sourceUrl": "https://github.com/Shinigami92/solarpunk-web/blob/d1f2cfc3ad15f7875f1d7c2be7be5fbe4305d888/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "Claude Opus 5.6 · WebGPU",
+          "group": "opus56"
+        },
+        {
+          "id": "lion-chase",
+          "sourceUrl": "https://github.com/skmail/chase/blob/831057a4b65caa8962b13de3362a9512e9ab763e/README.md",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "Claude Opus 5.6 · Claude Code · WebGPU",
+          "group": "opus56"
+        }
+      ],
+      "queries": [
+        "\"Opus 5.6\" \"Blender\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Sonnet 5.6\" \"Three.js\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Opus 5.6\" \"Three.js\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Sonnet 5.6\" \"Blender\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Claude Opus 5.6\" \"3D\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Sonnet 5.6\" \"3D\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"GPT-6.3\" \"Three.js\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"GPT-6.3\" \"Blender\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Astra\" \"3D\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"GPT-Ada\" \"3d\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"GPT-6.3\" \"3D\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Astra Worlds\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Opus 5.6\" \"Racing\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Fable 5.2\" \"3D\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"GPT-Image-2.6\" \"GIF\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Opus 5.6\" \"3D\" \"Game\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"opus-5-6\" \"WebGL\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Sonnet 5.6\" game \"WebGL\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"GPT-6.3\" 游戏 in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Opus 5.6\" 游戏 in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"GPT-Ada\" \"Blender\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"GPT-Ada\" \"game\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"GPT-6.3\" game in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Opus 5.6\" \"Unreal\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Astra\" \"Godot\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Sonnet 5.6\" game in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"GPT-Ada\" animation in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"GPT-6.3\" \"WebGL\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Astra 6.3\" \"游戏\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Opus 5.6\" \"WebGPU\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"GPT-Ada\" \"Three.js\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Astra\" \"WebGPU\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"GPT-6.3\" \"Unreal\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Opus 5.6\" \"Godot\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"GPT-6.3\" \"3D打印\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Opus 5.6\" CAD in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Opus 5.6\" \"simulation\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Astra\" \"CAD\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Opus 5.6\" threejs in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Opus 5.6\" \"Unity\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Astra\" threejs in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"GPT-6.3\" \"3D model\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Claude\" \"5.6\" voxel in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Astra 6.3\" 建模 in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Opus 5.6\" \"shaders\" in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"GPT-6.3\" shader in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Opus 5.6\" Godot in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Opus 5.6\" physics in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"GPT-6.3\" 建模 in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Astra\" WebGPU in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Opus 5.6\" WebGPU in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "\"Astra\" voxel in:readme created:>=2026-12-27T00:00:00Z fork:false",
+        "Opus 5.6 3D",
+        "Astra 6.3 Blender",
+        "Astra 6.3 3D 游戏",
+        "GPT-Ada animation"
+      ],
+      "discoverySources": [
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.3+Astra&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-Ada&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.3+Blender&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+6.3+%E6%B8%B8%E6%88%8F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3%E5%BB%BA%E6%A8%A1&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Opus5.6+blender&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=sonnet5.6+%E6%B8%B8%E6%88%8F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=gpt6.3+%E4%BA%A4%E4%BA%92&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.3+3D&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3+Astra+%E5%BB%BA%E7%AD%91&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra6.3+%E5%A4%8D%E5%88%BB&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=opus+5.6+%E5%BB%BA%E6%A8%A1&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+6.3+%E6%A8%A1%E6%8B%9F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3astra+3D%E6%B8%B8%E6%88%8F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3astra+%E8%A7%92%E8%89%B2&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3astra+WebGL&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.3+%E6%A8%A1%E6%8B%9F%E5%99%A8&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3astra+%E8%BF%98%E5%8E%9F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra6.3+%E7%89%A9%E7%90%86&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+6.3+UE5&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+6.3+3D&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Opus+5.6+%E7%BA%AF%E4%BB%A3%E7%A0%81&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Gpt6.3%E6%B8%B8%E6%88%8F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+6.3+%E5%BB%BA%E6%A8%A1&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-Ada+%E6%B8%B8%E6%88%8F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=opus5.6+threejs&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=opus5.6+%E5%8A%A8%E7%94%BB&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Opus+5.6+ue&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Opus+5.6+%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Opus+5.6+3D%E5%8A%A8%E7%94%BB&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.3+3d&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Claude+Opus+5.6+3d+%E6%B8%B8%E6%88%8F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.3+3D%E5%8A%A8%E7%94%BB&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Claude+5.6+%E7%BD%91%E9%A1%B5%E6%B8%B8%E6%88%8F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+6.3+UE&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+6.3+Houdini&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Opus+5.6+GTA&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.3+ThreeJS&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-6.3%E5%8A%A8%E7%94%BB&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+6.3+Blender&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT+6.3+%E4%BA%A4%E4%BA%923d&order=pubdate&page=1",
+        "https://github.com/Zkrausman/empire-state-1931",
+        "https://github.com/anstapnever/the-knight",
+        "https://github.com/dimi-fal/monaco-1990",
+        "https://github.com/iphoter-kolosov/real-glass",
+        "https://github.com/ShawnSiao/yiming-echoes",
+        "https://github.com/poplx2023-svg/red-hare",
+        "https://github.com/Tanveer-rajpurohit/opposite-lock",
+        "https://github.com/Benitoow/casino-sonnet-5.6",
+        "https://github.com/petergpt/astra-hand",
+        "https://github.com/sn3hhaa/rattlejaw",
+        "https://github.com/Entract/babbage-analytical-engine",
+        "https://github.com/anubhavcore/floating-desk-blender",
+        "https://github.com/arafanh1/monsoon-rescue",
+        "https://github.com/LazyLuigi/sandur",
+        "https://github.com/RezAIT00/blue-hour",
+        "https://github.com/Rneayan/gyeongbokgung-procedural-3d",
+        "https://github.com/roryp/astra-harbor",
+        "https://github.com/poplx2023-svg/three-kingdoms-dangyang",
+        "https://github.com/tjxj/english-camera-3d",
+        "https://github.com/krish-linggo/the-creator",
+        "https://github.com/az9713/opus-5.6-football-game",
+        "https://github.com/max7dev/no-air-workflow",
+        "https://github.com/JasonSheng122/a-journey-home",
+        "https://github.com/elcioreuter/de-flor-em-flor",
+        "https://github.com/davidgontier/interlocking-puzzles",
+        "https://github.com/EddizEge/nobody",
+        "https://github.com/Qwinty/aventador-svj-webgpu",
+        "https://github.com/Jangulo7/unwatched_ai_game",
+        "https://github.com/wisepilot071/hit-me-beehive",
+        "https://github.com/siavash-m/breakwater-nine",
+        "https://github.com/adityajoshibeast-pixel/The-13th-floor",
+        "https://github.com/Dieg0raf/cold-start",
+        "https://github.com/Dieg0raf/after-you",
+        "https://github.com/kasuganoharuga/Mohen",
+        "https://github.com/Shinigami92/solarpunk-web",
+        "https://github.com/skmail/chase",
+        "https://x.com/AsumaCodes/status/2137303986126594280",
+        "https://x.com/shmopixbzn/status/2137320647831269772",
+        "https://x.com/AsumaCodes/status/2137274103598113106",
+        "https://x.com/teddyaisi/status/2137040887544975505",
+        "https://x.com/snktcodes/status/2137209697837134271",
+        "https://x.com/vib3coded/status/2137193914981372226",
+        "https://x.com/theLazyLuigi/status/2136993190041546880",
+        "https://x.com/hajimetwi3/status/2137132583297392974",
+        "https://x.com/kargayasor/status/2136951472415768607",
+        "https://x.com/jakeackerm/status/2136961791557001621"
+      ],
+      "notes": [
+        "No pending issue submissions at the start of the refresh. Reviewed 52 GitHub searches and checked author posts and project files before inclusion. Dates use Asia/Shanghai and repository creation for GitHub entries.",
+        "Added 35 GitHub projects, 19 Bilibili works and 10 X recordings. Cross-linked the Sandur repository, checked primary X replies for playable links and prompts, and kept the comparison at Marine Drive as a single entry.",
+        "Kept the original prompts, edited selections and retrospective project guides separate. Source attribution for the Ocean Terminus remake applied to a different project, so it was excluded.",
+        "Some public X profiles and Bilibili searches were unavailable. Searches of Reddit, Douyin, Xiaohongshu and GIF sources yielded no verified new entries in this pass. Only link interactive pages where a scene or replay rendered in Chrome."
+      ],
+      "completeSourceClips": 10,
+      "newGifWorks": 0,
+      "newMediaFiles": 20,
+      "newMediaBytes": 368303719,
+      "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-28"
     }
   ]
 }

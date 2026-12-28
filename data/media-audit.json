@@ -140684,6 +140684,2354 @@
         }
       ],
       "scope": "Decoded 7 full X recordings in both variants and checked all 14 released MP4s by SHA-256. Started 28 Bilibili players, played six author-hosted clips to the end and reviewed 35 stills, 30 project previews and the credited cover for issue 62."
+    },
+    {
+      "checkedAt": "2026-12-28",
+      "round": "morning",
+      "addedCaseIds": [
+        "thirteenth-pass",
+        "knight-treasure",
+        "monaco-1990",
+        "real-glass",
+        "whales-cross",
+        "bronze-echoes",
+        "red-hare",
+        "japan-local",
+        "opposite-lock",
+        "derniere-mise",
+        "six-hands",
+        "rattlejaw",
+        "sea-six",
+        "babbage-wheels",
+        "storm-hammer",
+        "hanyuan-beams",
+        "mumbai-eve",
+        "mall-slope",
+        "meadow-desk",
+        "monsoon-rescue",
+        "neon-return",
+        "snack-ring",
+        "steel-crawlers",
+        "dogfight-cloud",
+        "blue-hour",
+        "gyeongbok-roofs",
+        "rainy-shop",
+        "astra-harbor",
+        "dangyang-crossing",
+        "english-camera",
+        "six-acts",
+        "football-22",
+        "island-golf",
+        "hadley-rille",
+        "journey-home",
+        "garden-flight",
+        "interlock-cube",
+        "nobody-ages",
+        "avatar-motion",
+        "portrait-anim",
+        "vtuber-test",
+        "lily-test",
+        "bus-mod",
+        "bus-ev",
+        "svj-code",
+        "school-neon",
+        "daisies",
+        "fan-room",
+        "unwatched",
+        "beehive-festival",
+        "breakwater-nine",
+        "floor-thirteen",
+        "cold-start",
+        "after-you",
+        "outside-shot",
+        "el-cap-holds",
+        "mohen-ink",
+        "gundam-steps",
+        "scifi-prop",
+        "breach-ue",
+        "next-life",
+        "cloud-palace",
+        "solarpunk-city",
+        "lion-chase"
+      ],
+      "updatedCaseIds": [],
+      "previews": [
+        {
+          "url": "https://raw.githubusercontent.com/Zkrausman/empire-state-1931/fd58e982d897cdc6e3e188ddf48c41c5b76e6742/assets/poster-dd127c6d2bd0dcf4.webp",
+          "bytes": 100002,
+          "sha256": "dd127c6d2bd0dcf445cb646519a34efaff691fbfb927e32d038aa3404168d745",
+          "httpStatus": 200,
+          "contentType": "image/webp",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "WEBP",
+          "caseId": "thirteenth-pass",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/anstapnever/the-knight/b8de67da029c0d208a8b020da97947a5fe12fdfa/docs/stills/reveal.jpg",
+          "bytes": 147775,
+          "sha256": "85a6a1dbb4d62bea067d8f22cd6c3b6272b08723943f6eef267b53c257ae4aa4",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "caseId": "knight-treasure",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/dimi-fal/monaco-1990/c3d2aeb7bc076c79783d2be6acfc08ec6adae37e/docs/media/Chase.jpg",
+          "bytes": 30894,
+          "sha256": "8a17dbc659aec097fc912e6db7107d7d7fc3e9c71a0d4f93585852e040425b3d",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            480,
+            270
+          ],
+          "format": "JPEG",
+          "caseId": "monaco-1990",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/iphoter-kolosov/real-glass/e5577e2cfa688c9a124145d3e0e6ccb619d3c198/public/instrument.webp",
+          "bytes": 45176,
+          "sha256": "c595c092615aa49dc694be85a6d730159a3b65419ef5844517216c5cb2ef1bcb",
+          "httpStatus": 200,
+          "contentType": "image/webp",
+          "dimensions": [
+            780,
+            549
+          ],
+          "format": "WEBP",
+          "caseId": "real-glass",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "whales-cross",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "whales-cross-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1mS2Hz3Eg5/",
+          "timestampSeconds": 29.7,
+          "archiveOrdinal": 1,
+          "bytes": 47004,
+          "sha256": "12b33b546e686452db9a8802fe0fc014ea6d7415e45a5fe237e683fd87f522b4",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439466,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/whales-cross-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ShawnSiao/yiming-echoes/5ebb43fb30e212b330c759bc7c0b4b80645a7f05/public/echoes.jpg",
+          "bytes": 405514,
+          "sha256": "b833c262fd992c555f7c95773881b2fe9200e70bc5dd302bd33e89cacbd59ee0",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "format": "JPEG",
+          "caseId": "bronze-echoes",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/poplx2023-svg/red-hare/273fcee5fdfee513c8c978896add0b80fc20dffc/docs/river.jpg",
+          "bytes": 897728,
+          "sha256": "ca68f221931b823f733fb34ed7407ccd5805e48a8aee079a565022ac3ad01909",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            2241,
+            1400
+          ],
+          "format": "JPEG",
+          "caseId": "red-hare",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "japan-local",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "japan-local-preview.jpg",
+          "sourceUrl": "https://x.com/AsumaCodes/status/2137303986126594280",
+          "timestampSeconds": 21.87,
+          "archiveOrdinal": 1,
+          "bytes": 279158,
+          "sha256": "142385beb066cd4027663ade2f1154ab752a09bbbe0169b76abb0df434a433e7",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955438922,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/japan-local-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Tanveer-rajpurohit/opposite-lock/50312c75a65a860043291a762832f3b19d9b7468/docs/rainwood.jpg",
+          "bytes": 281896,
+          "sha256": "24889f82ddd829fdeb13f06e7fbb4b396863d134e3017d241ec3dcdec4c43047",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "format": "JPEG",
+          "caseId": "opposite-lock",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Benitoow/casino-sonnet-5.6/9c0f3087d6065a05da9c2cf8d58445192c3a0132/images/bar.jpg",
+          "bytes": 198750,
+          "sha256": "d1fde98e4fe0ba37160444bcd0c91a78f24ebd2d81d5d286246ff52bbf9099a1",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1600,
+            1000
+          ],
+          "format": "JPEG",
+          "caseId": "derniere-mise",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/petergpt/astra-hand/7be9becab8ea78a50ce5594f9100606ff50e9790/examples/open-hands.jpg",
+          "bytes": 201893,
+          "sha256": "d8f9b09941156c885b5417f8e5b960827b4815485d102c849bf5e65975fb8f3a",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            2304,
+            1080
+          ],
+          "format": "JPEG",
+          "caseId": "six-hands",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sn3hhaa/rattlejaw/4bb5559dccd5f6dd00740114452eaa0ea9d11b13/docs/media/models/street-colour.jpg",
+          "bytes": 429441,
+          "sha256": "a488c41a978c3b513a6fd41600e3d072b27468468367c3f03b7b860463c10910",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1575,
+            886
+          ],
+          "format": "JPEG",
+          "caseId": "rattlejaw",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "sea-six",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "sea-six-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1u62Jz6E7U/",
+          "timestampSeconds": 79,
+          "archiveOrdinal": 1,
+          "bytes": 67480,
+          "sha256": "9429f21ac39c28fa2dfff1778b567adae44d2cf709a1f4e274d9b681b8818df0",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439302,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/sea-six-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Entract/babbage-analytical-engine/aa645845c9730654c5e6f333cb6910595502c1d4/site/pictures/still.jpg",
+          "bytes": 214683,
+          "sha256": "f3ed6f33b751dc4746ce12acb9fa4987f3686e904303e921398cf26b7bc57f5e",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1582,
+            1000
+          ],
+          "format": "JPEG",
+          "caseId": "babbage-wheels",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "storm-hammer",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "storm-hammer-preview.jpg",
+          "sourceUrl": "https://x.com/shmopixbzn/status/2137320647831269772",
+          "timestampSeconds": 6.08,
+          "archiveOrdinal": 1,
+          "bytes": 287359,
+          "sha256": "1e537a944983e83de3fa8eb11741b676ffbbd982e436609ef490762216ca7ff5",
+          "dimensions": [
+            1600,
+            1080
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955438876,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/storm-hammer-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "hanyuan-beams",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "hanyuan-beams-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1t42nzMEgU/",
+          "timestampSeconds": 34.7,
+          "archiveOrdinal": 1,
+          "bytes": 52954,
+          "sha256": "2067025bfc7dd8a61c16d4672b36c4748c36fdb0a202db01be25acc4c7cbc30c",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439377,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/hanyuan-beams-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "mumbai-eve",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "mumbai-eve-preview.jpg",
+          "sourceUrl": "https://x.com/AsumaCodes/status/2137274103598113106",
+          "timestampSeconds": 22.75,
+          "archiveOrdinal": 1,
+          "bytes": 563282,
+          "sha256": "36ad903943183ef391c33ca25bd7f609addad8e5bae1fcc1e7a39b2622bb99f4",
+          "dimensions": [
+            1600,
+            2000
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955438702,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/mumbai-eve-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "mall-slope",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "mall-slope-preview.jpg",
+          "sourceUrl": "https://x.com/teddyaisi/status/2137040887544975505",
+          "timestampSeconds": 24.255,
+          "archiveOrdinal": 1,
+          "bytes": 182351,
+          "sha256": "5072e5e0f3a7c810302f5457861a029182c471d87568b91422b29829370ddb58",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439008,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/mall-slope-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/anubhavcore/floating-desk-blender/ce6b73bba4c361dc3fe1383adae162d77bb3d4ae/media/still.jpg",
+          "bytes": 508439,
+          "sha256": "7013002a312a8a25c6859e0e32a96abd9470d04efae3eed0c143107645713ba0",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "JPEG",
+          "caseId": "meadow-desk",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/arafanh1/monsoon-rescue/c365639620bdfaa4469850c34a116deb758740a8/media/cover.jpg",
+          "bytes": 186051,
+          "sha256": "d5785e8a31f236877045ceaff96a951778682c2bb66249634ab3e8a86f387607",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1440,
+            810
+          ],
+          "format": "JPEG",
+          "caseId": "monsoon-rescue",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "neon-return",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "neon-return-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Ya27zMEr2/",
+          "timestampSeconds": 48.4,
+          "archiveOrdinal": 1,
+          "bytes": 103124,
+          "sha256": "95c880390426b22cddc077377b3cb9dd1b8abfbcfbc9d83669c9145562cc5088",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439113,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/neon-return-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "snack-ring",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "snack-ring-preview.jpg",
+          "sourceUrl": "https://x.com/snktcodes/status/2137209697837134271",
+          "timestampSeconds": 6.832,
+          "archiveOrdinal": 1,
+          "bytes": 213722,
+          "sha256": "449ca7a343b2b67b5fbe5b29f395f0ce13d42db88ec1c96fb8ed22231725c28a",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955438989,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/snack-ring-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "steel-crawlers",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "steel-crawlers-preview.jpg",
+          "sourceUrl": "https://x.com/vib3coded/status/2137193914981372226",
+          "timestampSeconds": 1.92,
+          "archiveOrdinal": 1,
+          "bytes": 380557,
+          "sha256": "9ffbe9a2cfc05520fca9daa733a6c5e3af1ea29284901b3e19059172ce07427d",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955438911,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/steel-crawlers-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "dogfight-cloud",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "dogfight-cloud-preview.jpg",
+          "sourceUrl": "https://x.com/theLazyLuigi/status/2136993190041546880",
+          "timestampSeconds": 64.8,
+          "archiveOrdinal": 1,
+          "bytes": 78459,
+          "sha256": "45f3becf186ecb9044510a936a9e217483009ee1fbd20eba6be9496dcef2f1e1",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439159,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/dogfight-cloud-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/RezAIT00/blue-hour/dbe66545ca2f61c3622a451c05d65bd558ff0177/docs/cover.jpg",
+          "bytes": 220678,
+          "sha256": "725084541947a8ccf574c5b6b574c2648438574179407f1ba65e395c6bf9033e",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "format": "JPEG",
+          "caseId": "blue-hour",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Rneayan/gyeongbokgung-procedural-3d/f799fe22725b7b0e3be94ad49cdfa4508552c655/media/v50-shot-board.jpg",
+          "bytes": 2369388,
+          "sha256": "efbc99ea83162efb0b89066c65588b43d98e93a6d3074dd6cd14df1f740cc59b",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            3200,
+            2680
+          ],
+          "format": "JPEG",
+          "caseId": "gyeongbok-roofs",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "rainy-shop",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "rainy-shop-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1J62nzbEZU/",
+          "timestampSeconds": 8.5,
+          "archiveOrdinal": 1,
+          "bytes": 80669,
+          "sha256": "4dc4c66a436f2bf589472f4ef8892794d046b439e31afa959c55cc8c595d72a2",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439127,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/rainy-shop-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/roryp/astra-harbor/c12602f5448a5074aaf65909f9481fab7557f641/renders/hero_harbor.png",
+          "bytes": 1615858,
+          "sha256": "7c7d9c30e30b71df5166b1293f15a4c40577aec82a39eff93d3d5f921f5ac1a9",
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "format": "PNG",
+          "caseId": "astra-harbor",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/poplx2023-svg/three-kingdoms-dangyang/34f67eca1b4ca4c9d5706942fa7d5f28777750ef/docs/images/ride.jpg",
+          "bytes": 486396,
+          "sha256": "a43eb3ee9d3e11a9e04924caaae9b95549ace4345a7380ca531f5f6481a19d33",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "caseId": "dangyang-crossing",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/tjxj/english-camera-3d/53b8f26951f70a274d8d90b7dc98abab55e41560/preview/ep2-%E5%AF%B9%E7%84%A6.jpg",
+          "bytes": 68135,
+          "sha256": "bf9106ba9af69f961c93d5578eea4bcfc499b7f436cc0249610c7899879ee374",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "JPEG",
+          "caseId": "english-camera",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/krish-linggo/the-creator/bf2019d1821f49e774ea649d6c06a105242ea420/docs/images/six-acts.jpg",
+          "bytes": 593036,
+          "sha256": "537c6c44d91d1687e06d389067245216945ffb73c2f6241843c35db0617e4c93",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1320,
+            1484
+          ],
+          "format": "JPEG",
+          "caseId": "six-acts",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/az9713/opus-5.6-football-game/a478f014dcc4b7674dd28dc24b7c180ed78a7d98/shot-play.jpg",
+          "bytes": 164433,
+          "sha256": "256a72bf4d82e9a913438a1287d26cfe9356912780d3fcc6ac695e1273dc72d7",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1400,
+            665
+          ],
+          "format": "JPEG",
+          "caseId": "football-22",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "island-golf",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "island-golf-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1cY2jzUE2R/",
+          "timestampSeconds": 9.5,
+          "archiveOrdinal": 1,
+          "bytes": 51273,
+          "sha256": "57f7c72de222b45e6de774036d2f7c63112029d862d8afc4cc45569edd8b53ed",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439391,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/island-golf-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/max7dev/no-air-workflow/e10c521974eb7fc5cce5f4c453c49bb2b7c5c4e4/frames/leap.jpg",
+          "bytes": 177836,
+          "sha256": "cded774a2de91b447ae1b83b4f3bd5e38c1e1e97b7d21d68ec094aea238e9d67",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "JPEG",
+          "caseId": "hadley-rille",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/JasonSheng122/a-journey-home/f70dd991e087bb06f3baf0c3f224d64679e9a9ef/docs/stills/183-Earthrise.jpg",
+          "bytes": 408161,
+          "sha256": "7a247311bbdb9a2e8b50ce9cc64868c70b3b1a0076f0e6b10c7a598a88941e6f",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            3840,
+            1600
+          ],
+          "format": "JPEG",
+          "caseId": "journey-home",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/elcioreuter/de-flor-em-flor/41af6bed2123176a7f2afbe17f3e38884c2a3b94/docs/media/prompt-test.jpg",
+          "bytes": 181106,
+          "sha256": "aad887d420541682d4f200ad8f482f9e06dc44c48268eda481761381c464e807",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1200,
+            676
+          ],
+          "format": "JPEG",
+          "caseId": "garden-flight",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/davidgontier/interlocking-puzzles/f6db95237c7428bd2ad016a83ea6ad0b851644df/puzzles/01-printable/cube.png",
+          "bytes": 27494,
+          "sha256": "88ef91db1e3440783043a9021c5a218dae89ab8654808959b209e799b74ba3f0",
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "dimensions": [
+            230,
+            246
+          ],
+          "format": "PNG",
+          "caseId": "interlock-cube",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/EddizEge/nobody/15add347ddb6d988e261837cb48488cd2575ab1e/docs/ages.jpg",
+          "bytes": 161118,
+          "sha256": "4257377dded575826c4880f9c2e8bf486f312264bc01d7e149208ca881d5e6e6",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1600,
+            840
+          ],
+          "format": "JPEG",
+          "caseId": "nobody-ages",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "avatar-motion",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "avatar-motion-preview.jpg",
+          "sourceUrl": "https://x.com/hajimetwi3/status/2137132583297392974",
+          "timestampSeconds": 36.081,
+          "archiveOrdinal": 1,
+          "bytes": 134356,
+          "sha256": "fae398a6fa0ccf74c2d6fde295ec9abcf5b066ea834aca9485d3d3ff58ff9b28",
+          "dimensions": [
+            1600,
+            1612
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439053,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/avatar-motion-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "portrait-anim",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "portrait-anim-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1L12Ez7EB3/",
+          "timestampSeconds": 698,
+          "archiveOrdinal": 1,
+          "bytes": 24623,
+          "sha256": "9aed8d23bf5b46247844ffa311c8af9578408522932869d2525a3a2522516956",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439486,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/portrait-anim-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "vtuber-test",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "vtuber-test-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1zF2nzdEfF/",
+          "timestampSeconds": 63.2,
+          "archiveOrdinal": 1,
+          "bytes": 71750,
+          "sha256": "51cfc5476f189d25264ed27eb7c481c28e50b0a54ee7b34c949a4b89b41f84c3",
+          "dimensions": [
+            360,
+            640
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439244,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/vtuber-test-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "lily-test",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "lily-test-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Fs2HzbEcN/",
+          "timestampSeconds": 19.6,
+          "archiveOrdinal": 1,
+          "bytes": 45422,
+          "sha256": "c938c61028a2efc9dc6c84736aad6ae157ccb480d5769ef26bcae044c6280802",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439477,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/lily-test-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bus-mod",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bus-mod-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Kc27zbENx/",
+          "timestampSeconds": 21.1,
+          "archiveOrdinal": 1,
+          "bytes": 48726,
+          "sha256": "ab6252e81781a046acf1ce4b1483cba9608736b38f0e8cc661926f8419f1a277",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439410,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/bus-mod-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "bus-ev",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "bus-ev-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Ag2JzcESW/",
+          "timestampSeconds": 52.9,
+          "archiveOrdinal": 1,
+          "bytes": 73671,
+          "sha256": "ccb3032826e52fc017d227f789d08da78b8321c25a525f3f863ef75688374b52",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439231,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/bus-ev-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Qwinty/aventador-svj-webgpu/30c8a37094d2310cb20eac0a100bbf222f3f49d9/web/public/og-preview.jpg",
+          "bytes": 82067,
+          "sha256": "699f0da0491cfab8cd1dc0970b4207cd6680cdaed6382d323c3f97be660e1428",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1200,
+            630
+          ],
+          "format": "JPEG",
+          "caseId": "svj-code",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "school-neon",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "school-neon-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Um2HzkEPn/",
+          "timestampSeconds": 40.9,
+          "archiveOrdinal": 1,
+          "bytes": 79721,
+          "sha256": "00344c792b2dcb12ab6dabcc1726d13ecfdfa91fed429c21881580e2a87c1188",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439121,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/school-neon-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "daisies",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "daisies-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1BZ27zJEyY/",
+          "timestampSeconds": 637.6,
+          "archiveOrdinal": 1,
+          "bytes": 74577,
+          "sha256": "2a47a5fdc48d3e0105a6a3e8341e85d8b83b0e16033c0ab9a5384ae68f070c44",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439227,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/daisies-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "fan-room",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "fan-room-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1vN2EzyESM/",
+          "timestampSeconds": 41.2,
+          "archiveOrdinal": 1,
+          "bytes": 52583,
+          "sha256": "d8e73ea2934e79e7b759b82e6bf511dd59b9ae15853acfd7f02790337c3706f7",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439390,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/fan-room-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Jangulo7/unwatched_ai_game/de506afc5f547fd75e33f8daf80d868cb3951a80/docs/runner.jpg",
+          "bytes": 168976,
+          "sha256": "87ef2515dd093202b560f734454dfd43e2c76c5a16ddc5c8c87cbeee4c525109",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1120,
+            630
+          ],
+          "format": "JPEG",
+          "caseId": "unwatched",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/wisepilot071/hit-me-beehive/2959ae60127a792b72e1ef2bf02db8438e164250/docs/screenshots/2-night-market.jpg",
+          "bytes": 147989,
+          "sha256": "354d8c868abf77c2fdf2e1cd5ee57be4884c3167dfeee005d9f9ee52ccad236f",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "caseId": "beehive-festival",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/siavash-m/breakwater-nine/adbd88390a3cab1c04193761911e0cf9884b87b3/public/share.jpg",
+          "bytes": 94810,
+          "sha256": "968f6344b544672e5c382ce6182c4351ba54973765b3d6246d298bf687e68e38",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1200,
+            630
+          ],
+          "format": "JPEG",
+          "caseId": "breakwater-nine",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/adityajoshibeast-pixel/The-13th-floor/f63a75b02ad7d52c4819008cdfd7e8da61473b61/docs/screens/apartment.jpg",
+          "bytes": 118419,
+          "sha256": "40eef47bc7322c500e125a1dcf939e26c435fd98f7bcb25b5938dc97cabb296e",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "caseId": "floor-thirteen",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Dieg0raf/cold-start/9db343c602b40b510172c4ee8cba91318621aefe/poster.png",
+          "bytes": 1536342,
+          "sha256": "e1fc7f71978dade24563cfd39fb62e4cb647429657bac8ea12420023b54d5d21",
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "dimensions": [
+            1920,
+            804
+          ],
+          "format": "PNG",
+          "caseId": "cold-start",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Dieg0raf/after-you/aa0c234e5d98bcfd2151fb0b43e474082b276e51/poster.png",
+          "bytes": 1717054,
+          "sha256": "29c941dd400073c7dc89aedf3e7bfc63c88889cb08960a79bd00df9b75aa4a90",
+          "httpStatus": 200,
+          "contentType": "image/png",
+          "dimensions": [
+            1920,
+            804
+          ],
+          "format": "PNG",
+          "caseId": "after-you",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "outside-shot",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "outside-shot-preview.jpg",
+          "sourceUrl": "https://x.com/kargayasor/status/2136951472415768607",
+          "timestampSeconds": 31.57,
+          "archiveOrdinal": 1,
+          "bytes": 177742,
+          "sha256": "ac46c612ce0bd3f320af7db1ea6c112fa098c51f8ed1ca8d1d6ef7bd272b2aeb",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439018,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/outside-shot-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "el-cap-holds",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "el-cap-holds-preview.jpg",
+          "sourceUrl": "https://x.com/jakeackerm/status/2136961791557001621",
+          "timestampSeconds": 9.12,
+          "archiveOrdinal": 1,
+          "bytes": 434668,
+          "sha256": "9a7104cae65da3556503ba54299441dfca0210d968d6597a13d693989ecb5a21",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955438724,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/el-cap-holds-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kasuganoharuga/Mohen/13f09341d22a40816fc1d1a42ecb839fa75076e1/docs/screens/dragon.jpg",
+          "bytes": 274367,
+          "sha256": "2c36fb86160679f991d8c48db3a4fd697c8408e222de4a86e4a580e600038a32",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "format": "JPEG",
+          "caseId": "mohen-ink",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "gundam-steps",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "gundam-steps-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1jB25ziEL9/",
+          "timestampSeconds": 605.6,
+          "archiveOrdinal": 1,
+          "bytes": 32762,
+          "sha256": "597021a36ffbc9c3b4f38548ea74bda1bcf4c5208fd427a6a1be005c0dfcce30",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439479,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/gundam-steps-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "scifi-prop",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "scifi-prop-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Xb2LzaEi8/",
+          "timestampSeconds": 11.2,
+          "archiveOrdinal": 1,
+          "bytes": 67935,
+          "sha256": "46e14a5f47c565dfd6aa9ca70f0019930f249f2e8184f1392a89d3ce433e06a9",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439248,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/scifi-prop-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "breach-ue",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "breach-ue-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1uf2EzBEMq/",
+          "timestampSeconds": 21.7,
+          "archiveOrdinal": 1,
+          "bytes": 59912,
+          "sha256": "be80be82d8e4369ee059667d1da532555b22ef9b3e55d4278f62d00146b8624c",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439324,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/breach-ue-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "next-life",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "next-life-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1cd27zQEgA/",
+          "timestampSeconds": 275.5,
+          "archiveOrdinal": 1,
+          "bytes": 56761,
+          "sha256": "55c85af2e78a221fa14b586d32779c3a78996ad47a8078a937af1b567d00110d",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439328,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/next-life-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "cloud-palace",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "cloud-palace-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1N92GzmEfn/",
+          "timestampSeconds": 97.4,
+          "archiveOrdinal": 1,
+          "bytes": 66914,
+          "sha256": "ebc7fbb42e84db7dd3165b036cc79b54dce714c805c50f2018077147678952da",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 955439315,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/cloud-palace-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Shinigami92/solarpunk-web/d1f2cfc3ad15f7875f1d7c2be7be5fbe4305d888/docs/canal-dusk.jpg",
+          "bytes": 236033,
+          "sha256": "6caa9727216279b352785c92f44552f4d289136b5b793f780ac133617fbab00d",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "format": "JPEG",
+          "caseId": "solarpunk-city",
+          "visuallyReviewed": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/skmail/chase/831057a4b65caa8962b13de3362a9512e9ab763e/docs/images/canyon.jpg",
+          "bytes": 146174,
+          "sha256": "84a656efdbcf1e2918e78ab1fb8a24832eab8b074bec38c3635957c8922245f0",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "format": "JPEG",
+          "caseId": "lion-chase",
+          "visuallyReviewed": true
+        }
+      ],
+      "animatedGifs": [],
+      "newVideos": [
+        {
+          "caseId": "japan-local",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/AsumaCodes/status/2137303986126594280",
+          "kind": "original",
+          "filename": "japan-local-1-original.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2137303856497434624/vid/avc1/1920x1080/TloMQ7UDgnQh4e16.mp4?tag=29",
+          "mediaId": "2137303856497434624",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 40.5,
+          "bitrate": 10368000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2137303856497434624/img/rvt_9lM4XuxJrvIE.jpg",
+          "metadataSource": "https://api.fxtwitter.com/AsumaCodes/status/2137303986126594280",
+          "label": "坐慢车去日本七站，哪一站下车？ · 完整录像",
+          "durationSeconds": 40.5,
+          "bytes": 33661435,
+          "contentLength": 33661435,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "b507cf62eedef6c132b70b6116ac9fc9b4b1d0a0dbd69c1c9755683de01e65f2",
+          "downloadedAt": "2026-12-28",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "HTTP byte ranges matched to original Content-Length",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "assetId": 955433932,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/japan-local-1-original.mp4"
+        },
+        {
+          "caseId": "japan-local",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/AsumaCodes/status/2137303986126594280",
+          "kind": "web",
+          "filename": "japan-local-1-web.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2137303856497434624/vid/avc1/640x360/AhyVtRnzkQ3r_KZe.mp4?tag=29",
+          "mediaId": "2137303856497434624",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 40.5,
+          "bitrate": 832000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2137303856497434624/img/rvt_9lM4XuxJrvIE.jpg",
+          "metadataSource": "https://api.fxtwitter.com/AsumaCodes/status/2137303986126594280",
+          "label": "坐慢车去日本七站，哪一站下车？ · 完整录像",
+          "durationSeconds": 40.5,
+          "bytes": 1907043,
+          "contentLength": 1907043,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "0efc3cee601a1f9b1743cca99e13b8c6c4429a8100c08b437c3e7c62bee84197",
+          "downloadedAt": "2026-12-28",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "delivery": "release",
+          "assetId": 955438493,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/japan-local-1-web.mp4"
+        },
+        {
+          "caseId": "storm-hammer",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/shmopixbzn/status/2137320647831269772",
+          "kind": "original",
+          "filename": "storm-hammer-1-original.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2137320196050210817/vid/avc1/1600x1080/V59DRxBM5f3OZqic.mp4?tag=29",
+          "mediaId": "2137320196050210817",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 19,
+          "bitrate": 10368000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2137320196050210817/img/nF-MXi8TdiYswNSA.jpg",
+          "metadataSource": "https://api.fxtwitter.com/shmopixbzn/status/2137320647831269772",
+          "label": "一柄风暴锤，两套建模方法 · 完整录像",
+          "durationSeconds": 19.0,
+          "bytes": 11367871,
+          "contentLength": 11367871,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "7f79e8e28f9699a0288b2128fe992936028f423096fc1a40ec15dd22bc37dc3c",
+          "downloadedAt": "2026-12-28",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "HTTP byte ranges matched to original Content-Length",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "assetId": 955436337,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/storm-hammer-1-original.mp4"
+        },
+        {
+          "caseId": "storm-hammer",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/shmopixbzn/status/2137320647831269772",
+          "kind": "web",
+          "filename": "storm-hammer-1-web.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2137320196050210817/vid/avc1/532x360/lCmqUikv2njhsth6.mp4?tag=29",
+          "mediaId": "2137320196050210817",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 19,
+          "bitrate": 832000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2137320196050210817/img/nF-MXi8TdiYswNSA.jpg",
+          "metadataSource": "https://api.fxtwitter.com/shmopixbzn/status/2137320647831269772",
+          "label": "一柄风暴锤，两套建模方法 · 完整录像",
+          "durationSeconds": 19.0,
+          "bytes": 928108,
+          "contentLength": 928108,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "a5648d1391c9564eee9a5a87a5f9d7f158335b89a1dcb349ad8a77f934f8348c",
+          "downloadedAt": "2026-12-28",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "delivery": "release",
+          "assetId": 955438597,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/storm-hammer-1-web.mp4"
+        },
+        {
+          "caseId": "mumbai-eve",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/AsumaCodes/status/2137274103598113106",
+          "kind": "original",
+          "filename": "mumbai-eve-1-original.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2137273783618768896/vid/avc1/1080x1350/87ZJjM3EM7sC1HdC.mp4?tag=29",
+          "mediaId": "2137273783618768896",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 25,
+          "bitrate": 10368000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2137273783618768896/img/Zfck36rWq_QdoHg3.jpg",
+          "metadataSource": "https://api.fxtwitter.com/AsumaCodes/status/2137274103598113106",
+          "label": "孟买跨年，两个模型怎样点亮同一道海湾 · 完整录像",
+          "durationSeconds": 25.0,
+          "bytes": 21335783,
+          "contentLength": 21335783,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "5f2aee38e0255b8905a54e549a6801c8ed6d40beeabf93be2671361600b9abcf",
+          "downloadedAt": "2026-12-28",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "HTTP byte ranges matched to original Content-Length",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "assetId": 955436008,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/mumbai-eve-1-original.mp4"
+        },
+        {
+          "caseId": "mumbai-eve",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/AsumaCodes/status/2137274103598113106",
+          "kind": "web",
+          "filename": "mumbai-eve-1-web.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2137273783618768896/vid/avc1/480x600/sqdtbkMfMoDC-8l-.mp4?tag=29",
+          "mediaId": "2137273783618768896",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 25,
+          "bitrate": 950000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2137273783618768896/img/Zfck36rWq_QdoHg3.jpg",
+          "metadataSource": "https://api.fxtwitter.com/AsumaCodes/status/2137274103598113106",
+          "label": "孟买跨年，两个模型怎样点亮同一道海湾 · 完整录像",
+          "durationSeconds": 25.0,
+          "bytes": 1974689,
+          "contentLength": 1974689,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "54ef1747c43920a5e0ec06991eb8462d4d2c4540b2eb9f8f7725258ed8e35d75",
+          "downloadedAt": "2026-12-28",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "delivery": "release",
+          "assetId": 955438299,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/mumbai-eve-1-web.mp4"
+        },
+        {
+          "caseId": "mall-slope",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/teddyaisi/status/2137040887544975505",
+          "kind": "original",
+          "filename": "mall-slope-1-original.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2137039168194977792/vid/avc1/3840x2160/lvftuf0GPXMAM3ad.mp4?tag=29",
+          "mediaId": "2137039168194977792",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 31.5,
+          "bitrate": 25128000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2137039168194977792/img/wYiLYayVyjrYXK65.jpg",
+          "metadataSource": "https://api.fxtwitter.com/teddyaisi/status/2137040887544975505",
+          "label": "滑下商场里埋进雪的扶梯 · 完整录像",
+          "durationSeconds": 31.5,
+          "bytes": 95763292,
+          "contentLength": 95763292,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "c40d6ea0c8ab19b3f144f6ac80de638721b7c6ea05b7334c9aa5141fe525a0a2",
+          "downloadedAt": "2026-12-28",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "HTTP byte ranges matched to original Content-Length",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "assetId": 955433945,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/mall-slope-1-original.mp4"
+        },
+        {
+          "caseId": "mall-slope",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/teddyaisi/status/2137040887544975505",
+          "kind": "web",
+          "filename": "mall-slope-1-web.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2137039168194977792/vid/avc1/640x360/ahTMT4pYq9w6Fy6i.mp4?tag=29",
+          "mediaId": "2137039168194977792",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 31.5,
+          "bitrate": 832000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2137039168194977792/img/wYiLYayVyjrYXK65.jpg",
+          "metadataSource": "https://api.fxtwitter.com/teddyaisi/status/2137040887544975505",
+          "label": "滑下商场里埋进雪的扶梯 · 完整录像",
+          "durationSeconds": 31.5,
+          "bytes": 2880826,
+          "contentLength": 2880826,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "9fb99e595a9bd7e63c63d3bcdd9e2a2c3bcdb5589bbe41f4b4df4b8273b3c7da",
+          "downloadedAt": "2026-12-28",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "delivery": "release",
+          "assetId": 955437738,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/mall-slope-1-web.mp4"
+        },
+        {
+          "caseId": "snack-ring",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/snktcodes/status/2137209697837134271",
+          "kind": "original",
+          "filename": "snack-ring-1-original.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2137209500390330368/vid/avc1/3840x2160/LMloYyS-jPYea4Nz.mp4?tag=29",
+          "mediaId": "2137209500390330368",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 21.35,
+          "bitrate": 25128000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2137209500390330368/img/lMcE6AAeiI9eDVue.jpg",
+          "metadataSource": "https://api.fxtwitter.com/snktcodes/status/2137209697837134271",
+          "label": "孟买小吃在铁板上打擂 · 完整录像",
+          "durationSeconds": 21.35,
+          "bytes": 71186989,
+          "contentLength": 71186989,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "dd99180d530f9ac7a405c93a1060fe4877b5e3e3f719c3bd4f2805b699d366a5",
+          "downloadedAt": "2026-12-28",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "HTTP byte ranges matched to original Content-Length",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "assetId": 955433940,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/snack-ring-1-original.mp4"
+        },
+        {
+          "caseId": "snack-ring",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/snktcodes/status/2137209697837134271",
+          "kind": "web",
+          "filename": "snack-ring-1-web.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2137209500390330368/vid/avc1/640x360/1fiDGy3WmRMtTetS.mp4?tag=29",
+          "mediaId": "2137209500390330368",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 21.35,
+          "bitrate": 832000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2137209500390330368/img/lMcE6AAeiI9eDVue.jpg",
+          "metadataSource": "https://api.fxtwitter.com/snktcodes/status/2137209697837134271",
+          "label": "孟买小吃在铁板上打擂 · 完整录像",
+          "durationSeconds": 21.35,
+          "bytes": 2304351,
+          "contentLength": 2304351,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "249e9081ffa93e765b98a5542771107f8e5237da5037c61f4b3dcf75df6e5041",
+          "downloadedAt": "2026-12-28",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "delivery": "release",
+          "assetId": 955438261,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/snack-ring-1-web.mp4"
+        },
+        {
+          "caseId": "steel-crawlers",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/vib3coded/status/2137193914981372226",
+          "kind": "original",
+          "filename": "steel-crawlers-1-original.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2137187182771146754/vid/avc1/2560x1440/HDkLaeLSmooVT-tk.mp4?tag=29",
+          "mediaId": "2137187182771146754",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 24,
+          "bitrate": 10368000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2137187182771146754/img/3OIEexr9dlUDhk_L.jpg",
+          "metadataSource": "https://api.fxtwitter.com/vib3coded/status/2137193914981372226",
+          "label": "六足机甲穿过正在倒塌的厂区 · 完整录像",
+          "durationSeconds": 24.0,
+          "bytes": 33924820,
+          "contentLength": 33924820,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "84acf0dafe463c07ba4b21db73277192584ac3735909daadd4fe10b932cbc2a1",
+          "downloadedAt": "2026-12-28",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "HTTP byte ranges matched to original Content-Length",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "assetId": 955433946,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/steel-crawlers-1-original.mp4"
+        },
+        {
+          "caseId": "steel-crawlers",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/vib3coded/status/2137193914981372226",
+          "kind": "web",
+          "filename": "steel-crawlers-1-web.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2137187182771146754/vid/avc1/640x360/AJx_8TzEzwAp34oy.mp4?tag=29",
+          "mediaId": "2137187182771146754",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 24,
+          "bitrate": 832000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2137187182771146754/img/3OIEexr9dlUDhk_L.jpg",
+          "metadataSource": "https://api.fxtwitter.com/vib3coded/status/2137193914981372226",
+          "label": "六足机甲穿过正在倒塌的厂区 · 完整录像",
+          "durationSeconds": 24.0,
+          "bytes": 2414499,
+          "contentLength": 2414499,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "8cb8af7c8526e756a0a217eb399dce380b5592c274d9292ae739667033fb64ed",
+          "downloadedAt": "2026-12-28",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "delivery": "release",
+          "assetId": 955437973,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/steel-crawlers-1-web.mp4"
+        },
+        {
+          "caseId": "dogfight-cloud",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/theLazyLuigi/status/2136993190041546880",
+          "kind": "original",
+          "filename": "dogfight-cloud-1-original.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2136993154830094336/vid/avc1/1280x720/gN-d-r1WmRI-d3wj.mp4?tag=14",
+          "mediaId": "2136993154830094336",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 120,
+          "bitrate": 2176000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2136993154830094336/img/LISZy1sy_5AFoygZ.jpg",
+          "metadataSource": "https://api.fxtwitter.com/theLazyLuigi/status/2136993190041546880",
+          "label": "Sandur，战机穿云后留下的空隙 · 完整录像",
+          "durationSeconds": 120.0,
+          "bytes": 23408226,
+          "contentLength": 23408226,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "e2d49017c5da5fbcb3c3dedc5ce1a2b863e4e8fe4657f21cf06713317aac639a",
+          "downloadedAt": "2026-12-28",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "HTTP byte ranges matched to original Content-Length",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "assetId": 955435904,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/dogfight-cloud-1-original.mp4"
+        },
+        {
+          "caseId": "dogfight-cloud",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/theLazyLuigi/status/2136993190041546880",
+          "kind": "web",
+          "filename": "dogfight-cloud-1-web.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2136993154830094336/vid/avc1/640x360/ZNi9Yfk7-uu-OyUz.mp4?tag=14",
+          "mediaId": "2136993154830094336",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 120,
+          "bitrate": 832000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2136993154830094336/img/LISZy1sy_5AFoygZ.jpg",
+          "metadataSource": "https://api.fxtwitter.com/theLazyLuigi/status/2136993190041546880",
+          "label": "Sandur，战机穿云后留下的空隙 · 完整录像",
+          "durationSeconds": 120.0,
+          "bytes": 8048969,
+          "contentLength": 8048969,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "8bffd3222fe45838b141625dc3a3e56023808f61fd5c2c595b24752012ca7d9a",
+          "downloadedAt": "2026-12-28",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "HTTP byte ranges matched to original Content-Length",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "delivery": "release",
+          "assetId": 955436948,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/dogfight-cloud-1-web.mp4"
+        },
+        {
+          "caseId": "avatar-motion",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/hajimetwi3/status/2137132583297392974",
+          "kind": "original",
+          "filename": "avatar-motion-1-original.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2137132039136755712/vid/avc1/762x768/wi1BpYWAoln186W-.mp4?tag=29",
+          "mediaId": "2137132039136755712",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 39.65,
+          "bitrate": 2176000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2137132039136755712/img/x3upPsV4hwQ_M1g-.jpg",
+          "metadataSource": "https://api.fxtwitter.com/hajimetwi3/status/2137132583297392974",
+          "label": "同一支舞，先看全身再看眼神 · 完整录像",
+          "durationSeconds": 39.65,
+          "bytes": 4707524,
+          "contentLength": 4707524,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "a62308a98fcba83b544fe712fcc2d1f35ad30a05a03b5964628db716abbbec78",
+          "downloadedAt": "2026-12-28",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "HTTP byte ranges matched to original Content-Length",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "assetId": 955437737,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/avatar-motion-1-original.mp4"
+        },
+        {
+          "caseId": "avatar-motion",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/hajimetwi3/status/2137132583297392974",
+          "kind": "web",
+          "filename": "avatar-motion-1-web.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2137132039136755712/vid/avc1/480x482/axL6U1bzttQ9JmeG.mp4?tag=29",
+          "mediaId": "2137132039136755712",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 39.65,
+          "bitrate": 950000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2137132039136755712/img/x3upPsV4hwQ_M1g-.jpg",
+          "metadataSource": "https://api.fxtwitter.com/hajimetwi3/status/2137132583297392974",
+          "label": "同一支舞，先看全身再看眼神 · 完整录像",
+          "durationSeconds": 39.65,
+          "bytes": 1832403,
+          "contentLength": 1832403,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "8f319494c3a6bf01aa1a3058b2e33f4a80038f7d097ae459f0f68d33a04d715c",
+          "downloadedAt": "2026-12-28",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "delivery": "release",
+          "assetId": 955438577,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/avatar-motion-1-web.mp4"
+        },
+        {
+          "caseId": "outside-shot",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/kargayasor/status/2136951472415768607",
+          "kind": "original",
+          "filename": "outside-shot-1-original.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2136950916230049792/vid/avc1/1280x720/W0ZqaCleDRIAMfvD.mp4?tag=14",
+          "mediaId": "2136950916230049792",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 41,
+          "bitrate": 2176000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2136950916230049792/img/Or-N2mGqC2R13JNQ.jpg",
+          "metadataSource": "https://api.fxtwitter.com/kargayasor/status/2136951472415768607",
+          "label": "摄影机一退，月球布景露出了边界 · 完整录像",
+          "durationSeconds": 41.0,
+          "bytes": 11268204,
+          "contentLength": 11268204,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "4435960572d448b389eff8e84cb172f558656ae47a63ad1710b7fd49eb3090c1",
+          "downloadedAt": "2026-12-28",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "HTTP byte ranges matched to original Content-Length",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "assetId": 955436571,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/outside-shot-1-original.mp4"
+        },
+        {
+          "caseId": "outside-shot",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/kargayasor/status/2136951472415768607",
+          "kind": "web",
+          "filename": "outside-shot-1-web.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2136950916230049792/vid/avc1/640x360/ve4I4HRa9xcKlKtj.mp4?tag=14",
+          "mediaId": "2136950916230049792",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 41,
+          "bitrate": 832000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2136950916230049792/img/Or-N2mGqC2R13JNQ.jpg",
+          "metadataSource": "https://api.fxtwitter.com/kargayasor/status/2136951472415768607",
+          "label": "摄影机一退，月球布景露出了边界 · 完整录像",
+          "durationSeconds": 41.0,
+          "bytes": 3816908,
+          "contentLength": 3816908,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "1317f368c2ca89cc284884952130aa769f2d1d3a151292b09410b366ffd29b55",
+          "downloadedAt": "2026-12-28",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "HTTP byte ranges matched to original Content-Length",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "delivery": "release",
+          "assetId": 955437739,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/outside-shot-1-web.mp4"
+        },
+        {
+          "caseId": "el-cap-holds",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/jakeackerm/status/2136961791557001621",
+          "kind": "original",
+          "filename": "el-cap-holds-1-original.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2136960463850086400/vid/avc1/1920x1080/xFxxcjhN_5-71gDu.mp4?tag=29",
+          "mediaId": "2136960463850086400",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 28.5,
+          "bitrate": 10368000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2136960463850086400/img/PZ_zeo8WtvGlI7pX.jpg",
+          "metadataSource": "https://api.fxtwitter.com/jakeackerm/status/2136961791557001621",
+          "label": "攀到酋长岩半腰，再往下看 · 完整录像",
+          "durationSeconds": 28.5,
+          "bytes": 33169794,
+          "contentLength": 33169794,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "ea6e6922f273ed4c8ca7d33ffc9d6ec8590f98d8a4bbb022a0cbb3a3a70215b6",
+          "downloadedAt": "2026-12-28",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "HTTP byte ranges matched to original Content-Length",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "assetId": 955435417,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/el-cap-holds-1-original.mp4"
+        },
+        {
+          "caseId": "el-cap-holds",
+          "archiveOrdinal": 1,
+          "sourceUrl": "https://x.com/jakeackerm/status/2136961791557001621",
+          "kind": "web",
+          "filename": "el-cap-holds-1-web.mp4",
+          "downloadUrl": "https://video.twimg.com/amplify_video/2136960463850086400/vid/avc1/640x360/90Rr-vY529UNy7gr.mp4?tag=29",
+          "mediaId": "2136960463850086400",
+          "sourceMediaIndex": 1,
+          "sourceVideoCount": 1,
+          "expectedDurationSeconds": 28.5,
+          "bitrate": 832000,
+          "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2136960463850086400/img/PZ_zeo8WtvGlI7pX.jpg",
+          "metadataSource": "https://api.fxtwitter.com/jakeackerm/status/2136961791557001621",
+          "label": "攀到酋长岩半腰，再往下看 · 完整录像",
+          "durationSeconds": 28.5,
+          "bytes": 2401985,
+          "contentLength": 2401985,
+          "contentLengthChecked": true,
+          "contentType": "video/mp4",
+          "httpStatus": 200,
+          "sha256": "3f2cd730e06966d241c4f34d697f9fc4050b20dba85e0c3d0696433ce530b1a8",
+          "downloadedAt": "2026-12-28",
+          "complete": true,
+          "transcoded": false,
+          "decodeChecked": true,
+          "strictDecodeExitCode": 0,
+          "strictDecodeCommand": "ffmpeg -v error -xerror -err_detect explode -i FILE -f null -",
+          "downloadMethod": "complete HTTP GET",
+          "officialEmbedMatched": true,
+          "mirrorMediaMatched": true,
+          "delivery": "release",
+          "assetId": 955438080,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-28/el-cap-holds-1-web.mp4"
+        }
+      ],
+      "sourceMedia": [
+        {
+          "caseId": "whales-cross",
+          "sourceUrl": "https://www.bilibili.com/video/BV1mS2Hz3Eg5/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mS2Hz3Eg5",
+          "sourceDate": "2026-12-28",
+          "author": "角呱呱",
+          "durationSeconds": 114,
+          "parts": [
+            {
+              "title": "01 请让鲸先行（正片·4K60）",
+              "duration": 85
+            },
+            {
+              "title": "05 制作手记（可选P2·28秒）",
+              "duration": 29
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 85,
+          "observedSeconds": 29.7
+        },
+        {
+          "caseId": "sea-six",
+          "sourceUrl": "https://www.bilibili.com/video/BV1u62Jz6E7U/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1u62Jz6E7U",
+          "sourceDate": "2026-12-28",
+          "author": "安丝柔皮",
+          "durationSeconds": 94,
+          "parts": [
+            {
+              "title": "眩晕瘫坐！26.27亿Token，GPT-6.3 Astra把一片海送给了六楼的外婆！｜《把海送上六楼》游戏宣传片",
+              "duration": 94
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 94,
+          "observedSeconds": 79
+        },
+        {
+          "caseId": "hanyuan-beams",
+          "sourceUrl": "https://www.bilibili.com/video/BV1t42nzMEgU/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t42nzMEgU",
+          "sourceDate": "2026-12-28",
+          "author": "三顾游研室",
+          "durationSeconds": 248,
+          "parts": [
+            {
+              "title": "【大明宫探索】掀顶见骨｜一根檩，两道剖面，看懂含元殿屋架（ASTRA 6.3 + Blender）",
+              "duration": 248
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 248,
+          "observedSeconds": 34.7
+        },
+        {
+          "caseId": "neon-return",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Ya27zMEr2/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ya27zMEr2",
+          "sourceDate": "2026-12-27",
+          "author": "大耳朵小明m",
+          "durationSeconds": 78,
+          "parts": [
+            {
+              "title": "【霓港·归途】-GPT6.3Astra 纯前端-Three.js × WebGPU ×离线渲染优化，来感受下中式赛博的风景吧",
+              "duration": 78
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 78,
+          "observedSeconds": 48.4
+        },
+        {
+          "caseId": "rainy-shop",
+          "sourceUrl": "https://www.bilibili.com/video/BV1J62nzbEZU/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1J62nzbEZU",
+          "sourceDate": "2026-12-28",
+          "author": "黑长直的JBL",
+          "durationSeconds": 61,
+          "parts": [
+            {
+              "title": "astra6.3 雨夜便利店测试",
+              "duration": 61
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 61,
+          "observedSeconds": 8.5
+        },
+        {
+          "caseId": "island-golf",
+          "sourceUrl": "https://www.bilibili.com/video/BV1cY2jzUE2R/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cY2jzUE2R",
+          "sourceDate": "2026-12-27",
+          "author": "霸氣的瘋狂小咑",
+          "durationSeconds": 197,
+          "parts": [
+            {
+              "title": "快节奏闯关｜60秒看遍30座岛",
+              "duration": 68
+            },
+            {
+              "title": "一颗小球的冒险｜进了第一洞，还有29座岛？",
+              "duration": 65
+            },
+            {
+              "title": "假旅游广告｜说好的专车接送，怎么是大炮？",
+              "duration": 64
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 68,
+          "observedSeconds": 9.5
+        },
+        {
+          "caseId": "portrait-anim",
+          "sourceUrl": "https://www.bilibili.com/video/BV1L12Ez7EB3/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1L12Ez7EB3",
+          "sourceDate": "2026-12-27",
+          "author": "AI码农大叔",
+          "durationSeconds": 831,
+          "parts": [
+            {
+              "title": "《从一张图片到角色动画！GPT-6.3 Astra + Blender MCP 全流程实测》",
+              "duration": 831
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 831,
+          "observedSeconds": 698
+        },
+        {
+          "caseId": "vtuber-test",
+          "sourceUrl": "https://www.bilibili.com/video/BV1zF2nzdEfF/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zF2nzdEfF",
+          "sourceDate": "2026-12-28",
+          "author": "WILLEVA",
+          "durationSeconds": 102,
+          "parts": [
+            {
+              "title": "使用GPT6.3 Astra大人的3D皮套制作尝试",
+              "duration": 102
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 102,
+          "observedSeconds": 63.2
+        },
+        {
+          "caseId": "lily-test",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Fs2HzbEcN/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Fs2HzbEcN",
+          "sourceDate": "2026-12-28",
+          "author": "Sintaka",
+          "durationSeconds": 56,
+          "parts": [
+            {
+              "title": "Astra 6.3 铃兰",
+              "duration": 56
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 56,
+          "observedSeconds": 19.6
+        },
+        {
+          "caseId": "bus-mod",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Kc27zbENx/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Kc27zbENx",
+          "sourceDate": "2026-12-27",
+          "author": "Weathering雫",
+          "durationSeconds": 151,
+          "parts": [
+            {
+              "title": "K9B_从照片到运营_Geometry_of_Motion",
+              "duration": 151
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 151,
+          "observedSeconds": 21.1
+        },
+        {
+          "caseId": "bus-ev",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Ag2JzcESW/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ag2JzcESW",
+          "sourceDate": "2026-12-27",
+          "author": "Weathering雫",
+          "durationSeconds": 281,
+          "parts": [
+            {
+              "title": "【1】NJL6108EVF制作介绍",
+              "duration": 151
+            },
+            {
+              "title": "【2】NJL6108EVF游戏实测",
+              "duration": 130
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 151,
+          "observedSeconds": 52.9
+        },
+        {
+          "caseId": "school-neon",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Um2HzkEPn/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Um2HzkEPn",
+          "sourceDate": "2026-12-28",
+          "author": "林灏奇",
+          "durationSeconds": 66,
+          "parts": [
+            {
+              "title": "两天极限重建学校，6.3Astra 与 Neon 立大功.",
+              "duration": 66
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 66,
+          "observedSeconds": 40.9
+        },
+        {
+          "caseId": "daisies",
+          "sourceUrl": "https://www.bilibili.com/video/BV1BZ27zJEyY/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BZ27zJEyY",
+          "sourceDate": "2026-12-27",
+          "author": "城iy",
+          "durationSeconds": 759,
+          "parts": [
+            {
+              "title": "我用 Astra 6.3 + SD + UE5，让5544朵雏菊随风摇摆！",
+              "duration": 759
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 759,
+          "observedSeconds": 637.6
+        },
+        {
+          "caseId": "fan-room",
+          "sourceUrl": "https://www.bilibili.com/video/BV1vN2EzyESM/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vN2EzyESM",
+          "sourceDate": "2026-12-27",
+          "author": "sfzrdforu",
+          "durationSeconds": 49,
+          "parts": [
+            {
+              "title": "【极乐迪斯科】哈里不在，只有吊扇还在转。｜GPT-6.3 × Blender",
+              "duration": 49
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 49,
+          "observedSeconds": 41.2
+        },
+        {
+          "caseId": "gundam-steps",
+          "sourceUrl": "https://www.bilibili.com/video/BV1jB25ziEL9/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jB25ziEL9",
+          "sourceDate": "2026-12-27",
+          "author": "h焦糖布丁不加糖",
+          "durationSeconds": 721,
+          "parts": [
+            {
+              "title": "揭开「神谕」面纱｜Opus 5.6 高达建模全过程技术拆解",
+              "duration": 721
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 721,
+          "observedSeconds": 605.6
+        },
+        {
+          "caseId": "scifi-prop",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Xb2LzaEi8/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Xb2LzaEi8",
+          "sourceDate": "2026-12-27",
+          "author": "Vzerolin",
+          "durationSeconds": 19,
+          "parts": [
+            {
+              "title": "GPT6.3-Astra 纯代码建模渲染  写实科幻枪械 动画",
+              "duration": 19
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 18,
+          "observedSeconds": 11.2
+        },
+        {
+          "caseId": "breach-ue",
+          "sourceUrl": "https://www.bilibili.com/video/BV1uf2EzBEMq/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uf2EzBEMq",
+          "sourceDate": "2026-12-27",
+          "author": "科斯绵_kosman",
+          "durationSeconds": 63,
+          "parts": [
+            {
+              "title": "纯AI搓出「全破坏版彩虹六号」？GPT-6.3 Astra+UE5整栋拆平FPS《CQB-LAB》实机【B站AI创造公开赛】",
+              "duration": 63
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 62.00037,
+          "observedSeconds": 21.7
+        },
+        {
+          "caseId": "next-life",
+          "sourceUrl": "https://www.bilibili.com/video/BV1cd27zQEgA/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cd27zQEgA",
+          "sourceDate": "2026-12-28",
+          "author": "加上户口本是王炸",
+          "durationSeconds": 328,
+          "parts": [
+            {
+              "title": "【gpt6.3a游戏·来生】你醒了！欢迎来到来生！🤓👆",
+              "duration": 328
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 328,
+          "observedSeconds": 275.5
+        },
+        {
+          "caseId": "cloud-palace",
+          "sourceUrl": "https://www.bilibili.com/video/BV1N92GzmEfn/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1N92GzmEfn",
+          "sourceDate": "2026-12-27",
+          "author": "谁杀了知梗鸟dududa",
+          "durationSeconds": 116,
+          "parts": [
+            {
+              "title": "狂烧3.5亿token!GPT-6.3astra纯代码 20小时复刻[天枢云阙]",
+              "duration": 116
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 116,
+          "observedSeconds": 97.4
+        }
+      ],
+      "authorVideos": [
+        {
+          "caseId": "thirteenth-pass",
+          "url": "https://raw.githubusercontent.com/Zkrausman/empire-state-1931/fd58e982d897cdc6e3e188ddf48c41c5b76e6742/assets/loop-593160380134a9d4.mp4",
+          "id": "38",
+          "httpStatus": 206,
+          "type": "application/octet-stream",
+          "info": {
+            "width": 640,
+            "height": 360,
+            "at": 2.1703,
+            "duration": 8
+          },
+          "ok": true
+        },
+        {
+          "caseId": "knight-treasure",
+          "url": "https://raw.githubusercontent.com/anstapnever/the-knight/b8de67da029c0d208a8b020da97947a5fe12fdfa/film/the-knight.mp4",
+          "id": "3",
+          "httpStatus": 206,
+          "type": "application/octet-stream",
+          "info": {
+            "width": 1920,
+            "height": 1080,
+            "at": 2.819878,
+            "duration": 71
+          },
+          "ok": true
+        },
+        {
+          "caseId": "monaco-1990",
+          "url": "https://dimi-fal.github.io/monaco-1990/media/Chase.mp4",
+          "id": "60",
+          "httpStatus": 206,
+          "type": "video/mp4",
+          "info": {
+            "width": 1280,
+            "height": 720,
+            "at": 2.1519,
+            "duration": 94.6
+          },
+          "ok": true
+        },
+        {
+          "caseId": "red-hare",
+          "url": "https://poplx2023-svg.github.io/red-hare/ride.mp4",
+          "id": "41",
+          "httpStatus": 206,
+          "type": "video/mp4",
+          "info": {
+            "width": 960,
+            "height": 600,
+            "at": 2.195403,
+            "duration": 7.852067
+          },
+          "ok": true
+        },
+        {
+          "caseId": "rattlejaw",
+          "url": "https://raw.githubusercontent.com/sn3hhaa/rattlejaw/4bb5559dccd5f6dd00740114452eaa0ea9d11b13/film/rattlejaw_gameplay_1080p60.mp4",
+          "id": "37",
+          "httpStatus": 206,
+          "type": "application/octet-stream",
+          "info": {
+            "width": 1920,
+            "height": 1080,
+            "at": 5.698089,
+            "duration": 166.95
+          },
+          "ok": true
+        },
+        {
+          "caseId": "meadow-desk",
+          "url": "https://raw.githubusercontent.com/anubhavcore/floating-desk-blender/ce6b73bba4c361dc3fe1383adae162d77bb3d4ae/media/camera_v1.mp4",
+          "id": "8",
+          "httpStatus": 206,
+          "type": "application/octet-stream",
+          "info": {
+            "width": 960,
+            "height": 540,
+            "at": 3.2661,
+            "duration": 7
+          },
+          "ok": true
+        },
+        {
+          "caseId": "monsoon-rescue",
+          "url": "https://monsoon-rescue-two-skips.amityonline-9548.chatgpt.site/assets/trailer.mp4",
+          "id": "36",
+          "httpStatus": 200,
+          "type": "video/mp4",
+          "info": {
+            "width": 1600,
+            "height": 900,
+            "at": 2.2068,
+            "duration": 20
+          },
+          "ok": true
+        },
+        {
+          "caseId": "gyeongbok-roofs",
+          "url": "https://raw.githubusercontent.com/Rneayan/gyeongbokgung-procedural-3d/f799fe22725b7b0e3be94ad49cdfa4508552c655/media/v50-preview.mp4",
+          "id": "0",
+          "httpStatus": 206,
+          "type": "application/octet-stream",
+          "info": {
+            "width": 1080,
+            "height": 608,
+            "at": 2.2058,
+            "duration": 10
+          },
+          "ok": true
+        },
+        {
+          "caseId": "beehive-festival",
+          "url": "https://raw.githubusercontent.com/wisepilot071/hit-me-beehive/2959ae60127a792b72e1ef2bf02db8438e164250/docs/night.mp4",
+          "id": "26",
+          "httpStatus": 206,
+          "type": "application/octet-stream",
+          "info": {
+            "width": 960,
+            "height": 540,
+            "at": 2.169,
+            "duration": 10.4
+          },
+          "ok": true
+        },
+        {
+          "caseId": "breakwater-nine",
+          "url": "https://raw.githubusercontent.com/siavash-m/breakwater-nine/adbd88390a3cab1c04193761911e0cf9884b87b3/public/trailer.mp4",
+          "id": "18",
+          "httpStatus": 206,
+          "type": "application/octet-stream",
+          "info": {
+            "width": 1280,
+            "height": 720,
+            "at": 3.3418,
+            "duration": 31.808
+          },
+          "ok": true
+        },
+        {
+          "caseId": "cold-start",
+          "url": "https://dieg0raf.github.io/cold-start/cold-start.mp4",
+          "id": "1",
+          "httpStatus": 206,
+          "type": "video/mp4",
+          "info": {
+            "width": 1920,
+            "height": 804,
+            "at": 3.667616,
+            "duration": 81.25
+          },
+          "ok": true
+        },
+        {
+          "caseId": "after-you",
+          "url": "https://dieg0raf.github.io/after-you/after-you.mp4",
+          "id": "2",
+          "httpStatus": 206,
+          "type": "video/mp4",
+          "info": {
+            "width": 1920,
+            "height": 804,
+            "at": 3.634914,
+            "duration": 120.833333
+          },
+          "ok": true
+        }
+      ],
+      "scope": "Decoded 10 X recordings in both variants. Verified 20 public MP4 files and 29 frames by hash, started 19 Bilibili players in Chrome, played 12 author-hosted clips to the end and viewed 35 project images."
     }
   ]
 }
