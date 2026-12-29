@@ -11,7 +11,7 @@ Try a 3D scene, inspect its code and start with the creator’s own prompts.
 </div>
 
 <!-- atlas:summary:start -->
-Updated **2026-12-28 (Asia/Shanghai)** · **1546** records (**1499** 3D projects, **32** GIFs, **15** method references) · **412** source or project links, **362** demos and **696** full recordings. Each collaboration counts once.
+Updated **2026-12-29 (Asia/Shanghai)** · **1615** records (**1568** 3D projects, **32** GIFs, **15** method references) · **447** source or project links, **387** demos and **707** full recordings. Each collaboration counts once.
 <!-- atlas:summary:end -->
 
 <!-- atlas:comparison:start -->
@@ -31,22 +31,22 @@ Try a V-shaped trail in [both snow demos](https://carpentry-liu.github.io/awesom
 ## New 3D projects and community picks
 
 <!-- atlas:update-previews:start -->
-**Models** · [GPT-Ada · 10](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=ada#collection) · [Claude Opus 5.6 · 210](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=opus56#collection) · [Claude Sonnet 5.6 · 18](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=sonnet56#collection) · [GPT-6.3 Astra · 548](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63#collection) · [GPT-6.2 Astra · 207](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6#collection) · [Fable 5.2 · 70](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=fable#collection)
+**Models** · [GPT-Ada · 10](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=ada#collection) · [Claude Opus 5.6 · 243](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=opus56#collection) · [Claude Sonnet 5.6 · 21](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=sonnet56#collection) · [GPT-6.3 Astra · 590](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63#collection) · [GPT-6.2 Astra · 207](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6#collection) · [Fable 5.2 · 70](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=fable#collection)
 
-**Tool** · [Claude Code · 60](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code#collection)
+**Tool** · [Claude Code · 74](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code#collection)
 
-| [Empire State, 1931 – The 13th Pass](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/thirteenth-pass/) | [Grow a Christmas Tree from a GitHub Repo](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/superaligned-repo-tree/) | [Monaco 1990 in Six Views](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/monaco-1990/) |
+| [The 37th View](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/koi-woodblock/) | [Grow a Christmas Tree from a GitHub Repo](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/superaligned-repo-tree/) | [Every Color Overboard](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/lacuna-paint/) |
 | --- | --- | --- |
-| [<img src="https://raw.githubusercontent.com/Zkrausman/empire-state-1931/fd58e982d897cdc6e3e188ddf48c41c5b76e6742/assets/poster-dd127c6d2bd0dcf4.webp" width="310" alt="Empire State, 1931 – The 13th Pass">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/thirteenth-pass/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/superaligned-og-xmas.png" width="310" alt="Grow a Christmas Tree from a GitHub Repo">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/superaligned-repo-tree/) | [<img src="https://raw.githubusercontent.com/dimi-fal/monaco-1990/c3d2aeb7bc076c79783d2be6acfc08ec6adae37e/docs/media/Chase.jpg" width="310" alt="Monaco 1990 in Six Views">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/monaco-1990/) |
-| Zkrausman · [Play](https://zkrausman.github.io/empire-state-1931/) · [Code](https://github.com/Zkrausman/empire-state-1931) | Roberto Montalti / @rhighs_ · Superaligned · [Play](https://superaligned.to/xmas/carpentry-liu/awesome-astra-3d) · [Watch](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/superaligned-repo-tree/#videos) | dimi-fal · [Play](https://dimi-fal.github.io/monaco-1990/) · [Code](https://github.com/dimi-fal/monaco-1990) |
+| [<img src="https://raw.githubusercontent.com/Zkrausman/the-37th-view/926820a5591c7f9d31aa87df235aa8a712f52ff8/opening.webp" width="310" alt="The 37th View">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/koi-woodblock/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/superaligned-og-xmas.png" width="310" alt="Grow a Christmas Tree from a GitHub Repo">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/superaligned-repo-tree/) | [<img src="https://raw.githubusercontent.com/nearbycoder/every-color-overboard/22f22e1298d36242c41e747cf8f7707c187d6b12/docs/media/shot-2.webp" width="310" alt="Every Color Overboard">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/lacuna-paint/) |
+| Zkrausman · [Play](https://zkrausman.github.io/the-37th-view/) · [Code](https://github.com/Zkrausman/the-37th-view) | Roberto Montalti / @rhighs_ · Superaligned · [Play](https://superaligned.to/xmas/carpentry-liu/awesome-astra-3d) · [Watch](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/superaligned-repo-tree/#videos) | nearbycoder · [Play](https://nearbycoder.github.io/every-color-overboard/play/) · [Code](https://github.com/nearbycoder/every-color-overboard) |
 
-| [Dernière Mise at the Mirage Royal](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/derniere-mise/) | [The Knight and the Wrong Treasure](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/knight-treasure/) | [Real Glass, Take a Lens Apart](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/real-glass/) |
+| [Horology Lab · ETA 2824-2](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/meridien-watch/) | [Lanting Preface · Follow the Brush](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/lanting-brush/) | [SUMBI · The Breath of Jeju](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sumbi-jeju/) |
 | --- | --- | --- |
-| [<img src="https://raw.githubusercontent.com/Benitoow/casino-sonnet-5.6/9c0f3087d6065a05da9c2cf8d58445192c3a0132/images/bar.jpg" width="310" alt="Dernière Mise at the Mirage Royal">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/derniere-mise/) | [<img src="https://raw.githubusercontent.com/anstapnever/the-knight/b8de67da029c0d208a8b020da97947a5fe12fdfa/docs/stills/reveal.jpg" width="310" alt="The Knight and the Wrong Treasure">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/knight-treasure/) | [<img src="https://raw.githubusercontent.com/iphoter-kolosov/real-glass/e5577e2cfa688c9a124145d3e0e6ccb619d3c198/public/instrument.webp" width="310" alt="Real Glass, Take a Lens Apart">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/real-glass/) |
-| Benitoow · [Code](https://github.com/Benitoow/casino-sonnet-5.6) | anstapnever · [Code](https://github.com/anstapnever/the-knight) · [Prompt](https://github.com/anstapnever/the-knight/blob/b8de67da029c0d208a8b020da97947a5fe12fdfa/PROMPT.md) | iphoter-kolosov · [Play](https://glass-brz83da5.ihor.work) · [Code](https://github.com/iphoter-kolosov/real-glass) · [Prompt](https://github.com/iphoter-kolosov/real-glass/blob/e5577e2cfa688c9a124145d3e0e6ccb619d3c198/prompts/01-optics-core.md) |
+| [<img src="https://raw.githubusercontent.com/ctcrst/GPT_Watch/7cbeb8efbd3d714dde2bd6793c016f0813e9ebb4/screenshots/horology-lab.png" width="310" alt="Horology Lab · ETA 2824-2">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/meridien-watch/) | [<img src="https://raw.githubusercontent.com/gyagp/ai-lantingjixu/b2597dd6bee77f1e550f01e0f8eb0685fe6506cc/demo/cover.jpg" width="310" alt="Lanting Preface · Follow the Brush">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/lanting-brush/) | [<img src="https://raw.githubusercontent.com/lsszz2100/sumbi-haenyeo-jeju/74382be2947c09842703fc00a0608f379e2eaf56/screenshots/underwater.jpg" width="310" alt="SUMBI · The Breath of Jeju">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sumbi-jeju/) |
+| ctcrst · [Play](https://ctcrst.github.io/GPT_Watch/watch.html) · [Code](https://github.com/ctcrst/GPT_Watch) | gyagp · [Play](https://gyagp.github.io/ai-lantingjixu/) · [Code](https://github.com/gyagp/ai-lantingjixu) | lsszz2100 · [Play](https://lsszz2100.github.io/sumbi-haenyeo-jeju/) · [Code](https://github.com/lsszz2100/sumbi-haenyeo-jeju) · [Prompt](https://github.com/lsszz2100/sumbi-haenyeo-jeju/blob/74382be2947c09842703fc00a0608f379e2eaf56/PROMPT.md) |
 <!-- atlas:update-previews:end -->
 
-[64 additions on December 28](../catalog/updates.md#2026-12-28--64-个案例) · 35 GitHub projects, 19 Bilibili entries and [10 full X recordings](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-28). [Browse the latest original prompts](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&resource=prompt&order=newest#collection)
+[69 additions on December 29](../catalog/updates.md#2026-12-29--69-个案例) · 33 GitHub projects, 25 Bilibili entries and [11 full X recordings](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-29). [Browse the latest original prompts](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&resource=prompt&order=newest#collection)
 
 Comparisons can appear under multiple models. Works with no stated version stay in All Astra. Claude Code entries distinguish production from same-task comparisons.
 
@@ -54,16 +54,16 @@ Comparisons can appear under multiple models. Works with no stated version stay 
 
 ## Website preview
 
-[![GPT-Ada · Claude 5.6 · GPT-6.3 Astra](../media/homepage-2026-12-28.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
+[![GPT-Ada · Claude 5.6 · GPT-6.3 Astra](../media/homepage-2026-12-29.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
 
 <details>
-<summary>View the model filters, mobile homepage and case page · 2026-12-28</summary>
+<summary>View the model filters, mobile homepage and case page · 2026-12-29</summary>
 
-[![GPT-6.3 Astra](../media/collection-2026-12-28.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
+[![GPT-6.3 Astra](../media/collection-2026-12-29.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
-[![Astra 3D Atlas · Mobile](../media/mobile-2026-12-28.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
+[![Astra 3D Atlas · Mobile](../media/mobile-2026-12-29.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
 
-[![Empire State, 1931 – The 13th Pass](../media/case-2026-12-28.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/thirteenth-pass/)
+[![The 37th View](../media/case-2026-12-29.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/koi-woodblock/)
 
 </details>
 
@@ -79,9 +79,9 @@ Works submitted or updated through this repository’s issues appear first. Open
 | [Bridge Stress Test](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-bridge-stress-test/) | Ant Games | [Demo](https://antgames.ai/play/bridge-stress-test/) · [Issue #34](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) |
 | [Warship Workshop](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-warship-workshop/) | Ant Games | [Demo](https://antgames.ai/play/warship-workshop/#play) · [Issue #33](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) |
 | [Asia One: A Panoramic Space City from The Three-Body Problem](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/w1379-asia-one-space-city/) | w1379 | [Demo](https://w1379.com/asia-one/) · [Prompt](https://github.com/w1379/Asia-One/blob/main/PROMPTS.md) · [Source](https://github.com/w1379/Asia-One) · [Issue #29](https://github.com/carpentry-liu/awesome-astra-3d/issues/29) · [Original](https://www.bilibili.com/video/BV1YtyZzLEpY/) |
-| [Empire State, 1931 – The 13th Pass](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/thirteenth-pass/) | Zkrausman | [Demo](https://zkrausman.github.io/empire-state-1931/) · [Source](https://github.com/Zkrausman/empire-state-1931) · [Original](https://github.com/Zkrausman/empire-state-1931/blob/fd58e982d897cdc6e3e188ddf48c41c5b76e6742/README.md) |
-| [The Knight and the Wrong Treasure](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/knight-treasure/) | anstapnever | [Prompt](https://github.com/anstapnever/the-knight/blob/b8de67da029c0d208a8b020da97947a5fe12fdfa/PROMPT.md) · [Source](https://github.com/anstapnever/the-knight) · [Original](https://github.com/anstapnever/the-knight/blob/b8de67da029c0d208a8b020da97947a5fe12fdfa/README.md) |
-| [Monaco 1990 in Six Views](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/monaco-1990/) | dimi-fal | [Demo](https://dimi-fal.github.io/monaco-1990/) · [Source](https://github.com/dimi-fal/monaco-1990) · [Original](https://github.com/dimi-fal/monaco-1990/blob/c3d2aeb7bc076c79783d2be6acfc08ec6adae37e/README.md) |
+| [The 37th View](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/koi-woodblock/) | Zkrausman | [Demo](https://zkrausman.github.io/the-37th-view/) · [Source](https://github.com/Zkrausman/the-37th-view) · [Original](https://github.com/Zkrausman/the-37th-view/blob/926820a5591c7f9d31aa87df235aa8a712f52ff8/README.md) |
+| [Every Color Overboard](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/lacuna-paint/) | nearbycoder | [Demo](https://nearbycoder.github.io/every-color-overboard/play/) · [Source](https://github.com/nearbycoder/every-color-overboard) · [Original](https://github.com/nearbycoder/every-color-overboard/blob/22f22e1298d36242c41e747cf8f7707c187d6b12/README.md) |
+| [Horology Lab · ETA 2824-2](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/meridien-watch/) | ctcrst | [Demo](https://ctcrst.github.io/GPT_Watch/watch.html) · [Source](https://github.com/ctcrst/GPT_Watch) · [Original](https://github.com/ctcrst/GPT_Watch/blob/7cbeb8efbd3d714dde2bd6793c016f0813e9ebb4/README.md) |
 <!-- atlas:latest:end -->
 
 [Full update history →](../catalog/updates.md) · [Maintenance and verification](../maintenance.md)
