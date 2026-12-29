@@ -3109,6 +3109,231 @@
       "result": "verified-rendered",
       "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
       "browserEvidence": "已看到林中动物和开始按钮。需要 WebGPU，首次生成植被可能要等几分钟。"
+    },
+    {
+      "id": "koi-woodblock",
+      "url": "https://zkrausman.github.io/the-37th-view/",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入浪面，看到游动的锦鲤、远船与浪峰。"
+    },
+    {
+      "id": "lacuna-paint",
+      "url": "https://nearbycoder.github.io/every-color-overboard/play/",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入水城，看到船头画板与调色选项。"
+    },
+    {
+      "id": "meridien-watch",
+      "url": "https://ctcrst.github.io/GPT_Watch/watch.html",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到表盘三维近景和机芯操作面板。"
+    },
+    {
+      "id": "lanting-brush",
+      "url": "https://gyagp.github.io/ai-lantingjixu/",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到摹卷、单字选项与播放时间轴。"
+    },
+    {
+      "id": "sumbi-jeju",
+      "url": "https://lsszz2100.github.io/sumbi-haenyeo-jeju/",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入海面，看到远处海岸、浮标和屏息提示。"
+    },
+    {
+      "id": "garching-cit",
+      "url": "https://ldenninger.github.io/tum-cit-reconstruction/",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已从鸟瞰切到图书馆，看到楼梯、玻璃墙与书架。"
+    },
+    {
+      "id": "vib3-water-racing",
+      "url": "https://wings-of-tide.pages.dev/",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入赛道，看到起跑倒计时、选手和实时水面。"
+    },
+    {
+      "id": "tidehaven-miuda",
+      "url": "https://cities.joaostoll.com/miuda/",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已打开 Miúda 的昼间三维街区。仓库首页另有 Tidehaven。"
+    },
+    {
+      "id": "lindberg-skispil",
+      "url": "https://max-lindberg.github.io/skispil/",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入雪坡，看到滑雪者和速度读数。"
+    },
+    {
+      "id": "snowbench-yard",
+      "url": "https://snowbenchbymatthewabides.xyz",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到实时雪地庭院、木屋和互动提示。"
+    },
+    {
+      "id": "paired-rig-turntables",
+      "url": "https://qsh17.github.io/character-modeling-generation-by-llm/?play=1#05-tide-navigator",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已观察到两段转台同时起播，采样时两侧均已播放超过三秒。"
+    },
+    {
+      "id": "rain-through-paintings",
+      "url": "https://zkrausman.github.io/through-the-canvas/",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到金色画框和卧室场景，以及画作切换控件。"
+    },
+    {
+      "id": "rooftop-world-tour",
+      "url": "https://rooftop-golf-world-tour.ugeneaaaa.chatgpt.site/?city=tokyo&hole=1",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已打开东京第一洞，看到楼顶球道和击球参数。"
+    },
+    {
+      "id": "frostrun-gifts",
+      "url": "https://frostrun-midnight-chase.richardharris394284.chatgpt.site/",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已起跑，核对积雪街道、角色和道路障碍。"
+    },
+    {
+      "id": "globe-two-rounds",
+      "url": "https://liwang2013.github.io/christmas-snow-globe/v2/claude-opus-5.6.html",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已打开 Opus 第二版，核对玻璃球、积雪和时段控件。"
+    },
+    {
+      "id": "downspout-fireflies",
+      "url": "https://downspout.pages.dev",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已驾驶纸船进入屋顶水槽，看到积分与障碍物。"
+    },
+    {
+      "id": "windup-red-car",
+      "url": "https://linkoinsight.github.io/little-red-car/",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已载入玩具房赛道，看到发条小车与起跑提示。"
+    },
+    {
+      "id": "sandworm-raider",
+      "url": "https://ascentek.info/game/desert-raider/",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入沙丘赛场，看到沙虫与移动提示。"
+    },
+    {
+      "id": "toy-brick-dam",
+      "url": "https://astronomer-alkor.github.io/toy-dam/",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已打开砖坝、村庄和水面场景。"
+    },
+    {
+      "id": "kenneth-double-catch",
+      "url": "https://starship.game",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已开始倒数，看到发射塔、火箭和任务时间轴。"
+    },
+    {
+      "id": "katachi-triptych",
+      "url": "https://awaiiro.github.io/katachi/",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到樱花盆景和三种绘制方式的切换项。"
+    },
+    {
+      "id": "raptor-fan-lab",
+      "url": "https://lotshaus.github.io/raptor-3-3d-interactive/",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到发动机喷口、模型查看器和参数面板。"
+    },
+    {
+      "id": "controller-throne",
+      "url": "https://linkoinsight.github.io/controller-throne/",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到王座、手柄与旋转配色选项。"
+    },
+    {
+      "id": "inland-skipping",
+      "url": "https://eraybalat.com/inland/",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已在浏览器看到鲸与石子的实时画面。"
+    },
+    {
+      "id": "goldenwood-walk",
+      "url": "https://goldenwood-c7eb4b97b9.vercel.app",
+      "status": 200,
+      "observedAt": "2026-12-29",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到林间道路、松树与行走提示。"
     }
   ]
 }
