@@ -3334,6 +3334,213 @@
       "result": "verified-rendered",
       "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
       "browserEvidence": "已看到林间道路、松树与行走提示。"
+    },
+    {
+      "id": "wildsee-walk",
+      "url": "https://rupertgermann.github.io/wildsee/?walk",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入湖边实时场景并看到步行、环视和重看影片的提示。"
+    },
+    {
+      "id": "paper-roof",
+      "url": "https://magfg2020-sudo.github.io/raise-the-roof-web/",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入桌面，看到裁切垫、方格与第一项造房任务。"
+    },
+    {
+      "id": "alpine-targa",
+      "url": "https://endlessroad-alps.vercel.app/",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到车辆驶过湖岸的实时画面。"
+    },
+    {
+      "id": "luigi-avalanche",
+      "url": "https://lazyluigi.github.io/above-the-sky/",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到雪山和第一人称攀登画面。"
+    },
+    {
+      "id": "windbell-harbour",
+      "url": "https://river031167-alt.github.io/windbell-harbour/",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已启航，进入玻璃球前的叩击环节。"
+    },
+    {
+      "id": "moon-rally",
+      "url": "https://moonrally.racing/",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已切换简体中文，以访客模式进入驾驶舱。"
+    },
+    {
+      "id": "ucl-bloomsbury",
+      "url": "https://ruiauxlius.github.io/UCL-Digital-Campus/guide/campus/index.html#quad",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入可转动的主庭院，看到柱廊与穹顶。"
+    },
+    {
+      "id": "starlake-farm",
+      "url": "https://viiika.github.io/starlake-play/play/?view=3D",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已打开 3D 版，看到田地、角色与收获任务。"
+    },
+    {
+      "id": "blubber-gates",
+      "url": "https://asj252.github.io/blubber-blitz/",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已载入冰道和动物选择门。"
+    },
+    {
+      "id": "stolen-arc",
+      "url": "https://stolen-arc.vercel.app",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "开始章节后可见海面、机舱和飞行编队。"
+    },
+    {
+      "id": "montreal-vice",
+      "url": "https://fbellame.github.io/montreal-vice/",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到街道与车辆的三维开场。"
+    },
+    {
+      "id": "water-face-lab",
+      "url": "https://ammosu.github.io/procedural-face-lab/opus/index.html",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已打开 Opus 版人像与年龄调节工具。"
+    },
+    {
+      "id": "nyktomachia",
+      "url": "https://nyktomachia.kostelidis.dev",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已开始新游戏，进入双人开场。"
+    },
+    {
+      "id": "windfall-solar",
+      "url": "https://linkoinsight.github.io/solar-system/",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "开始飞行后看到地球、时间倍率和天体导航。"
+    },
+    {
+      "id": "adlerflug-bonn",
+      "url": "https://deep2universe.github.io/adlerflug-bonn/",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已等到地景和开始菜单载入。"
+    },
+    {
+      "id": "lake-minute",
+      "url": "https://heartofthelake.love",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到临水的廊桥、访客和湖心菜单。"
+    },
+    {
+      "id": "snoopty-library",
+      "url": "https://snooptyx.dev/builds#old-library",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已直达 The Old Library 的窗前镜头与项目入口。"
+    },
+    {
+      "id": "kaiju-door",
+      "url": "https://duskbreaker.pages.dev/",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "进入游戏后已看到巨兽、楼群与机舱视角。"
+    },
+    {
+      "id": "yellow-shift",
+      "url": "https://yellow-shift-nyc.vercel.app/",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已选择自由驾驶，进入雨后的城市街道。"
+    },
+    {
+      "id": "zuiweng-dragon",
+      "url": "https://lab.finiyang.com/#zuiweng-pavilion-dragon:split",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已打开同题双屏，看到两版秋景与神龙。"
+    },
+    {
+      "id": "castle-reference",
+      "url": "https://934.ink/hogwarts/3d",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已载入湖面、城堡远景与飞行入口。"
+    },
+    {
+      "id": "asuma-snake",
+      "url": "https://wet-grass.asumacodes.xyz/",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已用方向键进入草坪，看到蛇与草丛。"
+    },
+    {
+      "id": "back-nine-club",
+      "url": "https://backnine.cc/",
+      "status": 200,
+      "observedAt": "2026-12-30",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入会所与球场选择菜单。"
     }
   ]
 }
