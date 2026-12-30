@@ -11,7 +11,7 @@ Try a 3D scene, inspect its code and start with the creator’s own prompts.
 </div>
 
 <!-- atlas:summary:start -->
-Updated **2026-12-29 (Asia/Shanghai)** · **1615** records (**1568** 3D projects, **32** GIFs, **15** method references) · **447** source or project links, **387** demos and **707** full recordings. Each collaboration counts once.
+Updated **2026-12-30 (Asia/Shanghai)** · **1696** records (**1648** 3D projects, **32** GIFs, **16** method references) · **473** source or project links, **410** demos and **723** full recordings. Each collaboration counts once.
 <!-- atlas:summary:end -->
 
 <!-- atlas:comparison:start -->
@@ -31,22 +31,22 @@ Try a V-shaped trail in [both snow demos](https://carpentry-liu.github.io/awesom
 ## New 3D projects and community picks
 
 <!-- atlas:update-previews:start -->
-**Models** · [GPT-Ada · 10](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=ada#collection) · [Claude Opus 5.6 · 243](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=opus56#collection) · [Claude Sonnet 5.6 · 21](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=sonnet56#collection) · [GPT-6.3 Astra · 590](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63#collection) · [GPT-6.2 Astra · 207](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6#collection) · [Fable 5.2 · 70](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=fable#collection)
+**Models** · [GPT-Ada · 11](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=ada#collection) · [Claude Opus 5.6 · 273](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=opus56#collection) · [Claude Sonnet 5.6 · 23](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=sonnet56#collection) · [GPT-6.3 Astra · 647](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63#collection) · [GPT-6.2 Astra · 207](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62#collection) · [GPT-6 Astra · 454](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6#collection) · [Fable 5.2 · 70](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=fable#collection)
 
-**Tool** · [Claude Code · 74](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code#collection)
+**Tool** · [Claude Code · 80](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code#collection)
 
-| [The 37th View](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/koi-woodblock/) | [Grow a Christmas Tree from a GitHub Repo](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/superaligned-repo-tree/) | [Every Color Overboard](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/lacuna-paint/) |
+| [Wildsee · Walk into the Last Shot](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/wildsee-walk/) | [Grow a Christmas Tree from a GitHub Repo](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/superaligned-repo-tree/) | [Cine Lifter FOV Simulator](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/workman-cine-lifter/) |
 | --- | --- | --- |
-| [<img src="https://raw.githubusercontent.com/Zkrausman/the-37th-view/926820a5591c7f9d31aa87df235aa8a712f52ff8/opening.webp" width="310" alt="The 37th View">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/koi-woodblock/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/superaligned-og-xmas.png" width="310" alt="Grow a Christmas Tree from a GitHub Repo">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/superaligned-repo-tree/) | [<img src="https://raw.githubusercontent.com/nearbycoder/every-color-overboard/22f22e1298d36242c41e747cf8f7707c187d6b12/docs/media/shot-2.webp" width="310" alt="Every Color Overboard">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/lacuna-paint/) |
-| Zkrausman · [Play](https://zkrausman.github.io/the-37th-view/) · [Code](https://github.com/Zkrausman/the-37th-view) | Roberto Montalti / @rhighs_ · Superaligned · [Play](https://superaligned.to/xmas/carpentry-liu/awesome-astra-3d) · [Watch](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/superaligned-repo-tree/#videos) | nearbycoder · [Play](https://nearbycoder.github.io/every-color-overboard/play/) · [Code](https://github.com/nearbycoder/every-color-overboard) |
+| [<img src="https://raw.githubusercontent.com/rupertgermann/wildsee/c948da399711256957d0fc59cf9436437e028d6c/public/Wildsee.jpg" width="310" alt="Wildsee · Walk into the Last Shot">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/wildsee-walk/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/superaligned-og-xmas.png" width="310" alt="Grow a Christmas Tree from a GitHub Repo">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/superaligned-repo-tree/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-30/workman-cine-lifter-preview.jpg" width="310" alt="Cine Lifter FOV Simulator">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/workman-cine-lifter/) |
+| rupertgermann · [Play](https://rupertgermann.github.io/wildsee/?walk) · [Code](https://github.com/rupertgermann/wildsee) · [Prompt](https://github.com/rupertgermann/wildsee/blob/c948da399711256957d0fc59cf9436437e028d6c/PROMPT.md) | Roberto Montalti / @rhighs_ · Superaligned · [Play](https://superaligned.to/xmas/carpentry-liu/awesome-astra-3d) · [Watch](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/superaligned-repo-tree/#videos) | Matt Workman / @mattworkman · [Watch](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/workman-cine-lifter/#videos) |
 
-| [Horology Lab · ETA 2824-2](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/meridien-watch/) | [Lanting Preface · Follow the Brush](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/lanting-brush/) | [SUMBI · The Breath of Jeju](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sumbi-jeju/) |
+| [When the Hull Lets Go](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/hull-release/) | [Raise the Roof](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/paper-roof/) | [Endless Road · Southern Alps](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/alpine-targa/) |
 | --- | --- | --- |
-| [<img src="https://raw.githubusercontent.com/ctcrst/GPT_Watch/7cbeb8efbd3d714dde2bd6793c016f0813e9ebb4/screenshots/horology-lab.png" width="310" alt="Horology Lab · ETA 2824-2">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/meridien-watch/) | [<img src="https://raw.githubusercontent.com/gyagp/ai-lantingjixu/b2597dd6bee77f1e550f01e0f8eb0685fe6506cc/demo/cover.jpg" width="310" alt="Lanting Preface · Follow the Brush">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/lanting-brush/) | [<img src="https://raw.githubusercontent.com/lsszz2100/sumbi-haenyeo-jeju/74382be2947c09842703fc00a0608f379e2eaf56/screenshots/underwater.jpg" width="310" alt="SUMBI · The Breath of Jeju">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/sumbi-jeju/) |
-| ctcrst · [Play](https://ctcrst.github.io/GPT_Watch/watch.html) · [Code](https://github.com/ctcrst/GPT_Watch) | gyagp · [Play](https://gyagp.github.io/ai-lantingjixu/) · [Code](https://github.com/gyagp/ai-lantingjixu) | lsszz2100 · [Play](https://lsszz2100.github.io/sumbi-haenyeo-jeju/) · [Code](https://github.com/lsszz2100/sumbi-haenyeo-jeju) · [Prompt](https://github.com/lsszz2100/sumbi-haenyeo-jeju/blob/74382be2947c09842703fc00a0608f379e2eaf56/PROMPT.md) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-30/hull-release-preview.jpg" width="310" alt="When the Hull Lets Go">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/hull-release/) | [<img src="https://raw.githubusercontent.com/magfg2020-sudo/raise-the-roof-web/9bdba3b1e962df5c49ec21c56dee8c9d97aefdbe/pictures/1-town.jpg" width="310" alt="Raise the Roof">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/paper-roof/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-30/alpine-targa-preview.jpg" width="310" alt="Endless Road · Southern Alps">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/alpine-targa/) |
+| Tony / @EnvolDev · [Watch](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/hull-release/#videos) | magfg2020-sudo · [Play](https://magfg2020-sudo.github.io/raise-the-roof-web/) · [Code](https://github.com/magfg2020-sudo/raise-the-roof-web) | Denis Nekliudov / @NekDenis · [Play](https://endlessroad-alps.vercel.app/) · [Watch](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/alpine-targa/#videos) · [Code](https://github.com/handcraftedsoft/longway) |
 <!-- atlas:update-previews:end -->
 
-[69 additions on December 29](../catalog/updates.md#2026-12-29--69-个案例) · 33 GitHub projects, 25 Bilibili entries and [11 full X recordings](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-29). [Browse the latest original prompts](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&resource=prompt&order=newest#collection)
+[81 additions on December 30](../catalog/updates.md#2026-12-30--81-个案例) · 23 GitHub projects, 42 Bilibili entries and [16 full X recordings](https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-30). [Browse the latest original prompts](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&resource=prompt&order=newest#collection)
 
 Comparisons can appear under multiple models. Works with no stated version stay in All Astra. Claude Code entries distinguish production from same-task comparisons.
 
@@ -54,16 +54,16 @@ Comparisons can appear under multiple models. Works with no stated version stay 
 
 ## Website preview
 
-[![GPT-Ada · Claude 5.6 · GPT-6.3 Astra](../media/homepage-2026-12-29.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
+[![GPT-Ada · Claude 5.6 · GPT-6.3 Astra](../media/homepage-2026-12-30.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
 
 <details>
-<summary>View the model filters, mobile homepage and case page · 2026-12-29</summary>
+<summary>View the model filters, mobile homepage and case page · 2026-12-30</summary>
 
-[![GPT-6.3 Astra](../media/collection-2026-12-29.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
+[![GPT-6.3 Astra](../media/collection-2026-12-30.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
-[![Astra 3D Atlas · Mobile](../media/mobile-2026-12-29.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
+[![Astra 3D Atlas · Mobile](../media/mobile-2026-12-30.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
 
-[![The 37th View](../media/case-2026-12-29.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/koi-woodblock/)
+[![Wildsee · Walk into the Last Shot](../media/case-2026-12-30.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/wildsee-walk/)
 
 </details>
 
@@ -79,9 +79,9 @@ Works submitted or updated through this repository’s issues appear first. Open
 | [Bridge Stress Test](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-bridge-stress-test/) | Ant Games | [Demo](https://antgames.ai/play/bridge-stress-test/) · [Issue #34](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) |
 | [Warship Workshop](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-warship-workshop/) | Ant Games | [Demo](https://antgames.ai/play/warship-workshop/#play) · [Issue #33](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) |
 | [Asia One: A Panoramic Space City from The Three-Body Problem](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/w1379-asia-one-space-city/) | w1379 | [Demo](https://w1379.com/asia-one/) · [Prompt](https://github.com/w1379/Asia-One/blob/main/PROMPTS.md) · [Source](https://github.com/w1379/Asia-One) · [Issue #29](https://github.com/carpentry-liu/awesome-astra-3d/issues/29) · [Original](https://www.bilibili.com/video/BV1YtyZzLEpY/) |
-| [The 37th View](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/koi-woodblock/) | Zkrausman | [Demo](https://zkrausman.github.io/the-37th-view/) · [Source](https://github.com/Zkrausman/the-37th-view) · [Original](https://github.com/Zkrausman/the-37th-view/blob/926820a5591c7f9d31aa87df235aa8a712f52ff8/README.md) |
-| [Every Color Overboard](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/lacuna-paint/) | nearbycoder | [Demo](https://nearbycoder.github.io/every-color-overboard/play/) · [Source](https://github.com/nearbycoder/every-color-overboard) · [Original](https://github.com/nearbycoder/every-color-overboard/blob/22f22e1298d36242c41e747cf8f7707c187d6b12/README.md) |
-| [Horology Lab · ETA 2824-2](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/meridien-watch/) | ctcrst | [Demo](https://ctcrst.github.io/GPT_Watch/watch.html) · [Source](https://github.com/ctcrst/GPT_Watch) · [Original](https://github.com/ctcrst/GPT_Watch/blob/7cbeb8efbd3d714dde2bd6793c016f0813e9ebb4/README.md) |
+| [Wildsee · Walk into the Last Shot](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/wildsee-walk/) | rupertgermann | [Demo](https://rupertgermann.github.io/wildsee/?walk) · [Prompt](https://github.com/rupertgermann/wildsee/blob/c948da399711256957d0fc59cf9436437e028d6c/PROMPT.md) · [Source](https://github.com/rupertgermann/wildsee) · [Original](https://github.com/rupertgermann/wildsee/blob/c948da399711256957d0fc59cf9436437e028d6c/README.md) |
+| [Raise the Roof](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/paper-roof/) | magfg2020-sudo | [Demo](https://magfg2020-sudo.github.io/raise-the-roof-web/) · [Source](https://github.com/magfg2020-sudo/raise-the-roof-web) · [Original](https://github.com/magfg2020-sudo/raise-the-roof-web/blob/9bdba3b1e962df5c49ec21c56dee8c9d97aefdbe/README.md) |
+| [Endless Road · Southern Alps](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/alpine-targa/) | Denis Nekliudov / @NekDenis | [Demo](https://endlessroad-alps.vercel.app/) · [Source](https://github.com/handcraftedsoft/longway) · [Original](https://x.com/NekDenis/status/2137609375770714197) |
 <!-- atlas:latest:end -->
 
 [Full update history →](../catalog/updates.md) · [Maintenance and verification](../maintenance.md)
