@@ -36,6 +36,7 @@ import {
 } from '@/components/ui/dialog';
 import {
   filterCases,
+  fullPromptUrl,
   BROWSE_GROUPS,
   DEFAULT_FILTERS,
   catalogFacets,
@@ -215,6 +216,7 @@ export default function Home() {
   const t = messages[locale];
   const selectedIndex = selectedId ? casesById.get(selectedId) : undefined;
   const selectedDemo = selected && demoHref(selected, locale);
+  const selectedPrompt = selected && fullPromptUrl(selected);
   const { categories, platforms, positions } = useMemo(
     () => catalogFacets(groupCases[group] ?? []),
     [group],
@@ -895,6 +897,12 @@ export default function Home() {
                     <Code2 size={16} />
                   </OutLink>
                 )}
+                {selectedPrompt && (
+                  <OutLink href={selectedPrompt}>
+                    {t.originalPrompt}
+                    <FileText size={16} />
+                  </OutLink>
+                )}
                 {selected.demoPair && (
                   <a href={`./${locale === 'en' ? 'en/' : ''}topics/model-comparison/`}>
                     {t.compareWorks}
@@ -914,6 +922,11 @@ export default function Home() {
                   <ArrowUpRight size={16} />
                 </a>
               </div>
+              <OutLink className="detail-save" href={github}>
+                <Star size={16} aria-hidden="true" />
+                {t.saveGallery}
+                <ArrowUpRight size={14} aria-hidden="true" />
+              </OutLink>
               <dl className="facts">
                 <div>
                   <dt>{t.author}</dt>

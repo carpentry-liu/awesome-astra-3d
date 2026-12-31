@@ -402,7 +402,23 @@
   display: flex;
   gap: 9px;
   flex-wrap: wrap;
-  margin-bottom: 24px;
+  margin-bottom: 8px;
+}
+.detail-save {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  margin-bottom: 12px;
+  color: #b8cff0;
+  font-size: 14px;
+}
+.detail-save svg:first-child {
+  color: #ffd782;
+}
+.detail-save:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 .detail-actions a,
 .detail-actions button {
