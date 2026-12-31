@@ -15,6 +15,7 @@ import {
   sitemapEntries,
 } from '../scripts/generate-case-pages.mjs';
 import { renderBrowse, renderEnglishHome, renderTopic } from '../scripts/static-pages/render.mjs';
+import { labels } from '../scripts/static-pages/labels.mjs';
 
 const records = JSON.parse(
   fs.readFileSync(new URL('../data/cases.json', import.meta.url), 'utf8'),
@@ -307,8 +308,14 @@ test('both comparison demos and each stage are linked even without JavaScript', 
     assert(page.includes(lang === 'en' ? 'extra corrections' : '追加过纠错'));
     for (const record of records.filter((c) => c.demoPair)) {
       const detail = renderCase(record, lang);
-      for (const url of [record.demoUrl, record.demoPair.url, record.promptUrl, record.repositoryUrl]) {
-        for (const html of [page, detail]) assert(html.includes('href="' + escapeHtml(url) + '"'), url);
+      const card = page.split(`data-case-id="${record.id}"`)[1]?.split('</article>')[0];
+      assert(card, record.id);
+      const urls = [record.demoUrl, record.demoPair.url, record.repositoryUrl];
+      if (record.promptUrl) urls.push(record.promptUrl);
+      else assert.equal(record.promptAvailability, 'not-found');
+      for (const html of [card, detail]) {
+        for (const url of urls) assert(html.includes('href="' + escapeHtml(url) + '"'), url);
+        if (!record.promptUrl) assert(!html.includes('>' + labels[lang].process + '<'), record.id);
       }
     }
     for (const step of story.comparisonSteps) {
