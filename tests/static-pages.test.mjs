@@ -205,11 +205,13 @@ test('Asia One keeps the panorama, source and both original prompts in bilingual
     assert(prompt.includes(label));
   }
 });
-test('curated topics have 8–12 distinct works and the advertised materials', () => {
-  assert.equal(TOPICS.length, 8);
+test('curated topics have distinct works and the advertised materials', () => {
+  assert.equal(new Set(TOPICS.map((t) => t.slug)).size, TOPICS.length);
+  assert.equal(TOPICS.filter((t) => t.slug !== 'hands-on').length, 8);
   for (const topic of TOPICS) {
     const selected = selectTopicRecords(topic, records);
-    assert(selected.length >= 8 && selected.length <= 12);
+    if (topic.slug === 'hands-on') assert.equal(selected.length, 6);
+    else assert(selected.length >= 8 && selected.length <= 12);
     assert.equal(
       new Set(selected.map((record) => record.id)).size,
       selected.length,
@@ -249,10 +251,11 @@ test('English project guide links directly to every collection and the localized
   assert(page.includes(`rel="canonical" href="${SITE_URL}en/"`));
   assert(page.includes(`hreflang="zh-CN" href="${SITE_URL}"`));
   assert(page.includes('href="../?lang=en#collection"'));
-  const comparison = TOPICS.find((topic) => topic.slug === 'model-comparison');
-  const [feature] = selectTopicRecords(comparison, records);
+  const guide = TOPICS.find((topic) => topic.slug === 'hands-on');
+  const [feature] = selectTopicRecords(guide, records);
   assert(page.includes(`src="${feature.imageUrl}"`));
-  assert(page.includes('class="guide-preview" href="topics/model-comparison/"'));
+  assert(page.includes('class="guide-preview" href="topics/hands-on/"'));
+  assert(page.includes('href="topics/model-comparison/"'));
   for (const topic of TOPICS) assert(page.includes(`href="topics/${topic.slug}/"`));
 });
 
@@ -335,4 +338,48 @@ test('a joint credit alone does not qualify as a comparison', () => {
   const topic = TOPICS.find((entry) => entry.slug === 'model-comparison');
   for (const id of ['under-rings', 'tiny-resort'])
     assert.throws(() => selectTopicRecords({ ...topic, ids: [id] }, records), /Missing comparison evidence/);
+});
+
+test('the guide, GitHub covers and case pages link to the same author materials without scripts', () => {
+  const guide = TOPICS.find((t) => t.slug === 'hands-on');
+  const items = selectTopicRecords(guide, records);
+  const lead = items[0];
+  for (const language of ['en', 'zh']) {
+    const html = renderTopic(guide, records, language);
+    const path = language === 'en' ? 'en/' : '';
+    const base = SITE_URL + path + 'topics/hands-on/';
+    const headline = html.split('<h2><a href="')[1].split('">')[1].split('</a>')[0];
+    assert(html.includes(`property="og:title" content="${headline} · `));
+    assert(html.includes(`property="og:image" content="${escapeHtml(lead.imageUrl)}"`));
+    const md = fs.readFileSync(new URL('../' + (path ? 'docs/en/' : '') + 'README.md', import.meta.url), 'utf8');
+    const intro = md.split('<!-- atlas:hands-on:start -->')[1].split('<!-- atlas:hands-on:end -->')[0];
+    assert(intro.includes('](' + base + ')'));
+    assert(!md.split('<!-- atlas:update-previews:start -->')[1].split('<!-- atlas:update-previews:end -->')[0].includes('/cases/' + lead.id + '/'));
+    assert.deepEqual([...html.matchAll(/data-case-id="([^"]+)"/g)].map((m) => m[1]), guide.ids);
+    for (const item of items) {
+      const card = html.split(`data-case-id="${item.id}"`)[1].split('</article>')[0];
+      assert(html.includes(`id="${item.id}"`));
+      const demo = language === 'en' ? item.demoUrlEn ?? item.demoUrl : item.demoUrl;
+      for (const url of [demo, item.repositoryUrl, item.promptUrl]) {
+        assert(card.includes(`href="${escapeHtml(new URL(url).href)}"`), url);
+      }
+      const detail = renderCase(item, language);
+      for (const view of item.demoViews?.alternates ?? []) {
+        for (const markup of [card, detail]) assert(markup.includes(`href="${view.url}"`));
+        assert(card.includes(`src="${view.imageUrl}"`));
+        if (item === lead) assert(intro.includes(`alt="${view.label}">](${view.url})`));
+      }
+    }
+    for (const url of [lead.demoUrl, lead.promptUrl, lead.repositoryUrl, lead.demoViews?.referenceUrl].filter(Boolean))
+      assert(intro.includes(`](${url})`));
+    const filtered = [...html.matchAll(/href="([^"]+resource=hands-on[^"]*)"/g)];
+    assert(filtered.length);
+    for (const [, href] of filtered) {
+      const target = new URL(href.replaceAll('&amp;', '&'), base);
+      assert.equal(target.pathname, new URL(SITE_URL).pathname);
+      assert.equal(target.searchParams.get('lang'), path ? 'en' : null);
+      assert.equal(target.hash, '#collection');
+    }
+  }
+  assert.throws(() => selectTopicRecords(guide, [{ ...lead, demoUrl: null }, ...records]), /Missing exercise or materials/);
 });

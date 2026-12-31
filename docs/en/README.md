@@ -14,19 +14,21 @@ Try a 3D scene, inspect its code and start with the creator’s own prompts.
 Updated **2026-12-31 (Asia/Shanghai)** · **1811** records (**1763** 3D projects, **32** GIFs, **16** method references) · **515** source or project links, **441** demos and **753** full recordings. Each collaboration counts once.
 <!-- atlas:summary:end -->
 
-<!-- atlas:comparison:start -->
-## [Two Christmas Towns from the Same Prompts](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/model-comparison/)
+<!-- atlas:hands-on:start -->
+## [One floor plan, three AIs. Where did the sofa go?](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/hands-on/)
 
-| [▶ Play GPT-6.3 Astra](https://jayl-dev.github.io/shaders/astra/town.html) | [▶ Play Claude Opus 5.6](https://jayl-dev.github.io/shaders/town.html) |
-| --- | --- |
-| [<img src="https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/astra/town.jpg" width="460" alt="GPT-6.3 Astra">](https://jayl-dev.github.io/shaders/astra/town.html) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/winter-shader-pair-opus.jpg" width="460" alt="Claude Opus 5.6">](https://jayl-dev.github.io/shaders/town.html) |
+Find the front door on the plan. Walk to the living room window in each version. Which sofa makes you take a detour?
 
-[River](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/model-comparison/#river) → [Grass](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/model-comparison/#grass) → [Snow](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/model-comparison/#snow) → [Trees](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/model-comparison/#trees) → [Town](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/model-comparison/#town)
+| [▶ GPT-6.3 Astra](https://elemarjr.github.io/da-planta-ao-3d/#gpt) | [▶ Claude Opus 5.6](https://elemarjr.github.io/da-planta-ao-3d/#claude) | [▶ Gemini Neon](https://elemarjr.github.io/da-planta-ao-3d/#gemini) |
+| --- | --- | --- |
+| [<img src="https://raw.githubusercontent.com/ElemarJR/da-planta-ao-3d/17e0dab1b163a2d1db9de0aa35df21d2b1e29917/assets/images/sala-gpt.jpg" width="310" alt="GPT-6.3 Astra">](https://elemarjr.github.io/da-planta-ao-3d/#gpt) | [<img src="https://raw.githubusercontent.com/ElemarJR/da-planta-ao-3d/17e0dab1b163a2d1db9de0aa35df21d2b1e29917/assets/images/claude.jpg" width="310" alt="Claude Opus 5.6">](https://elemarjr.github.io/da-planta-ao-3d/#claude) | [<img src="https://raw.githubusercontent.com/ElemarJR/da-planta-ao-3d/17e0dab1b163a2d1db9de0aa35df21d2b1e29917/assets/images/sala-gemini.jpg" width="310" alt="Gemini Neon">](https://elemarjr.github.io/da-planta-ao-3d/#gemini) |
 
-**[Five original prompts](https://github.com/jayl-dev/shaders/blob/83baf7b5735af9423ff3c236a18ad8c873b78756/README.md#try-it-yourself) · [Source for both versions](https://github.com/jayl-dev/shaders)** · jayl-dev · The author made additional corrections to Astra.
-<!-- atlas:comparison:end -->
+ElemarJR · [Floor plan](https://github.com/ElemarJR/da-planta-ao-3d/blob/17e0dab1b163a2d1db9de0aa35df21d2b1e29917/planta.png) · [Original prompt](https://github.com/ElemarJR/da-planta-ao-3d/blob/17e0dab1b163a2d1db9de0aa35df21d2b1e29917/prompt.md) · [Source code](https://github.com/ElemarJR/da-planta-ao-3d) · [Case notes](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/plan-three-flats/)
 
-Try a V-shaped trail in [both snow demos](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/model-comparison/#snow). Select **Walk**, drag and release. Look for raised edges and shadows. Star this repository to find the comparison and new projects again.
+**[All hands-on projects · 6](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/hands-on/)** · [Find the street above your head](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/hands-on/#w1379-asia-one-space-city) · [Find four hidden floors inside a five-story pagoda](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/hands-on/#yingxian-1056)
+<!-- atlas:hands-on:end -->
+
+**[Find more Astra demos with both code and prompts](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&resource=hands-on#collection)** · Star this repository to find the next set of projects.
 
 ## New 3D projects and community picks
 
@@ -51,6 +53,25 @@ Try a V-shaped trail in [both snow demos](https://carpentry-liu.github.io/awesom
 Comparisons can appear under multiple models. Works with no stated version stay in All Astra. Claude Code entries distinguish production from same-task comparisons.
 
 **From the creator** · [Asia One · A Cylindrical Space City](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/w1379-asia-one-space-city/) · [Blender source](https://github.com/w1379/Asia-One) · [Both original prompts](https://github.com/w1379/Asia-One/blob/main/PROMPTS.md)
+
+<details>
+<summary>Earlier experiment · Two winter towns in five steps</summary>
+
+<!-- atlas:comparison:start -->
+## [Two Christmas Towns from the Same Prompts](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/model-comparison/)
+
+| [▶ Play GPT-6.3 Astra](https://jayl-dev.github.io/shaders/astra/town.html) | [▶ Play Claude Opus 5.6](https://jayl-dev.github.io/shaders/town.html) |
+| --- | --- |
+| [<img src="https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/astra/town.jpg" width="460" alt="GPT-6.3 Astra">](https://jayl-dev.github.io/shaders/astra/town.html) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/winter-shader-pair-opus.jpg" width="460" alt="Claude Opus 5.6">](https://jayl-dev.github.io/shaders/town.html) |
+
+[River](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/model-comparison/#river) → [Grass](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/model-comparison/#grass) → [Snow](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/model-comparison/#snow) → [Trees](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/model-comparison/#trees) → [Town](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/model-comparison/#town)
+
+**[Five original prompts](https://github.com/jayl-dev/shaders/blob/83baf7b5735af9423ff3c236a18ad8c873b78756/README.md#try-it-yourself) · [Source for both versions](https://github.com/jayl-dev/shaders)** · jayl-dev · The author made additional corrections to Astra.
+<!-- atlas:comparison:end -->
+
+Try a V-shaped trail in [both snow demos](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/model-comparison/#snow). Select **Walk**, drag and release. Look for raised edges and shadows.
+
+</details>
 
 ## Website preview
 

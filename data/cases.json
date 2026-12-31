@@ -22257,7 +22257,7 @@
       "同题对照"
     ],
     "addedAt": "2026-12-25",
-    "observedAt": "2026-12-25",
+    "observedAt": "2026-12-31",
     "sourceDate": "2026-12-24",
     "secondaryPublishedAt": null,
     "promptExcerpt": null,
@@ -22271,21 +22271,39 @@
     "evidenceStatus": "explicit-astra",
     "evidenceUrls": [
       "https://github.com/ElemarJR/da-planta-ao-3d",
-      "https://github.com/ElemarJR/da-planta-ao-3d/blob/17e0dab1b163a2d1db9de0aa35df21d2b1e29917/planta.png"
+      "https://github.com/ElemarJR/da-planta-ao-3d/blob/17e0dab1b163a2d1db9de0aa35df21d2b1e29917/planta.png",
+      "https://elemarjr.github.io/da-planta-ao-3d/#claude",
+      "https://elemarjr.github.io/da-planta-ao-3d/#gemini"
     ],
     "licenseNotes": "源码可在作者仓库查看。使用、修改或再发布前请核对作者授权和第三方素材条款。",
     "outcome": "showcase",
     "platform": "GitHub",
     "author": "ElemarJR",
     "sourceUrl": "https://github.com/ElemarJR/da-planta-ao-3d/blob/17e0dab1b163a2d1db9de0aa35df21d2b1e29917/README.md",
-    "sourceAccess": "已核对作者说明与仓库文件，日期按公开仓库创建日记录。未独立构建。GPT 版已显示可旋转的分室户型和原始图纸。",
+    "sourceAccess": "已核对作者说明、原始户型图与三套实现。三个演示均已在桌面 Chrome 打开，分别显示俯视户型、客餐厅和客厅漫游。切换版本后视角重置。未独立构建或复核尺寸，日期按仓库创建日记录。",
     "imageUrl": "https://raw.githubusercontent.com/ElemarJR/da-planta-ao-3d/17e0dab1b163a2d1db9de0aa35df21d2b1e29917/assets/images/sala-gpt.jpg",
     "imageKind": "author-result",
     "imageCaption": "GPT 版客厅的沙发、窗户与入口。",
     "platforms": [
       "GitHub",
       "作者网站"
-    ]
+    ],
+    "demoViews": {
+      "primary": "GPT-6.3 Astra",
+      "referenceUrl": "https://github.com/ElemarJR/da-planta-ao-3d/blob/17e0dab1b163a2d1db9de0aa35df21d2b1e29917/planta.png",
+      "alternates": [
+        {
+          "label": "Claude Opus 5.6",
+          "url": "https://elemarjr.github.io/da-planta-ao-3d/#claude",
+          "imageUrl": "https://raw.githubusercontent.com/ElemarJR/da-planta-ao-3d/17e0dab1b163a2d1db9de0aa35df21d2b1e29917/assets/images/claude.jpg"
+        },
+        {
+          "label": "Gemini Neon",
+          "url": "https://elemarjr.github.io/da-planta-ao-3d/#gemini",
+          "imageUrl": "https://raw.githubusercontent.com/ElemarJR/da-planta-ao-3d/17e0dab1b163a2d1db9de0aa35df21d2b1e29917/assets/images/sala-gemini.jpg"
+        }
+      ]
+    }
   },
   {
     "id": "pixi-fold-town",

@@ -348,6 +348,7 @@ export default function Home() {
   }
   const resourceOptions = {
     all: t.allMaterials,
+    'hands-on': t.handsOn,
     source: t.sourceFilter,
     demo: t.demo,
     prompt: t.originalPrompt,
@@ -435,6 +436,14 @@ export default function Home() {
             </button>
           </div>
         </div>
+        {resource === 'hands-on' && (
+          <p className="resource-note">
+            {t.handsOnNote}{' '}
+            <a href={`./${locale === 'en' ? 'en/' : ''}topics/hands-on/`}>
+              {t.handsOnGuide} ↗
+            </a>
+          </p>
+        )}
         {resource === 'prompt' && <p className="resource-note">{t.promptNote}</p>}
         {resource === 'demo' && <p className="resource-note">{t.demoNote}</p>}
         <div className="result-bar">
@@ -881,7 +890,7 @@ export default function Home() {
                 )}
                 {selectedDemo && (
                   <OutLink href={selectedDemo}>
-                    {selected.demoPair?.primary ?? t.openWork}
+                    {selected.demoPair?.primary ?? selected.demoViews?.primary ?? t.openWork}
                     <Play size={16} />
                   </OutLink>
                 )}
@@ -891,6 +900,12 @@ export default function Home() {
                     <Play size={16} />
                   </OutLink>
                 )}
+                {selected.demoViews?.alternates.map((view) => (
+                  <OutLink key={view.url} href={view.url}>
+                    {view.label}
+                    <Play size={16} />
+                  </OutLink>
+                ))}
                 {selected.repositoryUrl && (
                   <OutLink href={selected.repositoryUrl}>
                     {t.source}

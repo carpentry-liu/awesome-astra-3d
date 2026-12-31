@@ -96,6 +96,20 @@ for (const c of cases) {
       assert(c.imageUrl && pair.imageCaption);
     }
   }
+  if (c.demoViews) {
+    const { primary, referenceUrl, alternates } = c.demoViews;
+    assert(!pair && c.demoUrl && c.imageUrl && c.modelLabel.includes(primary));
+    assert(c.evidenceUrls.includes(referenceUrl) && alternates.length >= 2);
+    const models = new Set([primary]);
+    for (const { label, url, imageUrl } of alternates) {
+      assert(label && c.modelLabel.includes(label) && !models.has(label));
+      assert(c.evidenceUrls.includes(url) && !demos.includes(url));
+      validUrl(url);
+      validUrl(imageUrl);
+      models.add(label);
+      demos.push(url);
+    }
+  }
   if (c.comparisonSteps) {
     assert(pair?.imageUrl && c.promptUrl && c.repositoryUrl);
     const steps = c.comparisonSteps;

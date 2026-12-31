@@ -26,7 +26,7 @@
 
 ## 网站实拍
 
-[桌面首页与最新作品](media/homepage-2026-12-31.jpg) · [模型筛选](media/collection-2026-12-31.jpg) · [手机布局](media/mobile-2026-12-31.jpg) · [作品详情](media/case-2026-12-31.jpg)
+[动手练习](https://carpentry-liu.github.io/awesome-astra-3d/topics/hands-on/) · [桌面首页与最新作品](media/homepage-2026-12-31.jpg) · [模型筛选](media/collection-2026-12-31.jpg) · [手机布局](media/mobile-2026-12-31.jpg) · [作品详情](media/case-2026-12-31.jpg)
 
 2026-12-31 从 GitHub Pages 生产构建实拍，详情图为应县木塔的剖面展示。中英文首页共用四张截图，分享封面与桌面首页图一致。第三方作品权利归原作者。
 

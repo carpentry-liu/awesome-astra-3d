@@ -18,3 +18,16 @@ GitHub 首页长期展示一组季节题材。手写替换两版 README 容易�
 ## 回滚
 
 可单独撤回弹窗链接。专题撤回时同时恢复生成器、双语 README、站点地图和首页入口，保留原作者资料及旧专题地址。
+
+## 实施与验证
+
+首期选用 [ElemarJR 的三套公寓](https://github.com/ElemarJR/da-planta-ao-3d)。三个链接分别打开 GPT-6.3 Astra、Claude Opus 5.6 与 Gemini Neon，三份演示保持一条收录。后五个练习依次为太空城、木塔、校园、湖岸和镜片。原有两版小镇和五步实验在 README 折叠区及原网址保留。轮换见[维护说明](../maintenance.md#动手练习)。
+
+2026-12-31 在 Windows 项目根验证。测试脚本和网络记录在本地忽略目录，网页实拍见[截图索引](../README.md#网站实拍)。
+
+- `node work/guided-projects/evidence.mjs` 用桌面 Chrome 分别进入作者的三个片段地址，核对版本、场景和三张原站图片。三个子页面均绘制 1220 × 694 画布。仅核实演示，未重建工程或复核户型尺寸。
+- `npm run catalog` 同步 1,811 条记录。按 ID 去重有 45 条同时具备三项材料，其中 Astra 主组 34 条。模型视图会交叉命中。
+- `npm run check` 通过 64 项测试和类型检查。`npm run lint` 通过。`npm run build` 在普通路径及 `GITHUB_PAGES=true` 下各验证 3,743 个静态页、106,842 处本地引用、1,811 份详情与 3,744 个站点地图地址。
+- `node work/guided-projects/qa.mjs preview` 在 320、390、1280 和 1440 像素测试 11 组场景，覆盖中英文、直达版本、投稿顺序、分享与清除、键盘、旧详情地址、无脚本及图片回退。浏览器控制台无错误或警告。
+- `node work/guided-projects/regression.mjs preview home extra yingxian-1056 new-year-pair` 另测 13 组首页、旧对照实验、详情及筛选，控制台无错误或警告。24 秒和 20 秒的两段原片均播放至结束。
+- `node work/guided-projects/clicks.mjs preview` 与追加 `offline` 的测试在本地拦截请求，分别模拟成功及 503。六次点击案例库链接各计一次，作者项目均未计入。点击可跳转，未写入公开计数。

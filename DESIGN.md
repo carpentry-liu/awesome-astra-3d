@@ -10,7 +10,7 @@ Astra 3D Atlas 连接 GPT-Ada、GPT-6 系列 Astra、Claude Opus 5.6、Sonnet 5.
 
 ## 界面与链接契约
 
-延续墨黑底、亮蓝强调、细边框与宽幅作品图。首页与中英文 README 共用 `latestModelWorks`，按收录日期选取有预览且未标记失败的 GPT-Ada、Opus 5.6、Sonnet 5.6 和 GPT-6.3 Astra 作品。同一天尽量展示不同模型。同日优先本仓库 Issue 贡献，网站取前三件。README 先展示分步对照，再从其余作品取六件，避免首屏重复。主图保持最新，若主图来自日常收录，第二个位置优先展示符合条件的社区作品。稳定精选、上手路线和专题在目录后。手机精选横向滚动，保留键盘焦点与减少动态效果设置。
+延续墨黑底、亮蓝强调、细边框与宽幅作品图。首页与中英文 README 共用 `latestModelWorks`，按收录日期选取有预览且未标记失败的 GPT-Ada、Opus 5.6、Sonnet 5.6 和 GPT-6.3 Astra 作品。同一天尽量展示不同模型。同日优先本仓库 Issue 贡献，网站取前三件。README 首先展示动手练习中的主作品，再从其余作品取六件新作，往期分步对照折叠保留。主图保持最新，若主图来自日常收录，第二个位置优先展示符合条件的社区作品。稳定精选、上手路线和专题在目录后。手机精选横向滚动，保留键盘焦点与减少动态效果设置。
 
 「探索作品」的主导航按生成模型排列。Astra 全系列保留所有 Astra 组记录。版本入口 `group=astra63`、`astra62`、`astra6` 按 `modelLabel` 的明确型号匹配，包含跨组对照。只有系列名的作品不推断版本。Claude Fable 5.2 和 GPT-Image-2.6 分别沿用 `fable`、`gif` 链接。GPT-Ada、Opus 5.6 和 Sonnet 5.6 使用 `ada`、`opus56` 和 `sonnet56`。网站与 README 通过 `ASTRA_VERSIONS` 和 `RECENT_MODELS` 共用显式版本规则。旧链接保持可用。
 
@@ -21,6 +21,8 @@ Astra 3D Atlas 连接 GPT-Ada、GPT-6 系列 Astra、Claude Opus 5.6、Sonnet 5.
 对照专题从 [专题选集](data/topics.json) 读取案例。两个作者演示各有独立入口时，原有 `demoUrl` 指向第一版，`demoPair` 指明双方模型和第二版地址。联合署名的单一作品不自动进入专题。分步演示的场景通过 URL 片段切换，禁用脚本时保留原始链接和全部步骤。详见 [F-0005](docs/features/F-0005-playable-comparisons.md)。
 
 `resource=prompt` 根据明确公开的原始任务和回源链接筛选。与材料说明分开，未知、仅摘要、只公开部分或不可读的链接不进入这个筛选。网站按主分组显示数量，主导航与创作工具仍独立筛选。
+
+`resource=hands-on` 取演示、源码或工程、原始任务三项的交集，继续按所选模型或工具筛选。双语动手专题的作品和顺序由 `data/topics.json` 指定，编辑练习独立于作者原文。三种及以上版本由 `demoViews` 补充原图和其余版本，主版本复用原案例的演示与图片。详情、专题和 README 直接链接各版，共用一条记录。详见 [F-0006](docs/features/F-0006-hands-on.md)。
 
 首页使用轻量卡片索引，首批展示 36 条匹配记录，按操作继续加载。完整证据与媒体信息从单条 JSON 按需读取，取消过期请求并缓存成功结果。读取失败显示真实失败状态及独立作品页入口，不能以缩略索引替代完整证据。
 

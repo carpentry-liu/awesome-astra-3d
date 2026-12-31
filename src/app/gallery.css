@@ -234,6 +234,11 @@
   color: #aebfd7;
   margin: -6px 0 20px;
 }
+.resource-note a {
+  color: #a8cbff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .result-bar {
   margin-bottom: 18px;
   color: #a8b3c2;

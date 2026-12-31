@@ -7,6 +7,7 @@ import {
   catalogFacets,
   communityIssue,
   filterCases,
+  hasHandsOnMaterials,
   latestModelWorks,
   validateSearch,
   readCatalogSearch,
@@ -376,4 +377,34 @@ test('original tasks have a shareable filter and no summary-only links', () => {
   const asia = all.findIndex((item) => item.id === 'w1379-asia-one-space-city');
   assert(asia >= 0 && asia < all.findIndex((item) => !item.issueNumber));
   assert(all.every((c) => c.fullPromptUrl?.startsWith('https://')));
+});
+
+test('hands-on requires all three resources, with identical index and full record results', () => {
+  const example = cases.find((c) => c.id === 'plan-three-flats');
+  const incomplete = [
+    { ...example, demoUrl: null },
+    { ...example, repositoryUrl: null },
+    { ...example, promptUrl: null },
+    { ...example, promptAvailability: 'summary-only' },
+  ];
+  for (const records of [incomplete, makeCatalogIndex(incomplete)]) {
+    assert(!records.some(hasHandsOnMaterials));
+    assert.deepEqual(filterCases(records, { resource: 'hands-on' }), []);
+  }
+  const index = makeCatalogIndex(cases);
+  for (const group of BROWSE_GROUPS) {
+    const url = new URL(collectionHref('hands-on', 'curated', '?lang=en&utm_source=guide', group), 'https://example.org/');
+    const filters = validateSearch(readCatalogSearch(url.search));
+    assert.equal(filters.group, group);
+    assert.equal(filters.resource, 'hands-on');
+    assert.equal(url.searchParams.get('utm_source'), 'guide');
+    const cards = filterCases(index, filters);
+    const ids = (list) => list.map((c) => c.id);
+    const expected = filterCases(index, {group}).filter((r) => r.demoUrl && r.repositoryUrl && r.fullPromptUrl);
+    assert.deepEqual(ids(cards), ids(expected));
+    assert.deepEqual(ids(filterCases(cases, filters)), ids(expected));
+  }
+  const works = filterCases(index, { resource: 'hands-on' });
+  assert(works.some((c) => c.id === example.id));
+  assert(communityIssue(works[0]) > 0);
 });

@@ -1,5 +1,8 @@
 import { readerStatus } from '../../src/lib/case-copy.ts';
-import { communityIssue, demoHref, latestModelWorks, matchesGroup } from '../../src/lib/catalog.ts';
+import {
+  collectionHref, communityIssue, demoHref, filterCases, hasHandsOnMaterials, latestModelWorks, matchesGroup,
+} from '../../src/lib/catalog.ts';
+import { exercises, studyViews } from './exercises.mjs';
 import {
   CASE_GROUPS,
   RECENT_MODELS,
@@ -75,7 +78,8 @@ function resources(record, lang) {
     record.repositoryUrl
       ? link(record.repositoryUrl, t.source, 'button primary')
       : null,
-    demo ? link(demo, record.demoPair?.primary ?? t.demo, 'button') : null,
+    demo ? link(demo, record.demoPair?.primary ?? record.demoViews?.primary ?? t.demo, 'button') : null,
+    ...(record.demoViews?.alternates ?? []).map((view) => link(view.url, view.label, 'button')),
     record.demoPair ? link(record.demoPair.url, record.demoPair.secondary, 'button') : null,
     record.animatedGif ? link(record.animatedGif.url, t.gifOriginal, 'button') : null,
     link(record.sourceUrl, t.original, 'button'),
@@ -215,6 +219,10 @@ export function selectTopicRecords(topic, records) {
     const allowed = comparison ? ['astra', 'fable', 'opus56'] : ['astra'];
     if (!record || !allowed.includes(record.group))
       throw new Error(`Invalid topic record: ${topic.slug}/${id}`);
+    if (topic.slug === 'hands-on') {
+      if (!hasHandsOnMaterials(record) || !exercises[id]?.zh || !exercises[id]?.en)
+        throw new Error(`Missing exercise or materials: ${id}`);
+    }
     if (comparison) {
       const label = record.modelLabel;
       const fable = /GPT-6\.[23] Astra\b/.test(label) && /Fable 5\.2\b/.test(label);
@@ -301,22 +309,71 @@ function comparisonGroups(records, currentPath, language) {
   }).join('');
 }
 
+function handsOnGuide(selected, records, currentPath, language) {
+  const en = language === 'en';
+  const items = selected.map((record, index) => {
+    const exercise = exercises[record.id][language];
+    const detail = relativeHref(currentPath, casePath(record.id, language));
+    const views = studyViews(record);
+    const preview = (label, url, image) =>
+      `<a class="exercise-demo" href="${external(url)}" target="_blank" rel="noopener noreferrer">
+        ${imageMarkup(image, label, currentPath, language, '', index === 0)}
+        <span>${escapeHtml(label)} ↗</span>
+      </a>`;
+    const gallery = views.length
+      ? `<div class="exercise-views">${views.map((view) => preview(view.label, view.url, view.imageUrl)).join('')}</div>`
+      : preview(en ? 'Try demo' : '打开演示', demoHref(record, language), record.imageUrl);
+    const heading = `<div class="exercise-heading">
+      <p class="eyebrow">${String(index + 1).padStart(2, '0')} / ${escapeHtml(record.author)}</p>
+      <h2><a href="${detail}">${escapeHtml(exercise.title)}</a></h2>
+      <p>${escapeHtml(exercise.try)}</p></div>`;
+    return `<article id="${escapeHtml(record.id)}" data-case-id="${escapeHtml(record.id)}" data-group="${escapeHtml(record.group)}" class="exercise${views.length ? ' multi-view' : ''}">
+      ${heading}${gallery}
+      <div class="exercise-footer">
+        <p><strong>${en ? 'Try changing' : '动手改'} · </strong>${escapeHtml(exercise.edit)}</p>
+        <div class="resource-links">
+          ${record.demoViews ? link(record.demoViews.referenceUrl, en ? 'Floor plan' : '原始户型图', 'button') : ''}
+          ${link(record.promptUrl, en ? 'Original prompt' : '原始提示词', 'button primary')}
+          ${link(record.repositoryUrl, en ? 'Project' : '源码 / 工程', 'button')}
+          <a class="button" href="${detail}">${en ? 'Case notes' : '作品档案'}</a>
+        </div>
+      </div>
+    </article>`;
+  });
+  const groups = [
+    ['astra', 'GPT Astra'],
+    ...RECENT_MODELS.map(({key, label}) => [key, label]),
+    ['fable', 'Fable 5.2'],
+  ];
+  const more = groups.map(([key, label]) => {
+    const count = filterCases(records, { group: key, resource: 'hands-on' }).length;
+    if (!count) return '';
+    const path = collectionHref('hands-on', 'curated', en ? '?lang=en' : '', key);
+    return `<a class="button" href="${escapeHtml(relativeHref(currentPath, path))}">${escapeHtml(label)} · ${count} ↗</a>`;
+  }).join('');
+  return `<div class="exercise-list">${items.join('')}</div>
+    <section class="exercise-more"><h2>${en ? 'More demos with code and original prompts' : '继续找有演示、源码和原始任务的作品'}</h2>
+      <p>${en ? 'A project can appear under several models. Some sources require sign-in. These exercises are editorial suggestions. Check each project’s license before reusing assets.' : '同题作品可出现在多个模型下，部分原文需登录。动手练习由本库建议，未独立复现。使用前请查看各项目与素材的授权。'}</p>
+      <div class="resource-links">${more}</div>
+    </section>`;
+}
+
 export function renderEnglishHome(records) {
   const currentPath = ENGLISH_HOME;
   const title = 'GPT-Ada, Claude 5.6 & GPT-6.3 Astra 3D Examples';
-  const description = 'Explore GPT-Ada, Claude Opus 5.6 and Sonnet 5.6 through game demos, Blender files, Three.js source code and original prompts. Try the same WebGL tasks in GPT-6.3 Astra and Claude Opus 5.6, then compare earlier Fable 5.2 results.';
-  const comparison = TOPICS.find((topic) => topic.slug === 'model-comparison');
-  const [feature] = selectTopicRecords(comparison, records);
+  const description = 'Explore GPT-Ada, Claude Opus 5.6 and Sonnet 5.6 through game demos, Blender files, Three.js source code and original prompts. Walk through three apartments from the same floor plan and try six hands-on exercises.';
+  const guide = TOPICS.find((topic) => topic.slug === 'hands-on');
+  const [feature] = selectTopicRecords(guide, records);
   const links = TOPICS.map((topic) =>
     `<a href="${relativeHref(currentPath, topicPath(topic.slug, 'en'))}"><span>${escapeHtml(topic.titleEn)}</span><small>${topic.ids.length} projects ↗</small></a>`
   ).join('');
   const body = `<section class="directory-heading">
     <div class="guide-intro"><div><p class="eyebrow">ASTRA 3D ATLAS / PROJECT GUIDE</p>
     <h1>${escapeHtml(title)}</h1><p class="lede">${description}</p>
-    <div class="resource-links"><a class="button primary" href="../?lang=en#collection">Search the gallery</a><a class="button" href="topics/model-comparison/">Compare models</a><a class="button" href="../?lang=en&amp;resource=prompt#collection">Original prompts</a><a class="button" href="browse/">All ${records.length} records</a></div></div>
-    <a class="guide-preview" href="${relativeHref(currentPath, topicPath(comparison.slug, 'en'))}">
+    <div class="resource-links"><a class="button primary" href="../?lang=en#collection">Search the gallery</a><a class="button" href="topics/hands-on/">Hands-on guide</a><a class="button" href="topics/model-comparison/">Compare models</a><a class="button" href="../?lang=en&amp;resource=prompt#collection">Original prompts</a><a class="button" href="browse/">All ${records.length} records</a></div></div>
+    <a class="guide-preview" href="${relativeHref(currentPath, topicPath(guide.slug, 'en'))}">
       ${imageMarkup(feature.imageUrl, languageTitle(feature, 'en'), currentPath, 'en', '', true)}
-      <span>${escapeHtml(feature.author)} · Play both towns ↗</span>
+      <span>${escapeHtml(feature.author)} · ${escapeHtml(languageTitle(feature, 'en'))} ↗</span>
     </a></div>
     <div class="resource-links">${RECENT_MODELS.map(({ key, label }) =>
       `<a class="button" href="../?lang=en&amp;group=${key}#collection">${label}</a>`
@@ -334,14 +391,15 @@ export function renderTopic(topic, records, language) {
     selected = selectTopicRecords(topic, records);
   const title = language === 'en' ? topic.titleEn : topic.title,
     description = language === 'en' ? topic.descriptionEn : topic.description;
-  const gallery = topic.slug === 'model-comparison'
-    ? comparisonGroups(selected, currentPath, language)
-    : `<section aria-label="${escapeHtml(title)}">${workGrid(selected, currentPath, language)}</section>`;
+  let gallery;
+  if (topic.slug === 'model-comparison') gallery = comparisonGroups(selected, currentPath, language);
+  else if (topic.slug === 'hands-on') gallery = handsOnGuide(selected, records, currentPath, language);
+  else gallery = `<section aria-label="${escapeHtml(title)}">${workGrid(selected, currentPath, language)}</section>`;
   const body = `<section class="directory-heading"><p class="eyebrow">ASTRA 3D ATLAS / ${t.topics}</p><h1>${escapeHtml(title)}</h1><p class="lede">${escapeHtml(description)}</p></section>${gallery}<section class="related"><h2>${t.related}</h2>${topicLinks(currentPath, language)}<p class="media-note">${t.topicIntro}</p><a class="button" href="${relativeHref(currentPath, browsePath(1, language))}">${t.browse}</a>${link(REPOSITORY_URL, t.star, 'button primary')}</section>`;
   return pageTemplate({
     currentPath,
     language,
-    title,
+    title: topic.slug === 'hands-on' ? `${exercises[selected[0].id][language].title} · ${title}` : title,
     description,
     image: selected[0]?.imageUrl,
     body,

@@ -7,6 +7,7 @@ import {
   Code2,
   Play,
   Layers3,
+  PencilRuler,
   Star,
   Box,
   Columns2,
@@ -32,6 +33,7 @@ import { GUIDE_URLS, REPOSITORY_URL as github } from '@/lib/site.mjs';
 import topicData from '../../data/topics.json';
 
 const topicIcons: Record<string, typeof Box> = {
+  'hands-on': PencilRuler,
   'model-comparison': Columns2,
   'astra-projects': FolderOpen,
   threejs: Globe,
@@ -41,6 +43,8 @@ const topicIcons: Record<string, typeof Box> = {
   architecture: Building2,
   exploded: Workflow,
 };
+
+const guide = topicData.find((topic) => topic.slug === 'hands-on');
 
 const spotlights = [
   {
@@ -270,6 +274,8 @@ export function Welcome({
   const t = messages[locale];
   const latest = useMemo(() => latestModelWorks(records), [records]);
   const astra = groups.astra;
+  const featured = records.find((item) => item.id === guide?.ids[0]);
+  const [guideImageFailed, setGuideImageFailed] = useState(false);
   const resources = useMemo(
     () => [
       { value: 'all', count: astra.length, label: t.astra, icon: Layers3 },
@@ -343,6 +349,29 @@ export function Welcome({
             />
           ))}
         </div>
+      )}
+      {guide && featured && (
+        <a
+          className="guide-strip"
+          href={`./${locale === 'en' ? 'en/' : ''}topics/${guide.slug}/`}
+        >
+          {featured.imageUrl && !guideImageFailed && (
+            <img
+              src={featured.imageUrl}
+              alt=""
+              referrerPolicy="no-referrer"
+              onError={() => setGuideImageFailed(true)}
+            />
+          )}
+          <span>
+            <small>{t.handsOnGuide} · {t.handsOn}</small>
+            <strong>{workTitle(featured, locale)}</strong>
+          </span>
+          <span className="guide-count">
+            {guide.ids.length} {locale === 'en' ? 'projects' : '件作品'}
+          </span>
+          <ArrowRight size={19} aria-hidden="true" />
+        </a>
       )}
       <nav className="resource-paths" aria-label={t.allMaterials}>
         <a
