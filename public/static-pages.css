@@ -789,3 +789,134 @@ footer > a:last-child {
   .directory-heading:has(+ .play-study) { margin-bottom: 14px; }
   .play-study { padding-top: 12px; }
 }
+
+/* Keep the comparison visible as a single plate, with the other exercises below. */
+.directory-heading:has(+ .exercise-list) {
+  margin: 0 0 26px;
+}
+.directory-heading:has(+ .exercise-list) h1 {
+  font-size: clamp(1.9rem, 3.3vw, 2.85rem);
+}
+.directory-heading:has(+ .exercise-list) .lede {
+  margin-top: 10px;
+  font-size: 17px;
+}
+.exercise {
+  border-top: 1px solid var(--line);
+  padding-block: 30px;
+  display: grid;
+  gap: 12px 32px;
+  grid-template-columns: minmax(240px, 36%) minmax(0, 1fr);
+  scroll-margin-top: 16px;
+}
+.exercise:target {
+  border-color: var(--blue);
+}
+.exercise-heading h2,
+.exercise .eyebrow {
+  margin-bottom: 8px;
+}
+.exercise-heading p:not(.eyebrow),
+.exercise-more p {
+  color: #c8d0dc;
+}
+.exercise-demo {
+  position: relative;
+  display: block;
+  align-self: center;
+  overflow: hidden;
+  border-radius: 5px;
+  background: var(--panel);
+}
+.exercise > .exercise-demo {
+  grid-area: 1 / 1 / 3 / 2;
+}
+.exercise-demo .image-container {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+.exercise-demo img {
+  height: 100%;
+  object-fit: cover;
+}
+.exercise-demo span {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  padding: 6px 12px;
+  background: #080e18ed;
+  color: #eef6ff;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 4px;
+}
+.exercise-demo:hover span,
+.exercise-demo:focus-visible span {
+  background: #b9d6ff;
+  color: #09172d;
+}
+.exercise-footer p {
+  color: var(--muted);
+  font-size: 15px;
+}
+.exercise-footer strong {
+  color: #a8cbff;
+}
+.exercise-footer .resource-links {
+  margin-top: 16px;
+}
+.multi-view {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+}
+.exercise-views {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.exercise-more {
+  border-top: 1px solid var(--line);
+  padding-top: 28px;
+}
+.exercise-more h2 {
+  margin-bottom: 8px;
+}
+@media (max-width: 760px) {
+  .exercise {
+    display: flex;
+    flex-direction: column;
+    padding-block: 22px;
+  }
+  .exercise-demo {
+    width: 100%;
+  }
+  .exercise-heading h2 {
+    font-size: 20px;
+  }
+  .exercise-views {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .multi-view .exercise-demo {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+  }
+  .multi-view .image-container {
+    flex: 0 0 46%;
+  }
+  .multi-view .exercise-demo span {
+    position: static;
+    padding: 4px;
+    background: transparent;
+    font-size: 13px;
+  }
+  .multi-view .exercise-demo:hover span,
+  .multi-view .exercise-demo:focus-visible span {
+    color: var(--blue);
+  }
+  .exercise .button {
+    font-size: 13px;
+    padding: 7px 10px;
+  }
+}

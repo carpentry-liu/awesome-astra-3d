@@ -554,6 +554,46 @@
   justify-content: center;
   color: #a9c3ef;
 }
+.guide-strip {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 11px 16px 11px 12px;
+  background: #111d2c;
+  border-top: 1px solid #32445a;
+  color: #e7effb;
+}
+.guide-strip img {
+  width: 104px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 3px;
+}
+.guide-strip small,
+.guide-strip strong {
+  display: block;
+}
+.guide-strip small,
+.guide-strip .guide-count {
+  color: #abcbff;
+  font-size: 13px;
+}
+.guide-strip strong {
+  font-size: 19px;
+  line-height: 1.35;
+  margin-top: 4px;
+  text-wrap: balance;
+}
+.guide-strip .guide-count {
+  margin-left: auto;
+  white-space: nowrap;
+}
+.guide-strip > svg {
+  flex: none;
+}
+.guide-strip:hover {
+  background: #1a2c42;
+}
 .resource-paths {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -676,6 +716,26 @@
   }
   .featured-divider {
     margin: 0 4px;
+  }
+  .guide-strip {
+    padding: 10px 8px;
+    gap: 10px;
+  }
+  .guide-strip .guide-count {
+    display: none;
+  }
+  .guide-strip img {
+    width: 68px;
+    aspect-ratio: 6 / 5;
+  }
+  .guide-strip small {
+    font-size: 11px;
+  }
+  .guide-strip strong {
+    font-size: 14px;
+  }
+  .guide-strip > svg {
+    margin-left: auto;
   }
   .resource-paths {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -833,7 +893,7 @@
 }
 .topic-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   border: 1px solid var(--border);
   border-radius: 6px;
 }
@@ -844,10 +904,10 @@
   align-items: center;
   gap: 12px;
 }
-.topic-grid > a:not(:nth-child(4n + 1)) {
+.topic-grid > a:not(:nth-child(3n + 1)) {
   border-left: 1px solid var(--border);
 }
-.topic-grid > a:nth-child(n + 5) {
+.topic-grid > a:nth-child(n + 4) {
   border-top: 1px solid var(--border);
 }
 .topic-grid > a:hover {
@@ -929,6 +989,12 @@
   }
   .topic-grid > a:nth-child(odd) {
     border-left: 0;
+  }
+  .topic-grid > a:nth-child(even) {
+    border-left: 1px solid var(--border);
+  }
+  .topic-grid > a:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
   }
   .topic-grid > a:nth-child(n + 3) {
     border-top: 1px solid var(--border);

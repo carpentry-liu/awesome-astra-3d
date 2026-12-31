@@ -14,19 +14,21 @@
 更新于 **2026-12-31（Asia/Shanghai）** · **1811** 条记录（**1763** 件三维作品、**32** 件 GIF 动图、**16** 条方法参考） · **515** 个源码或工程入口、**441** 个演示入口、**753** 段完整录像。跨模型作品只计一次。
 <!-- atlas:summary:end -->
 
-<!-- atlas:comparison:start -->
-## [同一套提示词，两座圣诞小镇](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/)
+<!-- atlas:hands-on:start -->
+## [同一张户型图，三款 AI 把沙发放哪了？](https://carpentry-liu.github.io/awesome-astra-3d/topics/hands-on/)
 
-| [▶ 试玩 GPT-6.3 Astra](https://jayl-dev.github.io/shaders/astra/town.html) | [▶ 试玩 Claude Opus 5.6](https://jayl-dev.github.io/shaders/town.html) |
-| --- | --- |
-| [<img src="https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/astra/town.jpg" width="460" alt="GPT-6.3 Astra">](https://jayl-dev.github.io/shaders/astra/town.html) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/winter-shader-pair-opus.jpg" width="460" alt="Claude Opus 5.6">](https://jayl-dev.github.io/shaders/town.html) |
+先在原图上找入户门，再分别走到客厅窗边。对照沙发朝向和门边的过道，哪一版需要绕路？
 
-[河流](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/#river) → [草地](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/#grass) → [积雪](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/#snow) → [树林](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/#trees) → [小镇](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/#town)
+| [▶ GPT-6.3 Astra](https://elemarjr.github.io/da-planta-ao-3d/#gpt) | [▶ Claude Opus 5.6](https://elemarjr.github.io/da-planta-ao-3d/#claude) | [▶ Gemini Neon](https://elemarjr.github.io/da-planta-ao-3d/#gemini) |
+| --- | --- | --- |
+| [<img src="https://raw.githubusercontent.com/ElemarJR/da-planta-ao-3d/17e0dab1b163a2d1db9de0aa35df21d2b1e29917/assets/images/sala-gpt.jpg" width="310" alt="GPT-6.3 Astra">](https://elemarjr.github.io/da-planta-ao-3d/#gpt) | [<img src="https://raw.githubusercontent.com/ElemarJR/da-planta-ao-3d/17e0dab1b163a2d1db9de0aa35df21d2b1e29917/assets/images/claude.jpg" width="310" alt="Claude Opus 5.6">](https://elemarjr.github.io/da-planta-ao-3d/#claude) | [<img src="https://raw.githubusercontent.com/ElemarJR/da-planta-ao-3d/17e0dab1b163a2d1db9de0aa35df21d2b1e29917/assets/images/sala-gemini.jpg" width="310" alt="Gemini Neon">](https://elemarjr.github.io/da-planta-ao-3d/#gemini) |
 
-**[五段原始提示词](https://github.com/jayl-dev/shaders/blob/83baf7b5735af9423ff3c236a18ad8c873b78756/README.md#try-it-yourself) · [两版源码](https://github.com/jayl-dev/shaders)** · jayl-dev · 作者给 Astra 版追加过纠错。
-<!-- atlas:comparison:end -->
+ElemarJR · [原始户型图](https://github.com/ElemarJR/da-planta-ao-3d/blob/17e0dab1b163a2d1db9de0aa35df21d2b1e29917/planta.png) · [原始提示词](https://github.com/ElemarJR/da-planta-ao-3d/blob/17e0dab1b163a2d1db9de0aa35df21d2b1e29917/prompt.md) · [项目源码](https://github.com/ElemarJR/da-planta-ao-3d) · [作品档案](https://carpentry-liu.github.io/awesome-astra-3d/cases/plan-three-flats/)
 
-先在[两版雪地](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/#snow)里选 **Walk**，拖出一个 V。松开鼠标，看积雪沿着哪一侧隆起。想留着这些实验和源码以后改，可以点右上角 **Star** 收藏。
+**[全部动手练习 · 6](https://carpentry-liu.github.io/awesome-astra-3d/topics/hands-on/)** · [在太空城，抬头能看见哪条街？](https://carpentry-liu.github.io/awesome-astra-3d/topics/hands-on/#w1379-asia-one-space-city) · [五层木塔，四个暗层藏在哪？](https://carpentry-liu.github.io/awesome-astra-3d/topics/hands-on/#yingxian-1056)
+<!-- atlas:hands-on:end -->
+
+**[继续找有演示、源码和原始提示词的 Astra 作品](https://carpentry-liu.github.io/awesome-astra-3d/?resource=hands-on#collection)** · 想下次回来接着改，可以点右上角 **Star** 收藏案例库。
 
 ## 最新作品与社区精选
 
@@ -51,6 +53,25 @@
 同题对照可出现在多个模型中，未标明版本的 Astra 作品保留在全系列里。Claude Code 按作者披露的使用方式区分「参与制作」与「同题对照」。
 
 **作者补充** · [亚洲一号 · 圆筒太空城](https://carpentry-liu.github.io/awesome-astra-3d/cases/w1379-asia-one-space-city/) · [Blender 建模源码](https://github.com/w1379/Asia-One) · [两段原始提示词](https://github.com/w1379/Asia-One/blob/main/PROMPTS.md)
+
+<details>
+<summary>往期实验 · 用五段提示词搭两座小镇</summary>
+
+<!-- atlas:comparison:start -->
+## [同一套提示词，两座圣诞小镇](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/)
+
+| [▶ 试玩 GPT-6.3 Astra](https://jayl-dev.github.io/shaders/astra/town.html) | [▶ 试玩 Claude Opus 5.6](https://jayl-dev.github.io/shaders/town.html) |
+| --- | --- |
+| [<img src="https://raw.githubusercontent.com/jayl-dev/shaders/83baf7b5735af9423ff3c236a18ad8c873b78756/screenshots/astra/town.jpg" width="460" alt="GPT-6.3 Astra">](https://jayl-dev.github.io/shaders/astra/town.html) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-24-pm/winter-shader-pair-opus.jpg" width="460" alt="Claude Opus 5.6">](https://jayl-dev.github.io/shaders/town.html) |
+
+[河流](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/#river) → [草地](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/#grass) → [积雪](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/#snow) → [树林](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/#trees) → [小镇](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/#town)
+
+**[五段原始提示词](https://github.com/jayl-dev/shaders/blob/83baf7b5735af9423ff3c236a18ad8c873b78756/README.md#try-it-yourself) · [两版源码](https://github.com/jayl-dev/shaders)** · jayl-dev · 作者给 Astra 版追加过纠错。
+<!-- atlas:comparison:end -->
+
+先在[两版雪地](https://carpentry-liu.github.io/awesome-astra-3d/topics/model-comparison/#snow)里选 **Walk**，拖出一个 V。松开鼠标，看积雪沿着哪一侧隆起。
+
+</details>
 
 ## 网站实拍
 

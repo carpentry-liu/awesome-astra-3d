@@ -53,6 +53,11 @@ export type Case = {
   imageCaption: string;
   demoUrl: string | null;
   demoUrlEn?: string;
+  demoViews?: {
+    primary: string;
+    referenceUrl: string;
+    alternates: { label: string; url: string; imageUrl: string }[];
+  };
   demoPair?: {
     primary: string;
     secondary: string;
@@ -139,7 +144,11 @@ export function fullPromptUrl(item: Case | CaseIndex) {
     : undefined;
 }
 
-export const RESOURCES = ['all', 'source', 'demo', 'video', 'prompt'] as const;
+export function hasHandsOnMaterials(item: Case | CaseIndex) {
+  return Boolean(item.demoUrl && item.repositoryUrl && fullPromptUrl(item));
+}
+
+export const RESOURCES = ['all', 'source', 'demo', 'video', 'prompt', 'hands-on'] as const;
 export const SORT_ORDERS = ['curated', 'newest'] as const;
 export type Filters = {
   query?: string;
@@ -258,6 +267,7 @@ export function filterCases<T extends CaseIndex>(
       return false;
     if (category !== '全部' && c.category !== category) return false;
     if (platform !== '全部' && c.platform !== platform) return false;
+    if (resource === 'hands-on' && !hasHandsOnMaterials(c)) return false;
     if (resource === 'prompt' && !fullPromptUrl(c)) return false;
     if (resource === 'source' && !c.repositoryUrl) return false;
     if (resource === 'demo' && !c.demoUrl) return false;

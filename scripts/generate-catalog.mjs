@@ -1,4 +1,6 @@
 import fs from 'node:fs';
+import { exercises, studyViews } from './static-pages/exercises.mjs';
+import { selectTopicRecords } from './static-pages/render.mjs';
 import {
   ASTRA_VERSIONS,
   collectionHref,
@@ -40,7 +42,43 @@ const latest = data
   .at(-1);
 const comparison = TOPICS.find((topic) => topic.slug === 'model-comparison');
 const study = data.find((c) => c.comparisonSteps && comparison.ids.includes(c.id));
-const previews = latestModelWorks(data.filter((c) => c !== study), 6);
+const guide = TOPICS.find((topic) => topic.slug === 'hands-on');
+const [lead, ...more] = selectTopicRecords(guide, data);
+const previews = latestModelWorks(data.filter((c) => c !== study && c !== lead), 6);
+
+function guidePreview(language) {
+  const en = language === 'en';
+  const path = SITE_URL + topicPath(guide.slug, language);
+  const exercise = exercises[lead.id][language];
+  const views = lead.demoViews ? studyViews(lead) : [{
+    label: en ? lead.titleEn : lead.title,
+    imageUrl: lead.imageUrl,
+    url: demoHref(lead, language),
+  }];
+  const row = (render) => '| ' + views.map(render).join(' | ') + ' |';
+  const links = [
+    lead.demoViews && `[${en ? 'Floor plan' : '原始户型图'}](${lead.demoViews.referenceUrl})`,
+    `[${en ? 'Original prompt' : '原始提示词'}](${lead.promptUrl})`,
+    `[${en ? 'Source code' : '项目源码'}](${lead.repositoryUrl})`,
+    `[${en ? 'Case notes' : '作品档案'}](${SITE_URL + casePath(lead.id, language)})`,
+  ];
+  const picks = more.slice(0, 2).map(({ id }) =>
+    `[${safe(exercises[id][language].title)}](${path}#${id})`
+  );
+  return [
+    `## [${safe(exercise.title)}](${path})`,
+    '',
+    safe(exercise.try),
+    '',
+    row((view) => `[▶ ${safe(view.label)}](${view.url})`),
+    row(() => '---'),
+    row((view) => `[<img src="${escapeHtml(view.imageUrl)}" width="${Math.floor(930 / views.length)}" alt="${escapeHtml(view.label)}">](${view.url})`),
+    '',
+    `${safe(lead.author)} · ${links.filter(Boolean).join(' · ')}`,
+    '',
+    `**[${en ? 'All hands-on projects' : '全部动手练习'} · ${guide.ids.length}](${path})** · ${picks.join(' · ')}`,
+  ].join('\n');
+}
 
 function comparisonPreview(english) {
   if (!study) return '';
@@ -193,7 +231,8 @@ for (const [file, language, summary] of [
     body = fs.readFileSync(url, 'utf8');
   const english = language === 'en';
   const stats = replaceSection(body, file, 'summary', summary);
-  const withStudy = replaceSection(stats, file, 'comparison', comparisonPreview(english));
+  const withGuide = replaceSection(stats, file, 'hands-on', guidePreview(language));
+  const withStudy = replaceSection(withGuide, file, 'comparison', comparisonPreview(english));
   const updated = replaceSection(
     withStudy,
     file,

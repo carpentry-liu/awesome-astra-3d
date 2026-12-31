@@ -1,5 +1,20 @@
 [
   {
+    "slug": "hands-on",
+    "title": "AI 3D 动手练习",
+    "titleEn": "Hands-on AI 3D projects",
+    "description": "打开演示，对照作者的源码和原始提示词。每次只改一处，看看场景会发生什么变化。",
+    "descriptionEn": "Try a live demo, read the creator’s original prompt and inspect the code. Change one thing at a time and see what moves.",
+    "ids": [
+      "plan-three-flats",
+      "w1379-asia-one-space-city",
+      "yingxian-1056",
+      "garching-cit",
+      "wildsee-walk",
+      "real-glass"
+    ]
+  },
+  {
     "slug": "model-comparison",
     "title": "Astra 与 Claude 同题对照",
     "titleEn": "GPT-6.3 Astra vs Claude Opus 5.6 & Fable 5.2",

@@ -36,6 +36,7 @@ import {
 } from '@/components/ui/dialog';
 import {
   filterCases,
+  fullPromptUrl,
   BROWSE_GROUPS,
   DEFAULT_FILTERS,
   catalogFacets,
@@ -215,6 +216,7 @@ export default function Home() {
   const t = messages[locale];
   const selectedIndex = selectedId ? casesById.get(selectedId) : undefined;
   const selectedDemo = selected && demoHref(selected, locale);
+  const selectedPrompt = selected && fullPromptUrl(selected);
   const { categories, platforms, positions } = useMemo(
     () => catalogFacets(groupCases[group] ?? []),
     [group],
@@ -346,6 +348,7 @@ export default function Home() {
   }
   const resourceOptions = {
     all: t.allMaterials,
+    'hands-on': t.handsOn,
     source: t.sourceFilter,
     demo: t.demo,
     prompt: t.originalPrompt,
@@ -433,6 +436,14 @@ export default function Home() {
             </button>
           </div>
         </div>
+        {resource === 'hands-on' && (
+          <p className="resource-note">
+            {t.handsOnNote}{' '}
+            <a href={`./${locale === 'en' ? 'en/' : ''}topics/hands-on/`}>
+              {t.handsOnGuide} ↗
+            </a>
+          </p>
+        )}
         {resource === 'prompt' && <p className="resource-note">{t.promptNote}</p>}
         {resource === 'demo' && <p className="resource-note">{t.demoNote}</p>}
         <div className="result-bar">
@@ -879,7 +890,7 @@ export default function Home() {
                 )}
                 {selectedDemo && (
                   <OutLink href={selectedDemo}>
-                    {selected.demoPair?.primary ?? t.openWork}
+                    {selected.demoPair?.primary ?? selected.demoViews?.primary ?? t.openWork}
                     <Play size={16} />
                   </OutLink>
                 )}
@@ -889,10 +900,22 @@ export default function Home() {
                     <Play size={16} />
                   </OutLink>
                 )}
+                {selected.demoViews?.alternates.map((view) => (
+                  <OutLink key={view.url} href={view.url}>
+                    {view.label}
+                    <Play size={16} />
+                  </OutLink>
+                ))}
                 {selected.repositoryUrl && (
                   <OutLink href={selected.repositoryUrl}>
                     {t.source}
                     <Code2 size={16} />
+                  </OutLink>
+                )}
+                {selectedPrompt && (
+                  <OutLink href={selectedPrompt}>
+                    {t.originalPrompt}
+                    <FileText size={16} />
                   </OutLink>
                 )}
                 {selected.demoPair && (
@@ -914,6 +937,11 @@ export default function Home() {
                   <ArrowUpRight size={16} />
                 </a>
               </div>
+              <OutLink className="detail-save" href={github}>
+                <Star size={16} aria-hidden="true" />
+                {t.saveGallery}
+                <ArrowUpRight size={14} aria-hidden="true" />
+              </OutLink>
               <dl className="facts">
                 <div>
                   <dt>{t.author}</dt>
