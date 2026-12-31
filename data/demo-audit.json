@@ -3541,6 +3541,294 @@
       "result": "verified-rendered",
       "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
       "browserEvidence": "已进入会所与球场选择菜单。"
+    },
+    {
+      "id": "yingxian-1056",
+      "url": "https://lida408.github.io/yingxian-1056/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已切到 120° 剖面，看到暗层说明和楼层选择器。"
+    },
+    {
+      "id": "saint-vaire",
+      "url": "https://sam1983aing.github.io/saint-vaire/opus-5-6/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到 Opus 版纸上教堂图纸与折起动画开场。"
+    },
+    {
+      "id": "saint-vaire",
+      "url": "https://sam1983aing.github.io/saint-vaire/astra-6-3/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已打开 Astra 版，看见彩色立面从图纸上竖起。"
+    },
+    {
+      "id": "pacific-gallery",
+      "url": "https://chowchowman.github.io/kaiyukan-pacific/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入太平洋水槽，看见鲸鲨从水下光束中游过。"
+    },
+    {
+      "id": "london-fox",
+      "url": "https://london-fox.petergostev.chatgpt.site/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已打开左右对照页，看到实拍和重建的狐狸。"
+    },
+    {
+      "id": "glc-explorer",
+      "url": "https://ctcrst.github.io/GLC_Explorer/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到整车模型与分步拆解控制面板。"
+    },
+    {
+      "id": "stitch-cologne",
+      "url": "https://licht-an.mrbubbles-src.dev/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到祖孙对话和桌上的立体毛线城。"
+    },
+    {
+      "id": "moped-last-ferry",
+      "url": "https://moped.dev/lab/the-last-ferry/play/a/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已点击开始，进入海岸街道与摩托车任务。"
+    },
+    {
+      "id": "pinewood-power",
+      "url": "https://pinewood-3d-night-shift.cocoa-elk-3694.chatgpt.site",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已打开自由观察模式，核对站台场景和电路面板。"
+    },
+    {
+      "id": "cube-studio",
+      "url": "https://ctcrst.github.io/Cube_Studio/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已切到分步教学，看到三阶魔方与课程目录。"
+    },
+    {
+      "id": "winter-courtyard",
+      "url": "https://krestnikov.org/vr_worlds/worlds/moscow_home/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到雪景庭院、圣诞树与地图按钮。"
+    },
+    {
+      "id": "supper-tableau",
+      "url": "https://the-last-supper.gwamrtx.chatgpt.site",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入第一组人物的姿势调整任务。"
+    },
+    {
+      "id": "oslo-globe",
+      "url": "https://oslosnowglobe.vercel.app/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到雪景球、昼夜切换与导览控件。"
+    },
+    {
+      "id": "nightprints",
+      "url": "https://replay121678.github.io/nightprints/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到夜色小镇和带有旋转墙的路径棋盘。"
+    },
+    {
+      "id": "elio-eclipse",
+      "url": "https://sam1983aing.github.io/elio-living-portfolio/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到日食首页和漂浮工具。"
+    },
+    {
+      "id": "cold-orbit",
+      "url": "https://cold-orbit-dawnline.sandy-candy-8630.chatgpt.site/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到在轨设施与任务取舍面板。"
+    },
+    {
+      "id": "exit-strategy",
+      "url": "https://chimericlabs.xyz/games/play/exit-strategy/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入办公室关卡并看到角色和计时器。"
+    },
+    {
+      "id": "effective-brick",
+      "url": "https://effective-brick.modestglove128.chatgpt.site/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到海湾城市与建造、自由漫游入口。"
+    },
+    {
+      "id": "null-divinity-extended",
+      "url": "https://null-divinity-extended.vercel.app/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已启动战役并进入黑洞开场场景。"
+    },
+    {
+      "id": "arc-furnace",
+      "url": "https://gonzalo123.github.io/eaf-as-code/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已在网页查看器切换炉体剖面。"
+    },
+    {
+      "id": "skyline-relay",
+      "url": "https://makebotsdoit.github.io/skyline-relay/opus-5.6/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到 Opus 5.6 版的屋顶场景和跑酷角色。"
+    },
+    {
+      "id": "last-meatball",
+      "url": "https://starknightt.github.io/the-last-meatball/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到盘中肉丸、酱汁轨迹与移动键提示。"
+    },
+    {
+      "id": "walkable-home",
+      "url": "https://blnk14.github.io/walkable-home/demo/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入客餐厅，看到户型图与家具价格。"
+    },
+    {
+      "id": "trailer-league",
+      "url": "https://neon-trailer-league.vercel.app/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入高架公路球赛，看到球与行驶中的车辆。"
+    },
+    {
+      "id": "calving-run",
+      "url": "https://calving-run.vercel.app/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到冰壁下的滑雪路线和运动员。"
+    },
+    {
+      "id": "delhi-auto",
+      "url": "https://puraani-dilli.asumacodes.xyz",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入自由行驶模式，看到老城街道和三轮车。"
+    },
+    {
+      "id": "burrow-workshop",
+      "url": "https://934.ink/burrow",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到房屋外景和两个室内入口。"
+    },
+    {
+      "id": "glass-breaker",
+      "url": "https://vesper.asumacodes.xyz",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到玻璃砖关卡预览和演示按钮。"
+    },
+    {
+      "id": "shrine-sculpt",
+      "url": "https://ukiyo-isle.pages.dev/",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到海岛、鸟居与雕刻工具栏。需要 WebGL 2。"
+    },
+    {
+      "id": "open-world-test",
+      "url": "https://www.bilibili.com/toy/K6mXYkmF7F1NwEgJ/index.html",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到《晴港》角色、开场菜单与教学提示。"
+    },
+    {
+      "id": "road-code",
+      "url": "https://www.bilibili.com/toy/9ZWxGL0EDf0AwCEr/index.html",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已从标题页进入公路，看到道路与两侧草地。"
+    },
+    {
+      "id": "world-classics",
+      "url": "https://www.bilibili.com/toy/domes-between-v201/index.html",
+      "status": 200,
+      "observedAt": "2026-12-31",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已从展览入口走进罗马万神殿场景。"
     }
   ]
 }

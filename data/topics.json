@@ -10,14 +10,14 @@
       "yingxian-section",
       "spring-train",
       "water-pencil",
+      "saint-vaire",
       "minamo-house",
       "bottle-storm",
       "four-games-one-prompt",
       "clock-anatomy",
       "i10x-threejs-lighthouse",
       "death-star-comparison",
-      "mizugame-kyoto-alleys",
-      "mizugame-dotonbori"
+      "mizugame-kyoto-alleys"
     ]
   },
   {
@@ -27,6 +27,9 @@
     "description": "从角色、3D 网页和游戏入手。每件作品都能打开工程或源码，先读作者说明，再挑一处材质、镜头或交互动手改。",
     "descriptionEn": "Study GPT-6.3 Astra 3D projects with public source code or project files. Start with a material, camera move or interaction in a character study, game or 3D website.",
     "ids": [
+      "yingxian-1056",
+      "cube-studio",
+      "saint-vaire",
       "wildsee-walk",
       "highwire-balance",
       "godot-collect",
@@ -35,10 +38,7 @@
       "rooftop-world-tour",
       "real-glass",
       "red-hare",
-      "six-hands",
-      "yingxian-section",
-      "life-of-bee",
-      "train-below"
+      "six-hands"
     ]
   },
   {
@@ -48,6 +48,9 @@
     "description": "先打开演示，找到一个想复现的操作，再对照源码研究相机、材质、拾取与动画。每件作品都同时提供演示和工程入口。",
     "descriptionEn": "Run interactive Three.js examples in your browser, then inspect their source code. Explore camera controls, materials, picking and animation in projects made with GPT Astra.",
     "ids": [
+      "pacific-gallery",
+      "moped-last-ferry",
+      "nightprints",
       "wildsee-walk",
       "alpine-targa",
       "windbell-harbour",
@@ -56,10 +59,7 @@
       "tidehaven-miuda",
       "thirteenth-pass",
       "bronze-echoes",
-      "rattlejaw",
-      "spring-train",
-      "zhuhai-skate",
-      "minamo-house"
+      "rattlejaw"
     ]
   },
   {
@@ -70,6 +70,9 @@
     "descriptionEn": "Read original GPT Astra 3D prompts alongside their results. Trace two rounds of feedback on a space city and see how creators specify motion, lighting and glass materials.",
     "ids": [
       "w1379-asia-one-space-city",
+      "yingxian-1056",
+      "moped-last-ferry",
+      "effective-brick",
       "wildsee-walk",
       "cable-car-bench",
       "garching-cit",
@@ -77,10 +80,7 @@
       "paired-rig-turntables",
       "real-glass",
       "journey-home",
-      "rattlejaw",
-      "spring-train",
-      "water-pencil",
-      "lantern-wake"
+      "rattlejaw"
     ]
   },
   {
@@ -92,6 +92,8 @@
     "ids": [
       "pig-npr-blender",
       "w1379-asia-one-space-city",
+      "yingxian-1056",
+      "pizza-contract",
       "cable-car-bench",
       "garching-cit",
       "rooftop-world-tour",
@@ -99,9 +101,7 @@
       "six-acts",
       "first-snow-room",
       "ink-rocket",
-      "sashasaw-beta-ar",
-      "simonw-pelican-bicycle",
-      "dotey-peach-blossom"
+      "sashasaw-beta-ar"
     ]
   },
   {
@@ -111,6 +111,9 @@
     "description": "从作者演示走进游戏、可探索世界与三维交互原型；公开源码另行标记。",
     "descriptionEn": "Visit author demos of games, explorable worlds and interactive 3D prototypes. Public source links are labeled individually.",
     "ids": [
+      "stitch-cologne",
+      "moped-last-ferry",
+      "effective-brick",
       "windbell-harbour",
       "starlake-farm",
       "alpine-targa",
@@ -119,10 +122,7 @@
       "vib3-water-racing",
       "red-hare",
       "rattlejaw",
-      "thirteenth-pass",
-      "lantern-wake",
-      "zhuhai-skate",
-      "train-below"
+      "thirteenth-pass"
     ]
   },
   {
@@ -132,6 +132,9 @@
     "description": "从平面图、照片和场景参考探索建筑重建、空间漫游与可编辑工程。",
     "descriptionEn": "Explore building reconstruction, spatial walkthroughs and author projects based on floor plans, photographs and scene references.",
     "ids": [
+      "yingxian-1056",
+      "saint-vaire",
+      "winter-courtyard",
       "tianjin-nankai",
       "baoan-block",
       "garching-cit",
@@ -140,10 +143,7 @@
       "hanyuan-beams",
       "dangyang-crossing",
       "yingxian-section",
-      "minamo-house",
-      "sjzu-campus",
-      "bambssquad-jetis-digital-twin",
-      "zhuozheng-stroll"
+      "minamo-house"
     ]
   },
   {
@@ -153,6 +153,8 @@
     "description": "旋转、隔离和拆分部件；完整录像与公开材料分开标记，不把外观演示当作工程验证。",
     "descriptionEn": "Explore rotating, isolating and separating parts. Full recordings and public materials are labeled separately from engineering verification.",
     "ids": [
+      "glc-explorer",
+      "fourteen-turns",
       "taiye-penglai",
       "meridien-watch",
       "real-glass",
@@ -162,9 +164,7 @@
       "marcel-transforming-car",
       "ashe-model-x",
       "tspy-microduck",
-      "feraser-turbocharger",
-      "teshnizi-mechanical-iris",
-      "icooper-desktop-exploded"
+      "feraser-turbocharger"
     ]
   }
 ]
