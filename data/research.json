@@ -1,5 +1,5 @@
 {
-  "observedAt": "2026-12-31",
+  "observedAt": "2027-01-01",
   "officialSources": [
     "https://developers.openai.com/showcase/all",
     "https://developers.openai.com/api/docs/models/gpt-6-astra"
@@ -36556,6 +36556,262 @@
       "newMediaFiles": 60,
       "newMediaBytes": 1050831268,
       "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2026-12-31"
+    },
+    {
+      "observedAt": "2027-01-01",
+      "timezone": "Asia/Shanghai",
+      "round": "morning",
+      "baselineCommit": "5ddd1d24f68a0e40d210fb85b9838a69c428d762",
+      "baselineCount": 1811,
+      "resultingCount": 1829,
+      "addedCaseIds": [
+        "spring-breeze",
+        "new-year-globe",
+        "river-fireworks",
+        "tokyo-rain-drive",
+        "ticket-2027",
+        "skate-routes",
+        "neon-robot",
+        "dual-film",
+        "midnight-coin",
+        "sheep-quest",
+        "mc-countdown",
+        "toyosato",
+        "apartment-tour",
+        "xiamen-flow",
+        "school-heritage",
+        "photo-walk",
+        "forest-stream",
+        "opus-game"
+      ],
+      "updatedCaseIds": [
+        "effective-brick"
+      ],
+      "removedCaseIds": [],
+      "observations": [
+        {
+          "id": "spring-breeze",
+          "sourceUrl": "https://www.bilibili.com/video/BV1BG2szPEng/",
+          "sourceDate": "2027-01-01",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "new-year-globe",
+          "sourceUrl": "https://github.com/astronomer-alkor/new-year-globe",
+          "sourceDate": "2026-12-31",
+          "modelLabel": "Claude Opus 5.6 · Three.js",
+          "group": "opus56"
+        },
+        {
+          "id": "river-fireworks",
+          "sourceUrl": "https://cmdbench.com/showcase/fireworks/gpt-6-3-astra/",
+          "sourceDate": null,
+          "modelLabel": "GPT-6.3 Astra · Codex CLI · Three.js · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "tokyo-rain-drive",
+          "sourceUrl": "https://github.com/rivage2015/tokyo-rain-drive-astra-source",
+          "sourceDate": "2026-12-31",
+          "modelLabel": "GPT-6.3 Astra · Codex · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "ticket-2027",
+          "sourceUrl": "https://www.bilibili.com/video/BV1G92DzwE8a/",
+          "sourceDate": "2026-12-31",
+          "modelLabel": "GPT-6.3 Astra Persistent · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "skate-routes",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Di2bzPE6H/",
+          "sourceDate": "2027-01-01",
+          "modelLabel": "GPT-6.3 Astra · 团结引擎 · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "neon-robot",
+          "sourceUrl": "https://github.com/weesiong78-wq/neon-robot-film-2027",
+          "sourceDate": "2026-12-27",
+          "modelLabel": "Claude Opus 5.6 · Blender · Python",
+          "group": "opus56"
+        },
+        {
+          "id": "dual-film",
+          "sourceUrl": "https://www.bilibili.com/video/BV1BR2SzrErn/",
+          "sourceDate": "2026-12-31",
+          "modelLabel": "Claude Opus 5.6 · GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "midnight-coin",
+          "sourceUrl": "https://www.bilibili.com/video/BV13Y24zbEuj/",
+          "sourceDate": "2026-12-31",
+          "modelLabel": "GPT-6.3 Astra · Codex · Node.js · Python · ModernGL",
+          "group": "astra"
+        },
+        {
+          "id": "sheep-quest",
+          "sourceUrl": "https://www.bilibili.com/video/BV1UB2SzpEHT/",
+          "sourceDate": "2026-12-31",
+          "modelLabel": "GPT-6.3 Astra · Minecraft",
+          "group": "astra"
+        },
+        {
+          "id": "mc-countdown",
+          "sourceUrl": "https://www.bilibili.com/video/BV1TY2szDETE/",
+          "sourceDate": "2026-12-31",
+          "modelLabel": "GPT-6.3 Astra · Minecraft",
+          "group": "astra"
+        },
+        {
+          "id": "toyosato",
+          "sourceUrl": "https://www.bilibili.com/video/BV1y124zJEcD/",
+          "sourceDate": "2027-01-01",
+          "modelLabel": "GPT-6.3 Astra · Three.js",
+          "group": "astra"
+        },
+        {
+          "id": "apartment-tour",
+          "sourceUrl": "https://www.bilibili.com/video/BV1912tzMEQx/",
+          "sourceDate": "2027-01-01",
+          "modelLabel": "GPT-6.3 Astra High · DeepSeek V4.1 Flash 1214 High",
+          "group": "astra"
+        },
+        {
+          "id": "xiamen-flow",
+          "sourceUrl": "https://www.bilibili.com/video/BV17z2tzVEW5/",
+          "sourceDate": "2027-01-01",
+          "modelLabel": "GPT-6.3 Astra Ultra · Assetto Corsa",
+          "group": "astra"
+        },
+        {
+          "id": "school-heritage",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Rm28zyE9U/",
+          "sourceDate": "2027-01-01",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "photo-walk",
+          "sourceUrl": "https://www.bilibili.com/video/BV1vE2szFEXm/",
+          "sourceDate": "2026-12-31",
+          "modelLabel": "GPT-6.3 Astra · Blender",
+          "group": "astra"
+        },
+        {
+          "id": "forest-stream",
+          "sourceUrl": "https://www.bilibili.com/video/BV1E92szKEEh/",
+          "sourceDate": "2026-12-31",
+          "modelLabel": "GPT-6.3 Astra",
+          "group": "astra"
+        },
+        {
+          "id": "opus-game",
+          "sourceUrl": "https://www.bilibili.com/video/BV1q724zBEm9/",
+          "sourceDate": "2026-12-31",
+          "modelLabel": "Claude Opus 5.6 · Gemini · Tripo · Codex",
+          "group": "opus56"
+        }
+      ],
+      "queries": [
+        "\"GPT-6.3\" fireworks in:readme created:>=2026-12-21 fork:false",
+        "\"Astra\" \"2027\" \"Three.js\" in:readme created:>=2026-12-21 fork:false",
+        "\"Opus 5.6\" fireworks in:readme created:>=2026-12-21 fork:false",
+        "\"GPT-6.3\" 元旦 in:readme created:>=2026-12-21 fork:false",
+        "\"GPT-6.3\" 烟花 in:readme created:>=2026-12-21 fork:false",
+        "\"GPT-6.3\" 跨年 in:readme created:>=2026-12-21 fork:false",
+        "\"GPT-6.3\" \"new year\" in:readme created:>=2026-12-21 fork:false",
+        "\"Opus 5.6\" \"New Year\" in:readme created:>=2026-12-21 fork:false",
+        "\"GPT-Ada\" \"2027\" 3D in:readme created:>=2026-12-21 fork:false",
+        "\"Sonnet 5.6\" fireworks in:readme created:>=2026-12-21 fork:false",
+        "\"GPT-6.3\" \"three.js\" in:readme created:>=2026-12-30 fork:false",
+        "\"GPT-6.3\" Blender in:readme created:>=2026-12-30 fork:false",
+        "\"Opus 5.6\" Blender in:readme created:>=2026-12-30 fork:false",
+        "\"Opus 5.6\" Three.js in:readme created:>=2026-12-30 fork:false",
+        "\"GPT-6.3\" 3D in:readme created:>=2026-12-30 fork:false",
+        "\"Sonnet 5.6\" 3D in:readme created:>=2026-12-30 fork:false",
+        "\"Opus 5.6\" 模型 3D in:readme created:>=2026-12-30 fork:false",
+        "\"Astra\" 3D in:readme created:>=2026-12-30 fork:false",
+        "\"GPT-Ada\" 3D in:readme created:>=2026-12-30 fork:false",
+        "\"GPT-6.3\" 复刻 in:readme created:>=2026-12-30 fork:false",
+        "\"GPT-6.3\" 建模 in:readme created:>=2026-12-30 fork:false",
+        "\"Claude Opus 5.6\" 3D in:readme created:>=2026-12-30 fork:false",
+        "\"GPT-6.3\" WebGL in:readme created:>=2026-12-30 fork:false",
+        "\"GPT-6.3\" game in:readme created:>=2026-12-30 fork:false",
+        "\"Sonnet 5.6\" WebGL in:readme created:>=2026-12-30 fork:false",
+        "\"GPT-Image-2.6\" GIF in:readme created:>=2026-12-30 fork:false",
+        "\"Claude Fable 5.2\" 3D in:readme created:>=2026-12-30 fork:false",
+        "\"GPT-6.3\" Unreal in:readme created:>=2026-12-30 fork:false",
+        "\"Opus 5.6\" voxel in:readme created:>=2026-12-30 fork:false",
+        "\"Sonnet 5.6\" \"Three.js\" in:readme created:>=2026-12-30 fork:false",
+        "\"GPT-6.3\" CAD in:readme created:>=2026-12-30 fork:false",
+        "\"GPT-Ada\" Blender in:readme created:>=2026-12-30 fork:false",
+        "\"GPT-6.3\" shader in:readme created:>=2026-12-30 fork:false",
+        "\"Opus 5.6\" shader in:readme created:>=2026-12-30 fork:false",
+        "\"GPT-6.3\" 动画 in:readme created:>=2026-12-30 fork:false",
+        "6.3 Astra 跨年",
+        "Astra 6.3 Blender",
+        "GPT-6.3 Astra 3D fireworks"
+      ],
+      "discoverySources": [
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3+Astra+%E8%B7%A8%E5%B9%B4&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=sonnet+5.6+3D&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-Ada&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3astra&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+6.3+%E6%B8%B8%E6%88%8F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3%E5%BB%BA%E6%A8%A1&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Opus5.6+%E6%B8%B8%E6%88%8F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.3+3D&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra6.3+%E5%A4%8D%E5%88%BB&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-Image2.6+GIF&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=gpt6.3+%E7%BA%AF%E4%BB%A3%E7%A0%81&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3astra+%E8%A7%92%E8%89%B2&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3astra+WebGL&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra6.3+%E7%89%A9%E7%90%86&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Astra+6.3+Codex&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3+Astra+%E7%BA%AF%E4%BB%A3%E7%A0%81&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=6.3Astra+%E6%A8%A1%E5%9E%8B&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.3+%E8%87%AA%E5%88%B6%E6%B8%B8%E6%88%8F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Gpt6.3%E6%B8%B8%E6%88%8F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT6.3+Blender%E5%BB%BA%E6%A8%A1&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GPT-Ada+%E6%B8%B8%E6%88%8F&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=sonnet+5.6+Blender&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Sonnet+5.6+3d%E5%8A%A8%E7%94%BB&order=pubdate&page=1",
+        "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=Opus+5.6+2027&order=pubdate&page=1",
+        "https://github.com/astronomer-alkor/new-year-globe",
+        "https://github.com/rivage2015/tokyo-rain-drive-astra-source",
+        "https://github.com/weesiong78-wq/neon-robot-film-2027",
+        "https://github.com/YunkaiYM/toyosato-walk",
+        "https://www.bilibili.com/video/BV1BG2szPEng/",
+        "https://cmdbench.com/showcase/fireworks/gpt-6-3-astra/",
+        "https://www.bilibili.com/video/BV1G92DzwE8a/",
+        "https://www.bilibili.com/video/BV1Di2bzPE6H/",
+        "https://www.bilibili.com/video/BV1BR2SzrErn/",
+        "https://www.bilibili.com/video/BV13Y24zbEuj/",
+        "https://www.bilibili.com/video/BV1UB2SzpEHT/",
+        "https://www.bilibili.com/video/BV1TY2szDETE/",
+        "https://www.bilibili.com/video/BV1y124zJEcD/",
+        "https://www.bilibili.com/video/BV1912tzMEQx/",
+        "https://www.bilibili.com/video/BV17z2tzVEW5/",
+        "https://www.bilibili.com/video/BV1Rm28zyE9U/",
+        "https://www.bilibili.com/video/BV1vE2szFEXm/",
+        "https://www.bilibili.com/video/BV1E92szKEEh/",
+        "https://www.bilibili.com/video/BV1q724zBEm9/"
+      ],
+      "notes": [
+        "No open submissions at the start. Checked 35 GitHub queries and Bilibili, CmdBench and X leads. New Year themes included fireworks, a local midnight globe, lanterns and train journeys.",
+        "Added 14 Bilibili records, three GitHub projects and a CmdBench showcase. Six videos were posted on January 1, Shanghai time. Checked three interactive demos and linked the Toyosato project without a broken Pages URL.",
+        "Rechecked Effective Brick. Its public GitHub repository, README, prompt index and preview returned 404. Removed those links, saved a new in-game still and kept the browser game.",
+        "The New Year collection also links to previously listed X recordings. No new X uploads. No changes to earlier publication dates or to the video manifest."
+      ],
+      "completeSourceClips": 0,
+      "newGifWorks": 0,
+      "newMediaFiles": 18,
+      "newMediaBytes": 2211714,
+      "mediaRelease": "https://github.com/carpentry-liu/awesome-astra-3d/releases/tag/media-2027-01-01"
     }
   ]
 }

@@ -1,3 +1,4 @@
+import { newYear } from '../../src/lib/seasonal.ts';
 import { readerStatus } from '../../src/lib/case-copy.ts';
 import {
   collectionHref, communityIssue, demoHref, filterCases, hasHandsOnMaterials, latestModelWorks, matchesGroup,
@@ -216,7 +217,9 @@ export function selectTopicRecords(topic, records) {
   return topic.ids.map((id) => {
     const record = records.find((item) => item.id === id);
     const comparison = topic.slug === 'model-comparison';
-    const allowed = comparison ? ['astra', 'fable', 'opus56'] : ['astra'];
+    const allowed = comparison
+      ? ['astra', 'fable', 'opus56']
+      : topic.slug === newYear.slug ? ['astra', 'opus56'] : ['astra'];
     if (!record || !allowed.includes(record.group))
       throw new Error(`Invalid topic record: ${topic.slug}/${id}`);
     if (topic.slug === 'hands-on') {

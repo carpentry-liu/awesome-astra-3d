@@ -26,9 +26,9 @@
 
 ## 网站实拍
 
-[动手练习](https://carpentry-liu.github.io/awesome-astra-3d/topics/hands-on/) · [桌面首页与最新作品](media/homepage-2026-12-31.jpg) · [模型筛选](media/collection-2026-12-31.jpg) · [手机布局](media/mobile-2026-12-31.jpg) · [作品详情](media/case-2026-12-31.jpg)
+[动手练习](https://carpentry-liu.github.io/awesome-astra-3d/topics/hands-on/) · [桌面首页与最新作品](media/homepage-2027-01-01.jpg) · [模型筛选](media/collection-2027-01-01.jpg) · [手机布局](media/mobile-2027-01-01.jpg) · [作品详情](media/case-2027-01-01.jpg)
 
-2026-12-31 从 GitHub Pages 生产构建实拍，详情图为应县木塔的剖面展示。中英文首页共用四张截图，分享封面与桌面首页图一致。第三方作品权利归原作者。
+2027-01-01 从本地生产构建实拍，详情图为海湾烟花的演示与制作材料。中英文首页共用四张截图，分享封面与桌面首页图一致。第三方作品权利归原作者。
 
 ## 需求与实现
 
@@ -42,6 +42,7 @@
 | 搜索入口与访问统计 | [R-0002](requirements/R-0002-catalog-growth.md) | [F-0004](features/F-0004-discovery-metrics.md) |
 | 可试玩的同题对照 | [R-0002](requirements/R-0002-catalog-growth.md) · [R-0005](requirements/R-0005-discovery.md) | [F-0005](features/F-0005-playable-comparisons.md) |
 | 动手练习与材料筛选 | [R-0002](requirements/R-0002-catalog-growth.md) · [R-0005](requirements/R-0005-discovery.md) | [F-0006](features/F-0006-hands-on.md) |
+| 限时节日选集 | [R-0002](requirements/R-0002-catalog-growth.md) · [R-0005](requirements/R-0005-discovery.md) | [F-0007](features/F-0007-seasonal.md) |
 
 ## 工程维护记录
 

@@ -1,3 +1,5 @@
+import { topicPath } from '../scripts/static-pages/routes.mjs';
+import { isNewYear, newYear } from '../src/lib/seasonal.ts';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
@@ -207,7 +209,9 @@ test('Asia One keeps the panorama, source and both original prompts in bilingual
 });
 test('curated topics have distinct works and the advertised materials', () => {
   assert.equal(new Set(TOPICS.map((t) => t.slug)).size, TOPICS.length);
-  assert.equal(TOPICS.filter((t) => t.slug !== 'hands-on').length, 8);
+  assert.equal(TOPICS.filter((t) => t.slug !== 'hands-on' && t.slug !== newYear.slug).length, 8);
+  assert(TOPICS.some((t) => t.slug === 'hands-on'));
+  assert(TOPICS.some((t) => t.slug === newYear.slug));
   for (const topic of TOPICS) {
     const selected = selectTopicRecords(topic, records);
     if (topic.slug === 'hands-on') assert.equal(selected.length, 6);
@@ -220,6 +224,10 @@ test('curated topics have distinct works and the advertised materials', () => {
     if (topic.slug === 'model-comparison') {
       assert(selected.some((record) => record.group === 'fable'));
       assert(selected.every((record) => /GPT-6\.[23] Astra/.test(record.modelLabel) && /Fable 5\.2|Opus 5\.6/.test(record.modelLabel)));
+    } else if (topic.slug === newYear.slug) {
+      assert.deepEqual(new Set(selected.map((item) => item.group)), new Set(['astra', 'opus56']));
+      assert(selected.some((item) => item.demoUrl && item.repositoryUrl));
+      assert(selected.some((item) => item.archivedVideos?.length));
     } else {
       assert(selected.every((record) => record.group === 'astra'));
     }
@@ -382,4 +390,20 @@ test('the guide, GitHub covers and case pages link to the same author materials 
     }
   }
   assert.throws(() => selectTopicRecords(guide, [{ ...lead, demoUrl: null }, ...records]), /Missing exercise or materials/);
+});
+
+test('New Year ends at midnight in Shanghai, with the archive still available', () => {
+  assert.equal(topicPath(newYear.slug), 'topics/new-year-2027/');
+  for (const invalid of ['../new-year', 'new-year-27', 'new-year--2027', 'new-year/2027'])
+    assert.throws(() => topicPath(invalid), /Unsafe topic slug/);
+  assert.equal(isNewYear(Date.parse('2026-12-31T15:59:59.999Z')), false);
+  assert.equal(isNewYear(Date.parse('2026-12-31T16:00:00Z')), true);
+  assert.equal(isNewYear(Date.parse('2027-01-03T15:59:59.999Z')), true);
+  assert.equal(isNewYear(Date.parse('2027-01-03T16:00:00Z')), false);
+  const topic = TOPICS.find((entry) => entry.slug === newYear.slug);
+  for (const lang of ['zh', 'en']) {
+    const page = renderTopic(topic, records, lang);
+    assert(page.includes(lang === 'zh' ? topic.title : topic.titleEn));
+    assert.deepEqual([...page.matchAll(/data-case-id="([^"]+)"/g)].map((m) => m[1]), topic.ids);
+  }
 });
