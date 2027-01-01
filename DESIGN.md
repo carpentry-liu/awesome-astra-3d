@@ -2,6 +2,8 @@
 
 ## 定位与信息边界
 
+[节日选集](docs/features/F-0007-seasonal.md)复用专题页。首页按北京时间展示限时入口，仓库介绍按最新收录日期生成。节后保留专题地址和原始案例排序。
+
 Astra 3D Atlas 连接 GPT-Ada、GPT-6 系列 Astra、Claude Opus 5.6、Sonnet 5.6 与 Fable 5.2 的三维作品与原作者的公开材料，包括 Blender 工程、交互世界、浏览器游戏、空间重建和完整录像。中文默认，支持英文导航、筛选与双语作品标题。
 
 `data/cases.json` 是唯一案例事实源。记录作品、作者、平台、模型证据、输出形式、来源与材料链接；`sourceDate`、`addedAt` 和 `observedAt` 分别表示首次发布、收录和核查日期。未知日期及未公开提示词保持 null。官方、作者自述与转引证据分开，不把链接可达或作者性能声明当作独立复现。Astra、GPT-Ada、Opus 5.6、Sonnet 5.6、Fable 5.2、原生 GIF 和独立方法参考按主分组分别统计。作品按模型证据和输出形态归组。

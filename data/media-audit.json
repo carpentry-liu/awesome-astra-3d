@@ -154238,6 +154238,652 @@
         }
       ],
       "scope": "Decoded 30 X recordings in both variants. Verified 60 public MP4 files and 76 frames by hash, started 46 Bilibili players in Chrome, played 8 author-hosted clips to the end and viewed 42 project images."
+    },
+    {
+      "checkedAt": "2027-01-01",
+      "round": "morning",
+      "addedCaseIds": [
+        "spring-breeze",
+        "new-year-globe",
+        "river-fireworks",
+        "tokyo-rain-drive",
+        "ticket-2027",
+        "skate-routes",
+        "neon-robot",
+        "dual-film",
+        "midnight-coin",
+        "sheep-quest",
+        "mc-countdown",
+        "toyosato",
+        "apartment-tour",
+        "xiamen-flow",
+        "school-heritage",
+        "photo-walk",
+        "forest-stream",
+        "opus-game"
+      ],
+      "updatedCaseIds": [
+        "effective-brick"
+      ],
+      "previews": [
+        {
+          "caseId": "spring-breeze",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "spring-breeze-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1BG2szPEng/",
+          "timestampSeconds": 73.5,
+          "archiveOrdinal": 1,
+          "bytes": 87398,
+          "sha256": "21dfd384874ffd3ade7dd3122f3dd2ffe6212edc98b0435a863141e6532067dc",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 981293982,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/spring-breeze-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "new-year-globe",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "new-year-globe-preview.jpg",
+          "sourceUrl": "https://astronomer-alkor.github.io/new-year-globe/?at=2026-12-31T16:00:03Z",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 163834,
+          "sha256": "dfa271e0e06b3ab9f5bf698b02dfb79a811e8a9a7a0415f994cdf1587c966d8f",
+          "dimensions": [
+            956,
+            610
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 981364098,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/new-year-globe-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "river-fireworks",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "river-fireworks-preview.jpg",
+          "sourceUrl": "https://cmdbench.com/showcase/fireworks/gpt-6-3-astra/build/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 332205,
+          "sha256": "e6b965cbe6edeede830782078cd9fb004744ed8319b696c465f0b326c5f4bb2a",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 981293981,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/river-fireworks-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "tokyo-rain-drive",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "tokyo-rain-drive-preview.jpg",
+          "sourceUrl": "https://tokyo-rain-astra.rivage2015.chatgpt.site/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 427562,
+          "sha256": "9368b9790cd1299e526bf0ad668da044c25c6af603d334af696346d5421079df",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 981293980,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/tokyo-rain-drive-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "ticket-2027",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "ticket-2027-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1G92DzwE8a/",
+          "timestampSeconds": 16.8,
+          "archiveOrdinal": 1,
+          "bytes": 64631,
+          "sha256": "727f87b946359dfe92795125dc98f3c314bd852d3aeab5a8a55124d5daecb63f",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 981294336,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/ticket-2027-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "skate-routes",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "skate-routes-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Di2bzPE6H/",
+          "timestampSeconds": 22.4,
+          "archiveOrdinal": 1,
+          "bytes": 83558,
+          "sha256": "86d7df56fb3ec92d8472b4e819945e8dbc92bb2cc52545bafa65e8823711489f",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 981294077,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/skate-routes-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "neon-robot",
+          "mediaKind": "video-poster",
+          "url": "https://www.koopa.ai/demos/films/robot-film-2027-wide.jpg",
+          "httpStatus": 200,
+          "dimensions": [
+            1920,
+            804
+          ],
+          "bytes": 133406,
+          "sha256": "efa68d771d22a084f81afe515971edd18cbf777ad79258f3abf996fb2b2446a8",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "dual-film",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "dual-film-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1BR2SzrErn/",
+          "timestampSeconds": 74.4,
+          "archiveOrdinal": 1,
+          "bytes": 68725,
+          "sha256": "10c9cbc1b6c3489e13ae2422be03e98b2fbb6ddcb45c4c757b5be21b6c19b755",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 981294270,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/dual-film-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "midnight-coin",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "midnight-coin-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV13Y24zbEuj/",
+          "timestampSeconds": 217.6,
+          "archiveOrdinal": 1,
+          "bytes": 80541,
+          "sha256": "5d5628153a3a02f1336cda0798d6e76e05b882c0022f3e84a03909f7672725f2",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 981294091,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/midnight-coin-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "sheep-quest",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "sheep-quest-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1UB2SzpEHT/",
+          "timestampSeconds": 49.6,
+          "archiveOrdinal": 1,
+          "bytes": 80449,
+          "sha256": "015f23e8a5faa404e2e1ffece3564057e2280d944967b8da94e9788d0286d5b4",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 981294118,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/sheep-quest-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "mc-countdown",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "mc-countdown-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1TY2szDETE/",
+          "timestampSeconds": 53.6,
+          "archiveOrdinal": 1,
+          "bytes": 68969,
+          "sha256": "70355aac74812603318c534a4421cb42196f67877db6c98a39422c325026bdd2",
+          "dimensions": [
+            640,
+            334
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 981294250,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/mc-countdown-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "toyosato",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "toyosato-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1y124zJEcD/",
+          "timestampSeconds": 39.7,
+          "archiveOrdinal": 1,
+          "bytes": 71337,
+          "sha256": "16c9dc8a1ce23517ec489408289c360205848bbcc995328476c314fcc49e5c3a",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 981294174,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/toyosato-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "apartment-tour",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "apartment-tour-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1912tzMEQx/",
+          "timestampSeconds": 100.8,
+          "archiveOrdinal": 1,
+          "bytes": 63839,
+          "sha256": "dea4b037765a39e80b336dfe7c4bc0b85e08e3e22977014a8a008cf67cef93bf",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 981294351,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/apartment-tour-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "xiamen-flow",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "xiamen-flow-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV17z2tzVEW5/",
+          "timestampSeconds": 62.6,
+          "archiveOrdinal": 1,
+          "bytes": 69742,
+          "sha256": "ced9a1be673985e4a8cff84510a032618a4b0ce3612b10376beb8525c46f1f38",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 981294242,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/xiamen-flow-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "school-heritage",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "school-heritage-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Rm28zyE9U/",
+          "timestampSeconds": 3.9,
+          "archiveOrdinal": 1,
+          "bytes": 58294,
+          "sha256": "86e663fb933cda2f3c6ea5c1dc231c0a174f5cdfd6a204c3e1cdde8a1198becd",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 981294417,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/school-heritage-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "photo-walk",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "photo-walk-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1vE2szFEXm/",
+          "timestampSeconds": 15.7,
+          "archiveOrdinal": 1,
+          "bytes": 73847,
+          "sha256": "2813611b2bca9c9e3d26c9bbe59a9aff966a063e50438fa78cdfd8f2304ea204",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 981294151,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/photo-walk-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "forest-stream",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "forest-stream-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1E92szKEEh/",
+          "timestampSeconds": 9.9,
+          "archiveOrdinal": 1,
+          "bytes": 62703,
+          "sha256": "2a4e2c39102abe3ade90aa7e43aaff93e93e03da6df357fbfadc3add1b3efe46",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 981294369,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/forest-stream-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "opus-game",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "opus-game-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1q724zBEm9/",
+          "timestampSeconds": 47.9,
+          "archiveOrdinal": 1,
+          "bytes": 37663,
+          "sha256": "32fa1f1c77519b04289ee8273f837da9a9f9b520f8057a367d7f9b82b99a87b8",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 981294424,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/opus-game-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "effective-brick",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "effective-brick-preview.jpg",
+          "sourceUrl": "https://effective-brick.modestglove128.chatgpt.site/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 316417,
+          "sha256": "0f298dcec80115699173484f696c3c0f5e0383eb333249acb61e1ef8059ff385",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 981397827,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/effective-brick-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        }
+      ],
+      "animatedGifs": [],
+      "newVideos": [],
+      "sourceMedia": [
+        {
+          "caseId": "spring-breeze",
+          "sourceUrl": "https://www.bilibili.com/video/BV1BG2szPEng/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BG2szPEng",
+          "sourceDate": "2027-01-01",
+          "author": "清夏凉秋",
+          "durationSeconds": 210,
+          "parts": [
+            {
+              "title": "GPT6.3 -《春风十里报新年》",
+              "duration": 210
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 210,
+          "observedSeconds": 73.5
+        },
+        {
+          "caseId": "ticket-2027",
+          "sourceUrl": "https://www.bilibili.com/video/BV1G92DzwE8a/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1G92DzwE8a",
+          "sourceDate": "2026-12-31",
+          "author": "落雪于",
+          "durationSeconds": 120,
+          "parts": [
+            {
+              "title": "【Blender × 6.3Astra Persistent｜4K】我用3600帧，做了一张开往2027的车票",
+              "duration": 120
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 120,
+          "observedSeconds": 16.8
+        },
+        {
+          "caseId": "skate-routes",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Di2bzPE6H/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Di2bzPE6H",
+          "sourceDate": "2027-01-01",
+          "author": "sk_2233",
+          "durationSeconds": 64,
+          "parts": [
+            {
+              "title": "我把6条旅行路线做成了滑板游戏！2027第一站，冰岛还是外滩？【B站AI创造公开赛】",
+              "duration": 64
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 64,
+          "observedSeconds": 22.4
+        },
+        {
+          "caseId": "dual-film",
+          "sourceUrl": "https://www.bilibili.com/video/BV1BR2SzrErn/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BR2SzrErn",
+          "sourceDate": "2026-12-31",
+          "author": "开水庆余年",
+          "durationSeconds": 120,
+          "parts": [
+            {
+              "title": "《一铃千里》穿过风雪，只为归家团圆｜2027元旦",
+              "duration": 120
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 120,
+          "observedSeconds": 74.4
+        },
+        {
+          "caseId": "midnight-coin",
+          "sourceUrl": "https://www.bilibili.com/video/BV13Y24zbEuj/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13Y24zbEuj",
+          "sourceDate": "2026-12-31",
+          "author": "俊神比利",
+          "durationSeconds": 259,
+          "parts": [
+            {
+              "title": "[Astra 6.3]我只投了一枚硬币，怎么把整个童年都叫来跨年了？",
+              "duration": 259
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 259,
+          "observedSeconds": 217.6
+        },
+        {
+          "caseId": "sheep-quest",
+          "sourceUrl": "https://www.bilibili.com/video/BV1UB2SzpEHT/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UB2SzpEHT",
+          "sourceDate": "2026-12-31",
+          "author": "Up-Ares",
+          "durationSeconds": 59,
+          "parts": [
+            {
+              "title": "（2027年跨年作品）羊年大冒险_1.0.1_正式宣传片",
+              "duration": 59
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 59,
+          "observedSeconds": 49.6
+        },
+        {
+          "caseId": "mc-countdown",
+          "sourceUrl": "https://www.bilibili.com/video/BV1TY2szDETE/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1TY2szDETE",
+          "sourceDate": "2026-12-31",
+          "author": "秋山澪喵丶",
+          "durationSeconds": 153,
+          "parts": [
+            {
+              "title": "GPT-Astra6.3制作出的MC2027跨年地图",
+              "duration": 153
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 153,
+          "observedSeconds": 53.6
+        },
+        {
+          "caseId": "toyosato",
+          "sourceUrl": "https://www.bilibili.com/video/BV1y124zJEcD/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1y124zJEcD",
+          "sourceDate": "2027-01-01",
+          "author": "云开_月明_",
+          "durationSeconds": 64,
+          "parts": [
+            {
+              "title": "我用 GPT-6.3 把《轻音少女》的学校搬进了浏览器！【丰乡小学3D巡礼】",
+              "duration": 64
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 64,
+          "observedSeconds": 39.7
+        },
+        {
+          "caseId": "apartment-tour",
+          "sourceUrl": "https://www.bilibili.com/video/BV1912tzMEQx/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1912tzMEQx",
+          "sourceDate": "2027-01-01",
+          "author": "卡农的世界",
+          "durationSeconds": 288,
+          "parts": [
+            {
+              "title": "代码建模-户型图转3D漫游预览",
+              "duration": 288
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 288,
+          "observedSeconds": 100.8
+        },
+        {
+          "caseId": "xiamen-flow",
+          "sourceUrl": "https://www.bilibili.com/video/BV17z2tzVEW5/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17z2tzVEW5",
+          "sourceDate": "2027-01-01",
+          "author": "SebastianZhuang",
+          "durationSeconds": 101,
+          "parts": [
+            {
+              "title": "Video_1798538634416",
+              "duration": 101
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 101,
+          "observedSeconds": 62.6
+        },
+        {
+          "caseId": "school-heritage",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Rm28zyE9U/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Rm28zyE9U",
+          "sourceDate": "2027-01-01",
+          "author": "skywaalker_z",
+          "durationSeconds": 11,
+          "parts": [
+            {
+              "title": "mmexport1798731380360",
+              "duration": 11
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 11,
+          "observedSeconds": 3.9
+        },
+        {
+          "caseId": "photo-walk",
+          "sourceUrl": "https://www.bilibili.com/video/BV1vE2szFEXm/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vE2szFEXm",
+          "sourceDate": "2026-12-31",
+          "author": "星星的童年",
+          "durationSeconds": 112,
+          "parts": [
+            {
+              "title": "GPT-6.3 Astra 把 5 张图片建成了一个能走进去的 3D 世界",
+              "duration": 112
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 112,
+          "observedSeconds": 15.7
+        },
+        {
+          "caseId": "forest-stream",
+          "sourceUrl": "https://www.bilibili.com/video/BV1E92szKEEh/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1E92szKEEh",
+          "sourceDate": "2026-12-31",
+          "author": "旭明P",
+          "durationSeconds": 16,
+          "parts": [
+            {
+              "title": "lv_0_20261231180328",
+              "duration": 16
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 16,
+          "observedSeconds": 9.9
+        },
+        {
+          "caseId": "opus-game",
+          "sourceUrl": "https://www.bilibili.com/video/BV1q724zBEm9/",
+          "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1q724zBEm9",
+          "sourceDate": "2026-12-31",
+          "author": "枫林_Maples",
+          "durationSeconds": 57,
+          "parts": [
+            {
+              "title": "芙柯_夜隙_实机宣传片",
+              "duration": 57
+            }
+          ],
+          "browserPlaybackStarted": true,
+          "browserDuration": 57,
+          "observedSeconds": 47.9
+        }
+      ],
+      "authorVideos": [],
+      "scope": "Started all 14 Bilibili originals in Chrome and checked four frames per video. Reviewed one original poster and four browser screenshots. No new video mirrors."
     }
   ]
 }

@@ -87,7 +87,7 @@
       "w1379-asia-one-space-city",
       "yingxian-1056",
       "moped-last-ferry",
-      "effective-brick",
+      "river-fireworks",
       "wildsee-walk",
       "cable-car-bench",
       "garching-cit",
@@ -126,6 +126,7 @@
     "description": "从作者演示走进游戏、可探索世界与三维交互原型；公开源码另行标记。",
     "descriptionEn": "Visit author demos of games, explorable worlds and interactive 3D prototypes. Public source links are labeled individually.",
     "ids": [
+      "tokyo-rain-drive",
       "stitch-cologne",
       "moped-last-ferry",
       "effective-brick",
@@ -136,8 +137,7 @@
       "sumbi-jeju",
       "vib3-water-racing",
       "red-hare",
-      "rattlejaw",
-      "thirteenth-pass"
+      "rattlejaw"
     ]
   },
   {
@@ -180,6 +180,27 @@
       "ashe-model-x",
       "tspy-microduck",
       "feraser-turbocharger"
+    ]
+  },
+  {
+    "slug": "new-year-2027",
+    "title": "2027 元旦 · 追着零点走",
+    "titleEn": "Chasing Midnight · New Year 2027",
+    "description": "先在海湾放一束烟花，再转动地球，看哪些城市已跨入新年。沿着灯笼街走到车站，搭上开往 2027 的列车。",
+    "descriptionEn": "Launch fireworks over the bay, spin the globe to follow midnight, then walk past the lanterns and board the train to 2027.",
+    "ids": [
+      "river-fireworks",
+      "new-year-globe",
+      "spring-breeze",
+      "ticket-2027",
+      "new-year-pair",
+      "neon-robot",
+      "midnight-coin",
+      "dual-film",
+      "skate-routes",
+      "mumbai-eve",
+      "mc-countdown",
+      "sheep-quest"
     ]
   }
 ]

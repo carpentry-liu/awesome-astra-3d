@@ -17,6 +17,7 @@ import {
   Gamepad2,
   Building2,
   Workflow,
+  Sparkles,
 } from 'lucide-react';
 import {
   caseHref,
@@ -30,9 +31,12 @@ import { messages, workTitle } from '@/lib/i18n';
 
 import { videoTime } from '@/components/video-player';
 import { GUIDE_URLS, REPOSITORY_URL as github } from '@/lib/site.mjs';
+import { NewYear } from './new-year';
+import { newYear } from '@/lib/seasonal';
 import topicData from '../../data/topics.json';
 
 const topicIcons: Record<string, typeof Box> = {
+  [newYear.slug]: Sparkles,
   'hands-on': PencilRuler,
   'model-comparison': Columns2,
   'astra-projects': FolderOpen,
@@ -44,6 +48,7 @@ const topicIcons: Record<string, typeof Box> = {
   exploded: Workflow,
 };
 
+const celebration = topicData.find((topic) => topic.slug === newYear.slug);
 const guide = topicData.find((topic) => topic.slug === 'hands-on');
 
 const spotlights = [
@@ -337,6 +342,7 @@ export function Welcome({
           ))}
         </nav>
       </div>
+      {celebration && <NewYear locale={locale} count={celebration.ids.length} />}
       {!!latest.length && (
         <div className="latest-grid">
           {latest.map((item, index) => (

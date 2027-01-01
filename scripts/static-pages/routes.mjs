@@ -24,7 +24,7 @@ export function browsePath(page = 1, language = 'zh') {
 }
 
 export function topicPath(slug, language = 'zh') {
-  if (typeof slug !== 'string' || !/^[a-z]+(?:-[a-z]+)*$/.test(slug))
+  if (typeof slug !== 'string' || !/^[a-z]+(?:-[a-z]+)*(?:-[0-9]{4})?$/.test(slug))
     throw new Error(`Unsafe topic slug: ${slug}`);
   return `${language === 'en' ? 'en/' : ''}topics/${slug}/`;
 }

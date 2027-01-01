@@ -3829,6 +3829,42 @@
       "result": "verified-rendered",
       "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
       "browserEvidence": "已从展览入口走进罗马万神殿场景。"
+    },
+    {
+      "id": "new-year-globe",
+      "url": "https://astronomer-alkor.github.io/new-year-globe/?at=2026-12-31T16:00:03Z",
+      "status": 200,
+      "observedAt": "2027-01-01",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "演示定位到北京时间 2027 年 1 月 1 日零点后 3 秒。补充来源提供跟随当前时间的版本。"
+    },
+    {
+      "id": "river-fireworks",
+      "url": "https://cmdbench.com/showcase/fireworks/gpt-6-3-astra/build/",
+      "status": 200,
+      "observedAt": "2027-01-01",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "在 Chrome 点 Launch Shell 看到了新增烟花和水面反光。"
+    },
+    {
+      "id": "tokyo-rain-drive",
+      "url": "https://tokyo-rain-astra.rivage2015.chatgpt.site/",
+      "status": 200,
+      "observedAt": "2027-01-01",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "在 Chrome 选择东京夜景之旅，进入雨夜驾驶画面。"
+    },
+    {
+      "id": "effective-brick",
+      "url": "https://effective-brick.modestglove128.chatgpt.site/",
+      "status": 200,
+      "observedAt": "2027-01-01",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "Chrome. Entered the game and captured a new preview."
     }
   ]
 }

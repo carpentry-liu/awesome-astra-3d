@@ -1,0 +1,140 @@
+.new-year {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  min-height: 178px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  background:
+    linear-gradient(0deg, #0b1730 0%, #263659 16%, transparent 16.5%),
+    radial-gradient(
+      ellipse at 71% 92%,
+      #f88270 0%,
+      #703d67 25%,
+      transparent 60%
+    ),
+    linear-gradient(135deg, #19192c, #101634 67%, #263561);
+  box-shadow: inset 0 0 0 1px #e6bc7f38;
+}
+.new-year canvas,
+.new-year::after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: -1;
+}
+.new-year::after {
+  content: '';
+  background: linear-gradient(
+    90deg,
+    #11152afc,
+    #16182bf7 20%,
+    #17193199 36%,
+    transparent 55%
+  );
+}
+.new-year-copy {
+  padding: 22px clamp(20px, 3vw, 52px) 24px;
+}
+.new-year h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  font:
+    bold clamp(26px, 2.5vw, 42px)/1.12 Georgia,
+    'Songti SC',
+    SimSun,
+    serif;
+  color: #fff1d8;
+}
+.new-year h2 span {
+  font:
+    normal clamp(64px, 5.8vw, 90px)/0.95 Georgia,
+    'Times New Roman',
+    serif;
+  letter-spacing: -0.045em;
+  color: #ffd491;
+  background: linear-gradient(#fff8db 10%, #ffbd6e 89%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.new-year-actions,
+.new-year-actions > * {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.new-year-actions {
+  margin-top: 17px;
+}
+.new-year-actions > * {
+  border-radius: 6px;
+  padding: 8px 16px;
+  min-height: 40px;
+  font:
+    600 14px/1.4 Bahnschrift,
+    'Microsoft YaHei',
+    sans-serif;
+}
+.new-year-actions a {
+  color: #26192b;
+  background: #ffdb9e;
+}
+.new-year-actions button {
+  color: #ffe6bb;
+  background: #1a1931cc;
+  border: 1px solid #d6aa7180;
+}
+.new-year-actions > :hover {
+  color: #16172c;
+  background: #fff1d5;
+}
+@media (max-width: 760px) {
+  .new-year {
+    min-height: 164px;
+    margin-bottom: 10px;
+  }
+  .new-year h2 {
+    flex-direction: column;
+    gap: 5px;
+    font-size: 23px;
+  }
+  .new-year h2 span {
+    font-size: 50px;
+  }
+  .new-year-copy {
+    padding: 15px 14px;
+  }
+  .new-year-actions {
+    gap: 8px;
+    margin-top: 14px;
+  }
+  .new-year-actions > * {
+    padding-inline: 11px;
+    gap: 5px;
+    font-size: 13px;
+  }
+  .new-year::after {
+    background: linear-gradient(
+      90deg,
+      #101327fa,
+      #161a30cf 38%,
+      transparent 72%
+    );
+  }
+}
+@media (max-width: 380px) {
+  .new-year h2 {
+    font-size: 19px;
+    text-shadow: 0 1px 6px #0b142c;
+  }
+}
+@media (forced-colors: active) {
+  .new-year h2 span {
+    -webkit-text-fill-color: currentColor;
+  }
+}

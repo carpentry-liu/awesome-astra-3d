@@ -1,3 +1,4 @@
+import { isNewYear, newYear } from '../src/lib/seasonal.ts';
 import fs from 'node:fs';
 import { exercises, studyViews } from './static-pages/exercises.mjs';
 import { selectTopicRecords } from './static-pages/render.mjs';
@@ -230,7 +231,16 @@ for (const [file, language, summary] of [
   const url = new URL(file, root),
     body = fs.readFileSync(url, 'utf8');
   const english = language === 'en';
-  const stats = replaceSection(body, file, 'summary', summary);
+  const seasonal = TOPICS.find((topic) => topic.slug === newYear.slug);
+  let intro = summary;
+  if (seasonal && isNewYear(Date.parse(latest + 'T00:00:00+08:00'))) {
+    const heading = english ? seasonal.titleEn : seasonal.title;
+    const count = seasonal.ids.length + (english ? ' projects' : ' 件作品');
+    const link = SITE_URL + topicPath(seasonal.slug, language);
+    const note = english ? seasonal.descriptionEn : seasonal.description;
+    intro += '\n\n**[🎆 ' + heading + ' · ' + count + '](' + link + ')** ' + note;
+  }
+  const stats = replaceSection(body, file, 'summary', intro);
   const withGuide = replaceSection(stats, file, 'hands-on', guidePreview(language));
   const withStudy = replaceSection(withGuide, file, 'comparison', comparisonPreview(english));
   const updated = replaceSection(

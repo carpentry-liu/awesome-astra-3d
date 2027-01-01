@@ -4,6 +4,29 @@
 
 根据 [案例数据](../../data/cases.json) 按收录日期排列。作品首次发布日期可能更早。
 
+## 2027-01-01 · 18 个案例
+
+| 作品 / Example | 作者 | 可用材料 |
+| --- | --- | --- |
+| [春风十里报新年，灯笼街上倒数到一 / Spring Breeze, a Countdown on Lantern Street](https://carpentry-liu.github.io/awesome-astra-3d/cases/spring-breeze/) | 清夏凉秋 | 作者展示 |
+| [新年先到哪座城？转动地球追午夜 / Follow Midnight Around the Globe](https://carpentry-liu.github.io/awesome-astra-3d/cases/new-year-globe/) | astronomer-alkor | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [海湾烟花，水面怎样映出光轨 / Midnight on the Sound, in Three.js and Blender](https://carpentry-liu.github.io/awesome-astra-3d/cases/river-fireworks/) | CmdBench | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [雨夜开出租，从东京塔下出发 / Tokyo Rain Drive, a Night Taxi Shift](https://carpentry-liu.github.io/awesome-astra-3d/cases/tokyo-rain-drive/) | Rivage / Takashi Fukutomi | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [一张开往 2027 的车票 / A Ticket to 2027](https://carpentry-liu.github.io/awesome-astra-3d/cases/ticket-2027/) | 落雪于 | 作者展示 |
+| [日落车票，踩着长板从冰岛滑到外滩 / Sunset Ticket, Six Longboard Trips](https://carpentry-liu.github.io/awesome-astra-3d/cases/skate-routes/) | sk_2233 | 作者展示 |
+| [霓虹屋顶，两只机器人赶在午夜前会合 / A Rooftop Race to Midnight](https://carpentry-liu.github.io/awesome-astra-3d/cases/neon-robot/) | PoseWise.Koopa.AI | 源码 / 工程 · Claude Opus 5.6 |
+| [一铃千里，四合院里多摆了一只碗 / A Bell Travels Home for New Year](https://carpentry-liu.github.io/awesome-astra-3d/cases/dual-film/) | 开水庆余年 | 作者展示 |
+| [投一枚硬币，点亮整座跨年游乐场 / One Coin Lights a Voxel Carnival](https://carpentry-liu.github.io/awesome-astra-3d/cases/midnight-coin/) | 俊神比利 | 作者展示 |
+| [羊年大冒险，从水上跑酷跳进倒数广场 / A New Year Parkour Map in Minecraft](https://carpentry-liu.github.io/awesome-astra-3d/cases/sheep-quest/) | Up-Ares | 作者展示 |
+| [方块城的 2027，抬头看月下倒数 / Midnight Over a Block City](https://carpentry-liu.github.io/awesome-astra-3d/cases/mc-countdown/) | 秋山澪喵丶 | 作者展示 |
+| [从丰乡小学的校门走到音乐室 / A Walk Through Toyosato School](https://carpentry-liu.github.io/awesome-astra-3d/cases/toyosato/) | 云开_月明_ | 源码 / 工程 |
+| [一张户型图，两条走进客厅的路线 / Two Walkthroughs from One Floor Plan](https://carpentry-liu.github.io/awesome-astra-3d/cases/apartment-tour/) | 卡农的世界 | 作者展示 |
+| [厦门赛道第三段，弯心的路肩变了 / Reading the Kerbs at Xiamen Flow Circuit](https://carpentry-liu.github.io/awesome-astra-3d/cases/xiamen-flow/) | SebastianZhuang | 作者展示 |
+| [从草皮到看台，十一秒看一座球场 / Eleven Seconds on the Pitch](https://carpentry-liu.github.io/awesome-astra-3d/cases/school-heritage/) | skywaalker_z | 作者展示 |
+| [五张温泉照片，纸门后面接着哪一间 / A Hot Spring Inn in One Continuous Take](https://carpentry-liu.github.io/awesome-astra-3d/cases/photo-walk/) | 星星的童年 | 作者展示 |
+| [林间溪流，沿着亮处找水道 / Following the Light Along a Forest Stream](https://carpentry-liu.github.io/awesome-astra-3d/cases/forest-stream/) | 旭明P | 作者展示 |
+| [展开双翼之前，先看攻击落点 / An Arena Battle Before the Wings Unfold](https://carpentry-liu.github.io/awesome-astra-3d/cases/opus-game/) | 枫林_Maples | Claude Opus 5.6 |
+
 ## 2026-12-31 · 115 个案例
 
 | 作品 / Example | 作者 | 可用材料 |
@@ -36,7 +59,7 @@
 | [太空机房接下一单，还能把热排出去吗 / Cold Orbit Dawnline](https://carpentry-liu.github.io/awesome-astra-3d/cases/cold-orbit/) | yahgoo | 源码 / 工程 · 演示入口 |
 | [从音障到日食，同一间放映厅的十三部实验短片 / Astra Cinema and the Sound Barrier](https://carpentry-liu.github.io/awesome-astra-3d/cases/astra-cinema-mach/) | FlyinAlex | 源码 / 工程 |
 | [跑酷结束后，跳进刚才那一帧重看落点 / Exit Strategy in Replay](https://carpentry-liu.github.io/awesome-astra-3d/cases/exit-strategy/) | chimera-defi | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
-| [给海湾建一座车站，还是亲自接人回家 / Effective Brick and the Last Train](https://carpentry-liu.github.io/awesome-astra-3d/cases/effective-brick/) | collatzy | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [给海湾建一座车站，还是亲自接人回家 / Effective Brick and the Last Train](https://carpentry-liu.github.io/awesome-astra-3d/cases/effective-brick/) | collatzy | 演示入口 |
 | [宇宙暂停时，腕表上哪根针还会动 / Null Divinity, The Second Hand](https://carpentry-liu.github.io/awesome-astra-3d/cases/null-divinity-extended/) | Drewpatel724 | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
 | [机器鸭从八十厘米高台后空翻，需要练几次 / Microduck Learns a Backflip](https://carpentry-liu.github.io/awesome-astra-3d/cases/microduck-bench/) | michaelcraiger | 源码 / 工程 · Claude Opus 5.6 · 提示词 / 过程 |
 | [打开电弧炉，看看废钢怎样被照亮 / An Electric Arc Furnace in Code](https://carpentry-liu.github.io/awesome-astra-3d/cases/arc-furnace/) | gonzalo123 | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
