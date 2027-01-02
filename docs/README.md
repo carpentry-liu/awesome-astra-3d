@@ -26,9 +26,9 @@
 
 ## 网站实拍
 
-[动手练习](https://carpentry-liu.github.io/awesome-astra-3d/topics/hands-on/) · [桌面首页与最新作品](media/homepage-2027-01-01.jpg) · [模型筛选](media/collection-2027-01-01.jpg) · [手机布局](media/mobile-2027-01-01.jpg) · [作品详情](media/case-2027-01-01.jpg)
+[动手练习](https://carpentry-liu.github.io/awesome-astra-3d/topics/hands-on/) · [桌面首页与最新作品](media/homepage-2027-01-02.jpg) · [模型筛选](media/collection-2027-01-02.jpg) · [手机布局](media/mobile-2027-01-02.jpg) · [作品详情](media/case-2027-01-02.jpg)
 
-2027-01-01 从本地生产构建实拍，详情图为海湾烟花的演示与制作材料。中英文首页共用四张截图，分享封面与桌面首页图一致。第三方作品权利归原作者。
+2027-01-02 从本地生产构建实拍，详情图为《月下拾灯》的试玩、源码与逐轮提示词。中英文首页共用四张截图，分享封面与桌面首页图一致。第三方作品权利归原作者。
 
 ## 需求与实现
 

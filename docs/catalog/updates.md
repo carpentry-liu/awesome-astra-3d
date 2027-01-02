@@ -4,6 +4,68 @@
 
 根据 [案例数据](../../data/cases.json) 按收录日期排列。作品首次发布日期可能更早。
 
+## 2027-01-02 · 57 个案例
+
+| 作品 / Example | 作者 | 可用材料 |
+| --- | --- | --- |
+| [月下拾灯，夜游江南园林 / Twelve Lanterns in a Moonlit Garden](https://carpentry-liu.github.io/awesome-astra-3d/cases/twelve-lanterns/) | abc123669 | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [Fogline，从末位冲下海湾长坡 / Fogline, Eighth on the Grid](https://carpentry-liu.github.io/awesome-astra-3d/cases/fogline/) | Yury-Onx | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [Haru 的小雨云，给海边小镇浇花 / Haru’s Sky, A Little Cloud over Mikan Bay](https://carpentry-liu.github.io/awesome-astra-3d/cases/harus-sky/) | Gowtham Sarveswaran | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [天然寺许愿池，钓起一只灵龟 / Casting a Line at Tianran Temple](https://carpentry-liu.github.io/awesome-astra-3d/cases/temple-pond/) | FiniAI智造 | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [17 路公交没动，窗外整条街却在后退 / Route 17 and the Moving Street](https://carpentry-liu.github.io/awesome-astra-3d/cases/route-17/) | pradeepxkapoor | 源码 / 工程 |
+| [鹈鹕骑车，从平面街道骑进星环 / A Pelican Pedals from Flat Art into Orbit](https://carpentry-liu.github.io/awesome-astra-3d/cases/pelican-pro/) | 橙桃悠 | 提示词 / 过程 |
+| [把滨海湾装进盒子，两种模型各搭一座新加坡 / Singapore in a Box, Two Takes on Marina Bay](https://carpentry-liu.github.io/awesome-astra-3d/cases/singapore-box/) | liwang2013 | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [同一片河水，低头看见砾石，抬头看见森林 / Riverlight, from Riverbed to Reflections](https://carpentry-liu.github.io/awesome-astra-3d/cases/riverlight/) | Angais | 源码 / 工程 |
+| [栞神社，新年第一次穿过鸟居 / Shiori Shrine, the First Visit of the Year](https://carpentry-liu.github.io/awesome-astra-3d/cases/shiori-shrine/) | tanuu5 | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [守到灯塔天亮，给同一个游戏三种工期 / Last Light in One Minute, One Hour and One Day](https://carpentry-liu.github.io/awesome-astra-3d/cases/last-light/) | 胡说AI_AI_Hu_Knows | Claude Opus 5.6 |
+| [在希腊陶瓶上画出一座城邦 / ARTIFEX, a Civilization on a Greek Vase](https://carpentry-liu.github.io/awesome-astra-3d/cases/artifex/) | Sadra Foroutan | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [按 G 走进汐见港，从码头出发去海钓 / Shiomi Harbor, from the Pier to Open Water](https://carpentry-liu.github.io/awesome-astra-3d/cases/shiomi-harbor/) | 可回收物102 | 源码 / 工程 · 演示入口 |
+| [潮汐观测台，向玻璃圆环送一道浪 / LACUNA, the Tidal Observatory](https://carpentry-liu.github.io/awesome-astra-3d/cases/tide-lens/) | Haruto Watanabe | 演示入口 · 提示词 / 过程 |
+| [风暴夜值班，开救生艇穿过礁石 / Towline, a Lifeboat on Night Watch](https://carpentry-liu.github.io/awesome-astra-3d/cases/towline/) | Hamza Mansoor | 演示入口 · 提示词 / 过程 |
+| [半挂车拆开看，从牵引座到轮端 / Inside a Semi Truck](https://carpentry-liu.github.io/awesome-astra-3d/cases/semi-truck/) | Jose Ariel Negrete Bautista | 演示入口 · 提示词 / 过程 |
+| [新年想骑车出门，机器人还想再修一次 / Let Go, Opi! One More Fix Before New Year](https://carpentry-liu.github.io/awesome-astra-3d/cases/let-go-opi/) | Lê Hiếu | 演示入口 · 提示词 / 过程 |
+| [同一座干草广场，在 1866 年与今天之间切换 / Sennaya Square, 1866 and Today](https://carpentry-liu.github.io/awesome-astra-3d/cases/sennaya-square/) | Emil K | 演示入口 · 提示词 / 过程 |
+| [机舱破裂后，先找到橙色降落伞 / Last Flight, a Race Down the Cabin](https://carpentry-liu.github.io/awesome-astra-3d/cases/last-flight/) | parham | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [地球碎裂时，用一根绳索把人带回来 / The Last Tether, an Orbital Rescue](https://carpentry-liu.github.io/awesome-astra-3d/cases/last-tether/) | Ashish Jha | 演示入口 · 提示词 / 过程 |
+| [把双风扇遥控车开进西雅图市场 / Seattle RC Park, Market Run](https://carpentry-liu.github.io/awesome-astra-3d/cases/rc-seattle/) | Darryl Brown | 演示入口 · 提示词 / 过程 |
+| [从三张老照片到一场虚构的老爷车赛 / The Race That Never Was](https://carpentry-liu.github.io/awesome-astra-3d/cases/race-59/) | Donald Boyles | 演示入口 · 提示词 / 过程 |
+| [同一组日常街景，从电车站走到傍晚小巷 / Street Studies from a Tram Stop to Dusk](https://carpentry-liu.github.io/awesome-astra-3d/cases/render-sketches/) | Glow_Z | 作者展示 |
+| [棚拍跑车开上了湿漉漉的山路 / From the Studio to a Wet Mountain Road](https://carpentry-liu.github.io/awesome-astra-3d/cases/blender-solo/) | 米糍_ | 作者展示 |
+| [同一条街，极光和沙尘轮流进场 / One Street under Auroras and Dust](https://carpentry-liu.github.io/awesome-astra-3d/cases/game-sketch/) | 叙小轩 | 作者展示 |
+| [脸型哪里不对，直接在参考图上画红线 / Two Red Lines for a Better Head Sculpt](https://carpentry-liu.github.io/awesome-astra-3d/cases/redline-model/) | DT_刑风_ | 作者展示 |
+| [收藏家模型，拆开看衣摆和配件 / The Collector, Costume and Accessories](https://carpentry-liu.github.io/awesome-astra-3d/cases/keeper-model/) | ItsXmz | 作者展示 |
+| [海神殿里，九头蛇怎样封住退路 / Hydra in the Sea Temple](https://carpentry-liu.github.io/awesome-astra-3d/cases/sea-temple/) | 阿杨哈- | 作者展示 |
+| [在虚拟片场，给同一场对话换三种机位 / Directing a Conversation on a Virtual Set](https://carpentry-liu.github.io/awesome-astra-3d/cases/director-set/) | khush280 | 源码 / 工程 · Claude Opus 5.6 |
+| [一件衣服，怎样适配六种身形 / Fitting the Same Garment to Different Builds](https://carpentry-liu.github.io/awesome-astra-3d/cases/clothes-fit/) | StoryUniverseStudio | 源码 / 工程 · Claude Opus 5.6 |
+| [把电路板插进小剧场，就能换一出戏 / Retro Toystage, a Theatre Made of Circuit Boards](https://carpentry-liu.github.io/awesome-astra-3d/cases/paper-stage/) | harukaappscreate | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [浮岛上的两座农场，争夺十六块地 / Moonarchy, Two Farms on a Floating Island](https://carpentry-liu.github.io/awesome-astra-3d/cases/moonarchy/) | duozokker | 源码 / 工程 · 演示入口 · Claude Opus 5.6 · 提示词 / 过程 |
+| [恐龙侧跑，仙人掌的影子一路变长 / Offline, a Dinosaur Run from Day to Night](https://carpentry-liu.github.io/awesome-astra-3d/cases/offline-dino/) | Yury-Onx | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [坐上月球车，在陨石坑之间突围 / Rover Patrol on the Moon](https://carpentry-liu.github.io/awesome-astra-3d/cases/lunar-patrol/) | oh-ashen-one | 源码 / 工程 · Claude Opus 5.6 |
+| [门铃响前的六十秒，把家变成机关屋 / The Floor Is Winning](https://carpentry-liu.github.io/awesome-astra-3d/cases/floor-traps/) | lateascent | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [一封给外婆的信，折成纸飞机穿过图书馆 / Paper Route, a Letter to Grandma](https://carpentry-liu.github.io/awesome-astra-3d/cases/paper-route/) | dsutclif | 源码 / 工程 · 演示入口 · Claude Opus 5.6 |
+| [让机位贴着海浪，穿过玄武岩拱门 / Scene2Shot, a Wave-Height Camera Move](https://carpentry-liu.github.io/awesome-astra-3d/cases/scene2shot/) | JinLi998 | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [岩洞里的太阳，用光讲完一则神话 / Amaterasu, Light Returns to the Cave](https://carpentry-liu.github.io/awesome-astra-3d/cases/amaterasu/) | curious0015 | 源码 / 工程 · 演示入口 · 提示词 / 过程 |
+| [纽约披萨店门前，照片与游戏对齐 / A New York Pizzeria, Photo and Game](https://carpentry-liu.github.io/awesome-astra-3d/cases/nyc-shopfront/) | gugotimgg | 演示入口 · Claude Opus 5.6 |
+| [穿过海带森林，跟着星星下潜 / Kite-Fish, a Dive through the Kelp Forest](https://carpentry-liu.github.io/awesome-astra-3d/cases/kite-fish/) | virgilrenfroe | 源码 / 工程 · 演示入口 |
+| [从屋顶泳池潜下去，抬头看直升机 / Midnight Pool, Above and Below the Waterline](https://carpentry-liu.github.io/awesome-astra-3d/cases/midnight-pool/) | augmentedthinker | 源码 / 工程 · 演示入口 |
+| [五万朵樱花不加一朵，树冠怎么更蓬松 / A Fuller Cherry Tree with the Same Flowers](https://carpentry-liu.github.io/awesome-astra-3d/cases/sakura-crown/) | 我恰C柠檬 | 作者展示 |
+| [雾散时，巨构的边缘才显出来 / A Megastructure in the Fog](https://carpentry-liu.github.io/awesome-astra-3d/cases/towers-unreal/) | -途末 | 作者展示 |
+| [从三视图修到龙翼和下颌 / From Reference Views to a Dragon Sculpt](https://carpentry-liu.github.io/awesome-astra-3d/cases/dragon-reference/) | 紫球CG制作 | 作者展示 |
+| [伦敦街口，换到虚幻引擎再走一遍 / Walking London from Blender to Unreal](https://carpentry-liu.github.io/awesome-astra-3d/cases/london-street/) | 施特劳斯Woo | 作者展示 |
+| [王权大厅，沿中轴线走向王座 / The Throne Room along Its Central Axis](https://carpentry-liu.github.io/awesome-astra-3d/cases/royal-hall/) | Elio_AIGC | 作者展示 |
+| [糯糯打瞌睡，头点下去又睁开眼 / Nuonuo Fights a Nap](https://carpentry-liu.github.io/awesome-astra-3d/cases/sleepy-nuonuo/) | 仟虚放送 | 作者展示 |
+| [从双圆屏到背板，绕舞萌机台一周 / A Rhythm Arcade Cabinet from All Sides](https://carpentry-liu.github.io/awesome-astra-3d/cases/rhythm-machine/) | 星海StO | 作者展示 |
+| [运镜停下以后，自己绕着星旋走 / Taking the Camera around a Particle Galaxy](https://carpentry-liu.github.io/awesome-astra-3d/cases/particle-cosmos/) | 高飞飞AI | 作者展示 |
+| [六轩岛，从走廊走到庭院 / Rokkenjima, from the Hallway to the Garden](https://carpentry-liu.github.io/awesome-astra-3d/cases/rocken-island/) | 辻倉-朱比華 | 作者展示 |
+| [厦门中心，从海沧白昼走到蓝调时刻 / Xiamen Center from Daylight to Blue Hour](https://carpentry-liu.github.io/awesome-astra-3d/cases/xiamen-center/) | 菜菜家的小鸡 | 作者展示 |
+| [天阙，俯看两军交汇的路口 / Tianque, a Battle at the Crossroads](https://carpentry-liu.github.io/awesome-astra-3d/cases/sky-team/) | 青学研上 | 作者展示 |
+| [巨行星压过城市，镜头再退到地球之外 / When a Giant Planet Fills the Skyline](https://carpentry-liu.github.io/awesome-astra-3d/cases/cosmic-scale/) | 酱香西瓜皮 | 作者展示 |
+| [衡水中学，把校门和教学楼放回照片里 / A Block-Built Hengshui Campus](https://carpentry-liu.github.io/awesome-astra-3d/cases/hengshui/) | 缨霜银沓 | 作者展示 |
+| [从一张春日照片走进拙政园 / A Spring Photograph of the Humble Administrator’s Garden](https://carpentry-liu.github.io/awesome-astra-3d/cases/garden-spring/) | 谁叫233 | 作者展示 |
+| [沿珠江飞过广州塔，转入楼顶夜景 / Pearl River New Town from River to Rooftop](https://carpentry-liu.github.io/awesome-astra-3d/cases/pearl-new-town/) | dbdzed123 | 作者展示 |
+| [钟表馆，沿着木墙和书架找时间 / The Clock Mansion, a Study in Wood and Brass](https://carpentry-liu.github.io/awesome-astra-3d/cases/clock-house/) | 拿啊特呃 | 作者展示 |
+| [零点的钟面，变成海上的烟花 / From a Midnight Clock to Fireworks over the Sea](https://carpentry-liu.github.io/awesome-astra-3d/cases/new-year-light/) | 曦月Mirror_Q | 作者展示 |
+
 ## 2027-01-01 · 18 个案例
 
 | 作品 / Example | 作者 | 可用材料 |

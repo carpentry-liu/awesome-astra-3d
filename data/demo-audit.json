@@ -3865,6 +3865,276 @@
       "result": "verified-rendered",
       "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
       "browserEvidence": "Chrome. Entered the game and captured a new preview."
+    },
+    {
+      "id": "twelve-lanterns",
+      "url": "https://abc123669.github.io/twelve-lanterns/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "游园镜头中的拱桥与水面灯影。"
+    },
+    {
+      "id": "fogline",
+      "url": "https://yury-onx.github.io/fogline/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "街道起跑线上的红色赛车与前方车群。"
+    },
+    {
+      "id": "harus-sky",
+      "url": "https://gowtham0992.github.io/harus-sky/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "进入海湾小镇，街道上出现与 Emi 互动的提示。"
+    },
+    {
+      "id": "temple-pond",
+      "url": "https://lab.finiyang.com/play/tianran-temple-turtle-neon/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已核对第二版演示。进入许愿池，页面显示金甲功德龟。"
+    },
+    {
+      "id": "temple-pond",
+      "url": "https://lab.finiyang.com/play/tianran-temple-turtle-astra/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "切换到晚照并甩竿，看到了咬钩提示。"
+    },
+    {
+      "id": "temple-pond",
+      "url": "https://lab.finiyang.com/#tianran-temple-turtle:split",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "Chrome 同屏实测两个独立画布与版本地址。"
+    },
+    {
+      "id": "singapore-box",
+      "url": "https://liwang2013.github.io/singapore-in-a-box/claude-opus-5.6-v2.html",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已核对第二版演示。木盒开启后出现微缩城市和地标菜单。"
+    },
+    {
+      "id": "singapore-box",
+      "url": "https://liwang2013.github.io/singapore-in-a-box/gpt-6.3-astra-v2.html",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已打开 Astra 微缩城市及导览菜单。"
+    },
+    {
+      "id": "shiori-shrine",
+      "url": "https://tanuu5.github.io/shiori-shrine/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "点击参拜，进入鸟居与参道。"
+    },
+    {
+      "id": "artifex",
+      "url": "https://salamsadra.github.io/artifex/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "陶瓶旁的造型与开局界面。"
+    },
+    {
+      "id": "shiomi-harbor",
+      "url": "https://dtgh094.github.io/shiomi-harbor-game/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "进入步行模式后的港口街道。"
+    },
+    {
+      "id": "tide-lens",
+      "url": "https://lacuna-tidal-observatory.yasei-no-otoko.chatgpt.site/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "悬在水面上的圆形雕塑。"
+    },
+    {
+      "id": "towline",
+      "url": "https://towline.lanzastudios.chatgpt.site/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "从艇尾看风暴中的导航信标。"
+    },
+    {
+      "id": "semi-truck",
+      "url": "https://tgk550.github.io/inside-a-semi-truck/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "3D 工作台上的牵引车和货柜。"
+    },
+    {
+      "id": "let-go-opi",
+      "url": "https://let-go-opi.traceory.chatgpt.site/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "模型查看器里的孩子与小机器人。"
+    },
+    {
+      "id": "sennaya-square",
+      "url": "https://pnd.limerc.dev/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "切换到现代的广场街景。"
+    },
+    {
+      "id": "last-flight",
+      "url": "https://vexelbuilds.github.io/last-flight/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "舱体破裂后的客舱过道。"
+    },
+    {
+      "id": "last-tether",
+      "url": "https://ashishjha.ai/games/the-last-tether",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "破碎地球旁的航天员与空间站。"
+    },
+    {
+      "id": "rc-seattle",
+      "url": "https://seattle-rc-park-web.darrylbrown1.chatgpt.site/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "遥控车停在市场街口的模式选择页。"
+    },
+    {
+      "id": "race-59",
+      "url": "https://the-race-that-never-was.donaldjboyles.chatgpt.site/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "摄影棚中的红色凯迪拉克。"
+    },
+    {
+      "id": "paper-stage",
+      "url": "https://harukaappscreate.github.io/retro-toystage-1811/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "布景板与通电的小剧场。"
+    },
+    {
+      "id": "moonarchy",
+      "url": "https://moonarchy.up.railway.app",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "浮岛上方的农场游戏主画面。"
+    },
+    {
+      "id": "offline-dino",
+      "url": "https://yury-onx.github.io/offline-dino/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "按空格起跑后看到了计分变化。"
+    },
+    {
+      "id": "floor-traps",
+      "url": "https://lateascent.github.io/the-floor-is-winning/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "计时开始时展开的住宅剖面。"
+    },
+    {
+      "id": "paper-route",
+      "url": "https://dsutclif.github.io/paper-route/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "纸飞机出发前的图书馆。"
+    },
+    {
+      "id": "scene2shot",
+      "url": "https://jinli998.github.io/Scene2Shot/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "打开镜头库，已检查海岸样片页面。"
+    },
+    {
+      "id": "amaterasu",
+      "url": "https://games.curiousnaut.com/en/amaterasu/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "交互影片入口的三维日本地图。"
+    },
+    {
+      "id": "nyc-shopfront",
+      "url": "https://ny.minitrip.ai",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已进入城市地图和地点导航。"
+    },
+    {
+      "id": "kite-fish",
+      "url": "https://seethesystems.com/kite-fish-kelp-dive/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "海带林中沿星星下潜的风筝鱼。"
+    },
+    {
+      "id": "midnight-pool",
+      "url": "https://augmentedthinker.github.io/pool-helicopter-demo/",
+      "status": 200,
+      "observedAt": "2027-01-02",
+      "result": "verified-rendered",
+      "scope": "Chrome. Viewed the scene or interactive preview. No complete playthrough or independent build.",
+      "browserEvidence": "已看到屋顶泳池和悬停的直升机。"
     }
   ]
 }
