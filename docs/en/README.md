@@ -11,9 +11,9 @@ Try a 3D scene, inspect its code and start with the creator’s own prompts.
 </div>
 
 <!-- atlas:summary:start -->
-Updated **2027-01-01 (Asia/Shanghai)** · **1829** records (**1781** 3D projects, **32** GIFs, **16** method references) · **519** source or project links, **444** demos and **753** full recordings. Each collaboration counts once.
+Updated **2027-01-02 (Asia/Shanghai)** · **1886** records (**1838** 3D projects, **32** GIFs, **16** method references) · **542** source or project links, **471** demos and **753** full recordings. Each collaboration counts once.
 
-**[🎆 Chasing Midnight · New Year 2027 · 12 projects](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/new-year-2027/)** Launch fireworks over the bay, spin the globe to follow midnight, then walk past the lanterns and board the train to 2027.
+**[🎆 Chasing Midnight · New Year 2027 · 12 projects](https://carpentry-liu.github.io/awesome-astra-3d/en/topics/new-year-2027/)** Launch fireworks over the bay and catch the midnight train. Find twelve lanterns before dawn, then cast a line at Tianran Temple’s wishing pond.
 <!-- atlas:summary:end -->
 
 <!-- atlas:hands-on:start -->
@@ -35,22 +35,22 @@ ElemarJR · [Floor plan](https://github.com/ElemarJR/da-planta-ao-3d/blob/17e0da
 ## New 3D projects and community picks
 
 <!-- atlas:update-previews:start -->
-**Models** · [GPT-Ada · 13](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=ada#collection) · [Claude Opus 5.6 · 321](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=opus56#collection) · [Claude Sonnet 5.6 · 26](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=sonnet56#collection) · [GPT-6.3 Astra · 737](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63#collection) · [GPT-6.2 Astra · 207](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62#collection) · [GPT-6 Astra · 455](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6#collection) · [Fable 5.2 · 70](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=fable#collection)
+**Models** · [GPT-Ada · 13](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=ada#collection) · [Claude Opus 5.6 · 335](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=opus56#collection) · [Claude Sonnet 5.6 · 26](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=sonnet56#collection) · [GPT-6.3 Astra · 783](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63#collection) · [GPT-6.2 Astra · 207](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra62#collection) · [GPT-6 Astra · 456](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra6#collection) · [Fable 5.2 · 70](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=fable#collection)
 
-**Tool** · [Claude Code · 91](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code#collection)
+**Tool** · [Claude Code · 97](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=claude-code#collection)
 
-| [Spring Breeze, a Countdown on Lantern Street](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/spring-breeze/) | [Grow a Christmas Tree from a GitHub Repo](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/superaligned-repo-tree/) | [Follow Midnight Around the Globe](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/new-year-globe/) |
+| [Twelve Lanterns in a Moonlit Garden](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/twelve-lanterns/) | [Grow a Christmas Tree from a GitHub Repo](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/superaligned-repo-tree/) | [Fogline, Eighth on the Grid](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fogline/) |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/spring-breeze-preview.jpg" width="310" alt="Spring Breeze, a Countdown on Lantern Street">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/spring-breeze/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/superaligned-og-xmas.png" width="310" alt="Grow a Christmas Tree from a GitHub Repo">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/superaligned-repo-tree/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/new-year-globe-preview.jpg" width="310" alt="Follow Midnight Around the Globe">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/new-year-globe/) |
-| 清夏凉秋 · [Bilibili](https://www.bilibili.com/video/BV1BG2szPEng/) | Roberto Montalti / @rhighs_ · Superaligned · [Play](https://superaligned.to/xmas/carpentry-liu/awesome-astra-3d) · [Watch](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/superaligned-repo-tree/#videos) | astronomer-alkor · [Play](https://astronomer-alkor.github.io/new-year-globe/?at=2026-12-31T16:00:03Z) · [Code](https://github.com/astronomer-alkor/new-year-globe) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/twelve-lanterns-preview.jpg" width="310" alt="Twelve Lanterns in a Moonlit Garden">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/twelve-lanterns/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/superaligned-og-xmas.png" width="310" alt="Grow a Christmas Tree from a GitHub Repo">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/superaligned-repo-tree/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/fogline-preview.jpg" width="310" alt="Fogline, Eighth on the Grid">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fogline/) |
+| abc123669 · [Play](https://abc123669.github.io/twelve-lanterns/) · [Code](https://github.com/abc123669/twelve-lanterns) · [Prompt](https://github.com/abc123669/twelve-lanterns/blob/b9ed0ddfa7937f98025c031f877eb6366ad536dc/PROMPTS.md) | Roberto Montalti / @rhighs_ · Superaligned · [Play](https://superaligned.to/xmas/carpentry-liu/awesome-astra-3d) · [Watch](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/superaligned-repo-tree/#videos) | Yury-Onx · [Play](https://yury-onx.github.io/fogline/) · [Code](https://github.com/Yury-Onx/fogline) |
 
-| [Midnight on the Sound, in Three.js and Blender](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/river-fireworks/) | [Tokyo Rain Drive, a Night Taxi Shift](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/tokyo-rain-drive/) | [A Ticket to 2027](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ticket-2027/) |
+| [Haru’s Sky, A Little Cloud over Mikan Bay](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/harus-sky/) | [Casting a Line at Tianran Temple](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/temple-pond/) | [Route 17 and the Moving Street](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/route-17/) |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/river-fireworks-preview.jpg" width="310" alt="Midnight on the Sound, in Three.js and Blender">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/river-fireworks/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/tokyo-rain-drive-preview.jpg" width="310" alt="Tokyo Rain Drive, a Night Taxi Shift">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/tokyo-rain-drive/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/ticket-2027-preview.jpg" width="310" alt="A Ticket to 2027">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/ticket-2027/) |
-| CmdBench · [Play](https://cmdbench.com/showcase/fireworks/gpt-6-3-astra/build/) · [Code](https://cmdbench.com/showcase/fireworks/gpt-6-3-astra/blender/fireworks.py) · [Prompt](https://cmdbench.com/showcase/fireworks/#prompts) | Rivage / Takashi Fukutomi · [Play](https://tokyo-rain-astra.rivage2015.chatgpt.site/) · [Code](https://github.com/rivage2015/tokyo-rain-drive-astra-source) · [Prompt](https://github.com/rivage2015/tokyo-rain-drive-development-log/blob/main/PROMPTS.md) | 落雪于 · [Bilibili](https://www.bilibili.com/video/BV1G92DzwE8a/) |
+| [<img src="https://raw.githubusercontent.com/gowtham0992/harus-sky/b961a2d7e8cea2da55a9686e6ac6218d514b23e9/preview.jpg" width="310" alt="Haru’s Sky, A Little Cloud over Mikan Bay">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/harus-sky/) | [<img src="https://lab.finiyang.com/play/tianran-temple-turtle-astra/cover.jpg" width="310" alt="Casting a Line at Tianran Temple">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/temple-pond/) | [<img src="https://raw.githubusercontent.com/pradeepxkapoor/MiniatureCatastrophes/6bfe2df4de2a47135af99a0a9f0449fe9c103b15/Cover.jpg" width="310" alt="Route 17 and the Moving Street">](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/route-17/) |
+| Gowtham Sarveswaran · [Play](https://gowtham0992.github.io/harus-sky/) · [Code](https://github.com/gowtham0992/harus-sky) · [Prompt](https://astra-games.ycombinator.com/prompts/3862) | FiniAI智造 · [Play](https://lab.finiyang.com/#tianran-temple-turtle:split) · [Code](https://lab.finiyang.com/play/tianran-temple-turtle-astra/source.zip) · [Prompt](https://lab.finiyang.com/demos.json) | pradeepxkapoor · [Code](https://github.com/pradeepxkapoor/MiniatureCatastrophes) |
 <!-- atlas:update-previews:end -->
 
-[18 additions on January 1](../catalog/updates.md#2027-01-01--18-个案例) · [Bay fireworks](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/river-fireworks/) · [Midnight globe](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/new-year-globe/) · [Tokyo Rain Drive](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/tokyo-rain-drive/)
+[57 additions on January 2](../catalog/updates.md#2027-01-02--57-个案例) · [Twelve Lanterns](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/twelve-lanterns/) · [Singapore in a Box](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/singapore-box/) · [Tianran Temple](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/temple-pond/)
 
 Comparisons can appear under multiple models. Works with no stated version stay in All Astra. Claude Code entries distinguish production from same-task comparisons.
 
@@ -77,16 +77,16 @@ Try a V-shaped trail in [both snow demos](https://carpentry-liu.github.io/awesom
 
 ## Website preview
 
-[![GPT-Ada · Claude 5.6 · GPT-6.3 Astra](../media/homepage-2027-01-01.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
+[![GPT-Ada · Claude 5.6 · GPT-6.3 Astra](../media/homepage-2027-01-02.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
 
 <details>
-<summary>View the model filters, mobile homepage and case page · 2027-01-01</summary>
+<summary>View the model filters, mobile homepage and case page · 2027-01-02</summary>
 
-[![GPT-6.3 Astra](../media/collection-2027-01-01.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
+[![GPT-6.3 Astra](../media/collection-2027-01-02.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en&group=astra63&order=newest#collection)
 
-[![Astra 3D Atlas · Mobile](../media/mobile-2027-01-01.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
+[![Astra 3D Atlas · Mobile](../media/mobile-2027-01-02.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?lang=en)
 
-[![Midnight on the Sound, in Three.js and Blender](../media/case-2027-01-01.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/river-fireworks/)
+[![Twelve Lanterns in a Moonlit Garden](../media/case-2027-01-02.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/twelve-lanterns/)
 
 </details>
 
@@ -102,9 +102,9 @@ Works submitted or updated through this repository’s issues appear first. Open
 | [Bridge Stress Test](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-bridge-stress-test/) | Ant Games | [Demo](https://antgames.ai/play/bridge-stress-test/) · [Issue #34](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) |
 | [Warship Workshop](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/antgames-warship-workshop/) | Ant Games | [Demo](https://antgames.ai/play/warship-workshop/#play) · [Issue #33](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) |
 | [Asia One: A Panoramic Space City from The Three-Body Problem](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/w1379-asia-one-space-city/) | w1379 | [Demo](https://w1379.com/asia-one/) · [Prompt](https://github.com/w1379/Asia-One/blob/main/PROMPTS.md) · [Source](https://github.com/w1379/Asia-One) · [Issue #29](https://github.com/carpentry-liu/awesome-astra-3d/issues/29) · [Original](https://www.bilibili.com/video/BV1YtyZzLEpY/) |
-| [Spring Breeze, a Countdown on Lantern Street](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/spring-breeze/) | 清夏凉秋 | [Original](https://www.bilibili.com/video/BV1BG2szPEng/) |
-| [Follow Midnight Around the Globe](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/new-year-globe/) | astronomer-alkor | [Demo](https://astronomer-alkor.github.io/new-year-globe/?at=2026-12-31T16:00:03Z) · [Source](https://github.com/astronomer-alkor/new-year-globe) · [Original](https://github.com/astronomer-alkor/new-year-globe) |
-| [Midnight on the Sound, in Three.js and Blender](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/river-fireworks/) | CmdBench | [Demo](https://cmdbench.com/showcase/fireworks/gpt-6-3-astra/build/) · [Prompt](https://cmdbench.com/showcase/fireworks/#prompts) · [Source](https://cmdbench.com/showcase/fireworks/gpt-6-3-astra/blender/fireworks.py) · [Original](https://cmdbench.com/showcase/fireworks/gpt-6-3-astra/) |
+| [Twelve Lanterns in a Moonlit Garden](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/twelve-lanterns/) | abc123669 | [Demo](https://abc123669.github.io/twelve-lanterns/) · [Prompt](https://github.com/abc123669/twelve-lanterns/blob/b9ed0ddfa7937f98025c031f877eb6366ad536dc/PROMPTS.md) · [Source](https://github.com/abc123669/twelve-lanterns) · [Original](https://github.com/abc123669/twelve-lanterns/blob/b9ed0ddfa7937f98025c031f877eb6366ad536dc/README.md) |
+| [Fogline, Eighth on the Grid](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/fogline/) | Yury-Onx | [Demo](https://yury-onx.github.io/fogline/) · [Source](https://github.com/Yury-Onx/fogline) · [Original](https://github.com/Yury-Onx/fogline/blob/70fab835a182cf5b3cce9b48a3fdfd32eda4049b/README.md) |
+| [Haru’s Sky, A Little Cloud over Mikan Bay](https://carpentry-liu.github.io/awesome-astra-3d/en/cases/harus-sky/) | Gowtham Sarveswaran | [Demo](https://gowtham0992.github.io/harus-sky/) · [Prompt](https://astra-games.ycombinator.com/prompts/3862) · [Source](https://github.com/gowtham0992/harus-sky) · [Original](https://astra-games.ycombinator.com/g/haru-s-sky-2za) |
 <!-- atlas:latest:end -->
 
 [Full update history →](../catalog/updates.md) · [Maintenance and verification](../maintenance.md)

@@ -11,9 +11,9 @@
 </div>
 
 <!-- atlas:summary:start -->
-更新于 **2027-01-01（Asia/Shanghai）** · **1829** 条记录（**1781** 件三维作品、**32** 件 GIF 动图、**16** 条方法参考） · **519** 个源码或工程入口、**444** 个演示入口、**753** 段完整录像。跨模型作品只计一次。
+更新于 **2027-01-02（Asia/Shanghai）** · **1886** 条记录（**1838** 件三维作品、**32** 件 GIF 动图、**16** 条方法参考） · **542** 个源码或工程入口、**471** 个演示入口、**753** 段完整录像。跨模型作品只计一次。
 
-**[🎆 2027 元旦 · 追着零点走 · 12 件作品](https://carpentry-liu.github.io/awesome-astra-3d/topics/new-year-2027/)** 先在海湾放一束烟花，再转动地球，看哪些城市已跨入新年。沿着灯笼街走到车站，搭上开往 2027 的列车。
+**[🎆 2027 元旦 · 追着零点走 · 12 件作品](https://carpentry-liu.github.io/awesome-astra-3d/topics/new-year-2027/)** 在海湾放烟花，追着零点登上新年列车。天亮前到园林里寻十二盏灯，再去天然寺许愿池钓一只灵龟。
 <!-- atlas:summary:end -->
 
 <!-- atlas:hands-on:start -->
@@ -35,22 +35,22 @@ ElemarJR · [原始户型图](https://github.com/ElemarJR/da-planta-ao-3d/blob/1
 ## 最新作品与社区精选
 
 <!-- atlas:update-previews:start -->
-**生成模型** · [GPT-Ada · 13](https://carpentry-liu.github.io/awesome-astra-3d/?group=ada#collection) · [Claude Opus 5.6 · 321](https://carpentry-liu.github.io/awesome-astra-3d/?group=opus56#collection) · [Claude Sonnet 5.6 · 26](https://carpentry-liu.github.io/awesome-astra-3d/?group=sonnet56#collection) · [GPT-6.3 Astra · 737](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63#collection) · [GPT-6.2 Astra · 207](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra62#collection) · [GPT-6 Astra · 455](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra6#collection) · [Fable 5.2 · 70](https://carpentry-liu.github.io/awesome-astra-3d/?group=fable#collection)
+**生成模型** · [GPT-Ada · 13](https://carpentry-liu.github.io/awesome-astra-3d/?group=ada#collection) · [Claude Opus 5.6 · 335](https://carpentry-liu.github.io/awesome-astra-3d/?group=opus56#collection) · [Claude Sonnet 5.6 · 26](https://carpentry-liu.github.io/awesome-astra-3d/?group=sonnet56#collection) · [GPT-6.3 Astra · 783](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63#collection) · [GPT-6.2 Astra · 207](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra62#collection) · [GPT-6 Astra · 456](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra6#collection) · [Fable 5.2 · 70](https://carpentry-liu.github.io/awesome-astra-3d/?group=fable#collection)
 
-**创作工具** · [Claude Code · 91](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code#collection)
+**创作工具** · [Claude Code · 97](https://carpentry-liu.github.io/awesome-astra-3d/?group=claude-code#collection)
 
-| [春风十里报新年，灯笼街上倒数到一](https://carpentry-liu.github.io/awesome-astra-3d/cases/spring-breeze/) | [把 GitHub 仓库种成一棵圣诞树](https://carpentry-liu.github.io/awesome-astra-3d/cases/superaligned-repo-tree/) | [新年先到哪座城？转动地球追午夜](https://carpentry-liu.github.io/awesome-astra-3d/cases/new-year-globe/) |
+| [月下拾灯，夜游江南园林](https://carpentry-liu.github.io/awesome-astra-3d/cases/twelve-lanterns/) | [把 GitHub 仓库种成一棵圣诞树](https://carpentry-liu.github.io/awesome-astra-3d/cases/superaligned-repo-tree/) | [Fogline，从末位冲下海湾长坡](https://carpentry-liu.github.io/awesome-astra-3d/cases/fogline/) |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/spring-breeze-preview.jpg" width="310" alt="春风十里报新年，灯笼街上倒数到一">](https://carpentry-liu.github.io/awesome-astra-3d/cases/spring-breeze/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/superaligned-og-xmas.png" width="310" alt="把 GitHub 仓库种成一棵圣诞树">](https://carpentry-liu.github.io/awesome-astra-3d/cases/superaligned-repo-tree/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/new-year-globe-preview.jpg" width="310" alt="新年先到哪座城？转动地球追午夜">](https://carpentry-liu.github.io/awesome-astra-3d/cases/new-year-globe/) |
-| 清夏凉秋 · [Bilibili](https://www.bilibili.com/video/BV1BG2szPEng/) | Roberto Montalti / @rhighs_ · Superaligned · [试玩](https://superaligned.to/xmas/carpentry-liu/awesome-astra-3d) · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/superaligned-repo-tree/#videos) | astronomer-alkor · [试玩](https://astronomer-alkor.github.io/new-year-globe/?at=2026-12-31T16:00:03Z) · [源码](https://github.com/astronomer-alkor/new-year-globe) |
+| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/twelve-lanterns-preview.jpg" width="310" alt="月下拾灯，夜游江南园林">](https://carpentry-liu.github.io/awesome-astra-3d/cases/twelve-lanterns/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2026-12-27/superaligned-og-xmas.png" width="310" alt="把 GitHub 仓库种成一棵圣诞树">](https://carpentry-liu.github.io/awesome-astra-3d/cases/superaligned-repo-tree/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/fogline-preview.jpg" width="310" alt="Fogline，从末位冲下海湾长坡">](https://carpentry-liu.github.io/awesome-astra-3d/cases/fogline/) |
+| abc123669 · [试玩](https://abc123669.github.io/twelve-lanterns/) · [源码](https://github.com/abc123669/twelve-lanterns) · [提示词](https://github.com/abc123669/twelve-lanterns/blob/b9ed0ddfa7937f98025c031f877eb6366ad536dc/PROMPTS.md) | Roberto Montalti / @rhighs_ · Superaligned · [试玩](https://superaligned.to/xmas/carpentry-liu/awesome-astra-3d) · [播放原片](https://carpentry-liu.github.io/awesome-astra-3d/cases/superaligned-repo-tree/#videos) | Yury-Onx · [试玩](https://yury-onx.github.io/fogline/) · [源码](https://github.com/Yury-Onx/fogline) |
 
-| [海湾烟花，水面怎样映出光轨](https://carpentry-liu.github.io/awesome-astra-3d/cases/river-fireworks/) | [雨夜开出租，从东京塔下出发](https://carpentry-liu.github.io/awesome-astra-3d/cases/tokyo-rain-drive/) | [一张开往 2027 的车票](https://carpentry-liu.github.io/awesome-astra-3d/cases/ticket-2027/) |
+| [Haru 的小雨云，给海边小镇浇花](https://carpentry-liu.github.io/awesome-astra-3d/cases/harus-sky/) | [天然寺许愿池，钓起一只灵龟](https://carpentry-liu.github.io/awesome-astra-3d/cases/temple-pond/) | [17 路公交没动，窗外整条街却在后退](https://carpentry-liu.github.io/awesome-astra-3d/cases/route-17/) |
 | --- | --- | --- |
-| [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/river-fireworks-preview.jpg" width="310" alt="海湾烟花，水面怎样映出光轨">](https://carpentry-liu.github.io/awesome-astra-3d/cases/river-fireworks/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/tokyo-rain-drive-preview.jpg" width="310" alt="雨夜开出租，从东京塔下出发">](https://carpentry-liu.github.io/awesome-astra-3d/cases/tokyo-rain-drive/) | [<img src="https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-01/ticket-2027-preview.jpg" width="310" alt="一张开往 2027 的车票">](https://carpentry-liu.github.io/awesome-astra-3d/cases/ticket-2027/) |
-| CmdBench · [试玩](https://cmdbench.com/showcase/fireworks/gpt-6-3-astra/build/) · [源码](https://cmdbench.com/showcase/fireworks/gpt-6-3-astra/blender/fireworks.py) · [提示词](https://cmdbench.com/showcase/fireworks/#prompts) | Rivage / Takashi Fukutomi · [试玩](https://tokyo-rain-astra.rivage2015.chatgpt.site/) · [源码](https://github.com/rivage2015/tokyo-rain-drive-astra-source) · [提示词](https://github.com/rivage2015/tokyo-rain-drive-development-log/blob/main/PROMPTS.md) | 落雪于 · [Bilibili](https://www.bilibili.com/video/BV1G92DzwE8a/) |
+| [<img src="https://raw.githubusercontent.com/gowtham0992/harus-sky/b961a2d7e8cea2da55a9686e6ac6218d514b23e9/preview.jpg" width="310" alt="Haru 的小雨云，给海边小镇浇花">](https://carpentry-liu.github.io/awesome-astra-3d/cases/harus-sky/) | [<img src="https://lab.finiyang.com/play/tianran-temple-turtle-astra/cover.jpg" width="310" alt="天然寺许愿池，钓起一只灵龟">](https://carpentry-liu.github.io/awesome-astra-3d/cases/temple-pond/) | [<img src="https://raw.githubusercontent.com/pradeepxkapoor/MiniatureCatastrophes/6bfe2df4de2a47135af99a0a9f0449fe9c103b15/Cover.jpg" width="310" alt="17 路公交没动，窗外整条街却在后退">](https://carpentry-liu.github.io/awesome-astra-3d/cases/route-17/) |
+| Gowtham Sarveswaran · [试玩](https://gowtham0992.github.io/harus-sky/) · [源码](https://github.com/gowtham0992/harus-sky) · [提示词](https://astra-games.ycombinator.com/prompts/3862) | FiniAI智造 · [试玩](https://lab.finiyang.com/#tianran-temple-turtle:split) · [源码](https://lab.finiyang.com/play/tianran-temple-turtle-astra/source.zip) · [提示词](https://lab.finiyang.com/demos.json) | pradeepxkapoor · [源码](https://github.com/pradeepxkapoor/MiniatureCatastrophes) |
 <!-- atlas:update-previews:end -->
 
-[1 月 1 日新增 18 件作品](docs/catalog/updates.md#2027-01-01--18-个案例) · [海湾烟花](https://carpentry-liu.github.io/awesome-astra-3d/cases/river-fireworks/) · [跨年地球仪](https://carpentry-liu.github.io/awesome-astra-3d/cases/new-year-globe/) · [东京雨夜驾驶](https://carpentry-liu.github.io/awesome-astra-3d/cases/tokyo-rain-drive/)
+[1 月 2 日新增 57 件作品](docs/catalog/updates.md#2027-01-02--57-个案例) · [月下拾灯](https://carpentry-liu.github.io/awesome-astra-3d/cases/twelve-lanterns/) · [新加坡双版对照](https://carpentry-liu.github.io/awesome-astra-3d/cases/singapore-box/) · [天然寺许愿池](https://carpentry-liu.github.io/awesome-astra-3d/cases/temple-pond/)
 
 同题对照可出现在多个模型中，未标明版本的 Astra 作品保留在全系列里。Claude Code 按作者披露的使用方式区分「参与制作」与「同题对照」。
 
@@ -77,16 +77,16 @@ ElemarJR · [原始户型图](https://github.com/ElemarJR/da-planta-ao-3d/blob/1
 
 ## 网站实拍
 
-[![GPT-Ada · Claude 5.6 · GPT-6.3 Astra](docs/media/homepage-2027-01-01.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
+[![GPT-Ada · Claude 5.6 · GPT-6.3 Astra](docs/media/homepage-2027-01-02.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
 
 <details>
-<summary>查看模型筛选、手机首页与作品详情 · 2027-01-01</summary>
+<summary>查看模型筛选、手机首页与作品详情 · 2027-01-02</summary>
 
-[![GPT-6.3 Astra](docs/media/collection-2027-01-01.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
+[![GPT-6.3 Astra](docs/media/collection-2027-01-02.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/?group=astra63&order=newest#collection)
 
-[![Astra 3D Atlas · Mobile](docs/media/mobile-2027-01-01.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
+[![Astra 3D Atlas · Mobile](docs/media/mobile-2027-01-02.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/)
 
-[![海湾烟花，水面怎样映出光轨](docs/media/case-2027-01-01.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/river-fireworks/)
+[![月下拾灯，夜游江南园林](docs/media/case-2027-01-02.jpg)](https://carpentry-liu.github.io/awesome-astra-3d/cases/twelve-lanterns/)
 
 </details>
 
@@ -102,9 +102,9 @@ ElemarJR · [原始户型图](https://github.com/ElemarJR/da-planta-ao-3d/blob/1
 | [桥梁压力测试](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-bridge-stress-test/) | Ant Games | [演示](https://antgames.ai/zh/play/bridge-stress-test/) · [Issue #34](https://github.com/carpentry-liu/awesome-astra-3d/issues/34) |
 | [战舰工坊](https://carpentry-liu.github.io/awesome-astra-3d/cases/antgames-warship-workshop/) | Ant Games | [演示](https://antgames.ai/zh/play/warship-workshop/#play) · [Issue #33](https://github.com/carpentry-liu/awesome-astra-3d/issues/33) |
 | [亚洲一号：圆筒太空城全景](https://carpentry-liu.github.io/awesome-astra-3d/cases/w1379-asia-one-space-city/) | w1379 | [演示](https://w1379.com/asia-one/) · [提示词](https://github.com/w1379/Asia-One/blob/main/PROMPTS.md) · [源码](https://github.com/w1379/Asia-One) · [Issue #29](https://github.com/carpentry-liu/awesome-astra-3d/issues/29) · [原始来源](https://www.bilibili.com/video/BV1YtyZzLEpY/) |
-| [春风十里报新年，灯笼街上倒数到一](https://carpentry-liu.github.io/awesome-astra-3d/cases/spring-breeze/) | 清夏凉秋 | [原始来源](https://www.bilibili.com/video/BV1BG2szPEng/) |
-| [新年先到哪座城？转动地球追午夜](https://carpentry-liu.github.io/awesome-astra-3d/cases/new-year-globe/) | astronomer-alkor | [演示](https://astronomer-alkor.github.io/new-year-globe/?at=2026-12-31T16:00:03Z) · [源码](https://github.com/astronomer-alkor/new-year-globe) · [原始来源](https://github.com/astronomer-alkor/new-year-globe) |
-| [海湾烟花，水面怎样映出光轨](https://carpentry-liu.github.io/awesome-astra-3d/cases/river-fireworks/) | CmdBench | [演示](https://cmdbench.com/showcase/fireworks/gpt-6-3-astra/build/) · [提示词](https://cmdbench.com/showcase/fireworks/#prompts) · [源码](https://cmdbench.com/showcase/fireworks/gpt-6-3-astra/blender/fireworks.py) · [原始来源](https://cmdbench.com/showcase/fireworks/gpt-6-3-astra/) |
+| [月下拾灯，夜游江南园林](https://carpentry-liu.github.io/awesome-astra-3d/cases/twelve-lanterns/) | abc123669 | [演示](https://abc123669.github.io/twelve-lanterns/) · [提示词](https://github.com/abc123669/twelve-lanterns/blob/b9ed0ddfa7937f98025c031f877eb6366ad536dc/PROMPTS.md) · [源码](https://github.com/abc123669/twelve-lanterns) · [原始来源](https://github.com/abc123669/twelve-lanterns/blob/b9ed0ddfa7937f98025c031f877eb6366ad536dc/README.md) |
+| [Fogline，从末位冲下海湾长坡](https://carpentry-liu.github.io/awesome-astra-3d/cases/fogline/) | Yury-Onx | [演示](https://yury-onx.github.io/fogline/) · [源码](https://github.com/Yury-Onx/fogline) · [原始来源](https://github.com/Yury-Onx/fogline/blob/70fab835a182cf5b3cce9b48a3fdfd32eda4049b/README.md) |
+| [Haru 的小雨云，给海边小镇浇花](https://carpentry-liu.github.io/awesome-astra-3d/cases/harus-sky/) | Gowtham Sarveswaran | [演示](https://gowtham0992.github.io/harus-sky/) · [提示词](https://astra-games.ycombinator.com/prompts/3862) · [源码](https://github.com/gowtham0992/harus-sky) · [原始来源](https://astra-games.ycombinator.com/g/haru-s-sky-2za) |
 <!-- atlas:latest:end -->
 
 [完整更新目录 →](docs/catalog/updates.md) · [维护与核查说明](docs/maintenance.md)

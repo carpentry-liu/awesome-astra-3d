@@ -18,17 +18,17 @@
     "slug": "model-comparison",
     "title": "Astra 与 Claude 同题对照",
     "titleEn": "GPT-6.3 Astra vs Claude Opus 5.6 & Fable 5.2",
-    "description": "从两座圣诞小镇开始，切开应县木塔看斜撑，比较春日列车的运镜，再沿着一支铅笔找水里的折射。",
-    "descriptionEn": "Explore two Christmas towns, compare braces inside the Yingxian Pagoda, follow a spring steam train and trace a pencil through water.",
+    "description": "从两座圣诞小镇出发，打开两版新加坡看滨海湾，再切开应县木塔看斜撑，沿着铅笔找水里的折射。",
+    "descriptionEn": "Start with two Christmas towns, visit both versions of Marina Bay, then compare the braces inside Yingxian Pagoda and the refraction of a pencil in water.",
     "ids": [
       "winter-shader-pair",
+      "singapore-box",
       "yingxian-section",
       "spring-train",
       "water-pencil",
       "saint-vaire",
       "minamo-house",
       "bottle-storm",
-      "four-games-one-prompt",
       "clock-anatomy",
       "i10x-threejs-lighthouse",
       "death-star-comparison",
@@ -43,6 +43,7 @@
     "descriptionEn": "Study GPT-6.3 Astra 3D projects with public source code or project files. Start with a material, camera move or interaction in a character study, game or 3D website.",
     "ids": [
       "yingxian-1056",
+      "twelve-lanterns",
       "cube-studio",
       "saint-vaire",
       "wildsee-walk",
@@ -52,8 +53,7 @@
       "garching-cit",
       "rooftop-world-tour",
       "real-glass",
-      "red-hare",
-      "six-hands"
+      "red-hare"
     ]
   },
   {
@@ -64,6 +64,7 @@
     "descriptionEn": "Run interactive Three.js examples in your browser, then inspect their source code. Explore camera controls, materials, picking and animation in projects made with GPT Astra.",
     "ids": [
       "pacific-gallery",
+      "kite-fish",
       "moped-last-ferry",
       "nightprints",
       "wildsee-walk",
@@ -73,8 +74,7 @@
       "lanting-brush",
       "tidehaven-miuda",
       "thirteenth-pass",
-      "bronze-echoes",
-      "rattlejaw"
+      "bronze-echoes"
     ]
   },
   {
@@ -85,6 +85,7 @@
     "descriptionEn": "Read original GPT Astra 3D prompts alongside their results. Trace two rounds of feedback on a space city and see how creators specify motion, lighting and glass materials.",
     "ids": [
       "w1379-asia-one-space-city",
+      "twelve-lanterns",
       "yingxian-1056",
       "moped-last-ferry",
       "river-fireworks",
@@ -94,8 +95,7 @@
       "sumbi-jeju",
       "paired-rig-turntables",
       "real-glass",
-      "journey-home",
-      "rattlejaw"
+      "journey-home"
     ]
   },
   {
@@ -106,6 +106,7 @@
     "descriptionEn": "Explore Blender projects made with GPT Astra. Open a rigged piglet, inspect a jacket material or read Python scripts for a space city. Each example links to project files or code.",
     "ids": [
       "pig-npr-blender",
+      "route-17",
       "w1379-asia-one-space-city",
       "yingxian-1056",
       "pizza-contract",
@@ -115,8 +116,7 @@
       "astra-harbor",
       "six-acts",
       "first-snow-room",
-      "ink-rocket",
-      "sashasaw-beta-ar"
+      "ink-rocket"
     ]
   },
   {
@@ -127,6 +127,7 @@
     "descriptionEn": "Visit author demos of games, explorable worlds and interactive 3D prototypes. Public source links are labeled individually.",
     "ids": [
       "tokyo-rain-drive",
+      "shiomi-harbor",
       "stitch-cologne",
       "moped-last-ferry",
       "effective-brick",
@@ -136,8 +137,7 @@
       "koi-woodblock",
       "sumbi-jeju",
       "vib3-water-racing",
-      "red-hare",
-      "rattlejaw"
+      "red-hare"
     ]
   },
   {
@@ -148,6 +148,7 @@
     "descriptionEn": "Explore building reconstruction, spatial walkthroughs and author projects based on floor plans, photographs and scene references.",
     "ids": [
       "yingxian-1056",
+      "temple-pond",
       "saint-vaire",
       "winter-courtyard",
       "tianjin-nankai",
@@ -157,8 +158,7 @@
       "cyber-harbour",
       "hanyuan-beams",
       "dangyang-crossing",
-      "yingxian-section",
-      "minamo-house"
+      "yingxian-section"
     ]
   },
   {
@@ -186,21 +186,21 @@
     "slug": "new-year-2027",
     "title": "2027 元旦 · 追着零点走",
     "titleEn": "Chasing Midnight · New Year 2027",
-    "description": "先在海湾放一束烟花，再转动地球，看哪些城市已跨入新年。沿着灯笼街走到车站，搭上开往 2027 的列车。",
-    "descriptionEn": "Launch fireworks over the bay, spin the globe to follow midnight, then walk past the lanterns and board the train to 2027.",
+    "description": "在海湾放烟花，追着零点登上新年列车。天亮前到园林里寻十二盏灯，再去天然寺许愿池钓一只灵龟。",
+    "descriptionEn": "Launch fireworks over the bay and catch the midnight train. Find twelve lanterns before dawn, then cast a line at Tianran Temple’s wishing pond.",
     "ids": [
       "river-fireworks",
       "new-year-globe",
       "spring-breeze",
       "ticket-2027",
+      "twelve-lanterns",
+      "temple-pond",
+      "shiori-shrine",
+      "let-go-opi",
       "new-year-pair",
-      "neon-robot",
-      "midnight-coin",
-      "dual-film",
-      "skate-routes",
+      "new-year-light",
       "mumbai-eve",
-      "mc-countdown",
-      "sheep-quest"
+      "mc-countdown"
     ]
   }
 ]

@@ -70619,6 +70619,1896 @@
         }
       ],
       "scope": "Checked 18 additions including four source repositories, the Blender script and three rendered demos. Checked SHA-256 for all 18 new release previews."
+    },
+    {
+      "checkedAt": "2027-01-02",
+      "round": "morning",
+      "addedCaseIds": [
+        "twelve-lanterns",
+        "fogline",
+        "harus-sky",
+        "temple-pond",
+        "route-17",
+        "pelican-pro",
+        "singapore-box",
+        "riverlight",
+        "shiori-shrine",
+        "last-light",
+        "artifex",
+        "shiomi-harbor",
+        "tide-lens",
+        "towline",
+        "semi-truck",
+        "let-go-opi",
+        "sennaya-square",
+        "last-flight",
+        "last-tether",
+        "rc-seattle",
+        "race-59",
+        "render-sketches",
+        "blender-solo",
+        "game-sketch",
+        "redline-model",
+        "keeper-model",
+        "sea-temple",
+        "director-set",
+        "clothes-fit",
+        "paper-stage",
+        "moonarchy",
+        "offline-dino",
+        "lunar-patrol",
+        "floor-traps",
+        "paper-route",
+        "scene2shot",
+        "amaterasu",
+        "nyc-shopfront",
+        "kite-fish",
+        "midnight-pool",
+        "sakura-crown",
+        "towers-unreal",
+        "dragon-reference",
+        "london-street",
+        "royal-hall",
+        "sleepy-nuonuo",
+        "rhythm-machine",
+        "particle-cosmos",
+        "rocken-island",
+        "xiamen-center",
+        "sky-team",
+        "cosmic-scale",
+        "hengshui",
+        "garden-spring",
+        "pearl-new-town",
+        "clock-house",
+        "new-year-light"
+      ],
+      "updatedCaseIds": [],
+      "previewChecks": [
+        {
+          "caseId": "twelve-lanterns",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "twelve-lanterns-preview.jpg",
+          "sourceUrl": "https://abc123669.github.io/twelve-lanterns/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 244070,
+          "sha256": "df5e0733c20fe7a693c8a34e4366acfc323961138b94d0d5167021e171b0e3b9",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987228418,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/twelve-lanterns-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "fogline",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "fogline-preview.jpg",
+          "sourceUrl": "https://yury-onx.github.io/fogline/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 350987,
+          "sha256": "a9229e3c59c9dc3b661688f928139c1144835264c1e7d5bbd9c25d50258129a6",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987227997,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/fogline-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "harus-sky",
+          "field": "imageUrl",
+          "url": "https://raw.githubusercontent.com/gowtham0992/harus-sky/b961a2d7e8cea2da55a9686e6ac6218d514b23e9/preview.jpg",
+          "bytes": 432604,
+          "sha256": "8517a31d2e7dc5c070b0440ccae6af390dced1db8953958a444bb3cdfd864aa9",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            800
+          ],
+          "format": "JPEG",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "temple-pond",
+          "field": "sourceComparisonImage",
+          "url": "https://lab.finiyang.com/play/tianran-temple-turtle-neon/cover.jpg",
+          "bytes": 336744,
+          "sha256": "9fe4bb992dc6ab48dd7705f49c1cb179cde357f92ac0560a65db607893be7153",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1440,
+            810
+          ],
+          "format": "JPEG",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "temple-pond",
+          "field": "imageUrl",
+          "url": "https://lab.finiyang.com/play/tianran-temple-turtle-astra/cover.jpg",
+          "bytes": 541122,
+          "sha256": "e3a8c3a7b6432462f9ec304e394bafaebc421e8084426ac015489ddc0def8e5c",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1440,
+            810
+          ],
+          "format": "JPEG",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "route-17",
+          "field": "imageUrl",
+          "url": "https://raw.githubusercontent.com/pradeepxkapoor/MiniatureCatastrophes/6bfe2df4de2a47135af99a0a9f0449fe9c103b15/Cover.jpg",
+          "bytes": 1162628,
+          "sha256": "dda50493b7872d0919c5b977bf9ce2a795d4340db93a57455e0b0faef19d82d8",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "JPEG",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "pelican-pro",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "pelican-pro-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV11E2qzmE8H/",
+          "timestampSeconds": 8.5,
+          "archiveOrdinal": 1,
+          "bytes": 55872,
+          "sha256": "7c65aa7a9f7266b6d834c0d8c329bdc8010cb632c78e7dc6dda1e50d5fb8ee0c",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987229394,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/pelican-pro-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "singapore-box",
+          "field": "demoPair.imageUrl",
+          "url": "https://raw.githubusercontent.com/liwang2013/singapore-in-a-box/5f7a978e98c71b571e611a6360e8d7c24bf845c0/assets/gallery/claude-opus-5.6-v2.webp",
+          "bytes": 97226,
+          "sha256": "54a32acba9bb176c8b165413faa660cd5433e837e221fd92bd0b2b5c081c9b21",
+          "httpStatus": 200,
+          "contentType": "image/webp",
+          "dimensions": [
+            864,
+            682
+          ],
+          "format": "WEBP",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "singapore-box",
+          "field": "imageUrl",
+          "url": "https://raw.githubusercontent.com/liwang2013/singapore-in-a-box/5f7a978e98c71b571e611a6360e8d7c24bf845c0/assets/gallery/gpt-6.3-astra-v2.webp",
+          "bytes": 99786,
+          "sha256": "87696dbe39304c4e862632f0467cdb2796d604e0621d2238d95e5646b067c68a",
+          "httpStatus": 200,
+          "contentType": "image/webp",
+          "dimensions": [
+            864,
+            682
+          ],
+          "format": "WEBP",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "riverlight",
+          "field": "imageUrl",
+          "url": "https://raw.githubusercontent.com/Angais/Riverlight-Shaders/ce76e9cb053f30464627b318b1bc30d42e873f29/notes/images/river.jpg",
+          "bytes": 1904199,
+          "sha256": "84d7dc88ab31e41d8952631e3ec0a98b1c650286205912051efd8b02166a2ed1",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            2560,
+            1351
+          ],
+          "format": "JPEG",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "shiori-shrine",
+          "field": "imageUrl",
+          "url": "https://raw.githubusercontent.com/tanuu5/shiori-shrine/a899eef7e4ab23b489fc3fe6fbddb2c09c1d537f/docs/screenshots/path.jpg",
+          "bytes": 157165,
+          "sha256": "d438137bf534c50093106446ec63a5b710bdc8cb2fae118b961c10ed77579eb4",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "last-light",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "last-light-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Tx2CzMEyo/",
+          "timestampSeconds": 206.9,
+          "archiveOrdinal": 1,
+          "bytes": 58881,
+          "sha256": "82fd223bbbe63e59d0736809560dda8365cb14bfc22a0971dd980c5b6c04d2d8",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987229210,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/last-light-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "artifex",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "artifex-preview.jpg",
+          "sourceUrl": "https://salamsadra.github.io/artifex/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 243012,
+          "sha256": "6e171808ab29340c25d57fb07d38a55ab373aadc6d858271c6ccb2cb54f675e4",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987228578,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/artifex-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "shiomi-harbor",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "shiomi-harbor-preview.jpg",
+          "sourceUrl": "https://dtgh094.github.io/shiomi-harbor-game/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 468356,
+          "sha256": "908a6b95971ea56770d359af5bb12c8484d8711134be99b94730b57a857a1950",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987227784,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/shiomi-harbor-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "tide-lens",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "tide-lens-preview.jpg",
+          "sourceUrl": "https://lacuna-tidal-observatory.yasei-no-otoko.chatgpt.site/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 243496,
+          "sha256": "86c9e94d91a35d9186fb161d97f4411b21076d37c4fea2d50cbf3fcda39fa12e",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987228529,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/tide-lens-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "towline",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "towline-preview.jpg",
+          "sourceUrl": "https://towline.lanzastudios.chatgpt.site/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 282451,
+          "sha256": "7ea84e832ca72794e9b4f1879b258344c90af47a96ab421f98268cfe12011883",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987228416,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/towline-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "semi-truck",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "semi-truck-preview.jpg",
+          "sourceUrl": "https://tgk550.github.io/inside-a-semi-truck/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 145199,
+          "sha256": "9d4198368a1410ad64a24dcfb5dda8654b3ac9b136efb6e38ae229fe9ed06af8",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987228739,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/semi-truck-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "let-go-opi",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "let-go-opi-preview.jpg",
+          "sourceUrl": "https://let-go-opi.traceory.chatgpt.site/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 144314,
+          "sha256": "10297c6795a9dc34ffb6934b4bd90d8c88bc1c5fa37a1a875dbb73d533624af7",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987228793,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/let-go-opi-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "sennaya-square",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "sennaya-square-preview.jpg",
+          "sourceUrl": "https://pnd.limerc.dev/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 294375,
+          "sha256": "99fde1a2ee9a1d1a9ded6cc66cec3d366ef78a7a3c20610af719e4405d08a9fe",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987228228,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/sennaya-square-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "last-flight",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "last-flight-preview.jpg",
+          "sourceUrl": "https://vexelbuilds.github.io/last-flight/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 294280,
+          "sha256": "c84a4d84015cefcd99563cc5916019f1f76b17deef7311df729b05049cc09d51",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987228247,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/last-flight-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "last-tether",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "last-tether-preview.jpg",
+          "sourceUrl": "https://ashishjha.ai/games/the-last-tether",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 295061,
+          "sha256": "34d0582a2aad03b9cb08f5ae023d96dcd87d311676e6f997a927cddc4d9c8a1b",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987228137,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/last-tether-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "rc-seattle",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "rc-seattle-preview.jpg",
+          "sourceUrl": "https://seattle-rc-park-web.darrylbrown1.chatgpt.site/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 295738,
+          "sha256": "21956bdb291e18bec7433f1bbdee313de28352963225f54f9de81b9c03346a1b",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987228130,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/rc-seattle-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "race-59",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "race-59-preview.jpg",
+          "sourceUrl": "https://the-race-that-never-was.donaldjboyles.chatgpt.site/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 290461,
+          "sha256": "1e3f7218f9630464eaca240414d2264dfc0e6cca3e2ef70d1204497a88687148",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987228286,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/race-59-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "render-sketches",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "render-sketches-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1qi2qzKEQk/",
+          "timestampSeconds": 23.1,
+          "archiveOrdinal": 1,
+          "bytes": 101055,
+          "sha256": "f4778168b9eabaed9ac50a74a35affc2dec789e190d781464ec8294d26f225c0",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987228799,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/render-sketches-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "blender-solo",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "blender-solo-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1fR2izPEue/",
+          "timestampSeconds": 9.4,
+          "archiveOrdinal": 1,
+          "bytes": 38084,
+          "sha256": "2e6cfdf7d435dccf08d62f8a1f20aff18daa739bdfd5330ea0536601e169549c",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987229714,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/blender-solo-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "game-sketch",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "game-sketch-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1AC2izkEmR/",
+          "timestampSeconds": 13,
+          "archiveOrdinal": 1,
+          "bytes": 51642,
+          "sha256": "28f08c0f5f4ad8a0dc30a8239a364ee7738b670a53bf8c661252f798ec813384",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987229584,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/game-sketch-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "redline-model",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "redline-model-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1v62qzYEHP/",
+          "timestampSeconds": 41.2,
+          "archiveOrdinal": 1,
+          "bytes": 72556,
+          "sha256": "42947952e848801d13f2ec242c02c8335d3b11a1ea85442766239a21d5a4ebae",
+          "dimensions": [
+            360,
+            640
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987229082,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/redline-model-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "keeper-model",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "keeper-model-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1pimKzfEDQ/",
+          "timestampSeconds": 17.5,
+          "archiveOrdinal": 1,
+          "bytes": 25739,
+          "sha256": "32054d9c6c41be523914236d1bdcbcb2255294c5f2521554b3ef61bbe3f146ac",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987229952,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/keeper-model-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "sea-temple",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "sea-temple-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1RZ2izwEDn/",
+          "timestampSeconds": 111,
+          "archiveOrdinal": 1,
+          "bytes": 58133,
+          "sha256": "16740b5f76e36fb0f0e8201148c5f244e2286ed689f0352281f5de79ccb71cf8",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987229257,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/sea-temple-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "director-set",
+          "field": "imageUrl",
+          "url": "https://raw.githubusercontent.com/khush280/film-director-simulator/1f966235db6fc95a2e82639bec9d6e0ab4faed6b/docs/pictures/set.jpg",
+          "bytes": 99699,
+          "sha256": "2c0e366e8d263e47df25af46d10f62666cd90610091815025d2db2e7e84c7ff6",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "clothes-fit",
+          "field": "imageUrl",
+          "url": "https://raw.githubusercontent.com/StoryUniverseStudio/clothes-fit/18526f8892a0e82c49772e88d1a4416b89324993/images/preview.jpg",
+          "bytes": 192013,
+          "sha256": "c3b7ab69bee210fab209ce7860b0ab7679955cb767617d622473182a5e8a2bd2",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            2400,
+            800
+          ],
+          "format": "JPEG",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "paper-stage",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "paper-stage-preview.jpg",
+          "sourceUrl": "https://harukaappscreate.github.io/retro-toystage-1811/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 203354,
+          "sha256": "3b77611c6bd42bc4f94d56b3ea7782f6331691265cb96c65611f4b7c1b0edfab",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987228591,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/paper-stage-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "moonarchy",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "moonarchy-preview.jpg",
+          "sourceUrl": "https://moonarchy.up.railway.app",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 309863,
+          "sha256": "c21b4c71bcb5a8e6eeb0f7770a5ef33317b76c13c2145582c7681543f1c30c49",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987228093,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/moonarchy-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "offline-dino",
+          "field": "imageUrl",
+          "url": "https://raw.githubusercontent.com/Yury-Onx/offline-dino/71ebf9825c2726b6d452dda6d92356b3f0799700/cover.jpg",
+          "bytes": 135636,
+          "sha256": "9043f4d155fbba3bfb7118bbfb25432814cc341708f8158d47baed8e4c9830b5",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1200,
+            630
+          ],
+          "format": "JPEG",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "lunar-patrol",
+          "field": "imageUrl",
+          "url": "https://raw.githubusercontent.com/oh-ashen-one/moon-fps-battle/55ad05b6d91c3fb5946a31c2d997cdeab58fb2a5/docs/rover.jpg",
+          "bytes": 643613,
+          "sha256": "75a4d4c9d7d696b026befaaf6d46af549a77b18b3926f56ca1a82b449321c028",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "JPEG",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "floor-traps",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "floor-traps-preview.jpg",
+          "sourceUrl": "https://lateascent.github.io/the-floor-is-winning/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 286432,
+          "sha256": "89753f802f5c2cc97d0178a94c0185e2369429174d2378e3b305014a97aeddff",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987228385,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/floor-traps-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "paper-route",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "paper-route-preview.jpg",
+          "sourceUrl": "https://dsutclif.github.io/paper-route/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 415535,
+          "sha256": "6b9719d71a2eeac058bb1f050ba243236818a22eabf509d5fd403edfeee54534",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987227746,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/paper-route-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "scene2shot",
+          "field": "imageUrl",
+          "url": "https://raw.githubusercontent.com/JinLi998/Scene2Shot/a328a0257649ade099c8087a26fe488a540806f6/demo/coast/cover.webp",
+          "bytes": 13540,
+          "sha256": "b396866a35e917f6aec065ee1e8c96da7cc9e1bd199d458fe9dba0ef64c841ac",
+          "httpStatus": 200,
+          "contentType": "image/webp",
+          "dimensions": [
+            320,
+            180
+          ],
+          "format": "WEBP",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "amaterasu",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "amaterasu-preview.jpg",
+          "sourceUrl": "https://games.curiousnaut.com/en/amaterasu/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 328859,
+          "sha256": "63a2f4ff058b48395878148e5cac638d190185f3e37c5810f6dacfabd4977eb8",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987228012,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/amaterasu-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "nyc-shopfront",
+          "field": "imageUrl",
+          "url": "https://raw.githubusercontent.com/gugotimgg/new-york-in-a-browser/e2e37ce85856e1a6fd4d48bc2aba1592aebd2796/images/hero.jpg",
+          "bytes": 456721,
+          "sha256": "cce504b15a1f7ac9faf4ac03ccabfa64b543ddcb63f80ca59c0a08cb1d75343d",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "format": "JPEG",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "kite-fish",
+          "kind": "frame",
+          "mediaKind": "demo-screenshot",
+          "filename": "kite-fish-preview.jpg",
+          "sourceUrl": "https://seethesystems.com/kite-fish-kelp-dive/",
+          "timestampSeconds": null,
+          "archiveOrdinal": 1,
+          "bytes": 370569,
+          "sha256": "987cbb6c469e3a3b626ccb650331ea49067d292c109cab9d32f4ad7afca05efe",
+          "dimensions": [
+            1366,
+            768
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987227753,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/kite-fish-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "midnight-pool",
+          "field": "imageUrl",
+          "url": "https://raw.githubusercontent.com/augmentedthinker/pool-helicopter-demo/de11d106ffa57137b1a83bab0d8f552fa95f06b6/assets/v1-still.jpg",
+          "bytes": 306204,
+          "sha256": "9bd9de5a6df481a96a0187468585c6b3591251a96619dadfd55d0864d2f5cf9d",
+          "httpStatus": 200,
+          "contentType": "image/jpeg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "sakura-crown",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "sakura-crown-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1x92YzMEPC/",
+          "timestampSeconds": 43.8,
+          "archiveOrdinal": 1,
+          "bytes": 52717,
+          "sha256": "955a5b403fe62cee780cee202f487369f00191f73b5736ac1f09f91dc194896f",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987229474,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/sakura-crown-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "towers-unreal",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "towers-unreal-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1gD2qzoEjG/",
+          "timestampSeconds": 67.2,
+          "archiveOrdinal": 1,
+          "bytes": 41469,
+          "sha256": "abe7033c03936de1ac98a369a16ca89ea1ad8d6c8841d38839d944df1a204f17",
+          "dimensions": [
+            640,
+            270
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987229702,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/towers-unreal-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "dragon-reference",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "dragon-reference-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1yj2vz3EGY/",
+          "timestampSeconds": 47.6,
+          "archiveOrdinal": 1,
+          "bytes": 51005,
+          "sha256": "b142a358a78075295291fd598f5d583085c62de61f478cfe808b6f4e5d96f986",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987229613,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/dragon-reference-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "london-street",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "london-street-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1RR2ezxE9X/",
+          "timestampSeconds": 19.6,
+          "archiveOrdinal": 1,
+          "bytes": 56917,
+          "sha256": "ec1973ea67dd9ca5783629faec3784bb7b7f579fcdb66c53c92e4e5be2c68bfa",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987229355,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/london-street-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "royal-hall",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "royal-hall-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Gc2vzpEoq/",
+          "timestampSeconds": 42.8,
+          "archiveOrdinal": 1,
+          "bytes": 47060,
+          "sha256": "f946e6b1168b10c965766a72e8e042c28ca30b9c84a0f2a2419ca82a312c75cc",
+          "dimensions": [
+            640,
+            274
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987229609,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/royal-hall-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "sleepy-nuonuo",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "sleepy-nuonuo-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1kp2vzTEAe/",
+          "timestampSeconds": 63,
+          "archiveOrdinal": 1,
+          "bytes": 43869,
+          "sha256": "afee18c810a7da51f8dc8cd5cf068dd5c97d5f05909cec05d0198402296c49f9",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987229695,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/sleepy-nuonuo-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "rhythm-machine",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "rhythm-machine-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1cp2vzMESZ/",
+          "timestampSeconds": 75.6,
+          "archiveOrdinal": 1,
+          "bytes": 82145,
+          "sha256": "98c633d064aa8e27754564d48d94e409b8829f8727b92a947d3738142c1f1d1e",
+          "dimensions": [
+            360,
+            640
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987228899,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/rhythm-machine-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "particle-cosmos",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "particle-cosmos-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1L52izaEDt/",
+          "timestampSeconds": 64.8,
+          "archiveOrdinal": 1,
+          "bytes": 65359,
+          "sha256": "7f6fcd7f00f43e9fc4563cbe986b73ea669515f88b55c996d9d6f5d729795696",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987229111,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/particle-cosmos-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "rocken-island",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "rocken-island-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1sf2vzkEMu/",
+          "timestampSeconds": 175.5,
+          "archiveOrdinal": 1,
+          "bytes": 85755,
+          "sha256": "f67ed2106fab1b412b22c55b1f5359aa7154247ac88e9287e862783c91b4fbfd",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987228900,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/rocken-island-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "xiamen-center",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "xiamen-center-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1nN2izBEg8/",
+          "timestampSeconds": 11.5,
+          "archiveOrdinal": 1,
+          "bytes": 53911,
+          "sha256": "3138f6eb4d09592b34ba594fc51946c12799145c2cea99685fac42e54ca9e538",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987229388,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/xiamen-center-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "sky-team",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "sky-team-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1uh2izDESb/",
+          "timestampSeconds": 131,
+          "archiveOrdinal": 1,
+          "bytes": 87655,
+          "sha256": "f335555463128fcd1d561cdf5744f83e2fafd2b36eedbc07c1c3ea674af6c9fe",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987228876,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/sky-team-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "cosmic-scale",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "cosmic-scale-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1jj2izcEji/",
+          "timestampSeconds": 102.5,
+          "archiveOrdinal": 1,
+          "bytes": 52432,
+          "sha256": "ab527dc8eec57a958bcad3447efd30f4ba21d989b3b25049ce62b4481fc65410",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987229497,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/cosmic-scale-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "hengshui",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "hengshui-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1vY2YzQEJX/",
+          "timestampSeconds": 33.6,
+          "archiveOrdinal": 1,
+          "bytes": 58428,
+          "sha256": "fa1c76abfecdaf3d729f62733b50370497e6556cc7c4ab560e1daef27acf20b8",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987229224,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/hengshui-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "garden-spring",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "garden-spring-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1dg2azUEX7/",
+          "timestampSeconds": 21.3,
+          "archiveOrdinal": 1,
+          "bytes": 75432,
+          "sha256": "dc5bb55218bce30f06f8d3abc9f1bca67d964712d72188885bd5b5ba14d87d63",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987229010,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/garden-spring-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "pearl-new-town",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "pearl-new-town-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV14t2azTEWX/",
+          "timestampSeconds": 49.6,
+          "archiveOrdinal": 1,
+          "bytes": 36134,
+          "sha256": "e85ae77afe481de82777826af3d8674f13e118bbc351e284fce101778b22540a",
+          "dimensions": [
+            640,
+            268
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987229887,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/pearl-new-town-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "clock-house",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "clock-house-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1HB2az8EHC/",
+          "timestampSeconds": 87.9,
+          "archiveOrdinal": 1,
+          "bytes": 51827,
+          "sha256": "e5c87755897e27da2b13421ab08d0bc3e13ef50ce69d95e0f9959f298a0869d9",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987229504,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/clock-house-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        },
+        {
+          "caseId": "new-year-light",
+          "kind": "frame",
+          "mediaKind": "source-video-still",
+          "filename": "new-year-light-preview.jpg",
+          "sourceUrl": "https://www.bilibili.com/video/BV1Jz2azfEoL/",
+          "timestampSeconds": 37.8,
+          "archiveOrdinal": 1,
+          "bytes": 33584,
+          "sha256": "e5d90f64c74c0221ffd015b2b22dbdba194c61df6d4a61d3ce631528a178d455",
+          "dimensions": [
+            640,
+            360
+          ],
+          "contentType": "image/jpeg",
+          "assetId": 987229931,
+          "releaseUrl": "https://github.com/carpentry-liu/awesome-astra-3d/releases/download/media-2027-01-02/new-year-light-preview.jpg",
+          "releaseDigestMatched": true,
+          "visuallyReviewed": true
+        }
+      ],
+      "sourceChecks": [
+        {
+          "caseId": "harus-sky",
+          "sourceUrl": "https://astra-games.ycombinator.com/g/haru-s-sky-2za",
+          "promptUrl": "https://astra-games.ycombinator.com/prompts/3862",
+          "submittedAt": "2027-01-01T11:36:21-08:00",
+          "authorMatched": true,
+          "httpStatus": 200,
+          "promptBytes": 11696
+        },
+        {
+          "caseId": "artifex",
+          "sourceUrl": "https://astra-games.ycombinator.com/g/artifex-the-painted-polis-2zj",
+          "promptUrl": "https://astra-games.ycombinator.com/prompts/3871",
+          "submittedAt": "2027-01-01T13:33:29-08:00",
+          "authorMatched": true,
+          "httpStatus": 200,
+          "promptBytes": 1699
+        },
+        {
+          "caseId": "tide-lens",
+          "sourceUrl": "https://astra-games.ycombinator.com/g/lacuna-the-tidal-observatory-302",
+          "promptUrl": "https://astra-games.ycombinator.com/prompts/3890",
+          "submittedAt": "2027-01-01T18:01:45-08:00",
+          "authorMatched": true,
+          "httpStatus": 200,
+          "promptBytes": 304
+        },
+        {
+          "caseId": "towline",
+          "sourceUrl": "https://astra-games.ycombinator.com/g/towline-2zm",
+          "promptUrl": "https://astra-games.ycombinator.com/prompts/3874",
+          "submittedAt": "2027-01-01T14:15:03-08:00",
+          "authorMatched": true,
+          "httpStatus": 200,
+          "promptBytes": 4973
+        },
+        {
+          "caseId": "semi-truck",
+          "sourceUrl": "https://astra-games.ycombinator.com/g/inside-a-semi-truck-2zh",
+          "promptUrl": "https://astra-games.ycombinator.com/prompts/3869",
+          "submittedAt": "2027-01-01T13:20:20-08:00",
+          "authorMatched": true,
+          "httpStatus": 200,
+          "promptBytes": 2627
+        },
+        {
+          "caseId": "let-go-opi",
+          "sourceUrl": "https://astra-games.ycombinator.com/g/let-go-opi-2zo",
+          "promptUrl": "https://astra-games.ycombinator.com/prompts/3876",
+          "submittedAt": "2027-01-01T14:37:10-08:00",
+          "authorMatched": true,
+          "httpStatus": 200,
+          "promptBytes": 2581
+        },
+        {
+          "caseId": "sennaya-square",
+          "sourceUrl": "https://astra-games.ycombinator.com/g/dostoevsky-s-petersburg-at-sennaya-square-2zv",
+          "promptUrl": "https://astra-games.ycombinator.com/prompts/3883",
+          "submittedAt": "2027-01-01T16:16:43-08:00",
+          "authorMatched": true,
+          "httpStatus": 200,
+          "promptBytes": 312
+        },
+        {
+          "caseId": "last-flight",
+          "sourceUrl": "https://astra-games.ycombinator.com/g/last-flight-2zz",
+          "promptUrl": "https://astra-games.ycombinator.com/prompts/3887",
+          "submittedAt": "2027-01-01T17:19:25-08:00",
+          "authorMatched": true,
+          "httpStatus": 200,
+          "promptBytes": 1566
+        },
+        {
+          "caseId": "last-tether",
+          "sourceUrl": "https://astra-games.ycombinator.com/g/the-last-tether-2zy",
+          "promptUrl": "https://astra-games.ycombinator.com/prompts/3886",
+          "submittedAt": "2027-01-01T17:07:00-08:00",
+          "authorMatched": true,
+          "httpStatus": 200,
+          "promptBytes": 849
+        },
+        {
+          "caseId": "rc-seattle",
+          "sourceUrl": "https://astra-games.ycombinator.com/g/seattle-rc-park-market-run-2zi",
+          "promptUrl": "https://astra-games.ycombinator.com/prompts/3870",
+          "submittedAt": "2027-01-01T13:33:11-08:00",
+          "authorMatched": true,
+          "httpStatus": 200,
+          "promptBytes": 641
+        },
+        {
+          "caseId": "race-59",
+          "sourceUrl": "https://astra-games.ycombinator.com/g/the-race-that-never-was-2yd",
+          "promptUrl": "https://astra-games.ycombinator.com/prompts/3829",
+          "submittedAt": "2027-01-01T10:14:55-08:00",
+          "authorMatched": true,
+          "httpStatus": 200,
+          "promptBytes": 1341
+        }
+      ],
+      "authorDemos": [
+        {
+          "caseId": "twelve-lanterns",
+          "url": "https://abc123669.github.io/twelve-lanterns/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "游园镜头中的拱桥与水面灯影。"
+        },
+        {
+          "caseId": "fogline",
+          "url": "https://yury-onx.github.io/fogline/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "街道起跑线上的红色赛车与前方车群。"
+        },
+        {
+          "caseId": "harus-sky",
+          "url": "https://gowtham0992.github.io/harus-sky/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "进入海湾小镇，街道上出现与 Emi 互动的提示。"
+        },
+        {
+          "caseId": "temple-pond",
+          "url": "https://lab.finiyang.com/play/tianran-temple-turtle-neon/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "已核对第二版演示。进入许愿池，页面显示金甲功德龟。"
+        },
+        {
+          "caseId": "temple-pond",
+          "url": "https://lab.finiyang.com/play/tianran-temple-turtle-astra/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "切换到晚照并甩竿，看到了咬钩提示。"
+        },
+        {
+          "caseId": "temple-pond",
+          "url": "https://lab.finiyang.com/#tianran-temple-turtle:split",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "Chrome 同屏实测两个独立画布与版本地址。"
+        },
+        {
+          "caseId": "singapore-box",
+          "url": "https://liwang2013.github.io/singapore-in-a-box/claude-opus-5.6-v2.html",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "已核对第二版演示。木盒开启后出现微缩城市和地标菜单。"
+        },
+        {
+          "caseId": "singapore-box",
+          "url": "https://liwang2013.github.io/singapore-in-a-box/gpt-6.3-astra-v2.html",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "已打开 Astra 微缩城市及导览菜单。"
+        },
+        {
+          "caseId": "shiori-shrine",
+          "url": "https://tanuu5.github.io/shiori-shrine/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "点击参拜，进入鸟居与参道。"
+        },
+        {
+          "caseId": "artifex",
+          "url": "https://salamsadra.github.io/artifex/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "陶瓶旁的造型与开局界面。"
+        },
+        {
+          "caseId": "shiomi-harbor",
+          "url": "https://dtgh094.github.io/shiomi-harbor-game/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "进入步行模式后的港口街道。"
+        },
+        {
+          "caseId": "tide-lens",
+          "url": "https://lacuna-tidal-observatory.yasei-no-otoko.chatgpt.site/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "悬在水面上的圆形雕塑。"
+        },
+        {
+          "caseId": "towline",
+          "url": "https://towline.lanzastudios.chatgpt.site/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "从艇尾看风暴中的导航信标。"
+        },
+        {
+          "caseId": "semi-truck",
+          "url": "https://tgk550.github.io/inside-a-semi-truck/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "3D 工作台上的牵引车和货柜。"
+        },
+        {
+          "caseId": "let-go-opi",
+          "url": "https://let-go-opi.traceory.chatgpt.site/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "模型查看器里的孩子与小机器人。"
+        },
+        {
+          "caseId": "sennaya-square",
+          "url": "https://pnd.limerc.dev/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "切换到现代的广场街景。"
+        },
+        {
+          "caseId": "last-flight",
+          "url": "https://vexelbuilds.github.io/last-flight/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "舱体破裂后的客舱过道。"
+        },
+        {
+          "caseId": "last-tether",
+          "url": "https://ashishjha.ai/games/the-last-tether",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "破碎地球旁的航天员与空间站。"
+        },
+        {
+          "caseId": "rc-seattle",
+          "url": "https://seattle-rc-park-web.darrylbrown1.chatgpt.site/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "遥控车停在市场街口的模式选择页。"
+        },
+        {
+          "caseId": "race-59",
+          "url": "https://the-race-that-never-was.donaldjboyles.chatgpt.site/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "摄影棚中的红色凯迪拉克。"
+        },
+        {
+          "caseId": "paper-stage",
+          "url": "https://harukaappscreate.github.io/retro-toystage-1811/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "布景板与通电的小剧场。"
+        },
+        {
+          "caseId": "moonarchy",
+          "url": "https://moonarchy.up.railway.app",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "浮岛上方的农场游戏主画面。"
+        },
+        {
+          "caseId": "offline-dino",
+          "url": "https://yury-onx.github.io/offline-dino/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "按空格起跑后看到了计分变化。"
+        },
+        {
+          "caseId": "floor-traps",
+          "url": "https://lateascent.github.io/the-floor-is-winning/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "计时开始时展开的住宅剖面。"
+        },
+        {
+          "caseId": "paper-route",
+          "url": "https://dsutclif.github.io/paper-route/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "纸飞机出发前的图书馆。"
+        },
+        {
+          "caseId": "scene2shot",
+          "url": "https://jinli998.github.io/Scene2Shot/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": false,
+          "videoPlayback": false,
+          "result": "打开镜头库，已检查海岸样片页面。"
+        },
+        {
+          "caseId": "amaterasu",
+          "url": "https://games.curiousnaut.com/en/amaterasu/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "交互影片入口的三维日本地图。"
+        },
+        {
+          "caseId": "nyc-shopfront",
+          "url": "https://ny.minitrip.ai",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "已进入城市地图和地点导航。"
+        },
+        {
+          "caseId": "kite-fish",
+          "url": "https://seethesystems.com/kite-fish-kelp-dive/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "海带林中沿星星下潜的风筝鱼。"
+        },
+        {
+          "caseId": "midnight-pool",
+          "url": "https://augmentedthinker.github.io/pool-helicopter-demo/",
+          "checkedAt": "2027-01-02",
+          "httpStatus": 200,
+          "canvasRendered": true,
+          "videoPlayback": false,
+          "result": "已看到屋顶泳池和悬停的直升机。"
+        }
+      ],
+      "sourceDownloads": [
+        {
+          "caseId": "temple-pond",
+          "url": "https://lab.finiyang.com/play/tianran-temple-turtle-astra/source.zip",
+          "bytes": 48125,
+          "sha256": "98a0c550fa99c8340dc9646e90348897134cad778f720cca50651cb6c70d38f4",
+          "httpStatus": 200,
+          "contentType": "application/zip",
+          "files": [
+            "index.html",
+            "package.json",
+            "tsconfig.json",
+            "vite.config.ts",
+            "PROMPT.md",
+            "src/",
+            "src/main.ts",
+            "src/audio.ts"
+          ]
+        }
+      ],
+      "primarySources": [
+        {
+          "caseId": "twelve-lanterns",
+          "repositoryUrl": "https://github.com/abc123669/twelve-lanterns",
+          "checkedAt": "2027-01-02",
+          "commit": "b9ed0ddfa7937f98025c031f877eb6366ad536dc",
+          "createdAt": "2027-01-01T13:04:11Z",
+          "httpStatus": 200,
+          "files": 3,
+          "evidenceFiles": [
+            "PROMPTS.md",
+            "README.md",
+            "index.html"
+          ]
+        },
+        {
+          "caseId": "fogline",
+          "repositoryUrl": "https://github.com/Yury-Onx/fogline",
+          "checkedAt": "2027-01-02",
+          "commit": "70fab835a182cf5b3cce9b48a3fdfd32eda4049b",
+          "createdAt": "2027-01-01T20:14:19Z",
+          "httpStatus": 200,
+          "files": 20,
+          "evidenceFiles": [
+            "README.md",
+            "index.html"
+          ]
+        },
+        {
+          "caseId": "harus-sky",
+          "repositoryUrl": "https://github.com/gowtham0992/harus-sky",
+          "checkedAt": "2027-01-02",
+          "commit": "b961a2d7e8cea2da55a9686e6ac6218d514b23e9",
+          "createdAt": "2027-01-01T19:25:36Z",
+          "httpStatus": 200,
+          "files": 89,
+          "evidenceFiles": [
+            "PROMPT.md",
+            "README.md",
+            "index.html",
+            "src/addresses.js",
+            "src/art.js"
+          ]
+        },
+        {
+          "caseId": "route-17",
+          "repositoryUrl": "https://github.com/pradeepxkapoor/MiniatureCatastrophes",
+          "checkedAt": "2027-01-02",
+          "commit": "6bfe2df4de2a47135af99a0a9f0449fe9c103b15",
+          "createdAt": "2027-01-01T17:11:44Z",
+          "httpStatus": 200,
+          "files": 55,
+          "evidenceFiles": [
+            "README.md",
+            "Source/build.py",
+            "Source/landslide.py",
+            "Source/alignment.py",
+            "Source/atelier.py"
+          ]
+        },
+        {
+          "caseId": "singapore-box",
+          "repositoryUrl": "https://github.com/liwang2013/singapore-in-a-box",
+          "checkedAt": "2027-01-02",
+          "commit": "5f7a978e98c71b571e611a6360e8d7c24bf845c0",
+          "createdAt": "2027-01-01T07:05:30Z",
+          "httpStatus": 200,
+          "files": 106,
+          "evidenceFiles": [
+            "README.md",
+            "claude-opus-5.6-v2.html",
+            "gpt-6.3-astra-v2.html",
+            "index.html",
+            "prompt.md",
+            "assets/site.js",
+            "claude-opus-5.6.html"
+          ]
+        },
+        {
+          "caseId": "riverlight",
+          "repositoryUrl": "https://github.com/Angais/Riverlight-Shaders",
+          "checkedAt": "2027-01-02",
+          "commit": "ce76e9cb053f30464627b318b1bc30d42e873f29",
+          "createdAt": "2027-01-01T23:31:07Z",
+          "httpStatus": 200,
+          "files": 2355,
+          "evidenceFiles": [
+            "README.md",
+            "blades/build.py",
+            "blades/test/field.py"
+          ]
+        },
+        {
+          "caseId": "shiori-shrine",
+          "repositoryUrl": "https://github.com/tanuu5/shiori-shrine",
+          "checkedAt": "2027-01-02",
+          "commit": "a899eef7e4ab23b489fc3fe6fbddb2c09c1d537f",
+          "createdAt": "2027-01-01T08:54:23Z",
+          "httpStatus": 200,
+          "files": 189,
+          "evidenceFiles": [
+            "README.md",
+            "index.html",
+            "dev/audio.html",
+            "dev/audio.js"
+          ]
+        },
+        {
+          "caseId": "artifex",
+          "repositoryUrl": "https://github.com/salamsadra/artifex",
+          "checkedAt": "2027-01-02",
+          "commit": "871c28aefd9c741205e89a077db0d89d92536aaa",
+          "createdAt": "2027-01-01T21:12:29Z",
+          "httpStatus": 200,
+          "files": 2,
+          "evidenceFiles": [
+            "index.html"
+          ]
+        },
+        {
+          "caseId": "shiomi-harbor",
+          "repositoryUrl": "https://github.com/dtgh094/shiomi-harbor-game",
+          "checkedAt": "2027-01-02",
+          "commit": "5f3fd26f538c52e64261ced7421bc6e130c271a3",
+          "createdAt": "2027-01-01T10:35:58Z",
+          "httpStatus": 200,
+          "files": 64,
+          "evidenceFiles": [
+            "README.md",
+            "index.html",
+            "offline.js",
+            "src/activities.js"
+          ]
+        },
+        {
+          "caseId": "last-flight",
+          "repositoryUrl": "https://github.com/VexelBuilds/last-flight",
+          "checkedAt": "2027-01-02",
+          "commit": "601b5a6516dbd7bb31035ecad36e1a144e5ecb78",
+          "createdAt": "2027-01-02T01:15:22Z",
+          "httpStatus": 200,
+          "files": 49,
+          "evidenceFiles": [
+            "PROMPTS.md",
+            "README.md",
+            "index.html",
+            "docs/index.html",
+            "src/actors.ts"
+          ]
+        },
+        {
+          "caseId": "director-set",
+          "repositoryUrl": "https://github.com/khush280/film-director-simulator",
+          "checkedAt": "2027-01-02",
+          "commit": "1f966235db6fc95a2e82639bec9d6e0ab4faed6b",
+          "createdAt": "2027-01-01T18:58:17Z",
+          "httpStatus": 200,
+          "files": 851,
+          "evidenceFiles": [
+            "README.md",
+            "public/vendor/basis/basis_transcoder.js",
+            "sandbox/actors.html"
+          ]
+        },
+        {
+          "caseId": "clothes-fit",
+          "repositoryUrl": "https://github.com/StoryUniverseStudio/clothes-fit",
+          "checkedAt": "2027-01-02",
+          "commit": "18526f8892a0e82c49772e88d1a4416b89324993",
+          "createdAt": "2027-01-02T01:06:08Z",
+          "httpStatus": 200,
+          "files": 10,
+          "evidenceFiles": [
+            "Clothes fit.blend",
+            "README.md"
+          ]
+        },
+        {
+          "caseId": "paper-stage",
+          "repositoryUrl": "https://github.com/harukaappscreate/retro-toystage-1811",
+          "checkedAt": "2027-01-02",
+          "commit": "9e826ceea1df63523d294bd2322b5c1f72c71223",
+          "createdAt": "2027-01-01T23:36:12Z",
+          "httpStatus": 200,
+          "files": 173,
+          "evidenceFiles": [
+            "README.md",
+            "docs/games/deeper.js",
+            "docs/games/seedling.js"
+          ]
+        },
+        {
+          "caseId": "moonarchy",
+          "repositoryUrl": "https://github.com/duozokker/moonarchy",
+          "checkedAt": "2027-01-02",
+          "commit": "6429ca4886b05e0d5f7d755f87e1527864016a15",
+          "createdAt": "2027-01-02T00:06:43Z",
+          "httpStatus": 200,
+          "files": 601,
+          "evidenceFiles": [
+            "PROMPT.md",
+            "README.md",
+            "index.html",
+            ".railway/railway.ts",
+            "agentplay/play.ts"
+          ]
+        },
+        {
+          "caseId": "offline-dino",
+          "repositoryUrl": "https://github.com/Yury-Onx/offline-dino",
+          "checkedAt": "2027-01-02",
+          "commit": "71ebf9825c2726b6d452dda6d92356b3f0799700",
+          "createdAt": "2027-01-01T20:17:45Z",
+          "httpStatus": 200,
+          "files": 12,
+          "evidenceFiles": [
+            "README.md",
+            "index.html"
+          ]
+        },
+        {
+          "caseId": "lunar-patrol",
+          "repositoryUrl": "https://github.com/oh-ashen-one/moon-fps-battle",
+          "checkedAt": "2027-01-02",
+          "commit": "55ad05b6d91c3fb5946a31c2d997cdeab58fb2a5",
+          "createdAt": "2027-01-01T20:09:04Z",
+          "httpStatus": 200,
+          "files": 70,
+          "evidenceFiles": [
+            "README.md",
+            "index.html",
+            "js/assets.js",
+            "js/audio.js"
+          ]
+        },
+        {
+          "caseId": "floor-traps",
+          "repositoryUrl": "https://github.com/lateascent/the-floor-is-winning",
+          "checkedAt": "2027-01-02",
+          "commit": "de7c023efb9f10185ab4ae29dcee782daae8914e",
+          "createdAt": "2027-01-01T18:09:29Z",
+          "httpStatus": 200,
+          "files": 7,
+          "evidenceFiles": [
+            "README.md",
+            "index.html",
+            "game.js"
+          ]
+        },
+        {
+          "caseId": "paper-route",
+          "repositoryUrl": "https://github.com/dsutclif/paper-route",
+          "checkedAt": "2027-01-02",
+          "commit": "a3b1f7ca8be38ad50016000478ba26add20153c7",
+          "createdAt": "2027-01-01T17:33:02Z",
+          "httpStatus": 200,
+          "files": 96,
+          "evidenceFiles": [
+            "README.md",
+            "index.html",
+            "debug-audio.html",
+            "public/basis/basis_transcoder.js"
+          ]
+        },
+        {
+          "caseId": "scene2shot",
+          "repositoryUrl": "https://github.com/JinLi998/Scene2Shot",
+          "checkedAt": "2027-01-02",
+          "commit": "a328a0257649ade099c8087a26fe488a540806f6",
+          "createdAt": "2027-01-01T15:54:30Z",
+          "httpStatus": 200,
+          "files": 225,
+          "evidenceFiles": [
+            "README.md",
+            "examples/coast.txt",
+            "index.html",
+            "404.html",
+            "compare.html"
+          ]
+        },
+        {
+          "caseId": "amaterasu",
+          "repositoryUrl": "https://github.com/curious0015/amaterasu",
+          "checkedAt": "2027-01-02",
+          "commit": "bc6177fc4976721ee935159a5860040ba75ff265",
+          "createdAt": "2027-01-01T12:20:25Z",
+          "httpStatus": 200,
+          "files": 170,
+          "evidenceFiles": [
+            "KOJIKI_PROMPTS.md",
+            "README.md",
+            "index.html",
+            "scripts/shutter.js",
+            "scripts/terrain.py"
+          ]
+        },
+        {
+          "caseId": "kite-fish",
+          "repositoryUrl": "https://github.com/virgilrenfroe/kite-fish-kelp-dive",
+          "checkedAt": "2027-01-02",
+          "commit": "ad51008ed37b1de1dc6e40a0bf0b790f3c74f958",
+          "createdAt": "2026-12-31T15:59:51Z",
+          "httpStatus": 200,
+          "files": 7,
+          "evidenceFiles": [
+            "README.md",
+            "index.html"
+          ]
+        },
+        {
+          "caseId": "midnight-pool",
+          "repositoryUrl": "https://github.com/augmentedthinker/pool-helicopter-demo",
+          "checkedAt": "2027-01-02",
+          "commit": "de11d106ffa57137b1a83bab0d8f552fa95f06b6",
+          "createdAt": "2026-12-31T14:45:39Z",
+          "httpStatus": 200,
+          "files": 19,
+          "evidenceFiles": [
+            "README.md",
+            "index.html",
+            "app.js",
+            "shaders/scene_core.glsl"
+          ]
+        }
+      ],
+      "scope": "Checked 57 additions, 22 public code repositories, one source archive and 30 web pages including the split view and both alternate versions. Verified SHA-256 for all 44 release images."
     }
   ]
 }
